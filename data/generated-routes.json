@@ -573,5 +573,80 @@
     "loc": "/passport/egypt/renewal/",
     "priority": "0.7",
     "changefreq": "monthly"
+  },
+  {
+    "loc": "/passport/argentina/",
+    "priority": "0.8",
+    "changefreq": "weekly"
+  },
+  {
+    "loc": "/passport/argentina/fresh/",
+    "priority": "0.7",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/passport/argentina/renewal/",
+    "priority": "0.7",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/passport/thailand/",
+    "priority": "0.8",
+    "changefreq": "weekly"
+  },
+  {
+    "loc": "/passport/thailand/fresh/",
+    "priority": "0.7",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/passport/thailand/renewal/",
+    "priority": "0.7",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/passport/south-korea/",
+    "priority": "0.8",
+    "changefreq": "weekly"
+  },
+  {
+    "loc": "/passport/south-korea/fresh/",
+    "priority": "0.7",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/passport/south-korea/renewal/",
+    "priority": "0.7",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/passport/ghana/",
+    "priority": "0.8",
+    "changefreq": "weekly"
+  },
+  {
+    "loc": "/passport/ghana/fresh/",
+    "priority": "0.7",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/passport/ghana/renewal/",
+    "priority": "0.7",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/passport/china/",
+    "priority": "0.8",
+    "changefreq": "weekly"
+  },
+  {
+    "loc": "/passport/china/fresh/",
+    "priority": "0.7",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/passport/china/renewal/",
+    "priority": "0.7",
+    "changefreq": "monthly"
   }
 ]

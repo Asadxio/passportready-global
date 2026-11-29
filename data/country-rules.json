@@ -11072,5 +11072,2482 @@
       "Domestic (Ministry of Interior) document, fee and step details could not be read: moi.gov.eg and egypt.gov.eg service pages refused automated fetching (robots.txt unreachable). Only the Administration's about page was read. Documents and steps in this pack come from the MFA consular pages and apply to the overseas channel.",
       "Temporary travel document for newborns (MFA Details/2) lists no fee or validity. Not modelled as a separate service."
     ]
+  },
+  "AR": {
+    "country_code": "AR",
+    "country_name": "Argentina",
+    "authority_name": "Registro Nacional de las Personas (RENAPER) / Registro Civil offices (domestic)",
+    "official_portal_url": "https://www.argentina.gob.ar/servicio/tramitar-el-pasaporte",
+    "rule_pack_status": "review_pending",
+    "last_reviewed": "2026-11-28",
+    "reviewed_by": "Automated research draft - pending human review",
+    "jurisdictions": [
+      {
+        "name": "Domestic (Registro Civil offices and Renaper Documentation Centers)",
+        "application_channel": "domestic",
+        "source_url": "https://www.argentina.gob.ar/servicio/tramitar-el-pasaporte"
+      }
+    ],
+    "age_bands": [
+      {
+        "label": "Minor (under 18)",
+        "min_age": 0,
+        "max_age": 17,
+        "age_basis_source": "https://www.argentina.gob.ar/servicio/tramitar-el-pasaporte"
+      },
+      {
+        "label": "Adult (18 and over)",
+        "min_age": 18,
+        "max_age": null,
+        "age_basis_source": "https://www.argentina.gob.ar/servicio/tramitar-el-pasaporte"
+      }
+    ],
+    "services": {
+      "first_passport": {
+        "availability_status": "available",
+        "eligibility": [
+          {
+            "rule": "Anyone travelling abroad, or wishing to correct data in their passport. Passport is needed abroad except for MERCOSUR member or associate countries, where the DNI can be used.",
+            "source_url": "https://www.argentina.gob.ar/servicio/tramitar-el-pasaporte",
+            "last_reviewed": "2026-11-28"
+          },
+          {
+            "rule": "Applicants under 18 must be accompanied by a parent, legal guardian or representative (see documents).",
+            "source_url": "https://www.argentina.gob.ar/servicio/tramitar-el-pasaporte",
+            "last_reviewed": "2026-11-28"
+          }
+        ],
+        "steps": [
+          {
+            "step": "Choose the nearest Registro Civil in your jurisdiction, or book an appointment at a Renaper Documentation Center through the Mi Argentina app.",
+            "source_url": "https://www.argentina.gob.ar/servicio/tramitar-el-pasaporte"
+          },
+          {
+            "step": "Attend the chosen office with the appointment confirmation and payment receipt.",
+            "source_url": "https://www.argentina.gob.ar/servicio/tramitar-el-pasaporte"
+          },
+          {
+            "step": "Keep the application receipt (constancia de solicitud) and track status online with your ID at the Renaper tracking site.",
+            "source_url": "https://www.argentina.gob.ar/servicio/tramitar-el-pasaporte"
+          },
+          {
+            "step": "When the passport is mailed to your address, the applicant or an adult (18+) can receive it, presenting the application receipt.",
+            "source_url": "https://www.argentina.gob.ar/servicio/tramitar-el-pasaporte"
+          }
+        ],
+        "documents": [
+          {
+            "document_name": "Valid DNI card (tarjeta vigente)",
+            "requiredness": "required",
+            "conditions": "Applicants aged 18 or older.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.argentina.gob.ar/servicio/tramitar-el-pasaporte",
+            "last_reviewed": "2026-11-28"
+          },
+          {
+            "document_name": "Previous passport",
+            "requiredness": "conditional",
+            "conditions": "Page says it is recommended but not required.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.argentina.gob.ar/servicio/tramitar-el-pasaporte",
+            "last_reviewed": "2026-11-28"
+          },
+          {
+            "document_name": "Valid DNI of accompanying parent, legal guardian or representative",
+            "requiredness": "conditional",
+            "conditions": "Applicants under 18 must be accompanied by a parent, legal guardian or representative with a valid DNI.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.argentina.gob.ar/servicio/tramitar-el-pasaporte",
+            "last_reviewed": "2026-11-28"
+          },
+          {
+            "document_name": "Permit certified by a notary (escribano) or judge",
+            "requiredness": "conditional",
+            "conditions": "Under 18 when the parents are not present; must expressly cover passports, DNI, travel documents and similar.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Certified by notary or judge",
+            "source_url": "https://www.argentina.gob.ar/servicio/tramitar-el-pasaporte",
+            "last_reviewed": "2026-11-28"
+          },
+          {
+            "document_name": "Proof of legal representation (court order / guardianship testimony / authority authorization)",
+            "requiredness": "conditional",
+            "conditions": "Under 18 where representation is by a guardian or institution (court order or guardianship testimony with seal and signature; for a minor in a residential home, authorization signed and sealed by the competent authority; provisional guardianship for adoption purposes). Emancipated minors: judicial testimony signed by the competent official.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Judicial/official seal and signature",
+            "source_url": "https://www.argentina.gob.ar/servicio/tramitar-el-pasaporte",
+            "last_reviewed": "2026-11-28"
+          },
+          {
+            "document_name": "Judicial testimony or authorization and guardian/curator DNI (incapacitated persons)",
+            "requiredness": "conditional",
+            "conditions": "Judicial testimony appointing the guardian or curator (or judicial authorization) when the companion appears with the applicant, the companion's DNI, and express consent of the holder of parental responsibility/guardianship/curatorship stating authority is not limited (otherwise judicial authorization).",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.argentina.gob.ar/servicio/tramitar-el-pasaporte",
+            "last_reviewed": "2026-11-28"
+          },
+          {
+            "document_name": "Fee payment receipt",
+            "requiredness": "required",
+            "conditions": "Step 2 says to attend with the appointment confirmation and payment receipt.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not applicable",
+            "source_url": "https://www.argentina.gob.ar/servicio/tramitar-el-pasaporte",
+            "last_reviewed": "2026-11-28"
+          }
+        ],
+        "photo_rules": {
+          "captured_live": null,
+          "details": "Not stated on the official page opened."
+        },
+        "fees": {
+          "currency": "ARS",
+          "fee_records": [
+            {
+              "currency": "ARS",
+              "amount": 100000,
+              "base_amount": 100000,
+              "emergency_surcharge": null,
+              "total_payable": 100000,
+              "applicant_category": "standard_passport_first",
+              "application_channel": "domestic",
+              "validity_period": "10 years (applicants 18 or older); 5 years (under 18), from issue date",
+              "discount_eligibility": "None stated.",
+              "applicable_conditions": "Single arancel shown on the official procedure page; the page does not distinguish first issue from renewal or by age. The page shows only the '$' symbol with no currency code (ARS inferred from the Argentine government page).",
+              "official_source_url": "https://www.argentina.gob.ar/servicio/tramitar-el-pasaporte",
+              "effective_date": null,
+              "verification_date": "2026-11-28",
+              "date_checked": "2026-11-28",
+              "verification_status": "verified"
+            }
+          ]
+        },
+        "processing_times": {
+          "domestic": "Page lists 15 minutes for the in-person procedure; issuance is subject to document verification and external controls, regardless of delivery method.",
+          "overseas": "Not found"
+        },
+        "sources": [
+          {
+            "url": "https://www.argentina.gob.ar/servicio/tramitar-el-pasaporte",
+            "publisher": "Argentina.gob.ar (Government of Argentina)",
+            "page_title": "Tramitar el Pasaporte",
+            "checked_at": "2026-11-28",
+            "claims": [
+              "eligibility",
+              "steps",
+              "documents",
+              "fees",
+              "validity"
+            ]
+          }
+        ]
+      },
+      "renewal_reissue": {
+        "availability_status": "available",
+        "eligibility": [
+          {
+            "rule": "Anyone travelling abroad, or wishing to correct data in their passport. Passport is needed abroad except for MERCOSUR member or associate countries, where the DNI can be used.",
+            "source_url": "https://www.argentina.gob.ar/servicio/tramitar-el-pasaporte",
+            "last_reviewed": "2026-11-28"
+          },
+          {
+            "rule": "Applicants under 18 must be accompanied by a parent, legal guardian or representative (see documents).",
+            "source_url": "https://www.argentina.gob.ar/servicio/tramitar-el-pasaporte",
+            "last_reviewed": "2026-11-28"
+          }
+        ],
+        "steps": [
+          {
+            "step": "Choose the nearest Registro Civil in your jurisdiction, or book an appointment at a Renaper Documentation Center through the Mi Argentina app.",
+            "source_url": "https://www.argentina.gob.ar/servicio/tramitar-el-pasaporte"
+          },
+          {
+            "step": "Attend the chosen office with the appointment confirmation and payment receipt.",
+            "source_url": "https://www.argentina.gob.ar/servicio/tramitar-el-pasaporte"
+          },
+          {
+            "step": "Keep the application receipt (constancia de solicitud) and track status online with your ID at the Renaper tracking site.",
+            "source_url": "https://www.argentina.gob.ar/servicio/tramitar-el-pasaporte"
+          },
+          {
+            "step": "When the passport is mailed to your address, the applicant or an adult (18+) can receive it, presenting the application receipt.",
+            "source_url": "https://www.argentina.gob.ar/servicio/tramitar-el-pasaporte"
+          }
+        ],
+        "documents": [
+          {
+            "document_name": "Valid DNI card (tarjeta vigente)",
+            "requiredness": "required",
+            "conditions": "Applicants aged 18 or older.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.argentina.gob.ar/servicio/tramitar-el-pasaporte",
+            "last_reviewed": "2026-11-28"
+          },
+          {
+            "document_name": "Previous passport",
+            "requiredness": "conditional",
+            "conditions": "Page says it is recommended but not required.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.argentina.gob.ar/servicio/tramitar-el-pasaporte",
+            "last_reviewed": "2026-11-28"
+          },
+          {
+            "document_name": "Valid DNI of accompanying parent, legal guardian or representative",
+            "requiredness": "conditional",
+            "conditions": "Applicants under 18 must be accompanied by a parent, legal guardian or representative with a valid DNI.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.argentina.gob.ar/servicio/tramitar-el-pasaporte",
+            "last_reviewed": "2026-11-28"
+          },
+          {
+            "document_name": "Permit certified by a notary (escribano) or judge",
+            "requiredness": "conditional",
+            "conditions": "Under 18 when the parents are not present; must expressly cover passports, DNI, travel documents and similar.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Certified by notary or judge",
+            "source_url": "https://www.argentina.gob.ar/servicio/tramitar-el-pasaporte",
+            "last_reviewed": "2026-11-28"
+          },
+          {
+            "document_name": "Proof of legal representation (court order / guardianship testimony / authority authorization)",
+            "requiredness": "conditional",
+            "conditions": "Under 18 where representation is by a guardian or institution (court order or guardianship testimony with seal and signature; for a minor in a residential home, authorization signed and sealed by the competent authority; provisional guardianship for adoption purposes). Emancipated minors: judicial testimony signed by the competent official.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Judicial/official seal and signature",
+            "source_url": "https://www.argentina.gob.ar/servicio/tramitar-el-pasaporte",
+            "last_reviewed": "2026-11-28"
+          },
+          {
+            "document_name": "Judicial testimony or authorization and guardian/curator DNI (incapacitated persons)",
+            "requiredness": "conditional",
+            "conditions": "Judicial testimony appointing the guardian or curator (or judicial authorization) when the companion appears with the applicant, the companion's DNI, and express consent of the holder of parental responsibility/guardianship/curatorship stating authority is not limited (otherwise judicial authorization).",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.argentina.gob.ar/servicio/tramitar-el-pasaporte",
+            "last_reviewed": "2026-11-28"
+          },
+          {
+            "document_name": "Fee payment receipt",
+            "requiredness": "required",
+            "conditions": "Step 2 says to attend with the appointment confirmation and payment receipt.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not applicable",
+            "source_url": "https://www.argentina.gob.ar/servicio/tramitar-el-pasaporte",
+            "last_reviewed": "2026-11-28"
+          }
+        ],
+        "photo_rules": {
+          "captured_live": null,
+          "details": "Not stated on the official page opened."
+        },
+        "fees": {
+          "currency": "ARS",
+          "fee_records": [
+            {
+              "currency": "ARS",
+              "amount": 100000,
+              "base_amount": 100000,
+              "emergency_surcharge": null,
+              "total_payable": 100000,
+              "applicant_category": "standard_passport_renewal",
+              "application_channel": "domestic",
+              "validity_period": "10 years (applicants 18 or older); 5 years (under 18), from issue date",
+              "discount_eligibility": "None stated.",
+              "applicable_conditions": "Single arancel shown on the official procedure page; the page does not distinguish first issue from renewal or by age. The page shows only the '$' symbol with no currency code (ARS inferred from the Argentine government page).",
+              "official_source_url": "https://www.argentina.gob.ar/servicio/tramitar-el-pasaporte",
+              "effective_date": null,
+              "verification_date": "2026-11-28",
+              "date_checked": "2026-11-28",
+              "verification_status": "verified"
+            }
+          ]
+        },
+        "processing_times": {
+          "domestic": "Page lists 15 minutes for the in-person procedure; issuance is subject to document verification and external controls, regardless of delivery method.",
+          "overseas": "Not found"
+        },
+        "sources": [
+          {
+            "url": "https://www.argentina.gob.ar/servicio/tramitar-el-pasaporte",
+            "publisher": "Argentina.gob.ar (Government of Argentina)",
+            "page_title": "Tramitar el Pasaporte",
+            "checked_at": "2026-11-28",
+            "claims": [
+              "eligibility",
+              "steps",
+              "documents",
+              "fees",
+              "validity"
+            ]
+          }
+        ]
+      }
+    },
+    "sources": [
+      {
+        "url": "https://www.argentina.gob.ar/servicio/tramitar-el-pasaporte",
+        "publisher": "Argentina.gob.ar (Government of Argentina)",
+        "page_title": "Tramitar el Pasaporte (published 2021-03-15, last modified 2026-03-06)",
+        "checked_at": "2026-11-28"
+      }
+    ],
+    "trusted_domains": [
+      "argentina.gob.ar",
+      "renaper.gob.ar"
+    ],
+    "fee_review_notes": [
+      "Fee 100000 confirmed on the argentina.gob.ar procedure page (last modified 2026-03-06). The page states no effective date and shows '$' without a currency code; ARS is inferred. Human check recommended.",
+      "The page does not separate first-time issue from renewal/reissue, nor fees by age; the same single fee and requirements are recorded under both services. Renewal-specific rules (expiry, lost/stolen, damaged) were not found on the opened page.",
+      "Photo rules not stated on the page; processing time of '15 minutes' is the in-person procedure time only.",
+      "Overseas (consular) channel not documented: the page 'Tramitar el pasaporte argentino en el exterior' appeared in search results but was not opened, so no overseas facts or fees are included.",
+      "Pack kept review_pending: no effective date, currency inferred, renewal-specific and overseas rules missing."
+    ]
+  },
+  "TH": {
+    "country_code": "TH",
+    "country_name": "Thailand",
+    "authority_name": "Department of Consular Affairs, Ministry of Foreign Affairs (domestic) / Royal Thai Embassies and Consulates-General (overseas)",
+    "official_portal_url": "https://www.mfa.go.th/en/page/electronic-passport",
+    "rule_pack_status": "review_pending",
+    "last_reviewed": "2026-11-28",
+    "reviewed_by": "Automated research draft - pending human review",
+    "jurisdictions": [
+      {
+        "name": "Domestic (Department of Consular Affairs, Chaengwattana Bangkok, and passport offices)",
+        "application_channel": "domestic",
+        "source_url": "https://image.mfa.go.th/mfa/0/zE6021nSnu/0305/การออกหนังสือเดินทางอิเล็กทรอนิกส์.pdf"
+      },
+      {
+        "name": "Overseas (Royal Thai Embassies and Consulates-General)",
+        "application_channel": "consular",
+        "source_url": "https://www.mfa.go.th/en/page/frequently-asked-questions-faqs"
+      }
+    ],
+    "age_bands": [
+      {
+        "label": "Minor (under 20)",
+        "min_age": 0,
+        "max_age": 19,
+        "age_basis_source": "https://image.mfa.go.th/mfa/0/zE6021nSnu/0305/การออกหนังสือเดินทางอิเล็กทรอนิกส์.pdf"
+      },
+      {
+        "label": "Adult (20 and over)",
+        "min_age": 20,
+        "max_age": null,
+        "age_basis_source": "https://image.mfa.go.th/mfa/0/zE6021nSnu/0305/การออกหนังสือเดินทางอิเล็กทรอนิกส์_(บุคคล_1.pdf"
+      }
+    ],
+    "services": {
+      "first_passport": {
+        "availability_status": "available",
+        "eligibility": [
+          {
+            "rule": "Adults (20 full years or older) may choose a 5-year or a 10-year e-passport; applicants under 20, monks and novices may only receive a passport valid up to 5 years.",
+            "source_url": "https://image.mfa.go.th/mfa/0/zE6021nSnu/0305/การออกหนังสือเดินทางอิเล็กทรอนิกส์.pdf",
+            "last_reviewed": "2026-11-28"
+          },
+          {
+            "rule": "Applicant must apply in person because biometric data (photo, fingerprints, iris) is captured. Applicants under 15 must be accompanied by a parent or legal guardian; those 15 to under 20 may apply without a parent with a parental consent letter.",
+            "source_url": "https://www.mfa.go.th/en/page/frequently-asked-questions-faqs",
+            "last_reviewed": "2026-11-28"
+          },
+          {
+            "rule": "Minors aged 7 or older must have an ID card; those under 7 use a birth certificate. A parent or guardian signs consent in person unless a listed exception applies (separation, divorce, adoption, death of a parent, court order); if neither parent can attend, a consent letter is needed (a power of attorney as well for children under 15).",
+            "source_url": "https://image.mfa.go.th/mfa/0/zE6021nSnu/0305/การออกหนังสือเดินทางอิเล็กทรอนิกส์.pdf",
+            "last_reviewed": "2026-11-28"
+          }
+        ],
+        "steps": [
+          {
+            "step": "Document check (about 15 minutes).",
+            "source_url": "https://image.mfa.go.th/mfa/0/zE6021nSnu/0305/การออกหนังสือเดินทางอิเล็กทรอนิกส์_(บุคคล_1.pdf"
+          },
+          {
+            "step": "Queue call and height measurement (about 5 minutes).",
+            "source_url": "https://image.mfa.go.th/mfa/0/zE6021nSnu/0305/การออกหนังสือเดินทางอิเล็กทรอนิกส์_(บุคคล_1.pdf"
+          },
+          {
+            "step": "Identity verification and biometric capture: photo, 10 fingerprints, iris, signature (about 12 minutes).",
+            "source_url": "https://image.mfa.go.th/mfa/0/zE6021nSnu/0305/การออกหนังสือเดินทางอิเล็กทรอนิกส์_(บุคคล_1.pdf"
+          },
+          {
+            "step": "Pay the fee (about 5 minutes) and keep the receipt slip.",
+            "source_url": "https://image.mfa.go.th/mfa/0/zE6021nSnu/0305/การออกหนังสือเดินทางอิเล็กทรอนิกส์_(บุคคล_1.pdf"
+          },
+          {
+            "step": "Collect in person (about 2 to 3 working days) or by EMS post (3 to 7 working days); urgent service: submit and pay by 11:30 and collect 14:30-16:30 the same working day.",
+            "source_url": "https://image.mfa.go.th/mfa/0/zE6021nSnu/0305/การออกหนังสือเดินทางอิเล็กทรอนิกส์.pdf"
+          },
+          {
+            "step": "Overseas: apply in person at the Thai embassy or consulate-general; booking is typically via an online appointment system (Seoul and London pages).",
+            "source_url": "https://seoul.thaiembassy.org/en/publicservice/thai-national-passport"
+          }
+        ],
+        "documents": [
+          {
+            "document_name": "Original valid Thai national ID card (13-digit personal number), adults 20+",
+            "requiredness": "required",
+            "conditions": "Original only, no copies needed; must be valid and not cancelled.",
+            "accepted_alternatives": [
+              "House registration and other official documents if no 13-digit number (older MFA page, 2022)"
+            ],
+            "original_or_copy": "Original",
+            "translation_or_legalisation": "Not applicable",
+            "source_url": "https://image.mfa.go.th/mfa/0/zE6021nSnu/0305/การออกหนังสือเดินทางอิเล็กทรอนิกส์_(บุคคล_1.pdf",
+            "last_reviewed": "2026-11-28"
+          },
+          {
+            "document_name": "Previous e-passport",
+            "requiredness": "conditional",
+            "conditions": "Only if the applicant already holds one that is still valid; if lost, a police report for the lost passport.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original",
+            "translation_or_legalisation": "Not applicable",
+            "source_url": "https://image.mfa.go.th/mfa/0/zE6021nSnu/0305/การออกหนังสือเดินทางอิเล็กทรอนิกส์_(บุคคล_1.pdf",
+            "last_reviewed": "2026-11-28"
+          },
+          {
+            "document_name": "Birth certificate (minors under 7)",
+            "requiredness": "conditional",
+            "conditions": "Minors aged 7 and over present an original ID card instead; birth certificate also listed for minors.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://image.mfa.go.th/mfa/0/zE6021nSnu/0305/การออกหนังสือเดินทางอิเล็กทรอนิกส์.pdf",
+            "last_reviewed": "2026-11-28"
+          },
+          {
+            "document_name": "Original ID cards or passports of both parents (minors)",
+            "requiredness": "conditional",
+            "conditions": "Parents or guardians sign consent in person; if not possible, a consent letter (plus power of attorney for under 15).",
+            "accepted_alternatives": [
+              "Custody, divorce, death or court documents where a parent cannot attend"
+            ],
+            "original_or_copy": "Original",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://image.mfa.go.th/mfa/0/zE6021nSnu/0305/การออกหนังสือเดินทางอิเล็กทรอนิกส์.pdf",
+            "last_reviewed": "2026-11-28"
+          },
+          {
+            "document_name": "Monks and novices: certified passport book, temple or ID records, and permission to travel abroad",
+            "requiredness": "conditional",
+            "conditions": "Only for monks and novices (5-year passport only); novices also need temple supervision documents.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://image.mfa.go.th/mfa/0/zE6021nSnu/0305/การออกหนังสือเดินทางอิเล็กทรอนิกส์.pdf",
+            "last_reviewed": "2026-11-28"
+          },
+          {
+            "document_name": "Hajj passport: letter from the Chularatchamontri or provincial Islamic committee",
+            "requiredness": "conditional",
+            "conditions": "Only for a Hajj passport (validity up to 3 years).",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://image.mfa.go.th/mfa/0/zE6021nSnu/0305/การออกหนังสือเดินทางอิเล็กทรอนิกส์_(บุคคล_1.pdf",
+            "last_reviewed": "2026-11-28"
+          }
+        ],
+        "photo_rules": {
+          "captured_live": true,
+          "details": "Photo, 10 fingerprints and iris are captured live at the counter; no applicant-supplied photo is listed in the Department guide. Overseas photo rules not read."
+        },
+        "fees": {
+          "currency": "THB",
+          "fee_records": [
+            {
+              "currency": "THB",
+              "amount": 1000,
+              "base_amount": 1000,
+              "emergency_surcharge": 0,
+              "total_payable": 1000,
+              "applicant_category": "adult_20plus_or_minor_under_20_5yr",
+              "application_channel": "domestic_normal",
+              "validity_period": "up_to_5_years",
+              "discount_eligibility": "Normal service, e-passport valid up to 5 years.",
+              "applicable_conditions": "Domestic Ministry of Foreign Affairs fee schedule dated 23 Feb 2021 as reproduced in the Department of Consular Affairs e-passport guide (status September 2024). Available to adults and the only option for under-20s, monks and novices.",
+              "official_source_url": "https://image.mfa.go.th/mfa/0/zE6021nSnu/0305/การออกหนังสือเดินทางอิเล็กทรอนิกส์.pdf",
+              "effective_date": null,
+              "verification_date": "2026-11-28",
+              "date_checked": "2026-11-28",
+              "verification_status": "verified"
+            },
+            {
+              "currency": "THB",
+              "amount": 1500,
+              "base_amount": 1500,
+              "emergency_surcharge": 0,
+              "total_payable": 1500,
+              "applicant_category": "adult_20plus_10yr",
+              "application_channel": "domestic_normal",
+              "validity_period": "up_to_10_years",
+              "discount_eligibility": "Normal service, e-passport valid up to 10 years.",
+              "applicable_conditions": "Domestic Ministry of Foreign Affairs fee schedule dated 23 Feb 2021 as reproduced in the Department of Consular Affairs e-passport guide (status September 2024). 10-year validity only for applicants aged 20 and over.",
+              "official_source_url": "https://image.mfa.go.th/mfa/0/zE6021nSnu/0305/การออกหนังสือเดินทางอิเล็กทรอนิกส์.pdf",
+              "effective_date": null,
+              "verification_date": "2026-11-28",
+              "date_checked": "2026-11-28",
+              "verification_status": "verified"
+            },
+            {
+              "currency": "THB",
+              "amount": 3000,
+              "base_amount": 1000,
+              "emergency_surcharge": 2000,
+              "total_payable": 3000,
+              "applicant_category": "adult_20plus_or_minor_under_20_5yr",
+              "application_channel": "domestic_urgent",
+              "validity_period": "up_to_5_years",
+              "discount_eligibility": "Urgent (same-day collection) service, 5-year e-passport.",
+              "applicable_conditions": "Domestic Ministry of Foreign Affairs fee schedule dated 23 Feb 2021 as reproduced in the Department of Consular Affairs e-passport guide (status September 2024). Urgent adds 2,000 baht to the normal fee; submit and pay by 11:30; limited to 2,000 books per day.",
+              "official_source_url": "https://image.mfa.go.th/mfa/0/zE6021nSnu/0305/การออกหนังสือเดินทางอิเล็กทรอนิกส์.pdf",
+              "effective_date": null,
+              "verification_date": "2026-11-28",
+              "date_checked": "2026-11-28",
+              "verification_status": "verified"
+            },
+            {
+              "currency": "THB",
+              "amount": 3500,
+              "base_amount": 1500,
+              "emergency_surcharge": 2000,
+              "total_payable": 3500,
+              "applicant_category": "adult_20plus_10yr",
+              "application_channel": "domestic_urgent",
+              "validity_period": "up_to_10_years",
+              "discount_eligibility": "Urgent (same-day collection) service, 10-year e-passport.",
+              "applicable_conditions": "Domestic Ministry of Foreign Affairs fee schedule dated 23 Feb 2021 as reproduced in the Department of Consular Affairs e-passport guide (status September 2024). Urgent adds 2,000 baht to the normal fee.",
+              "official_source_url": "https://image.mfa.go.th/mfa/0/zE6021nSnu/0305/การออกหนังสือเดินทางอิเล็กทรอนิกส์.pdf",
+              "effective_date": null,
+              "verification_date": "2026-11-28",
+              "date_checked": "2026-11-28",
+              "verification_status": "verified"
+            },
+            {
+              "currency": "THB",
+              "amount": 500,
+              "base_amount": 500,
+              "emergency_surcharge": 0,
+              "total_payable": 500,
+              "applicant_category": "hajj_passport",
+              "application_channel": "domestic_normal",
+              "validity_period": "up_to_3_years",
+              "discount_eligibility": "Hajj passport valid up to 3 years.",
+              "applicable_conditions": "Domestic Ministry of Foreign Affairs fee schedule dated 23 Feb 2021 as reproduced in the Department of Consular Affairs e-passport guide (status September 2024). Requires a letter from the Chularatchamontri or the provincial Islamic committee.",
+              "official_source_url": "https://image.mfa.go.th/mfa/0/zE6021nSnu/0305/การออกหนังสือเดินทางอิเล็กทรอนิกส์.pdf",
+              "effective_date": null,
+              "verification_date": "2026-11-28",
+              "date_checked": "2026-11-28",
+              "verification_status": "verified"
+            },
+            {
+              "currency": "THB",
+              "amount": 40,
+              "base_amount": 40,
+              "emergency_surcharge": null,
+              "total_payable": 40,
+              "applicant_category": "postal_delivery_ems_optional",
+              "application_channel": "domestic_normal",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "Optional EMS postal delivery of the passport (add-on, not a passport fee).",
+              "applicable_conditions": "Postal delivery fee of 40 baht per the Sept 2024 guide; an older MFA page (2022) says 35 baht.",
+              "official_source_url": "https://image.mfa.go.th/mfa/0/zE6021nSnu/0305/การออกหนังสือเดินทางอิเล็กทรอนิกส์.pdf",
+              "effective_date": null,
+              "verification_date": "2026-11-28",
+              "date_checked": "2026-11-28",
+              "verification_status": "verified"
+            },
+            {
+              "currency": "GBP",
+              "amount": 45,
+              "base_amount": 45,
+              "emergency_surcharge": null,
+              "total_payable": 45,
+              "applicant_category": "adult_10yr",
+              "application_channel": "consular_overseas_london",
+              "validity_period": "10_years",
+              "discount_eligibility": "Royal Thai Embassy London; card payment only.",
+              "applicable_conditions": "Embassy-specific fee (page updated 6 Nov 2026). Fees at other missions differ.",
+              "official_source_url": "https://london.thaiembassy.org/en/publicservice/ordinary-passport",
+              "effective_date": null,
+              "verification_date": "2026-11-28",
+              "date_checked": "2026-11-28",
+              "verification_status": "verified"
+            },
+            {
+              "currency": "GBP",
+              "amount": 30,
+              "base_amount": 30,
+              "emergency_surcharge": null,
+              "total_payable": 30,
+              "applicant_category": "5yr",
+              "application_channel": "consular_overseas_london",
+              "validity_period": "5_years",
+              "discount_eligibility": "Royal Thai Embassy London; card payment only.",
+              "applicable_conditions": "Embassy-specific fee (page updated 6 Nov 2026).",
+              "official_source_url": "https://london.thaiembassy.org/en/publicservice/ordinary-passport",
+              "effective_date": null,
+              "verification_date": "2026-11-28",
+              "date_checked": "2026-11-28",
+              "verification_status": "verified"
+            },
+            {
+              "currency": "KRW",
+              "amount": 75000,
+              "base_amount": 75000,
+              "emergency_surcharge": null,
+              "total_payable": 75000,
+              "applicant_category": "adult_10yr",
+              "application_channel": "consular_overseas_seoul",
+              "validity_period": "10_years",
+              "discount_eligibility": "Royal Thai Embassy Seoul; cash only.",
+              "applicable_conditions": "Embassy-specific fee (page updated 5 Nov 2026). Fees at other missions differ.",
+              "official_source_url": "https://seoul.thaiembassy.org/en/publicservice/thai-national-passport",
+              "effective_date": null,
+              "verification_date": "2026-11-28",
+              "date_checked": "2026-11-28",
+              "verification_status": "verified"
+            },
+            {
+              "currency": "KRW",
+              "amount": 50000,
+              "base_amount": 50000,
+              "emergency_surcharge": null,
+              "total_payable": 50000,
+              "applicant_category": "5yr",
+              "application_channel": "consular_overseas_seoul",
+              "validity_period": "5_years",
+              "discount_eligibility": "Royal Thai Embassy Seoul; cash only.",
+              "applicable_conditions": "Embassy-specific fee (page updated 5 Nov 2026).",
+              "official_source_url": "https://seoul.thaiembassy.org/en/publicservice/thai-national-passport",
+              "effective_date": null,
+              "verification_date": "2026-11-28",
+              "date_checked": "2026-11-28",
+              "verification_status": "verified"
+            },
+            {
+              "currency": null,
+              "amount": null,
+              "base_amount": null,
+              "emergency_surcharge": null,
+              "total_payable": null,
+              "applicant_category": "standard_adult_passport",
+              "application_channel": "consular_overseas_other_missions",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "Overseas fees are set per mission in local currency.",
+              "applicable_conditions": "No single overseas fee exists; only London and Seoul fee pages were read. A temporary passport abroad costs 200 baht per the MFA FAQ but its validity (1 year) is the only term read.",
+              "official_source_url": "https://www.mfa.go.th/en/page/frequently-asked-questions-faqs",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-11-28",
+              "verification_status": "unverified"
+            }
+          ]
+        },
+        "processing_times": {
+          "domestic_normal": "Total about 3 working days; collection about 2 to 3 working days after application (guide is inconsistent).",
+          "domestic_urgent": "Same working day: submit and pay by 11:30, collect 14:30-16:30; guide also says 1 working day.",
+          "domestic_postal": "EMS delivery 3 to 7 working days after submission.",
+          "consular_overseas": "About 4-6 weeks (London and Seoul pages); about 30-45 days (Abu Dhabi page, Jan 2024)."
+        },
+        "sources": [
+          {
+            "url": "https://image.mfa.go.th/mfa/0/zE6021nSnu/0305/การออกหนังสือเดินทางอิเล็กทรอนิกส์.pdf",
+            "publisher": "Department of Consular Affairs, Ministry of Foreign Affairs, Thailand",
+            "page_title": "E-passport issuance guide (status Sept 2024)",
+            "checked_at": "2026-11-28",
+            "claims": [
+              "fees",
+              "eligibility",
+              "steps",
+              "documents",
+              "processing_times"
+            ]
+          },
+          {
+            "url": "https://image.mfa.go.th/mfa/0/zE6021nSnu/0305/การออกหนังสือเดินทางอิเล็กทรอนิกส์_(บุคคล_1.pdf",
+            "publisher": "Department of Consular Affairs, Ministry of Foreign Affairs, Thailand",
+            "page_title": "E-passport issuance - adults",
+            "checked_at": "2026-11-28",
+            "claims": [
+              "fees",
+              "documents",
+              "steps"
+            ]
+          },
+          {
+            "url": "https://www.mfa.go.th/en/page/frequently-asked-questions-faqs",
+            "publisher": "Ministry of Foreign Affairs, Thailand",
+            "page_title": "Consular Services FAQ",
+            "checked_at": "2026-11-28",
+            "claims": [
+              "eligibility"
+            ]
+          },
+          {
+            "url": "https://london.thaiembassy.org/en/publicservice/ordinary-passport",
+            "publisher": "Royal Thai Embassy London",
+            "page_title": "Ordinary Passport",
+            "checked_at": "2026-11-28",
+            "claims": [
+              "fees",
+              "documents"
+            ]
+          },
+          {
+            "url": "https://seoul.thaiembassy.org/en/publicservice/thai-national-passport",
+            "publisher": "Royal Thai Embassy Seoul",
+            "page_title": "Thai National Passport",
+            "checked_at": "2026-11-28",
+            "claims": [
+              "fees",
+              "documents"
+            ]
+          }
+        ]
+      },
+      "renewal_reissue": {
+        "availability_status": "available",
+        "eligibility": [
+          {
+            "rule": "Extending the validity of an e-passport is not allowed; a new e-passport must be applied for when it expires. Adding pages is not possible.",
+            "source_url": "https://www.mfa.go.th/en/page/e-passport",
+            "last_reviewed": "2026-11-28"
+          },
+          {
+            "rule": "Name, surname and marital-status changes are not allowed on an e-passport (record the change with the Ministry of Interior first, then apply for a new passport).",
+            "source_url": "https://www.mfa.go.th/en/page/passport-amendments",
+            "last_reviewed": "2026-11-28"
+          },
+          {
+            "rule": "Lost or stolen in Thailand: file a police report, then apply for a new e-passport. Lost abroad: report to local authorities, then apply at the nearest Thai embassy or consulate with proof of Thai nationality. A Certificate of Identity valid only for return to Thailand may be issued if urgent.",
+            "source_url": "https://www.mfa.go.th/en/page/passport-amendments",
+            "last_reviewed": "2026-11-28"
+          },
+          {
+            "rule": "Same age rules as a first passport: 20 and over may choose 5 or 10 years; under 20 only 5 years. Applicants should apply when the passport has under 6 months validity left (MFA travel tip).",
+            "source_url": "https://image.mfa.go.th/mfa/0/zE6021nSnu/0305/การออกหนังสือเดินทางอิเล็กทรอนิกส์.pdf",
+            "last_reviewed": "2026-11-28"
+          }
+        ],
+        "steps": [
+          {
+            "step": "Apply in person (biometrics required) with the original ID card and the current e-passport; present the valid previous passport for cancellation (Bangkok: when collecting the new passport; outside Bangkok or by post: on the application day).",
+            "source_url": "https://www.mfa.go.th/en/page/passport-amendments"
+          },
+          {
+            "step": "Pay the fee and keep the receipt slip; collect in person or by EMS.",
+            "source_url": "https://image.mfa.go.th/mfa/0/zE6021nSnu/0305/การออกหนังสือเดินทางอิเล็กทรอนิกส์_(บุคคล_1.pdf"
+          },
+          {
+            "step": "Overseas: book an appointment and apply in person at the Thai embassy or consulate-general.",
+            "source_url": "https://london.thaiembassy.org/en/publicservice/ordinary-passport"
+          }
+        ],
+        "documents": [
+          {
+            "document_name": "Previous e-passport",
+            "requiredness": "required",
+            "conditions": "Original valid previous e-passport if held; if lost, a police report (Thailand) or local police report (abroad).",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original",
+            "translation_or_legalisation": "Not applicable",
+            "source_url": "https://image.mfa.go.th/mfa/0/zE6021nSnu/0305/การออกหนังสือเดินทางอิเล็กทรอนิกส์_(บุคคล_1.pdf",
+            "last_reviewed": "2026-11-28"
+          },
+          {
+            "document_name": "Original valid Thai national ID card (adults 20+)",
+            "requiredness": "required",
+            "conditions": "Original only.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original",
+            "translation_or_legalisation": "Not applicable",
+            "source_url": "https://image.mfa.go.th/mfa/0/zE6021nSnu/0305/การออกหนังสือเดินทางอิเล็กทรอนิกส์_(บุคคล_1.pdf",
+            "last_reviewed": "2026-11-28"
+          },
+          {
+            "document_name": "Passport receipt slip",
+            "requiredness": "required",
+            "conditions": "Issued after submission and payment; needed for collection.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original",
+            "translation_or_legalisation": "Not applicable",
+            "source_url": "https://image.mfa.go.th/mfa/0/zE6021nSnu/0305/การออกหนังสือเดินทางอิเล็กทรอนิกส์_(บุคคล_1.pdf",
+            "last_reviewed": "2026-11-28"
+          },
+          {
+            "document_name": "Name-change certificate",
+            "requiredness": "conditional",
+            "conditions": "Only if the name has changed; London and Abu Dhabi pages list it.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Copy (Abu Dhabi page)",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://image.mfa.go.th/mfa/0/2QL32ZatFo/Consular_Menu/การขอทำหนังสือเดินทางหรือเอกสารเดินทางฉุกเฉิน_JAN_2024.pdf",
+            "last_reviewed": "2026-11-28"
+          },
+          {
+            "document_name": "Minor documents: ID card (7+), birth certificate, existing e-passport, parents' ID cards or passports, consent documents",
+            "requiredness": "conditional",
+            "conditions": "For applicants under 20; see first passport.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://image.mfa.go.th/mfa/0/zE6021nSnu/0305/การออกหนังสือเดินทางอิเล็กทรอนิกส์.pdf",
+            "last_reviewed": "2026-11-28"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://image.mfa.go.th/mfa/0/zE6021nSnu/0305/การออกหนังสือเดินทางอิเล็กทรอนิกส์.pdf",
+            "publisher": "Department of Consular Affairs, Ministry of Foreign Affairs, Thailand",
+            "page_title": "E-passport issuance guide (status Sept 2024)",
+            "checked_at": "2026-11-28"
+          },
+          {
+            "url": "https://www.mfa.go.th/en/page/e-passport",
+            "publisher": "Ministry of Foreign Affairs, Thailand",
+            "page_title": "e-Passport",
+            "checked_at": "2026-11-28"
+          },
+          {
+            "url": "https://www.mfa.go.th/en/page/passport-amendments",
+            "publisher": "Ministry of Foreign Affairs, Thailand",
+            "page_title": "Passport amendments, lost or stolen passports",
+            "checked_at": "2026-11-28"
+          }
+        ]
+      }
+    },
+    "sources": [
+      {
+        "url": "https://image.mfa.go.th/mfa/0/zE6021nSnu/0305/การออกหนังสือเดินทางอิเล็กทรอนิกส์.pdf",
+        "publisher": "Department of Consular Affairs, Ministry of Foreign Affairs, Thailand",
+        "page_title": "E-passport issuance guide (status Sept 2024)",
+        "checked_at": "2026-11-28"
+      },
+      {
+        "url": "https://image.mfa.go.th/mfa/0/zE6021nSnu/0305/การออกหนังสือเดินทางอิเล็กทรอนิกส์_(บุคคล_1.pdf",
+        "publisher": "Department of Consular Affairs, Ministry of Foreign Affairs, Thailand",
+        "page_title": "E-passport issuance - adults",
+        "checked_at": "2026-11-28"
+      },
+      {
+        "url": "https://www.mfa.go.th/en/page/electronic-passport",
+        "publisher": "Ministry of Foreign Affairs, Thailand",
+        "page_title": "Electronic passport (last updated 30 Nov 2022)",
+        "checked_at": "2026-11-28"
+      },
+      {
+        "url": "https://www.mfa.go.th/en/page/e-passport",
+        "publisher": "Ministry of Foreign Affairs, Thailand",
+        "page_title": "e-Passport",
+        "checked_at": "2026-11-28"
+      },
+      {
+        "url": "https://www.mfa.go.th/en/page/frequently-asked-questions-faqs",
+        "publisher": "Ministry of Foreign Affairs, Thailand",
+        "page_title": "Consular Services FAQ",
+        "checked_at": "2026-11-28"
+      },
+      {
+        "url": "https://www.mfa.go.th/en/page/passport-amendments",
+        "publisher": "Ministry of Foreign Affairs, Thailand",
+        "page_title": "Passport amendments",
+        "checked_at": "2026-11-28"
+      },
+      {
+        "url": "https://london.thaiembassy.org/en/publicservice/ordinary-passport",
+        "publisher": "Royal Thai Embassy London",
+        "page_title": "Ordinary Passport",
+        "checked_at": "2026-11-28"
+      },
+      {
+        "url": "https://seoul.thaiembassy.org/en/publicservice/thai-national-passport",
+        "publisher": "Royal Thai Embassy Seoul",
+        "page_title": "Thai National Passport",
+        "checked_at": "2026-11-28"
+      },
+      {
+        "url": "https://image.mfa.go.th/mfa/0/2QL32ZatFo/Consular_Menu/การขอทำหนังสือเดินทางหรือเอกสารเดินทางฉุกเฉิน_JAN_2024.pdf",
+        "publisher": "Royal Thai Embassy Abu Dhabi",
+        "page_title": "Passport application (Jan 2024)",
+        "checked_at": "2026-11-28"
+      }
+    ],
+    "trusted_domains": [
+      "mfa.go.th",
+      "image.mfa.go.th",
+      "thaiembassy.org"
+    ],
+    "fee_review_notes": [
+      "Domestic fees (1,000 / 1,500 baht normal, 3,000 / 3,500 baht urgent, 500 baht Hajj) are read from two Department of Consular Affairs PDFs on image.mfa.go.th (status September 2024; fee schedule dated 23 Feb 2021). The pages give no explicit effective date, so effective_date is null. Validity is stated as 'up to' 5/10 years.",
+      "Overseas fees are set per embassy in local currency. Only London (GBP 45 / 30) and Seoul (KRW 75,000 / 50,000) pages were read; Abu Dhabi (AED 130 / 250, Jan 2024 page) is not modelled. No generic overseas fee exists, hence the unverified placeholder record; this is why the pack is review_pending.",
+      "Postal EMS fee: 40 baht per the Sept 2024 guide versus 35 baht on an older MFA page (2022); the newer figure is used.",
+      "Dated MFA web pages (electronic-passport, last updated 30 Nov 2022) mention only a 5-year e-passport; the newer Department guide and embassy pages show a 10-year option for adults. Domestic first-time versus renewal is not separated in the guides, so document lists reflect the combined guide.",
+      "News articles (Thai PBS, Thairath) and the Sri Lanka embassy fee notices were not used as sources. The qpassport booking site and consular.mfa.go.th were not opened."
+    ]
+  },
+  "KR": {
+    "country_code": "KR",
+    "country_name": "South Korea",
+    "authority_name": "Ministry of Foreign Affairs (MOFA) - passports issued via city/county/district offices (domestic) and Korean missions abroad",
+    "official_portal_url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=12600000001",
+    "rule_pack_status": "review_pending",
+    "last_reviewed": "2026-11-28",
+    "reviewed_by": "Automated research draft - pending human review",
+    "jurisdictions": [
+      {
+        "name": "Domestic (city/county/district passport agency offices, and city/provincial offices)",
+        "application_channel": "domestic",
+        "source_url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=12600000001"
+      },
+      {
+        "name": "Overseas (Korean embassies and consulates; online reissue via Government24 / Overseas Koreans 365)",
+        "application_channel": "consular",
+        "source_url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=12600000001"
+      }
+    ],
+    "age_bands": [
+      {
+        "label": "Minor (under 18)",
+        "min_age": 0,
+        "max_age": 17,
+        "age_basis_source": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=12600000001"
+      },
+      {
+        "label": "Adult (18 and over)",
+        "min_age": 18,
+        "max_age": null,
+        "age_basis_source": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=12600000001"
+      }
+    ],
+    "services": {
+      "first_passport": {
+        "availability_status": "available",
+        "eligibility": [
+          {
+            "rule": "Applicant or an agent may apply. First-time issuance can only be applied for by visiting a receiving office; online application is only for those who previously held an e-passport.",
+            "source_url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=12600000001",
+            "last_reviewed": "2026-11-28"
+          },
+          {
+            "rule": "Minors under 18 additionally need a legal representative's consent form; documents verifiable via the government data-sharing system (family relation certificate, resident registration) need not be submitted.",
+            "source_url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=12600000001",
+            "last_reviewed": "2026-11-28"
+          },
+          {
+            "rule": "Overseas (US missions): minors under 18 and first-time e-passport applicants must apply in person; proof of US residency is required; men aged 18-37 who have not completed military service receive a 5-year passport.",
+            "source_url": "https://www.mofa.go.kr/us-en/brd/m_27802/view.do?seq=3",
+            "last_reviewed": "2026-11-28"
+          }
+        ],
+        "steps": [
+          {
+            "step": "Visit a receiving office: a city/county/district passport agency, city/provincial office, or a Korean mission abroad, with ID and photo.",
+            "source_url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=12600000001"
+          },
+          {
+            "step": "Pay the fee (see fee records); processing is at the same office.",
+            "source_url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=12600000001"
+          },
+          {
+            "step": "Collect the passport in person (domestic standard processing is 8 days in total).",
+            "source_url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=12600000001"
+          }
+        ],
+        "documents": [
+          {
+            "document_name": "Identity document",
+            "requiredness": "required",
+            "conditions": "Shown at application; for applicants aged 18 and over.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original (presented)",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=12600000001",
+            "last_reviewed": "2026-11-28"
+          },
+          {
+            "document_name": "Passport photo (1; 2 for sticker-type passport)",
+            "requiredness": "required",
+            "conditions": "Photo specification was not readable on a page that could be opened.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Photo",
+            "translation_or_legalisation": "Not applicable",
+            "source_url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=12600000001",
+            "last_reviewed": "2026-11-28"
+          },
+          {
+            "document_name": "Legal representative consent form and family documents (minors under 18)",
+            "requiredness": "conditional",
+            "conditions": "Family relation certificate etc. not needed if verifiable through the government data-sharing system.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=12600000001",
+            "last_reviewed": "2026-11-28"
+          },
+          {
+            "document_name": "Proof of US residency (visa or permanent resident card) - overseas US missions only",
+            "requiredness": "conditional",
+            "conditions": "Required for applicants at US missions.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.mofa.go.kr/us-en/brd/m_27802/view.do?seq=3",
+            "last_reviewed": "2026-11-28"
+          },
+          {
+            "document_name": "Notarized/certified signature documents of legal representative (minors, overseas)",
+            "requiredness": "conditional",
+            "conditions": "For minors at US missions.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Notarized or certified",
+            "source_url": "https://www.mofa.go.kr/us-en/brd/m_27802/view.do?seq=3",
+            "last_reviewed": "2026-11-28"
+          }
+        ],
+        "photo_rules": {
+          "captured_live": false,
+          "details": "One passport photo (two for sticker-type passport) is submitted (gov.kr). Size and background rules not read."
+        },
+        "fees": {
+          "currency": "KRW",
+          "fee_records": [
+            {
+              "currency": "KRW",
+              "amount": 52000,
+              "base_amount": 40000,
+              "emergency_surcharge": null,
+              "total_payable": 52000,
+              "applicant_category": "adult_18plus_58_pages",
+              "application_channel": "domestic_passport_agency",
+              "validity_period": "10_years",
+              "discount_eligibility": "Electronic multiple-entry passport, 58 pages, age 18+.",
+              "applicable_conditions": "Domestic fee as of 2026-03-01 table; includes the international exchange contribution (국제교류기여금). Issuance fee 40,000 + contribution 12,000. Also confirmed on gov.kr (10 years 52,000).",
+              "official_source_url": "https://www.incheon.go.kr/IC030106",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-11-28",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "KRW",
+              "amount": 49000,
+              "base_amount": 37000,
+              "emergency_surcharge": null,
+              "total_payable": 49000,
+              "applicant_category": "adult_18plus_26_pages",
+              "application_channel": "domestic_passport_agency",
+              "validity_period": "10_years",
+              "discount_eligibility": "Electronic multiple-entry passport, 26 pages, age 18+.",
+              "applicable_conditions": "Domestic fee as of 2026-03-01 table; includes the international exchange contribution (국제교류기여금). Issuance fee 37,000 + contribution 12,000.",
+              "official_source_url": "https://www.incheon.go.kr/IC030106",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-11-28",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "KRW",
+              "amount": 44000,
+              "base_amount": 35000,
+              "emergency_surcharge": null,
+              "total_payable": 44000,
+              "applicant_category": "minor_under_18_age_8plus_58_pages",
+              "application_channel": "domestic_passport_agency",
+              "validity_period": "5_years",
+              "discount_eligibility": "Electronic multiple-entry passport, 58 pages, under 18 and aged 8+.",
+              "applicable_conditions": "Domestic fee as of 2026-03-01 table; includes the international exchange contribution (국제교류기여금). Issuance fee 35,000 + contribution 9,000. gov.kr confirms 5 years 44,000.",
+              "official_source_url": "https://www.incheon.go.kr/IC030106",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-11-28",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "KRW",
+              "amount": 41000,
+              "base_amount": 32000,
+              "emergency_surcharge": null,
+              "total_payable": 41000,
+              "applicant_category": "minor_under_18_age_8plus_26_pages",
+              "application_channel": "domestic_passport_agency",
+              "validity_period": "5_years",
+              "discount_eligibility": "Electronic multiple-entry passport, 26 pages, under 18 and aged 8+.",
+              "applicable_conditions": "Domestic fee as of 2026-03-01 table; includes the international exchange contribution (국제교류기여금). Issuance fee 32,000 + contribution 9,000.",
+              "official_source_url": "https://www.incheon.go.kr/IC030106",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-11-28",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "KRW",
+              "amount": 35000,
+              "base_amount": 35000,
+              "emergency_surcharge": null,
+              "total_payable": 35000,
+              "applicant_category": "minor_under_8_58_pages",
+              "application_channel": "domestic_passport_agency",
+              "validity_period": "5_years",
+              "discount_eligibility": "Electronic multiple-entry passport, 58 pages, under 8.",
+              "applicable_conditions": "Domestic fee as of 2026-03-01 table; includes the international exchange contribution (국제교류기여금). No contribution charged.",
+              "official_source_url": "https://www.incheon.go.kr/IC030106",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-11-28",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "KRW",
+              "amount": 32000,
+              "base_amount": 32000,
+              "emergency_surcharge": null,
+              "total_payable": 32000,
+              "applicant_category": "minor_under_8_26_pages",
+              "application_channel": "domestic_passport_agency",
+              "validity_period": "5_years",
+              "discount_eligibility": "Electronic multiple-entry passport, 26 pages, under 8.",
+              "applicable_conditions": "Domestic fee as of 2026-03-01 table; includes the international exchange contribution (국제교류기여금). No contribution charged.",
+              "official_source_url": "https://www.incheon.go.kr/IC030106",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-11-28",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "KRW",
+              "amount": 17000,
+              "base_amount": 17000,
+              "emergency_surcharge": null,
+              "total_payable": 17000,
+              "applicant_category": "single_entry_1yr_electronic",
+              "application_channel": "domestic_passport_agency",
+              "validity_period": "1_year",
+              "discount_eligibility": "Single-entry electronic passport.",
+              "applicable_conditions": "Domestic fee as of 2026-03-01 table; includes the international exchange contribution (국제교류기여금).",
+              "official_source_url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=12600000001",
+              "effective_date": null,
+              "verification_date": "2026-11-28",
+              "date_checked": "2026-11-28",
+              "verification_status": "verified"
+            },
+            {
+              "currency": "KRW",
+              "amount": 50000,
+              "base_amount": 50000,
+              "emergency_surcharge": null,
+              "total_payable": 50000,
+              "applicant_category": "limited_emergency_non_electronic",
+              "application_channel": "domestic_passport_agency",
+              "validity_period": "1_year",
+              "discount_eligibility": "Limited (emergency) non-electronic passport.",
+              "applicable_conditions": "Domestic fee as of 2026-03-01 table; includes the international exchange contribution (국제교류기여금). A 33,000 KRW refund is available with proof of a close relative's death or critical illness.",
+              "official_source_url": "https://www.incheon.go.kr/IC030106",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-11-28",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "KRW",
+              "amount": 27000,
+              "base_amount": 27000,
+              "emergency_surcharge": null,
+              "total_payable": 27000,
+              "applicant_category": "remaining_validity_reissue_58_pages",
+              "application_channel": "domestic_passport_agency",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "Reissue with remaining validity of the old passport (58 pages).",
+              "applicable_conditions": "gov.kr lists remaining-validity reissue at 27,000 KRW; Incheon table lists 27,000 for 58 pages and the 26-page amount is unclear.",
+              "official_source_url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=12600000001",
+              "effective_date": null,
+              "verification_date": "2026-11-28",
+              "date_checked": "2026-11-28",
+              "verification_status": "verified"
+            },
+            {
+              "currency": "KRW",
+              "amount": 25000,
+              "base_amount": 25000,
+              "emergency_surcharge": null,
+              "total_payable": 25000,
+              "applicant_category": "travel_certificate",
+              "application_channel": "domestic_passport_agency",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "Travel certificate (sticker type).",
+              "applicable_conditions": "Not a passport; listed with passport fees.",
+              "official_source_url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=12600000001",
+              "effective_date": null,
+              "verification_date": "2026-11-28",
+              "date_checked": "2026-11-28",
+              "verification_status": "verified"
+            },
+            {
+              "currency": "USD",
+              "amount": 50,
+              "base_amount": 50,
+              "emergency_surcharge": null,
+              "total_payable": 50,
+              "applicant_category": "adult_18plus_58_pages",
+              "application_channel": "consular_overseas_us_missions",
+              "validity_period": "10_years",
+              "discount_eligibility": "Adults 18+, 58 pages.",
+              "applicable_conditions": "US-mission fee table is undated on the page and a MOFA mission listing refers to a March 2026 overseas fee increase (about USD 2) that could not be opened to compare; amounts may be stale. Korean Consulate General in New York page (applies to US residents; mission-specific, in USD).",
+              "official_source_url": "https://www.mofa.go.kr/us-en/brd/m_27802/view.do?seq=3",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-11-28",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "USD",
+              "amount": 47,
+              "base_amount": 47,
+              "emergency_surcharge": null,
+              "total_payable": 47,
+              "applicant_category": "adult_18plus_26_pages",
+              "application_channel": "consular_overseas_us_missions",
+              "validity_period": "10_years",
+              "discount_eligibility": "Adults 18+, 26 pages.",
+              "applicable_conditions": "US-mission fee table is undated on the page and a MOFA mission listing refers to a March 2026 overseas fee increase (about USD 2) that could not be opened to compare; amounts may be stale. Korean Consulate General in New York page (applies to US residents; mission-specific, in USD).",
+              "official_source_url": "https://www.mofa.go.kr/us-en/brd/m_27802/view.do?seq=3",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-11-28",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "USD",
+              "amount": 42,
+              "base_amount": 42,
+              "emergency_surcharge": null,
+              "total_payable": 42,
+              "applicant_category": "minor_8plus_58_pages",
+              "application_channel": "consular_overseas_us_missions",
+              "validity_period": "5_years",
+              "discount_eligibility": "Minors aged 8 and over, 58 pages.",
+              "applicable_conditions": "US-mission fee table is undated on the page and a MOFA mission listing refers to a March 2026 overseas fee increase (about USD 2) that could not be opened to compare; amounts may be stale. Korean Consulate General in New York page (applies to US residents; mission-specific, in USD).",
+              "official_source_url": "https://www.mofa.go.kr/us-en/brd/m_27802/view.do?seq=3",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-11-28",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "USD",
+              "amount": 39,
+              "base_amount": 39,
+              "emergency_surcharge": null,
+              "total_payable": 39,
+              "applicant_category": "minor_8plus_26_pages",
+              "application_channel": "consular_overseas_us_missions",
+              "validity_period": "5_years",
+              "discount_eligibility": "Minors aged 8 and over, 26 pages.",
+              "applicable_conditions": "US-mission fee table is undated on the page and a MOFA mission listing refers to a March 2026 overseas fee increase (about USD 2) that could not be opened to compare; amounts may be stale. Korean Consulate General in New York page (applies to US residents; mission-specific, in USD).",
+              "official_source_url": "https://www.mofa.go.kr/us-en/brd/m_27802/view.do?seq=3",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-11-28",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "USD",
+              "amount": 33,
+              "base_amount": 33,
+              "emergency_surcharge": null,
+              "total_payable": 33,
+              "applicant_category": "minor_under_8_58_pages",
+              "application_channel": "consular_overseas_us_missions",
+              "validity_period": "5_years",
+              "discount_eligibility": "Minors under 8, 58 pages.",
+              "applicable_conditions": "US-mission fee table is undated on the page and a MOFA mission listing refers to a March 2026 overseas fee increase (about USD 2) that could not be opened to compare; amounts may be stale. Korean Consulate General in New York page (applies to US residents; mission-specific, in USD).",
+              "official_source_url": "https://www.mofa.go.kr/us-en/brd/m_27802/view.do?seq=3",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-11-28",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "USD",
+              "amount": 30,
+              "base_amount": 30,
+              "emergency_surcharge": null,
+              "total_payable": 30,
+              "applicant_category": "minor_under_8_26_pages",
+              "application_channel": "consular_overseas_us_missions",
+              "validity_period": "5_years",
+              "discount_eligibility": "Minors under 8, 26 pages.",
+              "applicable_conditions": "US-mission fee table is undated on the page and a MOFA mission listing refers to a March 2026 overseas fee increase (about USD 2) that could not be opened to compare; amounts may be stale. Korean Consulate General in New York page (applies to US residents; mission-specific, in USD).",
+              "official_source_url": "https://www.mofa.go.kr/us-en/brd/m_27802/view.do?seq=3",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-11-28",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "USD",
+              "amount": 42,
+              "base_amount": 42,
+              "emergency_surcharge": null,
+              "total_payable": 42,
+              "applicant_category": "male_18_37_military_service_not_completed_58_pages",
+              "application_channel": "consular_overseas_us_missions",
+              "validity_period": "5_years",
+              "discount_eligibility": "Men 18-37 who have not completed military service, 58 pages.",
+              "applicable_conditions": "US-mission fee table is undated on the page and a MOFA mission listing refers to a March 2026 overseas fee increase (about USD 2) that could not be opened to compare; amounts may be stale. Korean Consulate General in New York page (applies to US residents; mission-specific, in USD).",
+              "official_source_url": "https://www.mofa.go.kr/us-en/brd/m_27802/view.do?seq=3",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-11-28",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "USD",
+              "amount": 39,
+              "base_amount": 39,
+              "emergency_surcharge": null,
+              "total_payable": 39,
+              "applicant_category": "male_18_37_military_service_not_completed_26_pages",
+              "application_channel": "consular_overseas_us_missions",
+              "validity_period": "5_years",
+              "discount_eligibility": "Men 18-37 who have not completed military service, 26 pages.",
+              "applicable_conditions": "US-mission fee table is undated on the page and a MOFA mission listing refers to a March 2026 overseas fee increase (about USD 2) that could not be opened to compare; amounts may be stale. Korean Consulate General in New York page (applies to US residents; mission-specific, in USD).",
+              "official_source_url": "https://www.mofa.go.kr/us-en/brd/m_27802/view.do?seq=3",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-11-28",
+              "verification_status": "unverified"
+            }
+          ],
+          "fee_review_notes": [
+            "Amounts sourced from an Incheon city government page (table dated 1 March 2026), not the national passport authority page, are shown as not confirmed until cross-checked against passport.go.kr."
+          ]
+        },
+        "processing_times": {
+          "domestic": "8 days in total for an ordinary passport; travel certificate and emergency passport 1 day (gov.kr).",
+          "consular_overseas": "About 3 to 4 weeks at US missions; DHL express about 1 week for urgent cases (New York consulate page)."
+        },
+        "sources": [
+          {
+            "url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=12600000001",
+            "publisher": "Government of the Republic of Korea (Government24)",
+            "page_title": "Passport issuance",
+            "checked_at": "2026-11-28",
+            "claims": [
+              "eligibility",
+              "documents",
+              "fees",
+              "processing_times"
+            ]
+          },
+          {
+            "url": "https://www.incheon.go.kr/IC030106",
+            "publisher": "Incheon Metropolitan City (local government)",
+            "page_title": "Passport issuance fees (as of 1 Mar 2026)",
+            "checked_at": "2026-11-28",
+            "claims": [
+              "fees"
+            ]
+          },
+          {
+            "url": "https://www.mofa.go.kr/us-en/brd/m_27802/view.do?seq=3",
+            "publisher": "Ministry of Foreign Affairs, Republic of Korea (consulate page)",
+            "page_title": "Korean Passport application and reissue",
+            "checked_at": "2026-11-28",
+            "claims": [
+              "documents",
+              "fees"
+            ]
+          }
+        ]
+      },
+      "renewal_reissue": {
+        "availability_status": "available",
+        "eligibility": [
+          {
+            "rule": "Online application is possible only for those who previously received an e-passport: Government24 for domestic collection, Overseas Koreans 365 for collection abroad; the passport must be collected in person and individual postal delivery is not available.",
+            "source_url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=12600000001",
+            "last_reviewed": "2026-11-28"
+          },
+          {
+            "rule": "Reissue with remaining validity of the old passport costs 27,000 KRW.",
+            "source_url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=12600000001",
+            "last_reviewed": "2026-11-28"
+          },
+          {
+            "rule": "Overseas US missions: online reissue at g4k.go.kr for holders of a previous e-passport; minors under 18 and emergency/official applicants must apply in person.",
+            "source_url": "https://www.mofa.go.kr/us-en/brd/m_27802/view.do?seq=3",
+            "last_reviewed": "2026-11-28"
+          },
+          {
+            "rule": "Men 25 and over who have not completed military service need Military Manpower Administration permission for overseas travel (US mission page).",
+            "source_url": "https://www.mofa.go.kr/us-en/brd/m_27802/view.do?seq=3",
+            "last_reviewed": "2026-11-28"
+          }
+        ],
+        "steps": [
+          {
+            "step": "Apply in person at a receiving office, or online if eligible, presenting ID, a photo, and the existing passport.",
+            "source_url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=12600000001"
+          },
+          {
+            "step": "Overseas: submit by post or in person at the mission with the previous passport and a copy of its photo page; mail return needs a USPS Priority envelope.",
+            "source_url": "https://www.mofa.go.kr/us-en/brd/m_27802/view.do?seq=3"
+          }
+        ],
+        "documents": [
+          {
+            "document_name": "Existing passport with remaining validity",
+            "requiredness": "conditional",
+            "conditions": "Required if still valid; omitted if expired, lost, or first issuance.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original",
+            "translation_or_legalisation": "Not applicable",
+            "source_url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=12600000001",
+            "last_reviewed": "2026-11-28"
+          },
+          {
+            "document_name": "Identity document",
+            "requiredness": "required",
+            "conditions": "Presented at application.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original (presented)",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=12600000001",
+            "last_reviewed": "2026-11-28"
+          },
+          {
+            "document_name": "Passport photo (1; 2 for sticker-type)",
+            "requiredness": "required",
+            "conditions": "Specification not read.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Photo",
+            "translation_or_legalisation": "Not applicable",
+            "source_url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=12600000001",
+            "last_reviewed": "2026-11-28"
+          },
+          {
+            "document_name": "Romanized name change application form",
+            "requiredness": "conditional",
+            "conditions": "Only when changing or correcting the romanized name.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=12600000001",
+            "last_reviewed": "2026-11-28"
+          },
+          {
+            "document_name": "Most recent previous passport and copy of its photo page - overseas US missions",
+            "requiredness": "required",
+            "conditions": "Per New York consulate page.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original + copy",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.mofa.go.kr/us-en/brd/m_27802/view.do?seq=3",
+            "last_reviewed": "2026-11-28"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=12600000001",
+            "publisher": "Government of the Republic of Korea (Government24)",
+            "page_title": "Passport issuance",
+            "checked_at": "2026-11-28"
+          },
+          {
+            "url": "https://www.mofa.go.kr/us-en/brd/m_27802/view.do?seq=3",
+            "publisher": "Ministry of Foreign Affairs, Republic of Korea (consulate page)",
+            "page_title": "Korean Passport application and reissue",
+            "checked_at": "2026-11-28"
+          }
+        ]
+      }
+    },
+    "sources": [
+      {
+        "url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=12600000001",
+        "publisher": "Government of the Republic of Korea (Government24)",
+        "page_title": "Passport issuance",
+        "checked_at": "2026-11-28"
+      },
+      {
+        "url": "https://www.incheon.go.kr/IC030106",
+        "publisher": "Incheon Metropolitan City (local government)",
+        "page_title": "Passport issuance fees (as of 1 Mar 2026)",
+        "checked_at": "2026-11-28"
+      },
+      {
+        "url": "https://www.mofa.go.kr/us-en/brd/m_27802/view.do?seq=3",
+        "publisher": "Ministry of Foreign Affairs, Republic of Korea (consulate page)",
+        "page_title": "Korean Passport application and reissue",
+        "checked_at": "2026-11-28"
+      }
+    ],
+    "trusted_domains": [
+      "gov.kr",
+      "passport.go.kr",
+      "mofa.go.kr",
+      "overseas.mofa.go.kr",
+      "incheon.go.kr"
+    ],
+    "fee_review_notes": [
+      "passport.go.kr and most mofa.go.kr / overseas.mofa.go.kr pages could not be fetched (robots.txt unreachable or not allowlisted). Domestic fees rely on gov.kr (10-year 52,000 KRW; 5-year 44,000 KRW; single-entry 17,000; remaining-validity reissue 27,000; travel certificate 25,000) and on the Incheon city government table (as of 1 Mar 2026) for the 26-page, under-8 and issuance/contribution breakdowns. The Incheon table is a local-government page, not the national MOFA page; a human should cross-check against passport.go.kr.",
+      "The Incheon text for the 26-page reissue amount was unclear, so only the 58-page remaining-validity reissue fee (27,000) is recorded. The 2026-03-01 date appears in the Incheon page title only; effective_date is left null per the rule that a source must state it.",
+      "Overseas fees are mission-specific and in local currency. Only the New York consulate USD table was read; it is undated and possibly pre-dating the March 2026 overseas increase, so those eight records are unverified. Other missions are missing.",
+      "Photo specifications, the gov.kr list of required documents beyond ID/photo/old passport, and lost-passport procedure were not available from opened pages; the pack is review_pending."
+    ]
+  },
+  "GH": {
+    "country_code": "GH",
+    "country_name": "Ghana",
+    "authority_name": "Ministry of Foreign Affairs, Ghana (Ghana Passport Services / Passport Application Centres)",
+    "official_portal_url": "https://passport.mfa.gov.gh/",
+    "rule_pack_status": "review_pending",
+    "last_reviewed": "2026-11-28",
+    "reviewed_by": "Automated research draft - pending human review",
+    "jurisdictions": [
+      {
+        "name": "Domestic (Ghana Passport Services, Ministry of Foreign Affairs, via online application and Passport Application Centres)",
+        "application_channel": "domestic",
+        "source_url": "https://itcpassport.mfa.gov.gh/"
+      }
+    ],
+    "age_bands": [
+      {
+        "label": "Applicant under 18",
+        "min_age": 0,
+        "max_age": 17,
+        "age_basis_source": "https://itcpassport.mfa.gov.gh/guidelines"
+      },
+      {
+        "label": "Adult (18 and over)",
+        "min_age": 18,
+        "max_age": null,
+        "age_basis_source": "https://itcpassport.mfa.gov.gh/guidelines"
+      }
+    ],
+    "services": {
+      "first_passport": {
+        "availability_status": "available",
+        "eligibility": [
+          {
+            "rule": "Proof of Ghanaian citizenship is by birth certificate; no further formal eligibility criteria are listed on the guidelines page.",
+            "source_url": "https://itcpassport.mfa.gov.gh/guidelines",
+            "last_reviewed": "2026-11-28"
+          },
+          {
+            "rule": "Applicants under 18 submit a birth certificate and a parent's or guardian's ID.",
+            "source_url": "https://itcpassport.mfa.gov.gh/guidelines",
+            "last_reviewed": "2026-11-28"
+          }
+        ],
+        "steps": [
+          {
+            "step": "Purchase the passport form online via Mobile Money or Visa/MasterCard.",
+            "source_url": "https://itcpassport.mfa.gov.gh/guidelines"
+          },
+          {
+            "step": "Scan and attach the documents required for your application type.",
+            "source_url": "https://itcpassport.mfa.gov.gh/guidelines"
+          },
+          {
+            "step": "On submission, biometric data is captured and a picture is taken (at a Passport Application Centre).",
+            "source_url": "https://itcpassport.mfa.gov.gh/guidelines"
+          },
+          {
+            "step": "Pay the processing fee through a listed channel (Ecobank Ghana, GCB Bank, Ghana.Gov Pay, Zenith Bank Ghana) and visit a Passport Application Centre to complete the application.",
+            "source_url": "https://itcpassport.mfa.gov.gh/"
+          },
+          {
+            "step": "You are given a date for collection of the passport; doorstep delivery at no additional cost is reported by the Ministry.",
+            "source_url": "https://mfa.gov.gh/index.php/minister-for-foreign-affairs-outlines-significant-achievements-in-passport-reforms/"
+          }
+        ],
+        "documents": [
+          {
+            "document_name": "Birth certificate",
+            "requiredness": "required",
+            "conditions": "Serves as proof of Ghanaian citizenship. Applicants under 18 also submit a parent's or guardian's ID.",
+            "accepted_alternatives": [],
+            "original_or_copy": "not_stated_on_official_page",
+            "translation_or_legalisation": "not_stated_on_official_page",
+            "source_url": "https://itcpassport.mfa.gov.gh/guidelines",
+            "last_reviewed": "2026-11-28"
+          },
+          {
+            "document_name": "Identity document",
+            "requiredness": "required",
+            "conditions": "Driver's licence or National ID card, per the guidelines page.",
+            "accepted_alternatives": [
+              "Driver's licence",
+              "National ID card"
+            ],
+            "original_or_copy": "not_stated_on_official_page",
+            "translation_or_legalisation": "not_stated_on_official_page",
+            "source_url": "https://itcpassport.mfa.gov.gh/guidelines",
+            "last_reviewed": "2026-11-28"
+          },
+          {
+            "document_name": "Proof of profession",
+            "requiredness": "conditional",
+            "conditions": "Employed: employer's introductory letter or work ID showing name, organisation and position. Student: student ID. Registered business owner / self-employed: business registration certificate. Homemakers, unemployed and informal-sector applicants need no proof.",
+            "accepted_alternatives": [
+              "Employer's introductory letter",
+              "Work ID",
+              "Student ID",
+              "Business registration certificate"
+            ],
+            "original_or_copy": "not_stated_on_official_page",
+            "translation_or_legalisation": "not_stated_on_official_page",
+            "source_url": "https://itcpassport.mfa.gov.gh/guidelines",
+            "last_reviewed": "2026-11-28"
+          }
+        ],
+        "photo_rules": {
+          "captured_live": true,
+          "details": "Picture is taken at the Passport Application Centre during biometric capture; no photo specifications are given on the pages read."
+        },
+        "fees": {
+          "currency": "GHS",
+          "standard_application": 350,
+          "expedited_24_hour": 2000,
+          "fee_records": [
+            {
+              "currency": "GHS",
+              "amount": 350,
+              "base_amount": 350,
+              "emergency_surcharge": 0,
+              "total_payable": 350,
+              "applicant_category": "standard_application",
+              "application_channel": "domestic_standard",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "Standard application fee after 30% reduction from GHS 500; courier delivery reported as no additional charge (other sources, not this page).",
+              "applicable_conditions": "Ministry statement does not specify page count, age group or validity for this fee.",
+              "official_source_url": "https://mfa.gov.gh/index.php/minister-for-foreign-affairs-outlines-significant-achievements-in-passport-reforms/",
+              "effective_date": "2025-11-13",
+              "verification_date": "2026-11-28",
+              "date_checked": "2026-11-28",
+              "verification_status": "verified"
+            },
+            {
+              "currency": "GHS",
+              "amount": 2000,
+              "base_amount": 2000,
+              "emergency_surcharge": 0,
+              "total_payable": 2000,
+              "applicant_category": "expedited_24_hour",
+              "application_channel": "domestic_expedited",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "Expedited 24-hour processing.",
+              "applicable_conditions": "Ministry statement gives the amount only; page count, age group and validity are not stated.",
+              "official_source_url": "https://mfa.gov.gh/index.php/minister-for-foreign-affairs-outlines-significant-achievements-in-passport-reforms/",
+              "effective_date": null,
+              "verification_date": "2026-11-28",
+              "date_checked": "2026-11-28",
+              "verification_status": "verified"
+            },
+            {
+              "currency": "GHS",
+              "amount": null,
+              "base_amount": null,
+              "emergency_surcharge": null,
+              "total_payable": null,
+              "applicant_category": "standard_48_pages",
+              "application_channel": "domestic_standard",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "Fee amount not confirmed on an official page opened during research.",
+              "applicable_conditions": "An older official application page (itcpassport.mfa.gov.gh) lists GHS 644 for a standard 48-page booklet, but that page still shows the pre-reduction GHS 500 standard fee and is treated as outdated.",
+              "official_source_url": "https://itcpassport.mfa.gov.gh/",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-11-28",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "GHS",
+              "amount": null,
+              "base_amount": null,
+              "emergency_surcharge": null,
+              "total_payable": null,
+              "applicant_category": "applicant_under_18",
+              "application_channel": "domestic_standard",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "Fee amount not confirmed on an official page opened during research.",
+              "applicable_conditions": "No official page opened states a separate fee for applicants under 18.",
+              "official_source_url": "https://itcpassport.mfa.gov.gh/guidelines",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-11-28",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "GHS",
+              "amount": null,
+              "base_amount": null,
+              "emergency_surcharge": null,
+              "total_payable": null,
+              "applicant_category": "renewal_or_replacement",
+              "application_channel": "domestic_standard",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "Fee amount not confirmed on an official page opened during research.",
+              "applicable_conditions": "No official page opened states whether renewal or replacement carries a different fee from the standard application.",
+              "official_source_url": "https://itcpassport.mfa.gov.gh/guidelines",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-11-28",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "GHS",
+              "amount": null,
+              "base_amount": null,
+              "emergency_surcharge": null,
+              "total_payable": null,
+              "applicant_category": "standard_adult_passport",
+              "application_channel": "consular_overseas",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "Fee amount not confirmed on an official page opened during research.",
+              "applicable_conditions": "Overseas mission pages (london/hamburg/berlin .mfa.gov.gh) returned only a placeholder; no consular fee could be read.",
+              "official_source_url": "https://london.mfa.gov.gh/consular-fees",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-11-28",
+              "verification_status": "unverified"
+            }
+          ]
+        },
+        "processing_times": {
+          "domestic_standard": "Under 15 days (Ministry statement, November 2025).",
+          "domestic_expedited": "24 hours (Ministry statement, November 2025).",
+          "consular_overseas": "Not found"
+        },
+        "sources": [
+          {
+            "url": "https://itcpassport.mfa.gov.gh/guidelines",
+            "publisher": "Ministry of Foreign Affairs, Ghana (online passport application portal)",
+            "page_title": "Guidelines for Acquiring A Republic of Ghana Passport",
+            "checked_at": "2026-11-28",
+            "claims": [
+              "documents",
+              "steps",
+              "eligibility",
+              "age_bands"
+            ]
+          },
+          {
+            "url": "https://itcpassport.mfa.gov.gh/",
+            "publisher": "Ministry of Foreign Affairs, Ghana (online passport application portal)",
+            "page_title": "Online Passport Application",
+            "checked_at": "2026-11-28",
+            "claims": [
+              "steps",
+              "documents",
+              "payment_channels"
+            ]
+          },
+          {
+            "url": "https://mfa.gov.gh/index.php/minister-for-foreign-affairs-outlines-significant-achievements-in-passport-reforms/",
+            "publisher": "Ministry of Foreign Affairs, Ghana",
+            "page_title": "Minister for Foreign Affairs outlines significant achievements in passport reforms",
+            "checked_at": "2026-11-28",
+            "claims": [
+              "fees",
+              "processing_times"
+            ]
+          }
+        ]
+      },
+      "renewal_reissue": {
+        "availability_status": "available",
+        "eligibility": [
+          {
+            "rule": "Renewal and replacement applications use the same online process; the documents required depend on whether the old passport is a biometric passport, a black book (machine readable) passport, missing, or damaged.",
+            "source_url": "https://itcpassport.mfa.gov.gh/guidelines",
+            "last_reviewed": "2026-11-28"
+          }
+        ],
+        "steps": [
+          {
+            "step": "Purchase the passport form online via Mobile Money or Visa/MasterCard and attach scans of the documents for your application type.",
+            "source_url": "https://itcpassport.mfa.gov.gh/guidelines"
+          },
+          {
+            "step": "Biometric data is captured and a picture taken on submission; you are given a collection date.",
+            "source_url": "https://itcpassport.mfa.gov.gh/guidelines"
+          }
+        ],
+        "documents": [
+          {
+            "document_name": "Old biometric passport: first page, bio-data/information page with picture, and last page",
+            "requiredness": "required",
+            "conditions": "For renewal of a biometric passport. Include any valid visa from the old passport.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Scan attached online",
+            "translation_or_legalisation": "not_stated_on_official_page",
+            "source_url": "https://itcpassport.mfa.gov.gh/guidelines",
+            "last_reviewed": "2026-11-28"
+          },
+          {
+            "document_name": "Old black book (machine readable) passport: first page (Coat of Arms and Director's signature), bio-data page with picture, and profession page",
+            "requiredness": "required",
+            "conditions": "For renewal of a black book passport. Include any valid visa from the old passport.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Scan attached online",
+            "translation_or_legalisation": "not_stated_on_official_page",
+            "source_url": "https://itcpassport.mfa.gov.gh/guidelines",
+            "last_reviewed": "2026-11-28"
+          },
+          {
+            "document_name": "Proof of profession",
+            "requiredness": "conditional",
+            "conditions": "Only if the profession has changed since the old passport.",
+            "accepted_alternatives": [],
+            "original_or_copy": "not_stated_on_official_page",
+            "translation_or_legalisation": "not_stated_on_official_page",
+            "source_url": "https://itcpassport.mfa.gov.gh/guidelines",
+            "last_reviewed": "2026-11-28"
+          },
+          {
+            "document_name": "Police report, affidavit, proof of identity and birth certificate",
+            "requiredness": "conditional",
+            "conditions": "Replacement of a missing passport.",
+            "accepted_alternatives": [],
+            "original_or_copy": "not_stated_on_official_page",
+            "translation_or_legalisation": "not_stated_on_official_page",
+            "source_url": "https://itcpassport.mfa.gov.gh/guidelines",
+            "last_reviewed": "2026-11-28"
+          },
+          {
+            "document_name": "Old damaged passport",
+            "requiredness": "conditional",
+            "conditions": "Replacement of a damaged passport.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original",
+            "translation_or_legalisation": "not_stated_on_official_page",
+            "source_url": "https://itcpassport.mfa.gov.gh/guidelines",
+            "last_reviewed": "2026-11-28"
+          },
+          {
+            "document_name": "Marriage or divorce certificate, affidavit and gazette",
+            "requiredness": "conditional",
+            "conditions": "Name change.",
+            "accepted_alternatives": [],
+            "original_or_copy": "not_stated_on_official_page",
+            "translation_or_legalisation": "not_stated_on_official_page",
+            "source_url": "https://itcpassport.mfa.gov.gh/guidelines",
+            "last_reviewed": "2026-11-28"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://itcpassport.mfa.gov.gh/guidelines",
+            "publisher": "Ministry of Foreign Affairs, Ghana (online passport application portal)",
+            "page_title": "Guidelines for Acquiring A Republic of Ghana Passport",
+            "checked_at": "2026-11-28"
+          }
+        ]
+      }
+    },
+    "sources": [
+      {
+        "url": "https://passport.mfa.gov.gh/",
+        "publisher": "Ministry of Foreign Affairs, Ghana",
+        "page_title": "Ghana Passport Services (page opened; body content not readable by the fetcher)",
+        "checked_at": "2026-11-28"
+      },
+      {
+        "url": "https://itcpassport.mfa.gov.gh/guidelines",
+        "publisher": "Ministry of Foreign Affairs, Ghana (online passport application portal)",
+        "page_title": "Guidelines for Acquiring A Republic of Ghana Passport",
+        "checked_at": "2026-11-28"
+      },
+      {
+        "url": "https://itcpassport.mfa.gov.gh/",
+        "publisher": "Ministry of Foreign Affairs, Ghana (online passport application portal)",
+        "page_title": "Online Passport Application",
+        "checked_at": "2026-11-28"
+      },
+      {
+        "url": "https://mfa.gov.gh/index.php/minister-for-foreign-affairs-outlines-significant-achievements-in-passport-reforms/",
+        "publisher": "Ministry of Foreign Affairs, Ghana",
+        "page_title": "Minister for Foreign Affairs outlines significant achievements in passport reforms",
+        "checked_at": "2026-11-28"
+      }
+    ],
+    "trusted_domains": [
+      "mfa.gov.gh",
+      "passport.mfa.gov.gh",
+      "itcpassport.mfa.gov.gh",
+      "ghana.gov.gh"
+    ],
+    "fee_review_notes": [
+      "Confirmed on the Ministry of Foreign Affairs page: standard application fee reduced by 30% from GHS 500 to GHS 350 effective 13 November 2025, and 24-hour expedited processing at GHS 2000. The page does not state page count, age group or validity, so validity_period is 'not_stated_on_official_page' and the fees are recorded as general standard/expedited fees.",
+      "Effective date for the GHS 2000 expedited fee is not stated on the Ministry page, so it is null. Other outlets (Ghana News Agency, Ghanaian Times) report the 24-hour service as GHS 2000 and the change as live from 13 or 17 November 2025; these are not ministry fee schedules and were not used for any verified record.",
+      "The older application portal page (itcpassport.mfa.gov.gh) still lists standard 32 pages GHS 500, standard 48 pages GHS 644, expedited 32 pages GHS 700 and expedited 48 pages GHS 800. These conflict with the November 2025 reduction and appear outdated, so no 48-page, 32-page expedited or 48-page expedited fee is marked verified.",
+      "No separate fee for applicants under 18, for renewal/replacement, or for overseas (consular) applications could be confirmed. passport.mfa.gov.gh and the mission websites (london, hamburg, berlin, windhoek, cairo) returned only metadata or placeholder text. Consular channel is therefore not modelled as a jurisdiction.",
+      "Passport validity period and photo specifications are not stated on any page read."
+    ]
+  },
+  "CN": {
+    "country_code": "CN",
+    "country_name": "China (mainland, ordinary passport)",
+    "authority_name": "National Immigration Administration (NIA), People's Republic of China - exit-entry administrations of public security organs; Ministry of Foreign Affairs missions overseas",
+    "official_portal_url": "https://s.nia.gov.cn/",
+    "rule_pack_status": "review_pending",
+    "last_reviewed": "2026-11-28",
+    "reviewed_by": "Automated research draft - pending human review",
+    "jurisdictions": [
+      {
+        "name": "Domestic (public security exit-entry administrations, mainland China; nationwide handling at any exit-entry window)",
+        "application_channel": "domestic",
+        "source_url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/cjybz/"
+      },
+      {
+        "name": "Overseas (Chinese embassies and consulates authorised by the Ministry of Foreign Affairs)",
+        "application_channel": "consular",
+        "source_url": "https://english.henan.gov.cn/2020/12-18/2003105.html"
+      }
+    ],
+    "age_bands": [
+      {
+        "label": "Under 16",
+        "min_age": 0,
+        "max_age": 15,
+        "age_basis_source": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/cjybz/"
+      },
+      {
+        "label": "16 and over",
+        "min_age": 16,
+        "max_age": null,
+        "age_basis_source": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/cjybz/"
+      }
+    ],
+    "services": {
+      "first_passport": {
+        "availability_status": "available",
+        "eligibility": [
+          {
+            "rule": "Chinese citizens travelling abroad for non-official reasons (settling, visiting relatives, studying, working, travelling, business) may apply for an ordinary passport with their resident identity card.",
+            "source_url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/cjybz/hz/blzn/201905/t20190522_1845633.html",
+            "last_reviewed": "2026-11-28"
+          },
+          {
+            "rule": "Registered state functionaries and active-duty military personnel must first obtain consent from their employer or competent authority.",
+            "source_url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/cjybz/hz/blzn/201905/t20190522_1845633.html",
+            "last_reviewed": "2026-11-28"
+          },
+          {
+            "rule": "Applicants under 16 must be accompanied by a guardian.",
+            "source_url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/cjybz/",
+            "last_reviewed": "2026-11-28"
+          },
+          {
+            "rule": "Since 1 April 2019 mainland residents can apply at any exit-entry window nationwide, with the same procedure as at their household registration location.",
+            "source_url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/cjybz/",
+            "last_reviewed": "2026-11-28"
+          }
+        ],
+        "steps": [
+          {
+            "step": "Optionally book an appointment through the NIA government service platform (s.nia.gov.cn), the 'Immigration 12367' app, or WeChat/Alipay mini-programs.",
+            "source_url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/cjybz/"
+          },
+          {
+            "step": "Prepare the documents and submit them at the exit-entry administration of the public security bureau (household registration location, or any window nationwide).",
+            "source_url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/cjybz/hz/blzn/201905/t20190522_1845633.html"
+          },
+          {
+            "step": "The application is reviewed; the passport is approved and produced within the processing limit.",
+            "source_url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/cjybz/hz/blzn/201905/t20190522_1845633.html"
+          },
+          {
+            "step": "Collect the passport, or choose optional EMS courier delivery (free within Beijing for online-appointment applicants, people aged 60+, people with disabilities and applicants under 16).",
+            "source_url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/cjybz/hz/blzn/201905/t20190522_1845633.html"
+          }
+        ],
+        "documents": [
+          {
+            "document_name": "Photo meeting the Exit-Entry Document Photo Guidelines",
+            "requiredness": "required",
+            "conditions": "Specifications are in the separate guidelines; not listed on this page.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Photo",
+            "translation_or_legalisation": "Not applicable",
+            "source_url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/cjybz/hz/blzn/201905/t20190522_1845633.html",
+            "last_reviewed": "2026-11-28"
+          },
+          {
+            "document_name": "Application Form for Chinese Citizen Exit-Entry Documents",
+            "requiredness": "required",
+            "conditions": "Application form for Chinese citizen exit-entry documents.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Completed form",
+            "translation_or_legalisation": "Not applicable",
+            "source_url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/cjybz/hz/blzn/201905/t20190522_1845633.html",
+            "last_reviewed": "2026-11-28"
+          },
+          {
+            "document_name": "Resident identity card",
+            "requiredness": "required",
+            "conditions": "A temporary resident identity card may be submitted while the ID is being issued, replaced or reissued.",
+            "accepted_alternatives": [
+              "Temporary resident identity card"
+            ],
+            "original_or_copy": "not_stated_on_official_page",
+            "translation_or_legalisation": "Foreign-language documents must be translated into Chinese",
+            "source_url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/cjybz/hz/blzn/201905/t20190522_1845633.html",
+            "last_reviewed": "2026-11-28"
+          },
+          {
+            "document_name": "Other materials approved by the provincial exit-entry authority and the National Immigration Administration",
+            "requiredness": "conditional",
+            "conditions": "Only if required.",
+            "accepted_alternatives": [],
+            "original_or_copy": "not_stated_on_official_page",
+            "translation_or_legalisation": "Foreign-language documents must be translated into Chinese",
+            "source_url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/cjybz/hz/blzn/201905/t20190522_1845633.html",
+            "last_reviewed": "2026-11-28"
+          },
+          {
+            "document_name": "Guardianship proof and guardian ID copies (applicants under 16)",
+            "requiredness": "conditional",
+            "conditions": "Guardian must accompany the child; proof such as birth certificate or household register plus copies of guardian's ID or passport. If the guardian cannot attend, an authorised escort with a guardian authorisation letter and the escort's ID may attend.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Proof + copies",
+            "translation_or_legalisation": "Foreign-language documents must be translated into Chinese",
+            "source_url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/cjybz/hz/blzn/201905/t20190522_1845633.html",
+            "last_reviewed": "2026-11-28"
+          },
+          {
+            "document_name": "Employer approval (registered state functionaries)",
+            "requiredness": "conditional",
+            "conditions": "Approval from the employing unit or superior authority under personnel management rules.",
+            "accepted_alternatives": [],
+            "original_or_copy": "not_stated_on_official_page",
+            "translation_or_legalisation": "Foreign-language documents must be translated into Chinese",
+            "source_url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/cjybz/hz/blzn/201905/t20190522_1845633.html",
+            "last_reviewed": "2026-11-28"
+          },
+          {
+            "document_name": "Military ID and approval (active-duty military)",
+            "requiredness": "conditional",
+            "conditions": "Identity proof with copy plus approval from the competent military authority.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Proof + copy",
+            "translation_or_legalisation": "Foreign-language documents must be translated into Chinese",
+            "source_url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/cjybz/hz/blzn/201905/t20190522_1845633.html",
+            "last_reviewed": "2026-11-28"
+          }
+        ],
+        "photo_rules": {
+          "captured_live": false,
+          "details": "A photo meeting the Exit-Entry Document Photo Guidelines is submitted; dimensions are not given on the pages read and live capture is not stated."
+        },
+        "fees": {
+          "currency": "CNY",
+          "ordinary_passport_per_booklet": 120,
+          "fee_records": [
+            {
+              "currency": "CNY",
+              "amount": 120,
+              "base_amount": 120,
+              "emergency_surcharge": 0,
+              "total_payable": 120,
+              "applicant_category": "adult_first_application_age_16_plus",
+              "application_channel": "domestic_exit_entry_office",
+              "validity_period": "10_years",
+              "discount_eligibility": "Fee is per passport booklet; annotations are free.",
+              "applicable_conditions": "Chinese citizens who are mainland residents applying at a public security exit-entry administration. Passport validity 10 years for holders aged 16 and over.",
+              "official_source_url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/cjybz/hz/blzn/201905/t20190522_1845633.html",
+              "effective_date": null,
+              "verification_date": "2026-11-28",
+              "date_checked": "2026-11-28",
+              "verification_status": "verified"
+            },
+            {
+              "currency": "CNY",
+              "amount": 120,
+              "base_amount": 120,
+              "emergency_surcharge": 0,
+              "total_payable": 120,
+              "applicant_category": "minor_first_application_under_16",
+              "application_channel": "domestic_exit_entry_office",
+              "validity_period": "5_years",
+              "discount_eligibility": "Fee is per passport booklet.",
+              "applicable_conditions": "Chinese citizens who are mainland residents applying at a public security exit-entry administration. Applicants under 16 must be accompanied by a guardian; passport validity 5 years.",
+              "official_source_url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/cjybz/hz/blzn/201905/t20190522_1845633.html",
+              "effective_date": null,
+              "verification_date": "2026-11-28",
+              "date_checked": "2026-11-28",
+              "verification_status": "verified"
+            },
+            {
+              "currency": "CNY",
+              "amount": 120,
+              "base_amount": 120,
+              "emergency_surcharge": 0,
+              "total_payable": 120,
+              "applicant_category": "renewal",
+              "application_channel": "domestic_exit_entry_office",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "Fee is per passport booklet.",
+              "applicable_conditions": "Chinese citizens who are mainland residents applying at a public security exit-entry administration. Renewal of an ordinary passport.",
+              "official_source_url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/cjybz/hz/blzn/201905/t20190522_1845634.html",
+              "effective_date": null,
+              "verification_date": "2026-11-28",
+              "date_checked": "2026-11-28",
+              "verification_status": "verified"
+            },
+            {
+              "currency": "CNY",
+              "amount": 120,
+              "base_amount": 120,
+              "emergency_surcharge": 0,
+              "total_payable": 120,
+              "applicant_category": "reissue_lost_damaged_stolen",
+              "application_channel": "domestic_exit_entry_office",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "Fee is per passport booklet.",
+              "applicable_conditions": "Chinese citizens who are mainland residents applying at a public security exit-entry administration. Reissue after damage, loss or theft.",
+              "official_source_url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/cjybz/hz/blzn/201905/t20190522_1845635.html",
+              "effective_date": null,
+              "verification_date": "2026-11-28",
+              "date_checked": "2026-11-28",
+              "verification_status": "verified"
+            },
+            {
+              "currency": "CNY",
+              "amount": 120,
+              "base_amount": 120,
+              "emergency_surcharge": 0,
+              "total_payable": 120,
+              "applicant_category": "ordinary_passport_overseas",
+              "application_channel": "consular_overseas",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "Reduced from RMB 160 to RMB 120 per passport or travel document; documents accepted before 1 July 2019 charged at the old rate.",
+              "applicable_conditions": "Chinese embassies and consulates abroad, ordinary passports and travel documents.",
+              "official_source_url": "https://cs.mfa.gov.cn/lgk1/201907/t20190701_834348.shtml",
+              "effective_date": "2019-07-01",
+              "verification_date": "2026-11-28",
+              "date_checked": "2026-11-28",
+              "verification_status": "verified"
+            }
+          ]
+        },
+        "processing_times": {
+          "domestic_household_registration_location": "Within 7 working days of acceptance (Beijing government portal reproducing NIA content).",
+          "domestic_cross_province": "20 days as stated on the Beijing pages, although the same portal also states nationwide handling since 1 April 2019.",
+          "statutory_general": "Passport Law Art. 6: issued within 15 days of receiving materials; up to 30 days in outlying or poor-transport areas.",
+          "consular_overseas": "Not found"
+        },
+        "sources": [
+          {
+            "url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/cjybz/hz/blzn/201905/t20190522_1845633.html",
+            "publisher": "Beijing Municipal People's Government (source: NIA 12367)",
+            "page_title": "Passport first-time application materials (Chinese)",
+            "checked_at": "2026-11-28",
+            "claims": [
+              "eligibility",
+              "documents",
+              "fees",
+              "processing_times",
+              "validity"
+            ]
+          },
+          {
+            "url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/cjybz/",
+            "publisher": "Beijing Municipal People's Government",
+            "page_title": "Outbound travel permit guide - ordinary passport overview",
+            "checked_at": "2026-11-28",
+            "claims": [
+              "eligibility",
+              "age_bands",
+              "steps",
+              "validity",
+              "online_application"
+            ]
+          },
+          {
+            "url": "https://english.henan.gov.cn/2020/12-18/2003105.html",
+            "publisher": "Henan Provincial People's Government (English text of the Passport Law)",
+            "page_title": "Passport Law of the People's Republic of China",
+            "checked_at": "2026-11-28",
+            "claims": [
+              "issuing_authorities",
+              "processing_times",
+              "validity"
+            ]
+          },
+          {
+            "url": "https://cs.mfa.gov.cn/lgk1/201907/t20190701_834348.shtml",
+            "publisher": "Ministry of Foreign Affairs, PRC (Consular Department)",
+            "page_title": "Chinese embassies and consulates lower fees for ordinary passports and travel documents",
+            "checked_at": "2026-11-28",
+            "claims": [
+              "fees"
+            ]
+          }
+        ]
+      },
+      "renewal_reissue": {
+        "availability_status": "available",
+        "eligibility": [
+          {
+            "rule": "Renewal is available if visa pages are nearly used up, validity is under six months, household register details (name, gender, ID number, birthplace, date of birth) changed, appearance changed significantly, fingerprints can now be collected after an injury healed, or other cases recognised by the exit-entry authority.",
+            "source_url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/cjybz/hz/blzn/201905/t20190522_1845634.html",
+            "last_reviewed": "2026-11-28"
+          },
+          {
+            "rule": "Reissue is available for ordinary passports that are damaged, lost or stolen.",
+            "source_url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/cjybz/hz/blzn/201905/t20190522_1845635.html",
+            "last_reviewed": "2026-11-28"
+          },
+          {
+            "rule": "Since 20 November 2025, residents aged 16 and over in 50 pilot cities may renew or replace online if the document is still valid and fingerprints were recorded in a prior application; registered state functionaries and active-duty military are excluded.",
+            "source_url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/cjybz/",
+            "last_reviewed": "2026-11-28"
+          },
+          {
+            "rule": "Pilot cities expanded from 20 to 50 on 20 November 2025; applicants must be registered residents above 16.",
+            "source_url": "https://en.nia.gov.cn/n147413/c187308/content.html",
+            "last_reviewed": "2026-11-28"
+          }
+        ],
+        "steps": [
+          {
+            "step": "Prepare the renewal or reissue documents and submit them at the exit-entry administration at the household registration location (appointment optional).",
+            "source_url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/cjybz/hz/blzn/201905/t20190522_1845634.html"
+          },
+          {
+            "step": "In eligible pilot cities, apply online through the NIA government service platform for renewal or reissue.",
+            "source_url": "https://en.nia.gov.cn/n147413/c187308/content.html"
+          },
+          {
+            "step": "Passport is approved and produced within 7 working days of acceptance at the household registration location (20 days cross-province, as stated).",
+            "source_url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/cjybz/hz/blzn/201905/t20190522_1845635.html"
+          }
+        ],
+        "documents": [
+          {
+            "document_name": "Photo meeting the Exit-Entry Document Photo Guidelines",
+            "requiredness": "required",
+            "conditions": "Specifications are in the separate guidelines; not listed on this page.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Photo",
+            "translation_or_legalisation": "Not applicable",
+            "source_url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/cjybz/hz/blzn/201905/t20190522_1845634.html",
+            "last_reviewed": "2026-11-28"
+          },
+          {
+            "document_name": "Application Form for Chinese Citizen Exit-Entry Documents",
+            "requiredness": "required",
+            "conditions": "Application form for Chinese citizen exit-entry documents.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Completed form",
+            "translation_or_legalisation": "Not applicable",
+            "source_url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/cjybz/hz/blzn/201905/t20190522_1845634.html",
+            "last_reviewed": "2026-11-28"
+          },
+          {
+            "document_name": "Resident identity card",
+            "requiredness": "required",
+            "conditions": "A temporary resident identity card may be submitted while the ID is being issued, replaced or reissued.",
+            "accepted_alternatives": [
+              "Temporary resident identity card"
+            ],
+            "original_or_copy": "not_stated_on_official_page",
+            "translation_or_legalisation": "Foreign-language documents must be translated into Chinese",
+            "source_url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/cjybz/hz/blzn/201905/t20190522_1845634.html",
+            "last_reviewed": "2026-11-28"
+          },
+          {
+            "document_name": "Other materials approved by the provincial exit-entry authority and the National Immigration Administration",
+            "requiredness": "conditional",
+            "conditions": "Only if required.",
+            "accepted_alternatives": [],
+            "original_or_copy": "not_stated_on_official_page",
+            "translation_or_legalisation": "Foreign-language documents must be translated into Chinese",
+            "source_url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/cjybz/hz/blzn/201905/t20190522_1845634.html",
+            "last_reviewed": "2026-11-28"
+          },
+          {
+            "document_name": "Original ordinary passport and copy",
+            "requiredness": "required",
+            "conditions": "Renewal only.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original + copy",
+            "translation_or_legalisation": "Foreign-language documents must be translated into Chinese",
+            "source_url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/cjybz/hz/blzn/201905/t20190522_1845634.html",
+            "last_reviewed": "2026-11-28"
+          },
+          {
+            "document_name": "Guardianship proof and guardian ID copies (applicants under 16)",
+            "requiredness": "conditional",
+            "conditions": "Guardian must accompany the child; proof such as birth certificate or household register plus copies of guardian's ID or passport. If the guardian cannot attend, an authorised escort with a guardian authorisation letter and the escort's ID may attend.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Proof + copies",
+            "translation_or_legalisation": "Foreign-language documents must be translated into Chinese",
+            "source_url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/cjybz/hz/blzn/201905/t20190522_1845634.html",
+            "last_reviewed": "2026-11-28"
+          },
+          {
+            "document_name": "Employer approval (registered state functionaries)",
+            "requiredness": "conditional",
+            "conditions": "Approval from the employing unit or superior authority under personnel management rules.",
+            "accepted_alternatives": [],
+            "original_or_copy": "not_stated_on_official_page",
+            "translation_or_legalisation": "Foreign-language documents must be translated into Chinese",
+            "source_url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/cjybz/hz/blzn/201905/t20190522_1845634.html",
+            "last_reviewed": "2026-11-28"
+          },
+          {
+            "document_name": "Military ID and approval (active-duty military)",
+            "requiredness": "conditional",
+            "conditions": "Identity proof with copy plus approval from the competent military authority.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Proof + copy",
+            "translation_or_legalisation": "Foreign-language documents must be translated into Chinese",
+            "source_url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/cjybz/hz/blzn/201905/t20190522_1845634.html",
+            "last_reviewed": "2026-11-28"
+          },
+          {
+            "document_name": "Proof of overseas residence and temporary residence certificate (overseas residents on short return visits)",
+            "requiredness": "conditional",
+            "conditions": "Temporary residence certificate issued by the local police.",
+            "accepted_alternatives": [],
+            "original_or_copy": "not_stated_on_official_page",
+            "translation_or_legalisation": "Foreign-language documents must be translated into Chinese",
+            "source_url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/cjybz/hz/blzn/201905/t20190522_1845634.html",
+            "last_reviewed": "2026-11-28"
+          },
+          {
+            "document_name": "Statement of loss or theft; or the damaged passport",
+            "requiredness": "required",
+            "conditions": "Loss/theft: written statement of circumstances. Damage: submit the damaged passport.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Statement / damaged passport",
+            "translation_or_legalisation": "Foreign-language documents must be translated into Chinese",
+            "source_url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/cjybz/hz/blzn/201905/t20190522_1845635.html",
+            "last_reviewed": "2026-11-28"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/cjybz/hz/blzn/201905/t20190522_1845634.html",
+            "publisher": "Beijing Municipal People's Government",
+            "page_title": "Passport renewal materials (Chinese)",
+            "checked_at": "2026-11-28"
+          },
+          {
+            "url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/cjybz/hz/blzn/201905/t20190522_1845635.html",
+            "publisher": "Beijing Municipal People's Government",
+            "page_title": "Passport reissue materials (Chinese)",
+            "checked_at": "2026-11-28"
+          },
+          {
+            "url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/cjybz/",
+            "publisher": "Beijing Municipal People's Government",
+            "page_title": "Ordinary passport overview",
+            "checked_at": "2026-11-28"
+          },
+          {
+            "url": "https://en.nia.gov.cn/n147413/c187308/content.html",
+            "publisher": "National Immigration Administration",
+            "page_title": "Announcement on Implementing 10 New Measures to Support the Expansion of Opening-up",
+            "checked_at": "2026-11-28"
+          }
+        ]
+      }
+    },
+    "sources": [
+      {
+        "url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/cjybz/",
+        "publisher": "Beijing Municipal People's Government",
+        "page_title": "Ordinary passport overview",
+        "checked_at": "2026-11-28"
+      },
+      {
+        "url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/cjybz/hz/blzn/201905/t20190522_1845633.html",
+        "publisher": "Beijing Municipal People's Government",
+        "page_title": "Passport first-time application materials",
+        "checked_at": "2026-11-28"
+      },
+      {
+        "url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/cjybz/hz/blzn/201905/t20190522_1845634.html",
+        "publisher": "Beijing Municipal People's Government",
+        "page_title": "Passport renewal materials",
+        "checked_at": "2026-11-28"
+      },
+      {
+        "url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/cjybz/hz/blzn/201905/t20190522_1845635.html",
+        "publisher": "Beijing Municipal People's Government",
+        "page_title": "Passport reissue materials",
+        "checked_at": "2026-11-28"
+      },
+      {
+        "url": "https://english.henan.gov.cn/2020/12-18/2003105.html",
+        "publisher": "Henan Provincial People's Government",
+        "page_title": "Passport Law of the People's Republic of China",
+        "checked_at": "2026-11-28"
+      },
+      {
+        "url": "https://cs.mfa.gov.cn/lgk1/201907/t20190701_834348.shtml",
+        "publisher": "Ministry of Foreign Affairs, PRC",
+        "page_title": "Overseas ordinary passport and travel document fee reduction",
+        "checked_at": "2026-11-28"
+      },
+      {
+        "url": "https://kab.sww.sh.gov.cn/xwzx/001001/20190712/b407775f-04b2-4b22-a388-45eebd2973cf.html",
+        "publisher": "Shanghai Municipal Commerce Commission port office (republishing NIA notice of 24 June 2019)",
+        "page_title": "Ordinary passport and HK/Macao permit fee reduction from 1 July 2019",
+        "checked_at": "2026-11-28"
+      },
+      {
+        "url": "https://en.nia.gov.cn/n147413/c187308/content.html",
+        "publisher": "National Immigration Administration",
+        "page_title": "Announcement on 10 New Measures (online renewal pilot)",
+        "checked_at": "2026-11-28"
+      }
+    ],
+    "trusted_domains": [
+      "nia.gov.cn",
+      "en.nia.gov.cn",
+      "s.nia.gov.cn",
+      "mps.gov.cn",
+      "mfa.gov.cn",
+      "cs.mfa.gov.cn",
+      "beijing.gov.cn"
+    ],
+    "fee_review_notes": [
+      "RMB 120 per ordinary passport booklet is stated on the Beijing government portal pages (first application, renewal, reissue; content attributed to NIA 12367) and on the Ministry of Foreign Affairs page for overseas missions. The NIA notice of 24 June 2019 (reprinted by the Shanghai port office, cut from RMB 160 to RMB 120, effective 1 July 2019) corroborates it.",
+      "nia.gov.cn, mps.gov.cn and gov.cn pages could not be fetched (robots.txt unreachable or client error), so the primary NIA guide was not read; domestic documents, fees and times come from the Beijing municipal portal's NIA-sourced guide pages, which carry 2019 URLs but reference 2025 changes.",
+      "effective_date is null on domestic records because the Beijing pages do not state it; the 1 July 2019 date is stated on the MFA page (used on the overseas record) and the Shanghai reprint. Passport validity is stated only for first-application records (10 years aged 16+, 5 years under 16); renewal/reissue/overseas validity_period is 'not_stated_on_official_page'.",
+      "Overseas (consular) application documents, steps and times were not found on a page that could be opened, so the consular jurisdiction carries only the fee and the issuing-authority statement in the Passport Law. Photo specifications were not read.",
+      "Pack kept as review_pending because the primary NIA pages were unreachable and the overseas channel is undocumented."
+    ]
   }
 }

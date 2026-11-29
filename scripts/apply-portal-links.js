@@ -14,7 +14,7 @@ let linked=0,none=0;
 arr.forEach(c=>{
   const r=rules[c.alpha2];
   if(r){const s=stats(r);c.fees_total=s.t;c.fees_confirmed=s.v;
-    if((c.portal_status==='verified'||r.rule_pack_status==='review_pending')&&s.v<s.t)c.portal_status='partially_verified';
+    if(r.rule_pack_status==='review_pending'||(c.portal_status==='verified'&&s.v<s.t))c.portal_status='partially_verified';
     if(c.portal_status==='partially_verified'&&s.t>0&&s.v===s.t&&r.rule_pack_status==='verified')c.portal_status='verified';
     return;}
   const x=res[c.alpha2];if(!x)return;
@@ -30,3 +30,18 @@ arr.forEach(c=>{
 fs.writeFileSync(file,txt.slice(0,i)+JSON.stringify(arr,null,2)+';\n'+(txt.slice(txt.lastIndexOf(']')+1).replace(/^;?\s*/,'')));
 const cnt={};arr.forEach(c=>cnt[c.portal_status]=(cnt[c.portal_status]||0)+1);
 console.log({linked,none,cnt});
+// --- keep derived files in sync: index.html heading, countries.json, coverage CSV ---
+{
+  const root=path.join(__dirname,'..');
+  const h=`${cnt.verified||0} Fully Verified · ${cnt.partially_verified||0} Partially Verified · ${cnt.official_portal_linked_rules_not_fully_audited||0} Official Portal Linked · ${cnt.official_source_needs_research||0} Awaiting Research`;
+  const ip=path.join(root,'index.html');
+  fs.writeFileSync(ip,fs.readFileSync(ip,'utf8').replace(/(<h2 id="dirMainHeading">)[^<]*(<\/h2>)/,`$1${h}$2`));
+  fs.writeFileSync(path.join(root,'countries.json'),JSON.stringify(arr));
+  const by={};arr.forEach(c=>by[c.alpha2]=c);
+  const cp=path.join(root,'country-coverage-tracker.csv');
+  const out=fs.readFileSync(cp,'utf8').trim().split('\n').map((l,i)=>{
+    if(!i)return l;
+    return l.replace(/^(.*?,([A-Z]{2}),[A-Z]{3},)[a-z_]+/,(m,pre,a2)=>by[a2]?pre+by[a2].portal_status:m);
+  });
+  fs.writeFileSync(cp,out.join('\n')+'\n');
+}
