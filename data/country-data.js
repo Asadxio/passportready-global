@@ -1566,11 +1566,13 @@ window.PASSPORT_COUNTRIES = [
     "official_name": null,
     "authority_url": "https://mns.gov.jm/node/172",
     "authority_label": "Passport, Immigration and Citizenship Agency (PICA), Ministry of National Security",
-    "portal_status": "official_portal_linked_rules_not_fully_audited",
+    "portal_status": "partially_verified",
     "last_source_reviewed": "2026-11-28",
     "notes": "ISO 3166-1 entry; this code list can include territories and special areas that may not issue their own sovereign passports.",
     "search_terms": [],
-    "link_checked": false
+    "link_checked": false,
+    "fees_total": 33,
+    "fees_confirmed": 29
   },
   {
     "name": "Japan",
@@ -2176,11 +2178,13 @@ window.PASSPORT_COUNTRIES = [
     "official_name": "Kingdom of the Netherlands",
     "authority_url": "https://www.rijksoverheid.nl/onderwerpen/paspoort-en-identiteitskaart",
     "authority_label": "Rijksoverheid (Government of the Netherlands)",
-    "portal_status": "official_portal_linked_rules_not_fully_audited",
+    "portal_status": "partially_verified",
     "last_source_reviewed": "2026-11-28",
     "notes": "ISO 3166-1 entry; this code list can include territories and special areas that may not issue their own sovereign passports.",
     "search_terms": [],
-    "link_checked": false
+    "link_checked": false,
+    "fees_total": 6,
+    "fees_confirmed": 6
   },
   {
     "name": "New Caledonia",
@@ -2490,11 +2494,13 @@ window.PASSPORT_COUNTRIES = [
     "official_name": "Republic of Poland",
     "authority_url": "https://www.gov.pl/web/gov/uzyskaj-paszport-usluga-dla-osoby-doroslej",
     "authority_label": "Ministry of Digital Affairs / voivodeship passport offices (gov.pl)",
-    "portal_status": "official_portal_linked_rules_not_fully_audited",
+    "portal_status": "partially_verified",
     "last_source_reviewed": "2026-11-28",
     "notes": "ISO 3166-1 entry; this code list can include territories and special areas that may not issue their own sovereign passports.",
     "search_terms": [],
-    "link_checked": false
+    "link_checked": false,
+    "fees_total": 6,
+    "fees_confirmed": 4
   },
   {
     "name": "Portugal",
@@ -3117,13 +3123,15 @@ window.PASSPORT_COUNTRIES = [
     "official_name": "United Republic of Tanzania",
     "authority_url": "https://www.immigration.go.tz/index.php/types-of-passports-and-travel",
     "authority_label": "Tanzania Immigration Services Department",
-    "portal_status": "official_portal_linked_rules_not_fully_audited",
+    "portal_status": "partially_verified",
     "last_source_reviewed": "2026-11-28",
     "notes": "ISO 3166-1 entry; this code list can include territories and special areas that may not issue their own sovereign passports.",
     "search_terms": [
       "United Republic of Tanzania"
     ],
-    "link_checked": false
+    "link_checked": false,
+    "fees_total": 2,
+    "fees_confirmed": 1
   },
   {
     "name": "Thailand",
@@ -3303,11 +3311,13 @@ window.PASSPORT_COUNTRIES = [
     "official_name": "Republic of Uganda",
     "authority_url": "https://immigration.go.ug/",
     "authority_label": "Directorate of Citizenship and Immigration Control",
-    "portal_status": "official_portal_linked_rules_not_fully_audited",
+    "portal_status": "partially_verified",
     "last_source_reviewed": "2026-11-28",
     "notes": "ISO 3166-1 entry; this code list can include territories and special areas that may not issue their own sovereign passports.",
     "search_terms": [],
-    "link_checked": false
+    "link_checked": false,
+    "fees_total": 4,
+    "fees_confirmed": 3
   },
   {
     "name": "Ukraine",
