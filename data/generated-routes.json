@@ -648,5 +648,65 @@
     "loc": "/passport/china/renewal/",
     "priority": "0.7",
     "changefreq": "monthly"
+  },
+  {
+    "loc": "/passport/turkey/",
+    "priority": "0.8",
+    "changefreq": "weekly"
+  },
+  {
+    "loc": "/passport/turkey/fresh/",
+    "priority": "0.7",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/passport/turkey/renewal/",
+    "priority": "0.7",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/passport/vietnam/",
+    "priority": "0.8",
+    "changefreq": "weekly"
+  },
+  {
+    "loc": "/passport/vietnam/fresh/",
+    "priority": "0.7",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/passport/vietnam/renewal/",
+    "priority": "0.7",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/passport/ethiopia/",
+    "priority": "0.8",
+    "changefreq": "weekly"
+  },
+  {
+    "loc": "/passport/ethiopia/fresh/",
+    "priority": "0.7",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/passport/ethiopia/renewal/",
+    "priority": "0.7",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/passport/colombia/",
+    "priority": "0.8",
+    "changefreq": "weekly"
+  },
+  {
+    "loc": "/passport/colombia/fresh/",
+    "priority": "0.7",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/passport/colombia/renewal/",
+    "priority": "0.7",
+    "changefreq": "monthly"
   }
 ]

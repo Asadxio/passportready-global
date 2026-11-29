@@ -1,6 +1,6 @@
 // Generated rule packs bundle for PassportReady — do not edit directly
 // Source of truth: data/country-rules.json
-// Last generated: 2026-11-29T08:04:37.020Z
+// Last generated: 2026-11-29T08:10:57.960Z
 window.RULE_PACKS = {
   "IN": {
     "country_code": "IN",
@@ -13551,6 +13551,2171 @@ window.RULE_PACKS = {
       "effective_date is null on domestic records because the Beijing pages do not state it; the 1 July 2019 date is stated on the MFA page (used on the overseas record) and the Shanghai reprint. Passport validity is stated only for first-application records (10 years aged 16+, 5 years under 16); renewal/reissue/overseas validity_period is 'not_stated_on_official_page'.",
       "Overseas (consular) application documents, steps and times were not found on a page that could be opened, so the consular jurisdiction carries only the fee and the issuing-authority statement in the Passport Law. Photo specifications were not read.",
       "Pack kept as review_pending because the primary NIA pages were unreachable and the overseas channel is undocumented."
+    ]
+  },
+  "TR": {
+    "country_code": "TR",
+    "country_name": "Turkey",
+    "authority_name": "General Directorate of Population and Citizenship Affairs (NVI), Ministry of Interior (domestic) / Turkish diplomatic missions and consulates, Ministry of Foreign Affairs (overseas)",
+    "official_portal_url": "https://www.nvi.gov.tr/kurumlar/nvi.gov.tr/mevzuat/nufusmevzuat/talimat/pasaportvesurucuislemleri/11052023-tarihli-Ikinci-Nesil-Pasaport-Uygulama-Talimati-.pdf",
+    "rule_pack_status": "review_pending",
+    "last_reviewed": "2026-11-29",
+    "reviewed_by": "Automated research draft - pending human review",
+    "jurisdictions": [
+      {
+        "name": "Domestic (provincial and district population and citizenship directorates)",
+        "application_channel": "domestic",
+        "source_url": "https://www.nvi.gov.tr/kurumlar/nvi.gov.tr/mevzuat/nufusmevzuat/talimat/pasaportvesurucuislemleri/11052023-tarihli-Ikinci-Nesil-Pasaport-Uygulama-Talimati-.pdf"
+      },
+      {
+        "name": "Overseas (Turkish embassies, consulates-general and consulates; appointments via konsolosluk.gov.tr)",
+        "application_channel": "consular",
+        "source_url": "https://konsolosluk.gov.tr/Faq/Index"
+      }
+    ],
+    "age_bands": [
+      {
+        "label": "Minor (under 18)",
+        "min_age": 0,
+        "max_age": 17,
+        "age_basis_source": "https://www.nvi.gov.tr/kurumlar/nvi.gov.tr/mevzuat/nufusmevzuat/talimat/pasaportvesurucuislemleri/11052023-tarihli-Ikinci-Nesil-Pasaport-Uygulama-Talimati-.pdf"
+      },
+      {
+        "label": "Adult (18 and over)",
+        "min_age": 18,
+        "max_age": null,
+        "age_basis_source": "https://www.nvi.gov.tr/kurumlar/nvi.gov.tr/mevzuat/nufusmevzuat/talimat/pasaportvesurucuislemleri/11052023-tarihli-Ikinci-Nesil-Pasaport-Uygulama-Talimati-.pdf"
+      }
+    ],
+    "services": {
+      "first_passport": {
+        "availability_status": "available",
+        "eligibility": [
+          {
+            "rule": "Turkish citizens may apply for a general passport; applications are made in person regardless of age. No passport is issued to people under a court travel ban, with security records, or detainees/convicts (Instruction Arts. 15, 17, 27).",
+            "source_url": "https://www.nvi.gov.tr/kurumlar/nvi.gov.tr/mevzuat/nufusmevzuat/talimat/pasaportvesurucuislemleri/11052023-tarihli-Ikinci-Nesil-Pasaport-Uygulama-Talimati-.pdf",
+            "last_reviewed": "2026-11-29"
+          },
+          {
+            "rule": "Validity options 1, 2, 3 or 4 to 10 years, minimum 6 months; applicants under 18 get a maximum of 5 years, those 18 and over a maximum of 10 years (Art. 10(4)(a)).",
+            "source_url": "https://www.nvi.gov.tr/kurumlar/nvi.gov.tr/mevzuat/nufusmevzuat/talimat/pasaportvesurucuislemleri/11052023-tarihli-Ikinci-Nesil-Pasaport-Uygulama-Talimati-.pdf",
+            "last_reviewed": "2026-11-29"
+          },
+          {
+            "rule": "Biometric data (ten fingerprints) is taken from age 7; applicants under 12 do not sign (the legal representative signs) (Arts. 16(2)(f), 17(11)(b)). Children need a national ID card with a Turkish ID number first.",
+            "source_url": "https://www.nvi.gov.tr/kurumlar/nvi.gov.tr/mevzuat/nufusmevzuat/talimat/pasaportvesurucuislemleri/11052023-tarihli-Ikinci-Nesil-Pasaport-Uygulama-Talimati-.pdf",
+            "last_reviewed": "2026-11-29"
+          },
+          {
+            "rule": "Abroad: apply in person at the consular section; booking is at konsolosluk.gov.tr; a child cannot be added to a parent's passport.",
+            "source_url": "https://konsolosluk.gov.tr/Faq/Index",
+            "last_reviewed": "2026-11-29"
+          }
+        ],
+        "steps": [
+          {
+            "step": "Book an appointment (or walk in) and take a queue number; appointments are cancelled if the applicant is more than 30 minutes late (Art. 17(2)-(3)). Abroad, book at konsolosluk.gov.tr.",
+            "source_url": "https://www.nvi.gov.tr/kurumlar/nvi.gov.tr/mevzuat/nufusmevzuat/talimat/pasaportvesurucuislemleri/11052023-tarihli-Ikinci-Nesil-Pasaport-Uygulama-Talimati-.pdf"
+          },
+          {
+            "step": "Fingerprint enrolment or verification and ID number check; any travel ban or record stops the application (Art. 17(4)).",
+            "source_url": "https://www.nvi.gov.tr/kurumlar/nvi.gov.tr/mevzuat/nufusmevzuat/talimat/pasaportvesurucuislemleri/11052023-tarihli-Ikinci-Nesil-Pasaport-Uygulama-Talimati-.pdf"
+          },
+          {
+            "step": "Officer verifies documents, photo and signature, scans them and prints the application form for signing (Art. 17(5)).",
+            "source_url": "https://www.nvi.gov.tr/kurumlar/nvi.gov.tr/mevzuat/nufusmevzuat/talimat/pasaportvesurucuislemleri/11052023-tarihli-Ikinci-Nesil-Pasaport-Uygulama-Talimati-.pdf"
+          },
+          {
+            "step": "Control officer reviews and approval officer approves the file before personalisation (Art. 17(6)); rejected files are cancelled with a stated reason (Art. 17(7)).",
+            "source_url": "https://www.nvi.gov.tr/kurumlar/nvi.gov.tr/mevzuat/nufusmevzuat/talimat/pasaportvesurucuislemleri/11052023-tarihli-Ikinci-Nesil-Pasaport-Uygulama-Talimati-.pdf"
+          },
+          {
+            "step": "Pay harc and booklet fee (receipt needed unless the system confirms payment). Abroad, fees are paid at the mission.",
+            "source_url": "https://www.nvi.gov.tr/kurumlar/nvi.gov.tr/mevzuat/nufusmevzuat/talimat/pasaportvesurucuislemleri/11052023-tarihli-Ikinci-Nesil-Pasaport-Uygulama-Talimati-.pdf"
+          },
+          {
+            "step": "Collect the passport in person; applicants can track status via e-Devlet, web, call centre, SMS or email (Art. 34). Abroad, delivery to the mission may take up to two to three months.",
+            "source_url": "https://konsolosluk.gov.tr/Faq/Index"
+          }
+        ],
+        "documents": [
+          {
+            "document_name": "Original national ID card (nufus cuzdani / T.C. kimlik karti) or temporary ID document",
+            "requiredness": "required",
+            "conditions": "Original; applications are made in person (Instruction Art. 16(1)(a), 16(2)(a), 17(1)). Abroad the card must carry a Turkish ID number.",
+            "accepted_alternatives": [
+              "Temporary identity document"
+            ],
+            "original_or_copy": "Original",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.nvi.gov.tr/kurumlar/nvi.gov.tr/mevzuat/nufusmevzuat/talimat/pasaportvesurucuislemleri/11052023-tarihli-Ikinci-Nesil-Pasaport-Uygulama-Talimati-.pdf",
+            "last_reviewed": "2026-11-29"
+          },
+          {
+            "document_name": "Biometric photo",
+            "requiredness": "required",
+            "conditions": "Taken within the last 6 months, ICAO standard; photocopies and non-biometric photos rejected (Art. 16(2)(b)). Abroad: 50x60 mm, white background (konsolosluk.gov.tr FAQ; Milan consulate page).",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original print",
+            "translation_or_legalisation": "Not applicable",
+            "source_url": "https://www.nvi.gov.tr/kurumlar/nvi.gov.tr/mevzuat/nufusmevzuat/talimat/pasaportvesurucuislemleri/11052023-tarihli-Ikinci-Nesil-Pasaport-Uygulama-Talimati-.pdf",
+            "last_reviewed": "2026-11-29"
+          },
+          {
+            "document_name": "Fee receipt (harc and defter/blank booklet fee)",
+            "requiredness": "required",
+            "conditions": "Original receipt is needed unless the system confirms payment (Art. 16(2)(d)). Abroad, fees are paid at the mission (Milan page: cash).",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original",
+            "translation_or_legalisation": "Not applicable",
+            "source_url": "https://www.nvi.gov.tr/kurumlar/nvi.gov.tr/mevzuat/nufusmevzuat/talimat/pasaportvesurucuislemleri/11052023-tarihli-Ikinci-Nesil-Pasaport-Uygulama-Talimati-.pdf",
+            "last_reviewed": "2026-11-29"
+          },
+          {
+            "document_name": "Fingerprints (taken at application)",
+            "requiredness": "required",
+            "conditions": "Applications without fingerprints or failed verification are not accepted (Art. 16(1)(f)); taken from age 7, ten fingers (Art. 16(2)(f)).",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not applicable",
+            "translation_or_legalisation": "Not applicable",
+            "source_url": "https://www.nvi.gov.tr/kurumlar/nvi.gov.tr/mevzuat/nufusmevzuat/talimat/pasaportvesurucuislemleri/11052023-tarihli-Ikinci-Nesil-Pasaport-Uygulama-Talimati-.pdf",
+            "last_reviewed": "2026-11-29"
+          },
+          {
+            "document_name": "Student certificate",
+            "requiredness": "conditional",
+            "conditions": "Only for the fee-free (harcsiz) student passport (Art. 16(1)(c)). Abroad (London page): signed and stamped letter issued within the last 2 months.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.nvi.gov.tr/kurumlar/nvi.gov.tr/mevzuat/nufusmevzuat/talimat/pasaportvesurucuislemleri/11052023-tarihli-Ikinci-Nesil-Pasaport-Uygulama-Talimati-.pdf",
+            "last_reviewed": "2026-11-29"
+          },
+          {
+            "document_name": "Custody or guardianship decision and consent of legal representative(s)",
+            "requiredness": "conditional",
+            "conditions": "For minors under 18 and restricted persons (Art. 16(1)(e), 16(2)(e)): both parents sign consent at application, or notarized consent for an absent parent; custodial parent if divorced; mother if parents unmarried; notarized consent if a parent is a foreign national.",
+            "accepted_alternatives": [
+              "Notarized consent (muvafakatname)",
+              "Power of attorney for an accompanying adult"
+            ],
+            "original_or_copy": "Original",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.nvi.gov.tr/kurumlar/nvi.gov.tr/mevzuat/nufusmevzuat/talimat/pasaportvesurucuislemleri/11052023-tarihli-Ikinci-Nesil-Pasaport-Uygulama-Talimati-.pdf",
+            "last_reviewed": "2026-11-29"
+          },
+          {
+            "document_name": "Previously issued passports not cancelled in the system",
+            "requiredness": "conditional",
+            "conditions": "Must be presented if held (Art. 16(1)(c-cedilla)); abroad listed as 'any previous passports'.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original",
+            "translation_or_legalisation": "Not applicable",
+            "source_url": "https://www.nvi.gov.tr/kurumlar/nvi.gov.tr/mevzuat/nufusmevzuat/talimat/pasaportvesurucuislemleri/11052023-tarihli-Ikinci-Nesil-Pasaport-Uygulama-Talimati-.pdf",
+            "last_reviewed": "2026-11-29"
+          }
+        ],
+        "photo_rules": {
+          "captured_live": false,
+          "details": "Applicant supplies a biometric ICAO photo taken within 6 months: face height 32-36 mm (70-80% of photo), plain background, straight look, mouth closed; headscarf allowed if face visible chin to hairline (Instruction Art. 16(2)(b)). Abroad: 50x60 mm white background; do not trim to 35x45 mm (konsolosluk.gov.tr FAQ)."
+        },
+        "fees": {
+          "currency": "TRY",
+          "fee_records": [
+            {
+              "currency": "TRY",
+              "amount": null,
+              "base_amount": null,
+              "emergency_surcharge": null,
+              "total_payable": null,
+              "applicant_category": "standard_adult_or_minor",
+              "application_channel": "domestic_normal",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "Domestic harc and booklet amounts are set by law (Harclar Kanunu tariff 6) and are not stated in the Instruction.",
+              "applicable_conditions": "Amount not confirmed from an official page that could be opened (nvi.gov.tr pages blocked automated access).",
+              "official_source_url": "https://www.nvi.gov.tr/kurumlar/nvi.gov.tr/mevzuat/nufusmevzuat/talimat/pasaportvesurucuislemleri/11052023-tarihli-Ikinci-Nesil-Pasaport-Uygulama-Talimati-.pdf",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-11-29",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "EUR",
+              "amount": 45,
+              "base_amount": 45,
+              "emergency_surcharge": 0,
+              "total_payable": null,
+              "applicant_category": "consular_italy_6_months",
+              "application_channel": "consular_overseas_milan_italy",
+              "validity_period": "6_months",
+              "discount_eligibility": "Harc only. Students under 25 enrolled in Italy pay no harc and only booklet 27 EUR + postage 4 EUR = 31 EUR (2026).",
+              "applicable_conditions": "Turkish Consulate General Milan page dated 01.07.2026, harc table 'as of 2026', cash payment. The page does not say whether the booklet and postage fees are added for non-student applicants, so total_payable is unknown. Minors: validity max 5 years, no separate fee row.",
+              "official_source_url": "https://milano-bk.mfa.gov.tr/Content/assets/consulate/images/localCache/1/c221c40b-92b3-4961-bbde-1046e389101e.pdf",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-11-29",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "EUR",
+              "amount": 52,
+              "base_amount": 52,
+              "emergency_surcharge": 0,
+              "total_payable": null,
+              "applicant_category": "consular_italy_1_year",
+              "application_channel": "consular_overseas_milan_italy",
+              "validity_period": "1_year",
+              "discount_eligibility": "Harc only. Students under 25 enrolled in Italy pay no harc and only booklet 27 EUR + postage 4 EUR = 31 EUR (2026).",
+              "applicable_conditions": "Turkish Consulate General Milan page dated 01.07.2026, harc table 'as of 2026', cash payment. The page does not say whether the booklet and postage fees are added for non-student applicants, so total_payable is unknown. Minors: validity max 5 years, no separate fee row.",
+              "official_source_url": "https://milano-bk.mfa.gov.tr/Content/assets/consulate/images/localCache/1/c221c40b-92b3-4961-bbde-1046e389101e.pdf",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-11-29",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "EUR",
+              "amount": 65,
+              "base_amount": 65,
+              "emergency_surcharge": 0,
+              "total_payable": null,
+              "applicant_category": "consular_italy_2_years",
+              "application_channel": "consular_overseas_milan_italy",
+              "validity_period": "2_years",
+              "discount_eligibility": "Harc only. Students under 25 enrolled in Italy pay no harc and only booklet 27 EUR + postage 4 EUR = 31 EUR (2026).",
+              "applicable_conditions": "Turkish Consulate General Milan page dated 01.07.2026, harc table 'as of 2026', cash payment. The page does not say whether the booklet and postage fees are added for non-student applicants, so total_payable is unknown. Minors: validity max 5 years, no separate fee row.",
+              "official_source_url": "https://milano-bk.mfa.gov.tr/Content/assets/consulate/images/localCache/1/c221c40b-92b3-4961-bbde-1046e389101e.pdf",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-11-29",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "EUR",
+              "amount": 79,
+              "base_amount": 79,
+              "emergency_surcharge": 0,
+              "total_payable": null,
+              "applicant_category": "consular_italy_3_years",
+              "application_channel": "consular_overseas_milan_italy",
+              "validity_period": "3_years",
+              "discount_eligibility": "Harc only. Students under 25 enrolled in Italy pay no harc and only booklet 27 EUR + postage 4 EUR = 31 EUR (2026).",
+              "applicable_conditions": "Turkish Consulate General Milan page dated 01.07.2026, harc table 'as of 2026', cash payment. The page does not say whether the booklet and postage fees are added for non-student applicants, so total_payable is unknown. Minors: validity max 5 years, no separate fee row.",
+              "official_source_url": "https://milano-bk.mfa.gov.tr/Content/assets/consulate/images/localCache/1/c221c40b-92b3-4961-bbde-1046e389101e.pdf",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-11-29",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "EUR",
+              "amount": 98,
+              "base_amount": 98,
+              "emergency_surcharge": 0,
+              "total_payable": null,
+              "applicant_category": "consular_italy_4_to_10_years",
+              "application_channel": "consular_overseas_milan_italy",
+              "validity_period": "4_to_10_years",
+              "discount_eligibility": "Harc only. Students under 25 enrolled in Italy pay no harc and only booklet 27 EUR + postage 4 EUR = 31 EUR (2026).",
+              "applicable_conditions": "Turkish Consulate General Milan page dated 01.07.2026, harc table 'as of 2026', cash payment. The page does not say whether the booklet and postage fees are added for non-student applicants, so total_payable is unknown. Minors: validity max 5 years, no separate fee row.",
+              "official_source_url": "https://milano-bk.mfa.gov.tr/Content/assets/consulate/images/localCache/1/c221c40b-92b3-4961-bbde-1046e389101e.pdf",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-11-29",
+              "verification_status": "unverified"
+            }
+          ]
+        },
+        "processing_times": {
+          "domestic_normal": "Not stated on the pages read.",
+          "consular_overseas": "Up to two to three months with no fixed timeline (konsolosluk.gov.tr FAQ); personalisation is usually completed on the day of application."
+        },
+        "sources": [
+          {
+            "url": "https://www.nvi.gov.tr/kurumlar/nvi.gov.tr/mevzuat/nufusmevzuat/talimat/pasaportvesurucuislemleri/11052023-tarihli-Ikinci-Nesil-Pasaport-Uygulama-Talimati-.pdf",
+            "publisher": "General Directorate of Population and Citizenship Affairs (NVI)",
+            "page_title": "Second Generation Passport Application Instruction (11.05.2023)",
+            "checked_at": "2026-11-29",
+            "claims": [
+              "eligibility",
+              "steps",
+              "documents",
+              "photo",
+              "age_bands"
+            ]
+          },
+          {
+            "url": "https://konsolosluk.gov.tr/Faq/Index",
+            "publisher": "Ministry of Foreign Affairs, consular services portal",
+            "page_title": "konsolosluk.gov.tr FAQ - passport applications abroad",
+            "checked_at": "2026-11-29",
+            "claims": [
+              "steps",
+              "documents",
+              "processing_times",
+              "minors"
+            ]
+          },
+          {
+            "url": "https://milano-bk.mfa.gov.tr/Content/assets/consulate/images/localCache/1/c221c40b-92b3-4961-bbde-1046e389101e.pdf",
+            "publisher": "Turkish Consulate General Milan",
+            "page_title": "Passport fees (page dated 01.07.2026)",
+            "checked_at": "2026-11-29",
+            "claims": [
+              "fees"
+            ]
+          },
+          {
+            "url": "https://londra-bk.mfa.gov.tr/Content/assets/consulate/images/localCache/1/c7b68a28-608e-43e9-92e4-cc54bb2a1b3f.pdf",
+            "publisher": "Turkish Consulate General London",
+            "page_title": "Passport applications (undated)",
+            "checked_at": "2026-11-29",
+            "claims": [
+              "documents"
+            ]
+          }
+        ]
+      },
+      "renewal_reissue": {
+        "availability_status": "available",
+        "eligibility": [
+          {
+            "rule": "Renewal cancels the valid second-generation passport through the system; remaining validity of the same passport type carries over with a total cap of 10 years (Instruction Arts. 9(4)(a), 10(4)(b)).",
+            "source_url": "https://www.nvi.gov.tr/kurumlar/nvi.gov.tr/mevzuat/nufusmevzuat/talimat/pasaportvesurucuislemleri/11052023-tarihli-Ikinci-Nesil-Pasaport-Uygulama-Talimati-.pdf",
+            "last_reviewed": "2026-11-29"
+          },
+          {
+            "rule": "Current e-passports cannot be extended; a new application in person is required at expiry. A person may hold a maximum of two passports at a time.",
+            "source_url": "https://konsolosluk.gov.tr/Faq/Index",
+            "last_reviewed": "2026-11-29"
+          },
+          {
+            "rule": "Lost or stolen abroad: report to local police, notify the mission and apply with the police report; remaining validity may be transferred. An emergency temporary passport (valid one month, one-way, no fee per the FAQ) can be issued.",
+            "source_url": "https://konsolosluk.gov.tr/Faq/Index",
+            "last_reviewed": "2026-11-29"
+          },
+          {
+            "rule": "After a change in personal details (for example marriage), register the change, update the ID card, then apply for a new passport.",
+            "source_url": "https://konsolosluk.gov.tr/Faq/Index",
+            "last_reviewed": "2026-11-29"
+          }
+        ],
+        "steps": [
+          {
+            "step": "Follow the same appointment, fingerprint, verification and approval process as a first passport (Art. 17).",
+            "source_url": "https://www.nvi.gov.tr/kurumlar/nvi.gov.tr/mevzuat/nufusmevzuat/talimat/pasaportvesurucuislemleri/11052023-tarihli-Ikinci-Nesil-Pasaport-Uygulama-Talimati-.pdf"
+          },
+          {
+            "step": "Present the previous passport; it is cancelled in the system and physically (stamp, punched cover, chip area cut) (Art. 9(4)(a)). Abroad, the old passport stays valid until the new one is collected, then its data pages are cancelled and returned.",
+            "source_url": "https://www.nvi.gov.tr/kurumlar/nvi.gov.tr/mevzuat/nufusmevzuat/talimat/pasaportvesurucuislemleri/11052023-tarihli-Ikinci-Nesil-Pasaport-Uygulama-Talimati-.pdf"
+          },
+          {
+            "step": "Pay harc and booklet fee and collect the passport in person.",
+            "source_url": "https://konsolosluk.gov.tr/Faq/Index"
+          }
+        ],
+        "documents": [
+          {
+            "document_name": "Existing second-generation passport (to be cancelled)",
+            "requiredness": "conditional",
+            "conditions": "Renewal cancels the valid passport in the system via the 'yenileme' option and it is physically cancelled (Art. 9(4)(a)). Abroad the old passport is kept until the new one is collected (konsolosluk.gov.tr FAQ).",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original",
+            "translation_or_legalisation": "Not applicable",
+            "source_url": "https://www.nvi.gov.tr/kurumlar/nvi.gov.tr/mevzuat/nufusmevzuat/talimat/pasaportvesurucuislemleri/11052023-tarihli-Ikinci-Nesil-Pasaport-Uygulama-Talimati-.pdf",
+            "last_reviewed": "2026-11-29"
+          },
+          {
+            "document_name": "Police report",
+            "requiredness": "conditional",
+            "conditions": "Lost or stolen abroad: obtain a written report from local police and apply with it (konsolosluk.gov.tr FAQ).",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://konsolosluk.gov.tr/Faq/Index",
+            "last_reviewed": "2026-11-29"
+          },
+          {
+            "document_name": "Original national ID card",
+            "requiredness": "required",
+            "conditions": "As for a first passport (Art. 16(1)(a)).",
+            "accepted_alternatives": [
+              "Temporary identity document"
+            ],
+            "original_or_copy": "Original",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.nvi.gov.tr/kurumlar/nvi.gov.tr/mevzuat/nufusmevzuat/talimat/pasaportvesurucuislemleri/11052023-tarihli-Ikinci-Nesil-Pasaport-Uygulama-Talimati-.pdf",
+            "last_reviewed": "2026-11-29"
+          },
+          {
+            "document_name": "Biometric photo",
+            "requiredness": "required",
+            "conditions": "As for a first passport (Art. 16(2)(b)).",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original print",
+            "translation_or_legalisation": "Not applicable",
+            "source_url": "https://www.nvi.gov.tr/kurumlar/nvi.gov.tr/mevzuat/nufusmevzuat/talimat/pasaportvesurucuislemleri/11052023-tarihli-Ikinci-Nesil-Pasaport-Uygulama-Talimati-.pdf",
+            "last_reviewed": "2026-11-29"
+          },
+          {
+            "document_name": "Fee receipt (harc and defter bedeli)",
+            "requiredness": "required",
+            "conditions": "As for a first passport (Art. 16(2)(d)).",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original",
+            "translation_or_legalisation": "Not applicable",
+            "source_url": "https://www.nvi.gov.tr/kurumlar/nvi.gov.tr/mevzuat/nufusmevzuat/talimat/pasaportvesurucuislemleri/11052023-tarihli-Ikinci-Nesil-Pasaport-Uygulama-Talimati-.pdf",
+            "last_reviewed": "2026-11-29"
+          },
+          {
+            "document_name": "Consent documents for minors",
+            "requiredness": "conditional",
+            "conditions": "Same parental consent rules as a first passport for applicants under 18.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.nvi.gov.tr/kurumlar/nvi.gov.tr/mevzuat/nufusmevzuat/talimat/pasaportvesurucuislemleri/11052023-tarihli-Ikinci-Nesil-Pasaport-Uygulama-Talimati-.pdf",
+            "last_reviewed": "2026-11-29"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.nvi.gov.tr/kurumlar/nvi.gov.tr/mevzuat/nufusmevzuat/talimat/pasaportvesurucuislemleri/11052023-tarihli-Ikinci-Nesil-Pasaport-Uygulama-Talimati-.pdf",
+            "publisher": "General Directorate of Population and Citizenship Affairs (NVI)",
+            "page_title": "Second Generation Passport Application Instruction (11.05.2023)",
+            "checked_at": "2026-11-29"
+          },
+          {
+            "url": "https://konsolosluk.gov.tr/Faq/Index",
+            "publisher": "Ministry of Foreign Affairs, consular services portal",
+            "page_title": "konsolosluk.gov.tr FAQ - passport applications abroad",
+            "checked_at": "2026-11-29"
+          }
+        ]
+      }
+    },
+    "sources": [
+      {
+        "url": "https://www.nvi.gov.tr/kurumlar/nvi.gov.tr/mevzuat/nufusmevzuat/talimat/pasaportvesurucuislemleri/11052023-tarihli-Ikinci-Nesil-Pasaport-Uygulama-Talimati-.pdf",
+        "publisher": "General Directorate of Population and Citizenship Affairs (NVI)",
+        "page_title": "Second Generation Passport Application Instruction (11.05.2023)",
+        "checked_at": "2026-11-29"
+      },
+      {
+        "url": "https://konsolosluk.gov.tr/Faq/Index",
+        "publisher": "Ministry of Foreign Affairs",
+        "page_title": "konsolosluk.gov.tr FAQ",
+        "checked_at": "2026-11-29"
+      },
+      {
+        "url": "https://milano-bk.mfa.gov.tr/Content/assets/consulate/images/localCache/1/c221c40b-92b3-4961-bbde-1046e389101e.pdf",
+        "publisher": "Turkish Consulate General Milan",
+        "page_title": "Passport fees (01.07.2026)",
+        "checked_at": "2026-11-29"
+      },
+      {
+        "url": "https://londra-bk.mfa.gov.tr/Content/assets/consulate/images/localCache/1/c7b68a28-608e-43e9-92e4-cc54bb2a1b3f.pdf",
+        "publisher": "Turkish Consulate General London",
+        "page_title": "Passport applications",
+        "checked_at": "2026-11-29"
+      }
+    ],
+    "trusted_domains": [
+      "nvi.gov.tr",
+      "konsolosluk.gov.tr",
+      "mfa.gov.tr"
+    ],
+    "fee_review_notes": [
+      "Domestic harc and booklet fees (TRY) are NOT confirmed: the nvi.gov.tr fee pages (2026 Yili Basvuru Ucretleri etc.) were found but automated access was blocked (robots.txt unreachable), and the Instruction says the amounts are set by law without stating them. Domestic record is an unverified placeholder.",
+      "The konsolosluk.gov.tr FAQ fee table is labelled 2020 figures (TRY) and was deliberately not used. News sites (Milliyet, CNN Turk) were not used as they are not official.",
+      "Only the Milan consulate (EUR harc, page dated 01.07.2026) was read. It lists harc only; booklet 27 EUR and postage 4 EUR appear in the student section only, so total_payable for ordinary applicants is unknown and all overseas records are unverified. Other missions set their own currency amounts and were not read.",
+      "The London consulate page is undated; it was used only for document lists. The nvi.gov.tr provincial pages (documents/steps) were blocked, so documents and steps rely on the 2023 NVI Instruction, which may have since been amended.",
+      "No effective_date is stated on any read fee source, so effective_date is null."
+    ],
+    "notes": [
+      "Domestic fees unconfirmed; pack stays review_pending."
+    ]
+  },
+  "VN": {
+    "country_code": "VN",
+    "country_name": "Vietnam",
+    "authority_name": "Immigration Department, Ministry of Public Security (provincial Public Security Exit-Entry Management Offices) / Vietnamese missions abroad, Ministry of Foreign Affairs",
+    "official_portal_url": "https://vpcp.dichvucong.gov.vn/p/home/dvc-tthc-thu-tuc-hanh-chinh-chi-tiet.html?ma_thu_tuc=2131",
+    "rule_pack_status": "review_pending",
+    "last_reviewed": "2026-11-29",
+    "reviewed_by": "Automated research draft - pending human review",
+    "jurisdictions": [
+      {
+        "name": "Domestic (provincial Public Security Exit-Entry Management Offices; online via National Public Service Portal)",
+        "application_channel": "domestic",
+        "source_url": "https://vpcp.dichvucong.gov.vn/p/home/dvc-tthc-thu-tuc-hanh-chinh-chi-tiet.html?ma_thu_tuc=2131"
+      },
+      {
+        "name": "Overseas (Vietnamese embassies and consulates-general)",
+        "application_channel": "consular",
+        "source_url": "https://vnconsulate-shihanoukville.mofa.gov.vn/en/tin-chi-tiet/chi-tiet/thong-bao-viec-trien-khai-cap-ho-chieu-dien-tu-59712-1429.html"
+      }
+    ],
+    "age_bands": [
+      {
+        "label": "Child (under 14)",
+        "min_age": 0,
+        "max_age": 13,
+        "age_basis_source": "https://xaydungchinhsach.chinhphu.vn/thu-tuc-cap-ho-chieu-pho-thong-o-trong-nuoc-tai-cong-an-cap-tinh-119260714162349301.htm"
+      },
+      {
+        "label": "Person aged 14 and over",
+        "min_age": 14,
+        "max_age": null,
+        "age_basis_source": "https://xaydungchinhsach.chinhphu.vn/thu-tuc-cap-ho-chieu-pho-thong-o-trong-nuoc-tai-cong-an-cap-tinh-119260714162349301.htm"
+      }
+    ],
+    "services": {
+      "first_passport": {
+        "availability_status": "available",
+        "eligibility": [
+          {
+            "rule": "Vietnamese citizens aged 14 and over may be issued a chip-embedded or non-chip passport; under 14 only a non-chip passport.",
+            "source_url": "https://xaydungchinhsach.chinhphu.vn/thu-tuc-cap-ho-chieu-pho-thong-o-trong-nuoc-tai-cong-an-cap-tinh-119260714162349301.htm",
+            "last_reviewed": "2026-11-29"
+          },
+          {
+            "rule": "First-time applicants file at the provincial exit-entry office where they have permanent or temporary residence; holders of a citizen ID card may file at any provincial office. Applicants must not fall under the cases where exit/entry papers are withheld under Article 21 of the Law on Exit and Entry of Vietnamese Citizens.",
+            "source_url": "https://xaydungchinhsach.chinhphu.vn/thu-tuc-cap-ho-chieu-pho-thong-o-trong-nuoc-tai-cong-an-cap-tinh-119260714162349301.htm",
+            "last_reviewed": "2026-11-29"
+          },
+          {
+            "rule": "Applicants under 14, lacking civil capacity or with cognitive difficulties are represented by a legal representative who fills out and signs the form.",
+            "source_url": "https://vpcp.dichvucong.gov.vn/p/home/dvc-tthc-thu-tuc-hanh-chinh-chi-tiet.html?ma_thu_tuc=2131",
+            "last_reviewed": "2026-11-29"
+          }
+        ],
+        "steps": [
+          {
+            "step": "Prepare 1 set of documents and optionally complete the declaration online first.",
+            "source_url": "https://vpcp.dichvucong.gov.vn/p/home/dvc-tthc-thu-tuc-hanh-chinh-chi-tiet.html?ma_thu_tuc=2131"
+          },
+          {
+            "step": "Submit in person at the provincial Exit-Entry Management Office, or online via the National Public Service Portal or Ministry of Public Security portal (online files need electronic certification, otherwise send papers by postal service).",
+            "source_url": "https://xaydungchinhsach.chinhphu.vn/thu-tuc-cap-ho-chieu-pho-thong-o-trong-nuoc-tai-cong-an-cap-tinh-119260714162349301.htm"
+          },
+          {
+            "step": "Staff check the file, photograph the applicant and take fingerprints for first-time chip passports; a complete file receives an appointment slip and the fee is collected.",
+            "source_url": "https://xaydungchinhsach.chinhphu.vn/thu-tuc-cap-ho-chieu-pho-thong-o-trong-nuoc-tai-cong-an-cap-tinh-119260714162349301.htm"
+          },
+          {
+            "step": "Collect the passport on the appointment date in person or by postal delivery (applicant pays shipping).",
+            "source_url": "https://xaydungchinhsach.chinhphu.vn/thu-tuc-cap-ho-chieu-pho-thong-o-trong-nuoc-tai-cong-an-cap-tinh-119260714162349301.htm"
+          },
+          {
+            "step": "Overseas: Vietnamese consulates have begun issuing chip passports; procedures were not readable on the page opened.",
+            "source_url": "https://vnconsulate-shihanoukville.mofa.gov.vn/en/tin-chi-tiet/chi-tiet/thong-bao-viec-trien-khai-cap-ho-chieu-dien-tu-59712-1429.html"
+          }
+        ],
+        "documents": [
+          {
+            "document_name": "Passport application form TK01 (age 14+) or TK01a (under 14)",
+            "requiredness": "required",
+            "conditions": "1 original; forms under Circular 69/2026/TT-BCA (the TTHC page lists Circular 31/2023/TT-BCA). Legal representative completes and signs for applicants under 14 or lacking civil capacity.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://xaydungchinhsach.chinhphu.vn/thu-tuc-cap-ho-chieu-pho-thong-o-trong-nuoc-tai-cong-an-cap-tinh-119260714162349301.htm",
+            "last_reviewed": "2026-11-29"
+          },
+          {
+            "document_name": "Recent photo 4 cm x 6 cm",
+            "requiredness": "required",
+            "conditions": "Taken within 6 months, white background, facing camera, head uncovered, both ears visible, no glasses.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original print",
+            "translation_or_legalisation": "Not applicable",
+            "source_url": "https://xaydungchinhsach.chinhphu.vn/thu-tuc-cap-ho-chieu-pho-thong-o-trong-nuoc-tai-cong-an-cap-tinh-119260714162349301.htm",
+            "last_reviewed": "2026-11-29"
+          },
+          {
+            "document_name": "Citizen ID card, eID or valid passport (for identification at submission)",
+            "requiredness": "conditional",
+            "conditions": "To be shown when submitting in person.",
+            "accepted_alternatives": [
+              "Citizen ID card",
+              "eID (VNeID)",
+              "Valid passport"
+            ],
+            "original_or_copy": "Original",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://xaydungchinhsach.chinhphu.vn/thu-tuc-cap-ho-chieu-pho-thong-o-trong-nuoc-tai-cong-an-cap-tinh-119260714162349301.htm",
+            "last_reviewed": "2026-11-29"
+          },
+          {
+            "document_name": "Birth certificate or birth extract",
+            "requiredness": "conditional",
+            "conditions": "Only for applicants under 14 without a personal identification number.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Copy; if no copy, copy plus original shown",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://xaydungchinhsach.chinhphu.vn/thu-tuc-cap-ho-chieu-pho-thong-o-trong-nuoc-tai-cong-an-cap-tinh-119260714162349301.htm",
+            "last_reviewed": "2026-11-29"
+          },
+          {
+            "document_name": "Proof of legal representative status",
+            "requiredness": "conditional",
+            "conditions": "For minors, persons lacking civil capacity or with cognitive/decision difficulties.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Copy, or copy plus original",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://xaydungchinhsach.chinhphu.vn/thu-tuc-cap-ho-chieu-pho-thong-o-trong-nuoc-tai-cong-an-cap-tinh-119260714162349301.htm",
+            "last_reviewed": "2026-11-29"
+          }
+        ],
+        "photo_rules": {
+          "captured_live": false,
+          "details": "Applicant supplies a 4x6 cm photo taken within 6 months, white background, facing camera, head uncovered, both ears visible, no glasses; staff also photograph the applicant at submission for the chip passport (procedure page)."
+        },
+        "fees": {
+          "currency": "VND",
+          "fee_records": [
+            {
+              "currency": "VND",
+              "amount": 200000,
+              "base_amount": 200000,
+              "emergency_surcharge": 0,
+              "total_payable": 200000,
+              "applicant_category": "first_issue_chip_or_non_chip",
+              "application_channel": "domestic_normal",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "Same fee for chip and non-chip passports; no extra charge for early issuance (Q&A). Online-filing discount not found on any page read.",
+              "applicable_conditions": "Domestic first-time (new) issuance, Circular 28/2026/TT-BTC; shipping fee for postal delivery is paid separately by applicant. See fee_review_notes on conflicting 100,000 VND mention.",
+              "official_source_url": "https://xaydungchinhsach.chinhphu.vn/muc-thu-le-phi-cap-ho-chieu-giay-thong-hanh-giay-phep-xuat-canh-tem-ab-119260401102312629.htm",
+              "effective_date": "2026-04-01",
+              "verification_date": null,
+              "date_checked": "2026-11-29",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "VND",
+              "amount": 200000,
+              "base_amount": 200000,
+              "emergency_surcharge": 0,
+              "total_payable": 200000,
+              "applicant_category": "renewal_reissue_new_booklet",
+              "application_channel": "domestic_normal",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "No extra fee for early issuance.",
+              "applicable_conditions": "National Public Service Portal Q&A states 200,000 VND for first-time or re-issued passport (reissue other than loss/damage). Undated Q&A; amount matches Circular 28/2026/TT-BTC.",
+              "official_source_url": "https://dichvucong.gov.vn/p/home/dvc-chi-tiet-cau-hoi.html?id=19738&row_limit=1",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-11-29",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "VND",
+              "amount": 400000,
+              "base_amount": 400000,
+              "emergency_surcharge": 0,
+              "total_payable": 400000,
+              "applicant_category": "reissue_lost_or_damaged",
+              "application_channel": "domestic_normal",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "None found.",
+              "applicable_conditions": "Re-issuance because passport was damaged or lost, Circular 28/2026/TT-BTC.",
+              "official_source_url": "https://xaydungchinhsach.chinhphu.vn/muc-thu-le-phi-cap-ho-chieu-giay-thong-hanh-giay-phep-xuat-canh-tem-ab-119260401102312629.htm",
+              "effective_date": "2026-04-01",
+              "verification_date": null,
+              "date_checked": "2026-11-29",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "VND",
+              "amount": null,
+              "base_amount": null,
+              "emergency_surcharge": null,
+              "total_payable": null,
+              "applicant_category": "standard_adult_passport",
+              "application_channel": "consular_overseas",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "Overseas fees not read.",
+              "applicable_conditions": "Consular fees for passports issued by Vietnamese missions abroad were not confirmed (embassy fee pages blocked; Sihanoukville notice body not readable).",
+              "official_source_url": "https://vnconsulate-shihanoukville.mofa.gov.vn/en/tin-chi-tiet/chi-tiet/thong-bao-viec-trien-khai-cap-ho-chieu-dien-tu-59712-1429.html",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-11-29",
+              "verification_status": "unverified"
+            }
+          ],
+          "fee_review_notes": [
+            "Two official pages give conflicting domestic fee figures (VND 200,000 under Circular 28/2026/TT-BTC, effective 2026-04-01, vs VND 100,000 under Circular 64/2025/TT-BTC). Shown as not confirmed until a human confirms which applies."
+          ]
+        },
+        "processing_times": {
+          "domestic_normal": "No more than 8 working days from receipt of a complete file and successful payment.",
+          "consular_overseas": "Not stated on the pages read."
+        },
+        "sources": [
+          {
+            "url": "https://xaydungchinhsach.chinhphu.vn/thu-tuc-cap-ho-chieu-pho-thong-o-trong-nuoc-tai-cong-an-cap-tinh-119260714162349301.htm",
+            "publisher": "Government Portal (chinhphu.vn)",
+            "page_title": "Procedure for issuing ordinary passports domestically (14/07/2026)",
+            "checked_at": "2026-11-29",
+            "claims": [
+              "eligibility",
+              "steps",
+              "documents",
+              "photo",
+              "processing_times"
+            ]
+          },
+          {
+            "url": "https://vpcp.dichvucong.gov.vn/p/home/dvc-tthc-thu-tuc-hanh-chinh-chi-tiet.html?ma_thu_tuc=2131",
+            "publisher": "National Public Service Portal",
+            "page_title": "Cap ho chieu pho thong o trong nuoc (thuc hien tai cap tinh), code 1.001456",
+            "checked_at": "2026-11-29",
+            "claims": [
+              "documents",
+              "processing_times",
+              "channels"
+            ]
+          },
+          {
+            "url": "https://xaydungchinhsach.chinhphu.vn/muc-thu-le-phi-cap-ho-chieu-giay-thong-hanh-giay-phep-xuat-canh-tem-ab-119260401102312629.htm",
+            "publisher": "Government Portal (chinhphu.vn)",
+            "page_title": "Fee for issuing passports - Circular 28/2026/TT-BTC (01/04/2026)",
+            "checked_at": "2026-11-29",
+            "claims": [
+              "fees"
+            ]
+          },
+          {
+            "url": "https://dichvucong.gov.vn/p/home/dvc-chi-tiet-cau-hoi.html?id=19738&row_limit=1",
+            "publisher": "National Public Service Portal",
+            "page_title": "Q&A on passport fee",
+            "checked_at": "2026-11-29",
+            "claims": [
+              "fees"
+            ]
+          },
+          {
+            "url": "https://en.baochinhphu.vn/renewed-fees-on-entry-exit-transit-residence-in-viet-nam-111260401112530125.htm",
+            "publisher": "Vietnam Government News (baochinhphu.vn)",
+            "page_title": "Renewed fees on entry, exit, transit, residence (01/04/2026)",
+            "checked_at": "2026-11-29",
+            "claims": [
+              "fees"
+            ]
+          },
+          {
+            "url": "https://vnconsulate-shihanoukville.mofa.gov.vn/en/tin-chi-tiet/chi-tiet/thong-bao-viec-trien-khai-cap-ho-chieu-dien-tu-59712-1429.html",
+            "publisher": "Vietnamese Consulate General in Sihanoukville (MOFA)",
+            "page_title": "Notice on e-passport issuance",
+            "checked_at": "2026-11-29",
+            "claims": [
+              "overseas"
+            ]
+          }
+        ]
+      },
+      "renewal_reissue": {
+        "availability_status": "available",
+        "eligibility": [
+          {
+            "rule": "Re-issue applicants present the most recently issued valid passport; if a valid passport was lost, a loss report or the authority's notice of receipt is attached.",
+            "source_url": "https://xaydungchinhsach.chinhphu.vn/thu-tuc-cap-ho-chieu-pho-thong-o-trong-nuoc-tai-cong-an-cap-tinh-119260714162349301.htm",
+            "last_reviewed": "2026-11-29"
+          },
+          {
+            "rule": "Same age rules: chip passport from 14, non-chip only under 14. The procedure covers new issuance and re-issuance through the same file; fee differs for loss/damage.",
+            "source_url": "https://xaydungchinhsach.chinhphu.vn/thu-tuc-cap-ho-chieu-pho-thong-o-trong-nuoc-tai-cong-an-cap-tinh-119260714162349301.htm",
+            "last_reviewed": "2026-11-29"
+          },
+          {
+            "rule": "Applicants must not fall under the cases where exit/entry papers are withheld (Law Art. 21).",
+            "source_url": "https://xaydungchinhsach.chinhphu.vn/thu-tuc-cap-ho-chieu-pho-thong-o-trong-nuoc-tai-cong-an-cap-tinh-119260714162349301.htm",
+            "last_reviewed": "2026-11-29"
+          }
+        ],
+        "steps": [
+          {
+            "step": "Prepare the form, photo and previous passport (or loss report) and submit in person or via the National Public Service Portal.",
+            "source_url": "https://xaydungchinhsach.chinhphu.vn/thu-tuc-cap-ho-chieu-pho-thong-o-trong-nuoc-tai-cong-an-cap-tinh-119260714162349301.htm"
+          },
+          {
+            "step": "Pay the fee after the file is accepted, then collect on the appointment date (in person or postal delivery); processing up to 8 working days.",
+            "source_url": "https://xaydungchinhsach.chinhphu.vn/thu-tuc-cap-ho-chieu-pho-thong-o-trong-nuoc-tai-cong-an-cap-tinh-119260714162349301.htm"
+          }
+        ],
+        "documents": [
+          {
+            "document_name": "Passport application form TK01 or TK01a",
+            "requiredness": "required",
+            "conditions": "Same form as for a first passport.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://xaydungchinhsach.chinhphu.vn/thu-tuc-cap-ho-chieu-pho-thong-o-trong-nuoc-tai-cong-an-cap-tinh-119260714162349301.htm",
+            "last_reviewed": "2026-11-29"
+          },
+          {
+            "document_name": "Recent photo 4 cm x 6 cm",
+            "requiredness": "required",
+            "conditions": "Within 6 months, white background, no glasses.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original print",
+            "translation_or_legalisation": "Not applicable",
+            "source_url": "https://xaydungchinhsach.chinhphu.vn/thu-tuc-cap-ho-chieu-pho-thong-o-trong-nuoc-tai-cong-an-cap-tinh-119260714162349301.htm",
+            "last_reviewed": "2026-11-29"
+          },
+          {
+            "document_name": "Most recently issued valid passport",
+            "requiredness": "required",
+            "conditions": "For anyone previously issued a passport.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original",
+            "translation_or_legalisation": "Not applicable",
+            "source_url": "https://xaydungchinhsach.chinhphu.vn/thu-tuc-cap-ho-chieu-pho-thong-o-trong-nuoc-tai-cong-an-cap-tinh-119260714162349301.htm",
+            "last_reviewed": "2026-11-29"
+          },
+          {
+            "document_name": "Loss report or proof the authority received the loss report",
+            "requiredness": "conditional",
+            "conditions": "If a still-valid passport was lost: attach the loss report or the authority's notice of receipt.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://xaydungchinhsach.chinhphu.vn/thu-tuc-cap-ho-chieu-pho-thong-o-trong-nuoc-tai-cong-an-cap-tinh-119260714162349301.htm",
+            "last_reviewed": "2026-11-29"
+          },
+          {
+            "document_name": "Proof of legal representative status",
+            "requiredness": "conditional",
+            "conditions": "For minors, persons lacking civil capacity or with cognitive/decision difficulties.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Copy, or copy plus original",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://xaydungchinhsach.chinhphu.vn/thu-tuc-cap-ho-chieu-pho-thong-o-trong-nuoc-tai-cong-an-cap-tinh-119260714162349301.htm",
+            "last_reviewed": "2026-11-29"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://xaydungchinhsach.chinhphu.vn/thu-tuc-cap-ho-chieu-pho-thong-o-trong-nuoc-tai-cong-an-cap-tinh-119260714162349301.htm",
+            "publisher": "Government Portal (chinhphu.vn)",
+            "page_title": "Procedure for issuing ordinary passports domestically",
+            "checked_at": "2026-11-29"
+          },
+          {
+            "url": "https://vpcp.dichvucong.gov.vn/p/home/dvc-tthc-thu-tuc-hanh-chinh-chi-tiet.html?ma_thu_tuc=2131",
+            "publisher": "National Public Service Portal",
+            "page_title": "Procedure 1.001456",
+            "checked_at": "2026-11-29"
+          },
+          {
+            "url": "https://dichvucong.gov.vn/p/home/dvc-chi-tiet-cau-hoi.html?id=19738&row_limit=1",
+            "publisher": "National Public Service Portal",
+            "page_title": "Q&A on passport fee",
+            "checked_at": "2026-11-29"
+          }
+        ]
+      }
+    },
+    "sources": [
+      {
+        "url": "https://xaydungchinhsach.chinhphu.vn/thu-tuc-cap-ho-chieu-pho-thong-o-trong-nuoc-tai-cong-an-cap-tinh-119260714162349301.htm",
+        "publisher": "Government Portal (chinhphu.vn)",
+        "page_title": "Procedure for issuing ordinary passports",
+        "checked_at": "2026-11-29"
+      },
+      {
+        "url": "https://vpcp.dichvucong.gov.vn/p/home/dvc-tthc-thu-tuc-hanh-chinh-chi-tiet.html?ma_thu_tuc=2131",
+        "publisher": "National Public Service Portal",
+        "page_title": "Procedure 1.001456",
+        "checked_at": "2026-11-29"
+      },
+      {
+        "url": "https://xaydungchinhsach.chinhphu.vn/muc-thu-le-phi-cap-ho-chieu-giay-thong-hanh-giay-phep-xuat-canh-tem-ab-119260401102312629.htm",
+        "publisher": "Government Portal (chinhphu.vn)",
+        "page_title": "Circular 28/2026/TT-BTC fees",
+        "checked_at": "2026-11-29"
+      },
+      {
+        "url": "https://dichvucong.gov.vn/p/home/dvc-chi-tiet-cau-hoi.html?id=19738&row_limit=1",
+        "publisher": "National Public Service Portal",
+        "page_title": "Fee Q&A",
+        "checked_at": "2026-11-29"
+      },
+      {
+        "url": "https://en.baochinhphu.vn/renewed-fees-on-entry-exit-transit-residence-in-viet-nam-111260401112530125.htm",
+        "publisher": "Vietnam Government News",
+        "page_title": "Renewed fees",
+        "checked_at": "2026-11-29"
+      },
+      {
+        "url": "https://vnconsulate-shihanoukville.mofa.gov.vn/en/tin-chi-tiet/chi-tiet/thong-bao-viec-trien-khai-cap-ho-chieu-dien-tu-59712-1429.html",
+        "publisher": "Vietnamese Consulate General Sihanoukville",
+        "page_title": "E-passport notice",
+        "checked_at": "2026-11-29"
+      }
+    ],
+    "trusted_domains": [
+      "chinhphu.vn",
+      "dichvucong.gov.vn",
+      "vpcp.dichvucong.gov.vn",
+      "bocongan.gov.vn",
+      "mofa.gov.vn"
+    ],
+    "fee_review_notes": [
+      "Domestic fees 200,000 VND (new/re-issue) and 400,000 VND (lost/damaged) are read from the Government Portal article on Circular 28/2026/TT-BTC (effective 01/04/2026, stated) and the National Public Service Portal Q&A (undated).",
+      "Conflict to review: the Government Portal procedure page (14/07/2026) lists two schedules, including 100,000 VND (and 200,000 for loss/damage) under Circular 64/2025/TT-BTC valid until 31/12/2026, without saying which applies. The vpcp.dichvucong TTHC page lists older rates (160,000/200,000 etc.) and is outdated. A human should confirm the current rate with the issuing authority.",
+      "Validity period of the booklet is not stated on any page read, hence 'not_stated_on_official_page'. No online-filing discount was found.",
+      "Overseas fees are unconfirmed: the Sihanoukville notice body was not readable and embassy fee pages were blocked, so the overseas record is an unverified placeholder; this and the conflict keep the pack review_pending.",
+      "bocongan.gov.vn, dichvucong.bocongan.gov.vn and the full text of the Circular could not be opened. Third-party legal sites (thuvienphapluat, luatvietnam) were not used as sources."
+    ],
+    "notes": [
+      "Overseas fees and document lists were not obtained; pack stays review_pending."
+    ]
+  },
+  "ET": {
+    "country_code": "ET",
+    "country_name": "Ethiopia",
+    "authority_name": "Immigration and Citizenship Service (ICS), Ethiopia",
+    "official_portal_url": "https://ics.gov.et/",
+    "rule_pack_status": "review_pending",
+    "last_reviewed": "2026-11-29",
+    "reviewed_by": "Automated research draft - pending human review",
+    "jurisdictions": [
+      {
+        "name": "Domestic (ICS offices, including Gotera and the Main Office; online booking via immigration.gov.et and ethiopianpassportservices.gov.et)",
+        "application_channel": "domestic",
+        "source_url": "https://ics.gov.et/information/for-regular-and-urgent-passport-service-applicants/"
+      }
+    ],
+    "age_bands": [],
+    "services": {
+      "first_passport": {
+        "availability_status": "available",
+        "eligibility": [
+          {
+            "rule": "Applicants must hold a renewed kebele (local administration) ID, a birth certificate/birth card, and a National ID or Fayda ID (Amharic page summary); the English notice says a renewed kebele ID, a certified birth certificate and a Fayda (digital) ID, originals.",
+            "source_url": "https://ics.gov.et/information/documents-that-must-be-fulfilled-to-issue-a-new-passport/",
+            "last_reviewed": "2026-11-29"
+          },
+          {
+            "rule": "The ICS pages read do not state age limits, citizenship rules or passport validity.",
+            "source_url": "https://ics.gov.et/information/important-notice-for-passport-service-applicants/",
+            "last_reviewed": "2026-11-29"
+          }
+        ],
+        "steps": [
+          {
+            "step": "Register on www.immigration.gov.et while holding the required documents (also bookable via the Passport Services site, ethiopianpassportservices.gov.et).",
+            "source_url": "https://ics.gov.et/information/documents-that-must-be-fulfilled-to-issue-a-new-passport/"
+          },
+          {
+            "step": "Complete payment within one hour of registering, by CBE Birr, mobile banking or Telebirr.",
+            "source_url": "https://ics.gov.et/information/documents-that-must-be-fulfilled-to-issue-a-new-passport/"
+          },
+          {
+            "step": "Applicants receive an SMS from 7876 asking them to give fingerprints and a photo; bring the original documents to the ICS office before the appointment date.",
+            "source_url": "https://ics.gov.et/information/important-notice-for-passport-service-applicants/"
+          },
+          {
+            "step": "For urgent new passports (2-day or 5-day), apply via the new e-Passport portal and attend the appointment in person at the ICS office in Gotera, bringing the Fayda ID and a printout of the online application confirmation.",
+            "source_url": "https://ics.gov.et/information/for-urgent-passport-applicants/"
+          }
+        ],
+        "documents": [
+          {
+            "document_name": "Renewed kebele (local administration) ID",
+            "requiredness": "required",
+            "conditions": "Original; appointment can be refused if documents are not presented before the appointment date.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://ics.gov.et/information/documents-that-must-be-fulfilled-to-issue-a-new-passport/",
+            "last_reviewed": "2026-11-29"
+          },
+          {
+            "document_name": "Birth certificate / birth card (certified)",
+            "requiredness": "required",
+            "conditions": "English notice says 'certified birth certificate'; Amharic page says 'birth card'.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://ics.gov.et/information/important-notice-for-passport-service-applicants/",
+            "last_reviewed": "2026-11-29"
+          },
+          {
+            "document_name": "National ID or Fayda (digital) ID",
+            "requiredness": "required",
+            "conditions": "Amharic page: National ID or Fayda ID; English notice and urgent notice: Fayda ID.",
+            "accepted_alternatives": [
+              "National ID"
+            ],
+            "original_or_copy": "Original",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://ics.gov.et/information/documents-that-must-be-fulfilled-to-issue-a-new-passport/",
+            "last_reviewed": "2026-11-29"
+          },
+          {
+            "document_name": "Printout of online application confirmation",
+            "requiredness": "conditional",
+            "conditions": "Stated for urgent applications (new, renewal, replacement, correction) attending the Gotera office.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Printout",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://ics.gov.et/information/for-urgent-passport-applicants/",
+            "last_reviewed": "2026-11-29"
+          }
+        ],
+        "photo_rules": {
+          "captured_live": true,
+          "notes": "The ICS notice says applicants are asked by SMS to give fingerprints and a photo at the ICS office; no applicant-supplied photo specification was read."
+        },
+        "fees": {
+          "currency": "ETB",
+          "fee_records": [
+            {
+              "currency": "ETB",
+              "amount": 5000,
+              "base_amount": 5000,
+              "emergency_surcharge": 0,
+              "total_payable": 5000,
+              "applicant_category": "new_passport_normal",
+              "application_channel": "domestic_ics_office",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "No discount stated on the page.",
+              "applicable_conditions": "ICS fee table (Council of Ministers Regulation 550/2024), row 'New Passport, Normal'. Page does not state passport validity, child rates, or an effective date.",
+              "official_source_url": "https://ics.gov.et/information/immigration-and-citizenship-service-fees-revised-by-council-of-ministers-regulation-550-2024/",
+              "effective_date": null,
+              "verification_date": "2026-11-29",
+              "date_checked": "2026-11-29",
+              "verification_status": "verified"
+            },
+            {
+              "currency": "ETB",
+              "amount": 25000,
+              "base_amount": 25000,
+              "emergency_surcharge": 0,
+              "total_payable": 25000,
+              "applicant_category": "new_passport_urgent_2_days",
+              "application_channel": "domestic_ics_office",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "No discount stated on the page.",
+              "applicable_conditions": "ICS fee table (Council of Ministers Regulation 550/2024), row 'New Passport, Urgent (2 Days)'. Page does not state passport validity, child rates, or an effective date.",
+              "official_source_url": "https://ics.gov.et/information/immigration-and-citizenship-service-fees-revised-by-council-of-ministers-regulation-550-2024/",
+              "effective_date": null,
+              "verification_date": "2026-11-29",
+              "date_checked": "2026-11-29",
+              "verification_status": "verified"
+            },
+            {
+              "currency": "ETB",
+              "amount": 20000,
+              "base_amount": 20000,
+              "emergency_surcharge": 0,
+              "total_payable": 20000,
+              "applicant_category": "new_passport_urgent_5_days",
+              "application_channel": "domestic_ics_office",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "No discount stated on the page.",
+              "applicable_conditions": "ICS fee table (Council of Ministers Regulation 550/2024), row 'New Passport, Urgent (5 Days)'. Page does not state passport validity, child rates, or an effective date.",
+              "official_source_url": "https://ics.gov.et/information/immigration-and-citizenship-service-fees-revised-by-council-of-ministers-regulation-550-2024/",
+              "effective_date": null,
+              "verification_date": "2026-11-29",
+              "date_checked": "2026-11-29",
+              "verification_status": "verified"
+            },
+            {
+              "currency": null,
+              "amount": null,
+              "base_amount": null,
+              "emergency_surcharge": null,
+              "total_payable": null,
+              "applicant_category": "standard_adult_passport",
+              "application_channel": "consular_overseas",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "Overseas fees not read.",
+              "applicable_conditions": "Embassy/consulate fees for passports abroad were not confirmed: the ICS fee page lists a single ETB table without distinguishing domestic and overseas applicants, and no embassy fee page could be opened.",
+              "official_source_url": "https://ics.gov.et/information/immigration-and-citizenship-service-fees-revised-by-council-of-ministers-regulation-550-2024/",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-11-29",
+              "verification_status": "unverified"
+            }
+          ]
+        },
+        "processing_times": {
+          "urgent": "2-day and 5-day urgent options exist (ICS fee table); normal-service processing time not stated on pages read."
+        },
+        "sources": [
+          {
+            "url": "https://ics.gov.et/information/documents-that-must-be-fulfilled-to-issue-a-new-passport/",
+            "publisher": "Immigration and Citizenship Service (ICS), Ethiopia",
+            "page_title": "Documents that must be fulfilled to issue a new passport (published 27 Nov 2025)",
+            "checked_at": "2026-11-29"
+          },
+          {
+            "url": "https://ics.gov.et/information/important-notice-for-passport-service-applicants/",
+            "publisher": "Immigration and Citizenship Service (ICS), Ethiopia",
+            "page_title": "Important Notice for Passport Service Applicants (published 13 Sep 2025)",
+            "checked_at": "2026-11-29"
+          },
+          {
+            "url": "https://ics.gov.et/information/for-regular-and-urgent-passport-service-applicants/",
+            "publisher": "Immigration and Citizenship Service (ICS), Ethiopia",
+            "page_title": "For regular and urgent passport service applicants (published 28 Aug 2025)",
+            "checked_at": "2026-11-29"
+          },
+          {
+            "url": "https://ics.gov.et/information/for-urgent-passport-applicants/",
+            "publisher": "Immigration and Citizenship Service (ICS), Ethiopia",
+            "page_title": "Announcement for Urgent Passport Applicants (published 15 Jul 2025)",
+            "checked_at": "2026-11-29"
+          },
+          {
+            "url": "https://ics.gov.et/information/immigration-and-citizenship-service-fees-revised-by-council-of-ministers-regulation-550-2024/",
+            "publisher": "Immigration and Citizenship Service (ICS), Ethiopia",
+            "page_title": "Immigration and Citizenship Service Fees (Regulation 550/2024), published 26 Feb 2025",
+            "checked_at": "2026-11-29"
+          }
+        ]
+      },
+      "renewal_reissue": {
+        "availability_status": "available",
+        "eligibility": [
+          {
+            "rule": "Fee table covers renewals (expired, page run-out, valid and damaged, with correction) and lost passports.",
+            "source_url": "https://ics.gov.et/information/immigration-and-citizenship-service-fees-revised-by-council-of-ministers-regulation-550-2024/",
+            "last_reviewed": "2026-11-29"
+          },
+          {
+            "rule": "Urgent renewal applicants apply online (2-day or 5-day service) and collect in person: surnames A to G at the Immigration Main Office, H to Z at the Immigration Office near Piazza Enat Building.",
+            "source_url": "https://ics.gov.et/information/streamlined-urgent-passport-renewals/",
+            "last_reviewed": "2026-11-29"
+          }
+        ],
+        "steps": [
+          {
+            "step": "Apply online through the ethiopianpassportservices website choosing 2-day or 5-day service, wait for the appointment date, then collect in person at the assigned office.",
+            "source_url": "https://ics.gov.et/information/streamlined-urgent-passport-renewals/"
+          },
+          {
+            "step": "Urgent renewals, replacements for lost or damaged passports and data corrections: apply via the new e-Passport portal and attend the Gotera office appointment.",
+            "source_url": "https://ics.gov.et/information/for-urgent-passport-applicants/"
+          }
+        ],
+        "documents": [
+          {
+            "document_name": "Fayda ID",
+            "requiredness": "required",
+            "conditions": "Stated for urgent new, renewal, replacement and correction applications.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://ics.gov.et/information/for-urgent-passport-applicants/",
+            "last_reviewed": "2026-11-29"
+          },
+          {
+            "document_name": "Printout of online application confirmation",
+            "requiredness": "required",
+            "conditions": "Stated for urgent applications.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Printout",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://ics.gov.et/information/for-urgent-passport-applicants/",
+            "last_reviewed": "2026-11-29"
+          },
+          {
+            "document_name": "Previous/old passport",
+            "requiredness": "unknown",
+            "conditions": "Pages read do not list it; not confirmed.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://ics.gov.et/information/streamlined-urgent-passport-renewals/",
+            "last_reviewed": "2026-11-29"
+          }
+        ],
+        "fees": {
+          "currency": "ETB",
+          "fee_records": [
+            {
+              "currency": "ETB",
+              "amount": 5000,
+              "base_amount": 5000,
+              "emergency_surcharge": 0,
+              "total_payable": 5000,
+              "applicant_category": "renewal_expired_normal",
+              "application_channel": "domestic_ics_office",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "No discount stated on the page.",
+              "applicable_conditions": "ICS fee table (Council of Ministers Regulation 550/2024), row 'Renewal, Expired (Normal)'. Page does not state passport validity, child rates, or an effective date.",
+              "official_source_url": "https://ics.gov.et/information/immigration-and-citizenship-service-fees-revised-by-council-of-ministers-regulation-550-2024/",
+              "effective_date": null,
+              "verification_date": "2026-11-29",
+              "date_checked": "2026-11-29",
+              "verification_status": "verified"
+            },
+            {
+              "currency": "ETB",
+              "amount": 25000,
+              "base_amount": 25000,
+              "emergency_surcharge": 0,
+              "total_payable": 25000,
+              "applicant_category": "renewal_expired_urgent_2_days",
+              "application_channel": "domestic_ics_office",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "No discount stated on the page.",
+              "applicable_conditions": "ICS fee table (Council of Ministers Regulation 550/2024), row 'Renewal, Expired (Urgent 2 Days)'. Page does not state passport validity, child rates, or an effective date.",
+              "official_source_url": "https://ics.gov.et/information/immigration-and-citizenship-service-fees-revised-by-council-of-ministers-regulation-550-2024/",
+              "effective_date": null,
+              "verification_date": "2026-11-29",
+              "date_checked": "2026-11-29",
+              "verification_status": "verified"
+            },
+            {
+              "currency": "ETB",
+              "amount": 20000,
+              "base_amount": 20000,
+              "emergency_surcharge": 0,
+              "total_payable": 20000,
+              "applicant_category": "renewal_expired_urgent_5_days",
+              "application_channel": "domestic_ics_office",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "No discount stated on the page.",
+              "applicable_conditions": "ICS fee table (Council of Ministers Regulation 550/2024), row 'Renewal, Expired (Urgent 5 Days)'. Page does not state passport validity, child rates, or an effective date.",
+              "official_source_url": "https://ics.gov.et/information/immigration-and-citizenship-service-fees-revised-by-council-of-ministers-regulation-550-2024/",
+              "effective_date": null,
+              "verification_date": "2026-11-29",
+              "date_checked": "2026-11-29",
+              "verification_status": "verified"
+            },
+            {
+              "currency": "ETB",
+              "amount": 5000,
+              "base_amount": 5000,
+              "emergency_surcharge": 0,
+              "total_payable": 5000,
+              "applicant_category": "renewal_page_runout_normal",
+              "application_channel": "domestic_ics_office",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "No discount stated on the page.",
+              "applicable_conditions": "ICS fee table (Council of Ministers Regulation 550/2024), row 'Renewal, Page Runout (Normal)'. Page does not state passport validity, child rates, or an effective date.",
+              "official_source_url": "https://ics.gov.et/information/immigration-and-citizenship-service-fees-revised-by-council-of-ministers-regulation-550-2024/",
+              "effective_date": null,
+              "verification_date": "2026-11-29",
+              "date_checked": "2026-11-29",
+              "verification_status": "verified"
+            },
+            {
+              "currency": "ETB",
+              "amount": 25000,
+              "base_amount": 25000,
+              "emergency_surcharge": 0,
+              "total_payable": 25000,
+              "applicant_category": "renewal_page_runout_urgent_2_days",
+              "application_channel": "domestic_ics_office",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "No discount stated on the page.",
+              "applicable_conditions": "ICS fee table (Council of Ministers Regulation 550/2024), row 'Renewal, Page Runout (Urgent 2 Days)'. Page does not state passport validity, child rates, or an effective date.",
+              "official_source_url": "https://ics.gov.et/information/immigration-and-citizenship-service-fees-revised-by-council-of-ministers-regulation-550-2024/",
+              "effective_date": null,
+              "verification_date": "2026-11-29",
+              "date_checked": "2026-11-29",
+              "verification_status": "verified"
+            },
+            {
+              "currency": "ETB",
+              "amount": 20000,
+              "base_amount": 20000,
+              "emergency_surcharge": 0,
+              "total_payable": 20000,
+              "applicant_category": "renewal_page_runout_urgent_5_days",
+              "application_channel": "domestic_ics_office",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "No discount stated on the page.",
+              "applicable_conditions": "ICS fee table (Council of Ministers Regulation 550/2024), row 'Renewal, Page Runout (Urgent 5 Days)'. Page does not state passport validity, child rates, or an effective date.",
+              "official_source_url": "https://ics.gov.et/information/immigration-and-citizenship-service-fees-revised-by-council-of-ministers-regulation-550-2024/",
+              "effective_date": null,
+              "verification_date": "2026-11-29",
+              "date_checked": "2026-11-29",
+              "verification_status": "verified"
+            },
+            {
+              "currency": "ETB",
+              "amount": 12500,
+              "base_amount": 12500,
+              "emergency_surcharge": 0,
+              "total_payable": 12500,
+              "applicant_category": "renewal_expired_with_correction_normal",
+              "application_channel": "domestic_ics_office",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "No discount stated on the page.",
+              "applicable_conditions": "ICS fee table (Council of Ministers Regulation 550/2024), row 'Renewal, Expired with Correction (Normal)'. Page does not state passport validity, child rates, or an effective date.",
+              "official_source_url": "https://ics.gov.et/information/immigration-and-citizenship-service-fees-revised-by-council-of-ministers-regulation-550-2024/",
+              "effective_date": null,
+              "verification_date": "2026-11-29",
+              "date_checked": "2026-11-29",
+              "verification_status": "verified"
+            },
+            {
+              "currency": "ETB",
+              "amount": 32500,
+              "base_amount": 32500,
+              "emergency_surcharge": 0,
+              "total_payable": 32500,
+              "applicant_category": "renewal_expired_with_correction_urgent_2_days",
+              "application_channel": "domestic_ics_office",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "No discount stated on the page.",
+              "applicable_conditions": "ICS fee table (Council of Ministers Regulation 550/2024), row 'Renewal, Expired with Correction (Urgent 2 Days)'. Page does not state passport validity, child rates, or an effective date.",
+              "official_source_url": "https://ics.gov.et/information/immigration-and-citizenship-service-fees-revised-by-council-of-ministers-regulation-550-2024/",
+              "effective_date": null,
+              "verification_date": "2026-11-29",
+              "date_checked": "2026-11-29",
+              "verification_status": "verified"
+            },
+            {
+              "currency": "ETB",
+              "amount": 27500,
+              "base_amount": 27500,
+              "emergency_surcharge": 0,
+              "total_payable": 27500,
+              "applicant_category": "renewal_expired_with_correction_urgent_5_days",
+              "application_channel": "domestic_ics_office",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "No discount stated on the page.",
+              "applicable_conditions": "ICS fee table (Council of Ministers Regulation 550/2024), row 'Renewal, Expired with Correction (Urgent 5 Days)'. Page does not state passport validity, child rates, or an effective date.",
+              "official_source_url": "https://ics.gov.et/information/immigration-and-citizenship-service-fees-revised-by-council-of-ministers-regulation-550-2024/",
+              "effective_date": null,
+              "verification_date": "2026-11-29",
+              "date_checked": "2026-11-29",
+              "verification_status": "verified"
+            },
+            {
+              "currency": "ETB",
+              "amount": 13000,
+              "base_amount": 13000,
+              "emergency_surcharge": 0,
+              "total_payable": 13000,
+              "applicant_category": "renewal_valid_and_damaged_normal",
+              "application_channel": "domestic_ics_office",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "No discount stated on the page.",
+              "applicable_conditions": "ICS fee table (Council of Ministers Regulation 550/2024), row 'Renewal, Valid and Damaged (Normal)'. Page does not state passport validity, child rates, or an effective date.",
+              "official_source_url": "https://ics.gov.et/information/immigration-and-citizenship-service-fees-revised-by-council-of-ministers-regulation-550-2024/",
+              "effective_date": null,
+              "verification_date": "2026-11-29",
+              "date_checked": "2026-11-29",
+              "verification_status": "verified"
+            },
+            {
+              "currency": "ETB",
+              "amount": 33000,
+              "base_amount": 33000,
+              "emergency_surcharge": 0,
+              "total_payable": 33000,
+              "applicant_category": "renewal_valid_and_damaged_urgent_2_days",
+              "application_channel": "domestic_ics_office",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "No discount stated on the page.",
+              "applicable_conditions": "ICS fee table (Council of Ministers Regulation 550/2024), row 'Renewal, Valid and Damaged (Urgent 2 Days)'. Page does not state passport validity, child rates, or an effective date.",
+              "official_source_url": "https://ics.gov.et/information/immigration-and-citizenship-service-fees-revised-by-council-of-ministers-regulation-550-2024/",
+              "effective_date": null,
+              "verification_date": "2026-11-29",
+              "date_checked": "2026-11-29",
+              "verification_status": "verified"
+            },
+            {
+              "currency": "ETB",
+              "amount": 28000,
+              "base_amount": 28000,
+              "emergency_surcharge": 0,
+              "total_payable": 28000,
+              "applicant_category": "renewal_valid_and_damaged_urgent_5_days",
+              "application_channel": "domestic_ics_office",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "No discount stated on the page.",
+              "applicable_conditions": "ICS fee table (Council of Ministers Regulation 550/2024), row 'Renewal, Valid and Damaged (Urgent 5 Days)'. Page does not state passport validity, child rates, or an effective date.",
+              "official_source_url": "https://ics.gov.et/information/immigration-and-citizenship-service-fees-revised-by-council-of-ministers-regulation-550-2024/",
+              "effective_date": null,
+              "verification_date": "2026-11-29",
+              "date_checked": "2026-11-29",
+              "verification_status": "verified"
+            },
+            {
+              "currency": "ETB",
+              "amount": 20500,
+              "base_amount": 20500,
+              "emergency_surcharge": 0,
+              "total_payable": 20500,
+              "applicant_category": "renewal_damaged_with_correction_normal",
+              "application_channel": "domestic_ics_office",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "No discount stated on the page.",
+              "applicable_conditions": "ICS fee table (Council of Ministers Regulation 550/2024), row 'Renewal, Damage with Correction (Normal)'. Page does not state passport validity, child rates, or an effective date.",
+              "official_source_url": "https://ics.gov.et/information/immigration-and-citizenship-service-fees-revised-by-council-of-ministers-regulation-550-2024/",
+              "effective_date": null,
+              "verification_date": "2026-11-29",
+              "date_checked": "2026-11-29",
+              "verification_status": "verified"
+            },
+            {
+              "currency": "ETB",
+              "amount": 40500,
+              "base_amount": 40500,
+              "emergency_surcharge": 0,
+              "total_payable": 40500,
+              "applicant_category": "renewal_damaged_with_correction_urgent_2_days",
+              "application_channel": "domestic_ics_office",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "No discount stated on the page.",
+              "applicable_conditions": "ICS fee table (Council of Ministers Regulation 550/2024), row 'Renewal, Damage with Correction (Urgent 2 Days)'. Page does not state passport validity, child rates, or an effective date.",
+              "official_source_url": "https://ics.gov.et/information/immigration-and-citizenship-service-fees-revised-by-council-of-ministers-regulation-550-2024/",
+              "effective_date": null,
+              "verification_date": "2026-11-29",
+              "date_checked": "2026-11-29",
+              "verification_status": "verified"
+            },
+            {
+              "currency": "ETB",
+              "amount": 35500,
+              "base_amount": 35500,
+              "emergency_surcharge": 0,
+              "total_payable": 35500,
+              "applicant_category": "renewal_damaged_with_correction_urgent_5_days",
+              "application_channel": "domestic_ics_office",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "No discount stated on the page.",
+              "applicable_conditions": "ICS fee table (Council of Ministers Regulation 550/2024), row 'Renewal, Damage with Correction (Urgent 5 Days)'. Page does not state passport validity, child rates, or an effective date.",
+              "official_source_url": "https://ics.gov.et/information/immigration-and-citizenship-service-fees-revised-by-council-of-ministers-regulation-550-2024/",
+              "effective_date": null,
+              "verification_date": "2026-11-29",
+              "date_checked": "2026-11-29",
+              "verification_status": "verified"
+            },
+            {
+              "currency": "ETB",
+              "amount": 13000,
+              "base_amount": 13000,
+              "emergency_surcharge": 0,
+              "total_payable": 13000,
+              "applicant_category": "lost_passport_normal",
+              "application_channel": "domestic_ics_office",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "No discount stated on the page.",
+              "applicable_conditions": "ICS fee table (Council of Ministers Regulation 550/2024), row 'Lost Passport, Lost (Normal)'. Page does not state passport validity, child rates, or an effective date.",
+              "official_source_url": "https://ics.gov.et/information/immigration-and-citizenship-service-fees-revised-by-council-of-ministers-regulation-550-2024/",
+              "effective_date": null,
+              "verification_date": "2026-11-29",
+              "date_checked": "2026-11-29",
+              "verification_status": "verified"
+            },
+            {
+              "currency": "ETB",
+              "amount": 33000,
+              "base_amount": 33000,
+              "emergency_surcharge": 0,
+              "total_payable": 33000,
+              "applicant_category": "lost_passport_urgent_2_days",
+              "application_channel": "domestic_ics_office",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "No discount stated on the page.",
+              "applicable_conditions": "ICS fee table (Council of Ministers Regulation 550/2024), row 'Lost Passport, Lost (Urgent 2 Days)'. Page does not state passport validity, child rates, or an effective date.",
+              "official_source_url": "https://ics.gov.et/information/immigration-and-citizenship-service-fees-revised-by-council-of-ministers-regulation-550-2024/",
+              "effective_date": null,
+              "verification_date": "2026-11-29",
+              "date_checked": "2026-11-29",
+              "verification_status": "verified"
+            },
+            {
+              "currency": "ETB",
+              "amount": 28000,
+              "base_amount": 28000,
+              "emergency_surcharge": 0,
+              "total_payable": 28000,
+              "applicant_category": "lost_passport_urgent_5_days",
+              "application_channel": "domestic_ics_office",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "No discount stated on the page.",
+              "applicable_conditions": "ICS fee table (Council of Ministers Regulation 550/2024), row 'Lost Passport, Lost (Urgent 5 Days)'. Page does not state passport validity, child rates, or an effective date.",
+              "official_source_url": "https://ics.gov.et/information/immigration-and-citizenship-service-fees-revised-by-council-of-ministers-regulation-550-2024/",
+              "effective_date": null,
+              "verification_date": "2026-11-29",
+              "date_checked": "2026-11-29",
+              "verification_status": "verified"
+            },
+            {
+              "currency": "ETB",
+              "amount": 20500,
+              "base_amount": 20500,
+              "emergency_surcharge": 0,
+              "total_payable": 20500,
+              "applicant_category": "lost_passport_with_correction_normal",
+              "application_channel": "domestic_ics_office",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "No discount stated on the page.",
+              "applicable_conditions": "ICS fee table (Council of Ministers Regulation 550/2024), row 'Lost Passport, Lost with Correction (Normal)'. Page does not state passport validity, child rates, or an effective date.",
+              "official_source_url": "https://ics.gov.et/information/immigration-and-citizenship-service-fees-revised-by-council-of-ministers-regulation-550-2024/",
+              "effective_date": null,
+              "verification_date": "2026-11-29",
+              "date_checked": "2026-11-29",
+              "verification_status": "verified"
+            },
+            {
+              "currency": "ETB",
+              "amount": 40500,
+              "base_amount": 40500,
+              "emergency_surcharge": 0,
+              "total_payable": 40500,
+              "applicant_category": "lost_passport_with_correction_urgent_2_days",
+              "application_channel": "domestic_ics_office",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "No discount stated on the page.",
+              "applicable_conditions": "ICS fee table (Council of Ministers Regulation 550/2024), row 'Lost Passport, Lost with Correction (Urgent 2 Days)'. Page does not state passport validity, child rates, or an effective date.",
+              "official_source_url": "https://ics.gov.et/information/immigration-and-citizenship-service-fees-revised-by-council-of-ministers-regulation-550-2024/",
+              "effective_date": null,
+              "verification_date": "2026-11-29",
+              "date_checked": "2026-11-29",
+              "verification_status": "verified"
+            },
+            {
+              "currency": "ETB",
+              "amount": 35500,
+              "base_amount": 35500,
+              "emergency_surcharge": 0,
+              "total_payable": 35500,
+              "applicant_category": "lost_passport_with_correction_urgent_5_days",
+              "application_channel": "domestic_ics_office",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "No discount stated on the page.",
+              "applicable_conditions": "ICS fee table (Council of Ministers Regulation 550/2024), row 'Lost Passport, Lost with Correction (Urgent 5 Days)'. Page does not state passport validity, child rates, or an effective date.",
+              "official_source_url": "https://ics.gov.et/information/immigration-and-citizenship-service-fees-revised-by-council-of-ministers-regulation-550-2024/",
+              "effective_date": null,
+              "verification_date": "2026-11-29",
+              "date_checked": "2026-11-29",
+              "verification_status": "verified"
+            }
+          ]
+        },
+        "sources": [
+          {
+            "url": "https://ics.gov.et/information/immigration-and-citizenship-service-fees-revised-by-council-of-ministers-regulation-550-2024/",
+            "publisher": "Immigration and Citizenship Service (ICS), Ethiopia",
+            "page_title": "Immigration and Citizenship Service Fees (Regulation 550/2024)",
+            "checked_at": "2026-11-29"
+          },
+          {
+            "url": "https://ics.gov.et/information/streamlined-urgent-passport-renewals/",
+            "publisher": "Immigration and Citizenship Service (ICS), Ethiopia",
+            "page_title": "Streamlined Urgent Passport Renewals (published 26 Feb 2025)",
+            "checked_at": "2026-11-29"
+          },
+          {
+            "url": "https://ics.gov.et/information/for-urgent-passport-applicants/",
+            "publisher": "Immigration and Citizenship Service (ICS), Ethiopia",
+            "page_title": "Announcement for Urgent Passport Applicants",
+            "checked_at": "2026-11-29"
+          }
+        ]
+      }
+    },
+    "sources": [
+      {
+        "url": "https://ics.gov.et/information/documents-that-must-be-fulfilled-to-issue-a-new-passport/",
+        "publisher": "Immigration and Citizenship Service (ICS), Ethiopia",
+        "page_title": "Documents that must be fulfilled to issue a new passport",
+        "checked_at": "2026-11-29"
+      },
+      {
+        "url": "https://ics.gov.et/information/important-notice-for-passport-service-applicants/",
+        "publisher": "Immigration and Citizenship Service (ICS), Ethiopia",
+        "page_title": "Important Notice for Passport Service Applicants",
+        "checked_at": "2026-11-29"
+      },
+      {
+        "url": "https://ics.gov.et/information/for-regular-and-urgent-passport-service-applicants/",
+        "publisher": "Immigration and Citizenship Service (ICS), Ethiopia",
+        "page_title": "For regular and urgent passport service applicants",
+        "checked_at": "2026-11-29"
+      },
+      {
+        "url": "https://ics.gov.et/information/for-urgent-passport-applicants/",
+        "publisher": "Immigration and Citizenship Service (ICS), Ethiopia",
+        "page_title": "Announcement for Urgent Passport Applicants",
+        "checked_at": "2026-11-29"
+      },
+      {
+        "url": "https://ics.gov.et/information/streamlined-urgent-passport-renewals/",
+        "publisher": "Immigration and Citizenship Service (ICS), Ethiopia",
+        "page_title": "Streamlined Urgent Passport Renewals",
+        "checked_at": "2026-11-29"
+      },
+      {
+        "url": "https://ics.gov.et/information/immigration-and-citizenship-service-fees-revised-by-council-of-ministers-regulation-550-2024/",
+        "publisher": "Immigration and Citizenship Service (ICS), Ethiopia",
+        "page_title": "ICS Fees (Regulation 550/2024)",
+        "checked_at": "2026-11-29"
+      }
+    ],
+    "trusted_domains": [
+      "ics.gov.et",
+      "immigration.gov.et",
+      "ethiopianpassportservices.gov.et"
+    ],
+    "fee_review_notes": [
+      "Domestic fees (ETB) are read from the ICS page on fees revised by Council of Ministers Regulation 550/2024 (published 26 Feb 2025). The page states no effective date and no passport validity period, so effective_date is null and validity_period is 'not_stated_on_official_page'.",
+      "The ICS fee table has no 5-year/10-year split and no child passport fee; child/minor rates were not confirmed. The page does not say whether it applies abroad; the overseas record is unverified (no embassy fee page could be read), which is why the pack stays review_pending.",
+      "News articles (Shega, Addis Fortune, Capital) were not used. ICS 'how to obtain a new passport' page failed to load, and no age bands, minimum age or minor-passport rules were read, so age_bands is empty.",
+      "Amharic pages were read via machine summary; Amharic/English versions differ slightly (birth card vs certified birth certificate, National ID vs Fayda ID); a human reviewer should check the Amharic originals."
+    ]
+  },
+  "CO": {
+    "country_code": "CO",
+    "country_name": "Colombia",
+    "authority_name": "Ministerio de Relaciones Exteriores (Cancilleria de Colombia) / Consulados de Colombia",
+    "official_portal_url": "https://cancilleria.gov.co/atencion-y-servicio-al-ciudadano/tramites-y-servicios/pasaportes",
+    "rule_pack_status": "review_pending",
+    "last_reviewed": "2026-11-29",
+    "reviewed_by": "Automated research draft - pending human review",
+    "jurisdictions": [
+      {
+        "name": "Domestic (Cancilleria passport offices in Bogota and Gobernaciones)",
+        "application_channel": "domestic",
+        "source_url": "https://cancilleria.gov.co/atencion-y-servicio-al-ciudadano/tramites-y-servicios/pasaportes/requisitos"
+      },
+      {
+        "name": "Consular (Consulados de Colombia abroad)",
+        "application_channel": "consular",
+        "source_url": "https://cancilleria.gov.co/atencion-y-servicio-al-ciudadano/tramites-y-servicios/pasaportes/costos-y-medios-de-pago"
+      }
+    ],
+    "age_bands": [
+      {
+        "label": "Minor (under 18)",
+        "min_age": 0,
+        "max_age": 17,
+        "age_basis_source": "https://cancilleria.gov.co/atencion-y-servicio-al-ciudadano/tramites-y-servicios/pasaportes/requisitos"
+      },
+      {
+        "label": "Adult (18 and over)",
+        "min_age": 18,
+        "max_age": null,
+        "age_basis_source": "https://cancilleria.gov.co/atencion-y-servicio-al-ciudadano/tramites-y-servicios/pasaportes/requisitos"
+      }
+    ],
+    "services": {
+      "first_passport": {
+        "availability_status": "available",
+        "eligibility": [
+          {
+            "rule": "Applicant must apply in person; adults present a valid cedula de ciudadania (or accepted contrasena). Minors attend with a parent or legal representative and present an authentic copy of the birth civil registry.",
+            "source_url": "https://cancilleria.gov.co/atencion-y-servicio-al-ciudadano/tramites-y-servicios/pasaportes/requisitos",
+            "last_reviewed": "2026-11-29"
+          },
+          {
+            "rule": "Ordinary and executive passports are valid 10 years for adults; the FAQ gives no separate validity for minors.",
+            "source_url": "https://cancilleria.gov.co/atencion-y-servicio-al-ciudadano/tramites-y-servicios/pasaportes/preguntas-frecuentes",
+            "last_reviewed": "2026-11-29"
+          },
+          {
+            "rule": "Online application is limited to adults holding an electronic passport issued on or after 17 November 2017.",
+            "source_url": "https://cancilleria.gov.co/atencion-y-servicio-al-ciudadano/tramites-y-servicios/pasaportes/preguntas-frecuentes",
+            "last_reviewed": "2026-11-29"
+          }
+        ],
+        "steps": [
+          {
+            "step": "Book an appointment in the Cancilleria scheduling system (agendacitas.cancilleria.gov.co), choosing document type 'CC' of the applicant or of the minor's accompanying adult. Note: the 2026 New York consulate guide says no appointment is needed there; other consulates not checked.",
+            "source_url": "https://cancilleria.gov.co/atencion-y-servicio-al-ciudadano/tramites-y-servicios/pasaportes/preguntas-frecuentes"
+          },
+          {
+            "step": "Gather the documents for adult or minor applicants as listed on the requirements page.",
+            "source_url": "https://cancilleria.gov.co/atencion-y-servicio-al-ciudadano/tramites-y-servicios/pasaportes/requisitos"
+          },
+          {
+            "step": "Attend the office in person (minors with a parent or legal representative). Photograph, fingerprints and signature are captured on site; no photos need to be brought.",
+            "source_url": "https://cancilleria.gov.co/atencion-y-servicio-al-ciudadano/tramites-y-servicios/pasaportes/requisitos"
+          },
+          {
+            "step": "Pay the fee: in Colombia by consignment (Banco GNB Sudameris or Banco Agrario in listed cities), Visa/Mastercard at the passport office, Servibanca ATMs or PSE; in Bogota when the service officer indicates; abroad electronically (PSE or card) after formalising the application, or by money order at listed US/Canadian consulates. Payment must be made the same day the payment reference is generated.",
+            "source_url": "https://cancilleria.gov.co/atencion-y-servicio-al-ciudadano/tramites-y-servicios/pasaportes/costos-y-medios-de-pago"
+          },
+          {
+            "step": "Collect the passport: Bogota 24 to 48 hours; Gobernaciones about 48 hours (may vary); consulates abroad 8 business days after payment (New York guide says 15 business days). The passport must be claimed within 6 months.",
+            "source_url": "https://cancilleria.gov.co/atencion-y-servicio-al-ciudadano/tramites-y-servicios/pasaportes/preguntas-frecuentes"
+          }
+        ],
+        "documents": [
+          {
+            "document_name": "Valid original cedula de ciudadania (adult applicants)",
+            "requiredness": "required",
+            "conditions": "Adults. Original, in a valid format (physical cedula, yellow with holograms or digital physical card). If the cedula cannot be presented the original physical contrasena is needed (see alternatives).",
+            "accepted_alternatives": [
+              "Contrasena for first-time cedula plus copy of the birth civil registry issued by Notary, Registrador or Consul",
+              "Contrasena for duplicate or renewal of cedula plus online validity certificate from the Registraduria"
+            ],
+            "original_or_copy": "Original",
+            "translation_or_legalisation": "Colombian statutory ID; contrasena for rectification requests is not accepted",
+            "source_url": "https://cancilleria.gov.co/atencion-y-servicio-al-ciudadano/tramites-y-servicios/pasaportes/requisitos",
+            "last_reviewed": "2026-11-29"
+          },
+          {
+            "document_name": "Birth civil registry (registro civil de nacimiento)",
+            "requiredness": "conditional",
+            "conditions": "Required for adults only when using a first-time contrasena instead of the cedula, and for late-registered cedula or persons born outside Colombia (authentic copy with reciprocal notes space; the office may also ask for a nationality certificate, parent's cedula or death registry). Required for all minors: authentic copy (fiel copia) issued by Notary, Registrador or Consul, with notes space.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Authentic copy; authenticated photocopies and Registraduria registration certificates are not accepted for minors",
+            "translation_or_legalisation": "Issued by Colombian Notary, Registrador or Consul",
+            "source_url": "https://cancilleria.gov.co/atencion-y-servicio-al-ciudadano/tramites-y-servicios/pasaportes/requisitos",
+            "last_reviewed": "2026-11-29"
+          },
+          {
+            "document_name": "Original tarjeta de identidad or contrasena (minors aged 7 to 17)",
+            "requiredness": "conditional",
+            "conditions": "Minors aged 7 to 17; abroad the tarjeta de identidad is not mandatory. If a parent was a minor when registering the child, a Registraduria Certificado de Preparacion de Cedula linking the parent's tarjeta de identidad to the current cedula is also required.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original",
+            "translation_or_legalisation": "Not applicable",
+            "source_url": "https://cancilleria.gov.co/atencion-y-servicio-al-ciudadano/tramites-y-servicios/pasaportes/requisitos",
+            "last_reviewed": "2026-11-29"
+          },
+          {
+            "document_name": "Cedula of accompanying parent or legal representative",
+            "requiredness": "conditional",
+            "conditions": "Minors only: the minor must attend with a parent or legal representative who identifies with a valid-format cedula (yellow with holograms, digital physical cedula, or contrasenas for duplicate, renewal or first time, excluding rectification).",
+            "accepted_alternatives": [
+              "Special power (poder especial) from both parents before notary or judge, with ID copies, if neither parent attends; abroad granted before the Consulate, apostilled or legalised and officially translated into Spanish",
+              "Death registry of a parent, if one has died"
+            ],
+            "original_or_copy": "Original",
+            "translation_or_legalisation": "Power of attorney documents must be apostilled/legalised and translated if issued abroad",
+            "source_url": "https://cancilleria.gov.co/atencion-y-servicio-al-ciudadano/tramites-y-servicios/pasaportes/requisitos",
+            "last_reviewed": "2026-11-29"
+          },
+          {
+            "document_name": "Previous passport",
+            "requiredness": "conditional",
+            "conditions": "Present it if the applicant has one. Cancilleria FAQ: there is no 'renewal' figure in Colombia and the previous passport must be presented. Loss or theft is declared under oath to the issuing office instead.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original",
+            "translation_or_legalisation": "Not applicable",
+            "source_url": "https://cancilleria.gov.co/atencion-y-servicio-al-ciudadano/tramites-y-servicios/pasaportes/preguntas-frecuentes",
+            "last_reviewed": "2026-11-29"
+          }
+        ],
+        "photo_rules": {
+          "captured_live": true,
+          "details": "No photographs required; photo is taken digitally at the office at no cost. Plain hairstyles and no jewellery or accessories recommended."
+        },
+        "fees": {
+          "currency": "COP",
+          "fee_records": [
+            {
+              "currency": "COP",
+              "amount": 116600,
+              "base_amount": 116600,
+              "emergency_surcharge": 0,
+              "total_payable": 195600,
+              "applicant_category": "ordinary_passport",
+              "application_channel": "domestic_bogota",
+              "validity_period": "10_years",
+              "discount_eligibility": "Ordinary passport, Bogota office.",
+              "applicable_conditions": "Ordinary passport at Bogota Cancilleria office. Cost table lists the stamp tax (impuesto de timbre) of COP 79,000 as a separate column; total_payable is the sum of the two listed figures and equals the 'outside Bogota' figure on the same page. Validity of 10 years for ordinary/executive adult passports is stated on the FAQ page, not the cost page. Page shows no effective date.",
+              "official_source_url": "https://cancilleria.gov.co/atencion-y-servicio-al-ciudadano/tramites-y-servicios/pasaportes/costos-y-medios-de-pago",
+              "effective_date": null,
+              "verification_date": "2026-11-29",
+              "date_checked": "2026-11-29",
+              "verification_status": "verified"
+            },
+            {
+              "currency": "COP",
+              "amount": 256400,
+              "base_amount": 256400,
+              "emergency_surcharge": 0,
+              "total_payable": 335400,
+              "applicant_category": "executive_passport",
+              "application_channel": "domestic_bogota",
+              "validity_period": "10_years",
+              "discount_eligibility": "Executive passport, Bogota office.",
+              "applicable_conditions": "Executive passport at Bogota office. Cost table lists the stamp tax (impuesto de timbre) of COP 79,000 as a separate column; total_payable is the sum of the two listed figures and equals the 'outside Bogota' figure on the same page. Validity of 10 years for ordinary/executive adult passports is stated on the FAQ page, not the cost page. Page shows no effective date.",
+              "official_source_url": "https://cancilleria.gov.co/atencion-y-servicio-al-ciudadano/tramites-y-servicios/pasaportes/costos-y-medios-de-pago",
+              "effective_date": null,
+              "verification_date": "2026-11-29",
+              "date_checked": "2026-11-29",
+              "verification_status": "verified"
+            },
+            {
+              "currency": "COP",
+              "amount": 201700,
+              "base_amount": 201700,
+              "emergency_surcharge": 0,
+              "total_payable": 201700,
+              "applicant_category": "emergency_passport",
+              "application_channel": "domestic_bogota",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "Emergency passport, Bogota office; stamp tax listed as N.A.",
+              "applicable_conditions": "Emergency passport at Bogota office. Page shows no effective date and no validity.",
+              "official_source_url": "https://cancilleria.gov.co/atencion-y-servicio-al-ciudadano/tramites-y-servicios/pasaportes/costos-y-medios-de-pago",
+              "effective_date": null,
+              "verification_date": "2026-11-29",
+              "date_checked": "2026-11-29",
+              "verification_status": "verified"
+            },
+            {
+              "currency": "COP",
+              "amount": 195600,
+              "base_amount": 195600,
+              "emergency_surcharge": 0,
+              "total_payable": null,
+              "applicant_category": "ordinary_passport",
+              "application_channel": "domestic_gobernaciones",
+              "validity_period": "10_years",
+              "discount_eligibility": "Ordinary passport outside Bogota: COP 195,600 plus departmental taxes.",
+              "applicable_conditions": "Page says '(i)' = departmental taxes, to be checked with the corresponding Gobernacion; amount of those taxes not stated, so total payable is unknown.",
+              "official_source_url": "https://cancilleria.gov.co/atencion-y-servicio-al-ciudadano/tramites-y-servicios/pasaportes/costos-y-medios-de-pago",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-11-29",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "COP",
+              "amount": 335400,
+              "base_amount": 335400,
+              "emergency_surcharge": 0,
+              "total_payable": null,
+              "applicant_category": "executive_passport",
+              "application_channel": "domestic_gobernaciones",
+              "validity_period": "10_years",
+              "discount_eligibility": "Executive passport outside Bogota: COP 335,400 plus departmental taxes.",
+              "applicable_conditions": "Departmental taxes not stated; total payable unknown.",
+              "official_source_url": "https://cancilleria.gov.co/atencion-y-servicio-al-ciudadano/tramites-y-servicios/pasaportes/costos-y-medios-de-pago",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-11-29",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "COP",
+              "amount": 201700,
+              "base_amount": 201700,
+              "emergency_surcharge": 0,
+              "total_payable": null,
+              "applicant_category": "emergency_passport",
+              "application_channel": "domestic_gobernaciones",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "Emergency passport outside Bogota: COP 201,700 plus departmental taxes.",
+              "applicable_conditions": "Departmental taxes not stated; total payable unknown.",
+              "official_source_url": "https://cancilleria.gov.co/atencion-y-servicio-al-ciudadano/tramites-y-servicios/pasaportes/costos-y-medios-de-pago",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-11-29",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "EUR",
+              "amount": 63,
+              "base_amount": 63,
+              "emergency_surcharge": 0,
+              "total_payable": 63,
+              "applicant_category": "ordinary_passport",
+              "application_channel": "consular_europe_and_cuba",
+              "validity_period": "10_years",
+              "discount_eligibility": "Ordinary passport, consulates in Europe and Cuba.",
+              "applicable_conditions": "Cost table 'Costos en el exterior'. Page shows no effective date.",
+              "official_source_url": "https://cancilleria.gov.co/atencion-y-servicio-al-ciudadano/tramites-y-servicios/pasaportes/costos-y-medios-de-pago",
+              "effective_date": null,
+              "verification_date": "2026-11-29",
+              "date_checked": "2026-11-29",
+              "verification_status": "verified"
+            },
+            {
+              "currency": "USD",
+              "amount": 86,
+              "base_amount": 86,
+              "emergency_surcharge": 0,
+              "total_payable": 86,
+              "applicant_category": "ordinary_passport",
+              "application_channel": "consular_rest_of_world",
+              "validity_period": "10_years",
+              "discount_eligibility": "Ordinary passport, consulates outside Europe and Cuba.",
+              "applicable_conditions": "Cost table 'Costos en el exterior'; the 2026 New York consulate user guide also states USD 86 for adults and minors. Page shows no effective date.",
+              "official_source_url": "https://cancilleria.gov.co/atencion-y-servicio-al-ciudadano/tramites-y-servicios/pasaportes/costos-y-medios-de-pago",
+              "effective_date": null,
+              "verification_date": "2026-11-29",
+              "date_checked": "2026-11-29",
+              "verification_status": "verified"
+            },
+            {
+              "currency": "EUR",
+              "amount": 126,
+              "base_amount": 126,
+              "emergency_surcharge": 0,
+              "total_payable": 126,
+              "applicant_category": "executive_passport",
+              "application_channel": "consular_europe_and_cuba",
+              "validity_period": "10_years",
+              "discount_eligibility": "Executive passport, Europe and Cuba.",
+              "applicable_conditions": "Cost table 'Costos en el exterior'.",
+              "official_source_url": "https://cancilleria.gov.co/atencion-y-servicio-al-ciudadano/tramites-y-servicios/pasaportes/costos-y-medios-de-pago",
+              "effective_date": null,
+              "verification_date": "2026-11-29",
+              "date_checked": "2026-11-29",
+              "verification_status": "verified"
+            },
+            {
+              "currency": "USD",
+              "amount": 175,
+              "base_amount": 175,
+              "emergency_surcharge": 0,
+              "total_payable": 175,
+              "applicant_category": "executive_passport",
+              "application_channel": "consular_rest_of_world",
+              "validity_period": "10_years",
+              "discount_eligibility": "Executive passport, rest of the world.",
+              "applicable_conditions": "Cost table 'Costos en el exterior'.",
+              "official_source_url": "https://cancilleria.gov.co/atencion-y-servicio-al-ciudadano/tramites-y-servicios/pasaportes/costos-y-medios-de-pago",
+              "effective_date": null,
+              "verification_date": "2026-11-29",
+              "date_checked": "2026-11-29",
+              "verification_status": "verified"
+            },
+            {
+              "currency": "EUR",
+              "amount": 90,
+              "base_amount": 90,
+              "emergency_surcharge": 0,
+              "total_payable": 90,
+              "applicant_category": "emergency_passport",
+              "application_channel": "consular_europe_and_cuba",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "Emergency passport, Europe and Cuba.",
+              "applicable_conditions": "Cost table 'Costos en el exterior'.",
+              "official_source_url": "https://cancilleria.gov.co/atencion-y-servicio-al-ciudadano/tramites-y-servicios/pasaportes/costos-y-medios-de-pago",
+              "effective_date": null,
+              "verification_date": "2026-11-29",
+              "date_checked": "2026-11-29",
+              "verification_status": "verified"
+            },
+            {
+              "currency": "USD",
+              "amount": 129,
+              "base_amount": 129,
+              "emergency_surcharge": 0,
+              "total_payable": 129,
+              "applicant_category": "emergency_passport",
+              "application_channel": "consular_rest_of_world",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "Emergency passport, rest of the world.",
+              "applicable_conditions": "Cost table 'Costos en el exterior'.",
+              "official_source_url": "https://cancilleria.gov.co/atencion-y-servicio-al-ciudadano/tramites-y-servicios/pasaportes/costos-y-medios-de-pago",
+              "effective_date": null,
+              "verification_date": "2026-11-29",
+              "date_checked": "2026-11-29",
+              "verification_status": "verified"
+            },
+            {
+              "currency": "USD",
+              "amount": 29,
+              "base_amount": 29,
+              "emergency_surcharge": 0,
+              "total_payable": 29,
+              "applicant_category": "border_passport",
+              "application_channel": "consular_border_consulates_only",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "Fronterizo passport, only at consulates bordering Colombia.",
+              "applicable_conditions": "Cost table 'Costos en el exterior'.",
+              "official_source_url": "https://cancilleria.gov.co/atencion-y-servicio-al-ciudadano/tramites-y-servicios/pasaportes/costos-y-medios-de-pago",
+              "effective_date": null,
+              "verification_date": "2026-11-29",
+              "date_checked": "2026-11-29",
+              "verification_status": "verified"
+            }
+          ]
+        },
+        "processing_times": {
+          "domestic_bogota": "24 to 48 hours",
+          "domestic_gobernaciones": "48 hours, may vary",
+          "consular_overseas": "8 business days after payment (Cancilleria FAQ); 15 business days per New York consulate guide"
+        },
+        "sources": [
+          {
+            "url": "https://cancilleria.gov.co/atencion-y-servicio-al-ciudadano/tramites-y-servicios/pasaportes/requisitos",
+            "publisher": "Ministerio de Relaciones Exteriores (Cancilleria), Colombia",
+            "page_title": "Pasaportes - Requisitos",
+            "checked_at": "2026-11-29",
+            "claims": [
+              "documents",
+              "eligibility",
+              "steps"
+            ]
+          },
+          {
+            "url": "https://cancilleria.gov.co/atencion-y-servicio-al-ciudadano/tramites-y-servicios/pasaportes/costos-y-medios-de-pago",
+            "publisher": "Ministerio de Relaciones Exteriores (Cancilleria), Colombia",
+            "page_title": "Pasaportes - Costos y medios de pago",
+            "checked_at": "2026-11-29",
+            "claims": [
+              "fee",
+              "steps"
+            ]
+          },
+          {
+            "url": "https://cancilleria.gov.co/atencion-y-servicio-al-ciudadano/tramites-y-servicios/pasaportes/preguntas-frecuentes",
+            "publisher": "Ministerio de Relaciones Exteriores (Cancilleria), Colombia",
+            "page_title": "Pasaportes - Preguntas frecuentes",
+            "checked_at": "2026-11-29",
+            "claims": [
+              "validity",
+              "renewal",
+              "photo",
+              "processing",
+              "steps"
+            ]
+          },
+          {
+            "url": "https://nuevayork.consulado.gov.co/sites/default/files/nuevayorkconsuladogovco/Gu%C3%ADa%20del%20usuario%20tr%C3%A1mites%202026%20.pdf",
+            "publisher": "Consulado de Colombia en Nueva York",
+            "page_title": "Guia del usuario tramites 2026",
+            "checked_at": "2026-11-29",
+            "claims": [
+              "fee",
+              "processing"
+            ]
+          }
+        ]
+      },
+      "renewal_reissue": {
+        "availability_status": "available",
+        "eligibility": [
+          {
+            "rule": "Cancilleria states there is no 'renewal' figure in Colombia: every new passport is a new issuance and the previous passport must be presented. A new passport is needed when it expires, deteriorates, is lost or identification data change; holders are not obliged to replace it on turning 7 or 18 while valid.",
+            "source_url": "https://cancilleria.gov.co/atencion-y-servicio-al-ciudadano/tramites-y-servicios/pasaportes/preguntas-frecuentes",
+            "last_reviewed": "2026-11-29"
+          },
+          {
+            "rule": "Replacement for errors or manufacturing defects must be requested within one month of delivery.",
+            "source_url": "https://cancilleria.gov.co/atencion-y-servicio-al-ciudadano/tramites-y-servicios/pasaportes/preguntas-frecuentes",
+            "last_reviewed": "2026-11-29"
+          }
+        ],
+        "steps": [
+          {
+            "step": "Follow the same appointment, in-person attendance and payment process as for a first passport, presenting the previous passport (or declaring loss or theft under oath).",
+            "source_url": "https://cancilleria.gov.co/atencion-y-servicio-al-ciudadano/tramites-y-servicios/pasaportes/requisitos"
+          }
+        ],
+        "documents": [
+          {
+            "document_name": "Previous passport",
+            "requiredness": "conditional",
+            "conditions": "Present if the applicant has one; loss or theft is declared under oath to the issuing office.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original",
+            "translation_or_legalisation": "Not applicable",
+            "source_url": "https://cancilleria.gov.co/atencion-y-servicio-al-ciudadano/tramites-y-servicios/pasaportes/requisitos",
+            "last_reviewed": "2026-11-29"
+          },
+          {
+            "document_name": "Valid original cedula de ciudadania (adults) or minor's documents as for first passport",
+            "requiredness": "required",
+            "conditions": "Same identity documents as first passport (see first_passport documents).",
+            "accepted_alternatives": [
+              "Accepted contrasenas as listed on the requirements page"
+            ],
+            "original_or_copy": "Original",
+            "translation_or_legalisation": "Not applicable",
+            "source_url": "https://cancilleria.gov.co/atencion-y-servicio-al-ciudadano/tramites-y-servicios/pasaportes/requisitos",
+            "last_reviewed": "2026-11-29"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://cancilleria.gov.co/atencion-y-servicio-al-ciudadano/tramites-y-servicios/pasaportes/requisitos",
+            "publisher": "Ministerio de Relaciones Exteriores (Cancilleria), Colombia",
+            "page_title": "Pasaportes - Requisitos",
+            "checked_at": "2026-11-29",
+            "claims": [
+              "documents",
+              "eligibility",
+              "steps"
+            ]
+          },
+          {
+            "url": "https://cancilleria.gov.co/atencion-y-servicio-al-ciudadano/tramites-y-servicios/pasaportes/preguntas-frecuentes",
+            "publisher": "Ministerio de Relaciones Exteriores (Cancilleria), Colombia",
+            "page_title": "Pasaportes - Preguntas frecuentes",
+            "checked_at": "2026-11-29",
+            "claims": [
+              "validity",
+              "renewal",
+              "photo",
+              "processing",
+              "steps"
+            ]
+          }
+        ]
+      }
+    },
+    "sources": [
+      {
+        "url": "https://cancilleria.gov.co/atencion-y-servicio-al-ciudadano/tramites-y-servicios/pasaportes/requisitos",
+        "publisher": "Ministerio de Relaciones Exteriores (Cancilleria), Colombia",
+        "page_title": "Pasaportes - Requisitos",
+        "checked_at": "2026-11-29",
+        "claims": [
+          "documents",
+          "eligibility",
+          "steps"
+        ]
+      },
+      {
+        "url": "https://cancilleria.gov.co/atencion-y-servicio-al-ciudadano/tramites-y-servicios/pasaportes/costos-y-medios-de-pago",
+        "publisher": "Ministerio de Relaciones Exteriores (Cancilleria), Colombia",
+        "page_title": "Pasaportes - Costos y medios de pago",
+        "checked_at": "2026-11-29",
+        "claims": [
+          "fee",
+          "steps"
+        ]
+      },
+      {
+        "url": "https://cancilleria.gov.co/atencion-y-servicio-al-ciudadano/tramites-y-servicios/pasaportes/preguntas-frecuentes",
+        "publisher": "Ministerio de Relaciones Exteriores (Cancilleria), Colombia",
+        "page_title": "Pasaportes - Preguntas frecuentes",
+        "checked_at": "2026-11-29",
+        "claims": [
+          "validity",
+          "renewal",
+          "photo",
+          "processing",
+          "steps"
+        ]
+      },
+      {
+        "url": "https://nuevayork.consulado.gov.co/sites/default/files/nuevayorkconsuladogovco/Gu%C3%ADa%20del%20usuario%20tr%C3%A1mites%202026%20.pdf",
+        "publisher": "Consulado de Colombia en Nueva York",
+        "page_title": "Guia del usuario tramites 2026",
+        "checked_at": "2026-11-29",
+        "claims": [
+          "fee",
+          "processing"
+        ]
+      }
+    ],
+    "trusted_domains": [
+      "cancilleria.gov.co",
+      "consulado.gov.co",
+      "gov.co"
+    ],
+    "fee_review_notes": [
+      "Fees are read from the Cancilleria 'Costos y medios de pago' page (opened 2026-11-29). The page shows no effective date or update date, so effective_date is null. It refers to a 'Costos de Pasaportes en Gobernaciones 2025' table that was not opened.",
+      "Bogota total_payable (116,600 + 79,000 stamp tax = 195,600 ordinary; 256,400 + 79,000 = 335,400 executive) is the sum of two listed figures and matches the 'outside Bogota' column. Emergency has no stamp tax (N.A.).",
+      "Outside Bogota records are 'unverified': the page says departmental taxes apply on top but does not give them, so the total payable is unknown. This is why the pack is review_pending.",
+      "Validity of 10 years (ordinary/executive, adults) is from the FAQ page, not the cost page. Emergency and fronterizo validity not stated. The pages cite Resolucion 10927 of 4 August 2026; its text was not opened, so later fee changes cannot be excluded.",
+      "The Cancilleria site was reachable through the fetch tool for requisitos, costos and FAQ pages; the base /tramites_servicios/pasaportes page and the Gobernaciones fee table were not read. Only the New York consulate guide was read among consulates; delivery time and appointment rule differ there (15 business days, no appointment).",
+      "Passport-exempt (SISBEN) and 'pasaporte exento' categories were read but not modelled as fee records."
     ]
   }
 };

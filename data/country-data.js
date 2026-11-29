@@ -692,13 +692,13 @@ window.PASSPORT_COUNTRIES = [
     "official_name": "Republic of Colombia",
     "authority_url": "https://cancilleria.gov.co/atencion-y-servicio-al-ciudadano/tramites-y-servicios/pasaportes",
     "authority_label": "Ministerio de Relaciones Exteriores (Cancillería)",
-    "portal_status": "official_portal_linked_rules_not_fully_audited",
+    "portal_status": "partially_verified",
     "last_source_reviewed": "2026-11-28",
     "notes": "ISO 3166-1 entry; this code list can include territories and special areas that may not issue their own sovereign passports.",
     "search_terms": [],
     "link_checked": false,
-    "fees_total": 1,
-    "fees_confirmed": 0
+    "fees_total": 13,
+    "fees_confirmed": 10
   },
   {
     "name": "Comoros",
@@ -1009,11 +1009,13 @@ window.PASSPORT_COUNTRIES = [
     "official_name": "Federal Democratic Republic of Ethiopia",
     "authority_url": "https://ics.gov.et/information/how-to-obtain-a-new-ethiopian-passport/",
     "authority_label": "Immigration and Citizenship Services",
-    "portal_status": "official_portal_linked_rules_not_fully_audited",
+    "portal_status": "partially_verified",
     "last_source_reviewed": "2026-11-28",
     "notes": "ISO 3166-1 entry; this code list can include territories and special areas that may not issue their own sovereign passports.",
     "search_terms": [],
-    "link_checked": false
+    "link_checked": false,
+    "fees_total": 25,
+    "fees_confirmed": 24
   },
   {
     "name": "Falkland Islands (Malvinas)",
@@ -3269,13 +3271,15 @@ window.PASSPORT_COUNTRIES = [
     "official_name": "Republic of Türkiye",
     "authority_url": "https://www.nvi.gov.tr/",
     "authority_label": "Nufus ve Vatandaslik Isleri Genel Mudurlugu",
-    "portal_status": "official_portal_linked_rules_not_fully_audited",
+    "portal_status": "partially_verified",
     "last_source_reviewed": "2026-11-28",
     "notes": "ISO 3166-1 entry; this code list can include territories and special areas that may not issue their own sovereign passports.",
     "search_terms": [
       "Turkey"
     ],
-    "link_checked": false
+    "link_checked": false,
+    "fees_total": 6,
+    "fees_confirmed": 0
   },
   {
     "name": "U.S. Virgin Islands",
@@ -3472,13 +3476,15 @@ window.PASSPORT_COUNTRIES = [
     "official_name": "Socialist Republic of Viet Nam",
     "authority_url": "https://immigration.gov.vn",
     "authority_label": "Immigration Department, Ministry of Public Security",
-    "portal_status": "official_portal_linked_rules_not_fully_audited",
+    "portal_status": "partially_verified",
     "last_source_reviewed": "2026-11-28",
     "notes": "ISO 3166-1 entry; this code list can include territories and special areas that may not issue their own sovereign passports.",
     "search_terms": [
       "Viet Nam"
     ],
-    "link_checked": false
+    "link_checked": false,
+    "fees_total": 4,
+    "fees_confirmed": 0
   },
   {
     "name": "Wallis and Futuna",

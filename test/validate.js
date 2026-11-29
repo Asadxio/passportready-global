@@ -78,7 +78,7 @@ runTest('data/country-rules.json conforms to rule schema standards for all 27 ve
     'IN', 'US', 'GB', 'CA', 'AU', 'PK', 'BD',
     'DE', 'AE', 'PH', 'FR', 'SA',
     'JP', 'MX', 'BR', 'ZA', 'NG', 'IT',
-    'ID', 'IE', 'KE', 'MY', 'NP', 'NZ', 'SG', 'ES', 'LK', 'EG', 'AR', 'TH', 'KR', 'GH', 'CN'
+    'ID', 'IE', 'KE', 'MY', 'NP', 'NZ', 'SG', 'ES', 'LK', 'EG', 'AR', 'TH', 'KR', 'GH', 'CN', 'TR', 'VN', 'ET', 'CO'
   ];
 
   assert.strictEqual(Object.keys(rulePacks).length, PACK_COUNT, 'Pack count must match data file');
@@ -88,7 +88,7 @@ runTest('data/country-rules.json conforms to rule schema standards for all 27 ve
     assert(pack, `Rule pack for ${code} must exist`);
     assert.strictEqual(pack.country_code, code);
     assert(pack.authority_name, `Authority name is required for ${code}`);
-    assert.strictEqual(pack.rule_pack_status, ['EG','AR','TH','KR','GH','CN'].includes(code) ? 'review_pending' : 'verified');
+    assert.strictEqual(pack.rule_pack_status, ['EG','AR','TH','KR','GH','CN','TR','VN','ET','CO'].includes(code) ? 'review_pending' : 'verified');
     assert(/^\d{4}-\d{2}-\d{2}$/.test(pack.last_reviewed), `last_reviewed must be ISO date for ${code}`);
 
     // Sources verification
