@@ -1227,11 +1227,13 @@ window.PASSPORT_COUNTRIES = [
     "official_name": "Hellenic Republic",
     "authority_url": "https://passport.gov.gr/en/tools/downloads/samples/",
     "authority_label": "Hellenic Police - Passport Service",
-    "portal_status": "official_portal_linked_rules_not_fully_audited",
+    "portal_status": "partially_verified",
     "last_source_reviewed": "2026-11-28",
     "notes": "ISO 3166-1 entry; this code list can include territories and special areas that may not issue their own sovereign passports.",
     "search_terms": [],
-    "link_checked": false
+    "link_checked": false,
+    "fees_total": 7,
+    "fees_confirmed": 7
   },
   {
     "name": "Greenland",
@@ -1727,11 +1729,13 @@ window.PASSPORT_COUNTRIES = [
     "official_name": "Lebanese Republic",
     "authority_url": "https://www.general-security.gov.lb/en/posts/11",
     "authority_label": "General Directorate of General Security (Lebanon)",
-    "portal_status": "official_portal_linked_rules_not_fully_audited",
+    "portal_status": "partially_verified",
     "last_source_reviewed": "2026-11-28",
     "notes": "ISO 3166-1 entry; this code list can include territories and special areas that may not issue their own sovereign passports.",
     "search_terms": [],
-    "link_checked": false
+    "link_checked": false,
+    "fees_total": 8,
+    "fees_confirmed": 6
   },
   {
     "name": "Lesotho",
@@ -2353,11 +2357,13 @@ window.PASSPORT_COUNTRIES = [
     "official_name": "Sultanate of Oman",
     "authority_url": "https://www.rop.gov.om",
     "authority_label": "Royal Oman Police",
-    "portal_status": "official_portal_linked_rules_not_fully_audited",
+    "portal_status": "partially_verified",
     "last_source_reviewed": "2026-11-28",
     "notes": "ISO 3166-1 entry; this code list can include territories and special areas that may not issue their own sovereign passports.",
     "search_terms": [],
-    "link_checked": false
+    "link_checked": false,
+    "fees_total": 4,
+    "fees_confirmed": 0
   },
   {
     "name": "Pakistan",
@@ -2512,11 +2518,13 @@ window.PASSPORT_COUNTRIES = [
     "official_name": "Portuguese Republic",
     "authority_url": "https://www.gov.pt/pt/servicos/pedir-o-passaporte-eletronico-portugues",
     "authority_label": "Instituto dos Registos e do Notariado (gov.pt)",
-    "portal_status": "official_portal_linked_rules_not_fully_audited",
+    "portal_status": "partially_verified",
     "last_source_reviewed": "2026-11-28",
     "notes": "ISO 3166-1 entry; this code list can include territories and special areas that may not issue their own sovereign passports.",
     "search_terms": [],
-    "link_checked": false
+    "link_checked": false,
+    "fees_total": 6,
+    "fees_confirmed": 3
   },
   {
     "name": "Puerto Rico",

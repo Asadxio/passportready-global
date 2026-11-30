@@ -1,6 +1,6 @@
 // Generated rule packs bundle for PassportReady — do not edit directly
 // Source of truth: data/country-rules.json
-// Last generated: 2026-11-30T10:05:15.632Z
+// Last generated: 2026-11-30T21:11:26.953Z
 window.RULE_PACKS = {
   "IN": {
     "country_code": "IN",
@@ -20528,6 +20528,1651 @@ window.RULE_PACKS = {
       "Domestic fee 20,000 FCFA and 4-year validity come from the Ministry of the Interior ordinary passport page (footer 2026, no effective date). It conflicts with the 5-year biometric passport on consulate pages and does not mention biometrics, so the record is unverified (verification_date null).",
       "No generic overseas fee exists; other missions' fees were not read, hence the unverified placeholder record. This is why the pack is review_pending.",
       "Renewal fee records are placed in first_passport.fees because the schema has fees only there; they carry renewal_* applicant categories."
+    ]
+  },
+  "LB": {
+    "country_code": "LB",
+    "country_name": "Lebanon",
+    "authority_name": "General Directorate of General Security (domestic regional centers) / Lebanese diplomatic missions abroad",
+    "official_portal_url": "https://www.general-security.gov.lb/en/posts/11",
+    "rule_pack_status": "review_pending",
+    "last_reviewed": "2026-12-01",
+    "reviewed_by": "Automated research draft - pending human review",
+    "jurisdictions": [
+      {
+        "name": "Domestic (General Security Central Direction, Adliyeh, and regional centers)",
+        "application_channel": "domestic",
+        "source_url": "https://www.general-security.gov.lb/en/posts/73"
+      },
+      {
+        "name": "Overseas (Lebanese embassies and consulates; first-time biometric applications launched in Kuwait, to be extended gradually)",
+        "application_channel": "consular",
+        "source_url": "https://www.general-security.gov.lb/en/posts/565"
+      }
+    ],
+    "age_bands": [
+      {
+        "label": "Minor (under 18)",
+        "min_age": 0,
+        "max_age": 17,
+        "age_basis_source": "https://www.general-security.gov.lb/en/posts/11"
+      },
+      {
+        "label": "Adult (18 and over)",
+        "min_age": 18,
+        "max_age": null,
+        "age_basis_source": "https://www.general-security.gov.lb/en/posts/11"
+      }
+    ],
+    "services": {
+      "first_passport": {
+        "availability_status": "available",
+        "eligibility": [
+          {
+            "rule": "Lebanese citizens, first-time applicants and renewals, apply for the biometric passport.",
+            "source_url": "https://www.general-security.gov.lb/en/posts/11",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "rule": "Applicants aged 18 or under need authorization from both parents, with signatures certified by a notary or a General Security officer; married, widowed or divorced minors need no authorization. If a parent has died or divorced, the legal guardian signs based on a court decision or valid proxy.",
+            "source_url": "https://www.general-security.gov.lb/en/posts/11",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "rule": "Domestic: apply in person at the competent regional General Security center for the place of residence, with an application certified by the competent mayor. Children aged 7 or younger do not attend; both parents sign a consent letter at the mayor's office. Ages 8 to 15 attend with parents. Exemption from attendance is possible for sick or paralyzed people on a written request with a medical report.",
+            "source_url": "https://www.general-security.gov.lb/en/posts/73",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "rule": "Children aged 3 or under: a 5-year passport is issued on a civil status extract issued within the past 3 months plus the standard documents and parental authorization.",
+            "source_url": "https://www.general-security.gov.lb/en/posts/11",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "rule": "Abroad: first-time biometric applications are accepted through the Lebanese mission (service launched at the embassy in Kuwait and to be introduced gradually at other missions) if all supporting documents are attached.",
+            "source_url": "https://www.general-security.gov.lb/en/posts/565",
+            "last_reviewed": "2026-12-01"
+          }
+        ],
+        "steps": [
+          {
+            "step": "Domestic: obtain the application form (A4) certified by the mayor competent for your place of residence.",
+            "source_url": "https://www.general-security.gov.lb/en/posts/11"
+          },
+          {
+            "step": "Domestic: attend the regional General Security center in person (Central Direction: Adliyeh, Sami el Soleh Street) with the documents and fee; you are photographed at the center.",
+            "source_url": "https://www.general-security.gov.lb/en/posts/73"
+          },
+          {
+            "step": "Optional same-day collection through the public relations department for an additional fee (amount stated inconsistently, see fee notes).",
+            "source_url": "https://www.general-security.gov.lb/en/posts/11"
+          },
+          {
+            "step": "Abroad: submit the application and documents through the Lebanese diplomatic mission; for a first-time application without a 2003-model passport, an application for an administrative Individual Civil Status Record is also submitted through the mission.",
+            "source_url": "https://www.general-security.gov.lb/en/posts/565"
+          },
+          {
+            "step": "Abroad, minors: both parents sign before the Head of Mission, who certifies the signatures.",
+            "source_url": "https://www.general-security.gov.lb/en/posts/565"
+          }
+        ],
+        "documents": [
+          {
+            "document_name": "Application form (A4)",
+            "requiredness": "required",
+            "conditions": "Issued by the competent mayor based on place of residence (domestic).",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original",
+            "translation_or_legalisation": "Certified by the mayor",
+            "source_url": "https://www.general-security.gov.lb/en/posts/11",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "document_name": "Lebanese ID card and/or Individual Civil Status extract",
+            "requiredness": "required",
+            "conditions": "Domestic page: ID card and/or civil status extract. Children aged 3 or under: civil status extract issued within the past 3 months. General Security members and families may submit only one of the two.",
+            "accepted_alternatives": [
+              "Lebanese ID card",
+              "Civil status extract"
+            ],
+            "original_or_copy": "Not stated (all copies in A4 format)",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.general-security.gov.lb/en/posts/11",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "document_name": "Colour photo, white background, 4.5 x 3.5, showing name and registered residence number and place",
+            "requiredness": "required",
+            "conditions": "Signed and certified by the mayor (domestic). Abroad: one white-background photo certified by the mission.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original photo",
+            "translation_or_legalisation": "Certified by mayor or mission",
+            "source_url": "https://www.general-security.gov.lb/en/posts/11",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "document_name": "Old passport and copies of its non-blank pages",
+            "requiredness": "conditional",
+            "conditions": "Only if available.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original and copies (A4)",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.general-security.gov.lb/en/posts/11",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "document_name": "Legal decision",
+            "requiredness": "conditional",
+            "conditions": "Only if legal measures have been taken against the applicant.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.general-security.gov.lb/en/posts/11",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "document_name": "Power of attorney or travel authorization",
+            "requiredness": "conditional",
+            "conditions": "For minors where a parent or guardian cannot attend, or where the applicant is represented. Travel authorization valid 3 months; general or special power of attorney valid 1 year (abroad page) / proxy valid 1 month (biometric page); the pages differ. Must be certified by the mission or notarized and authenticated.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original",
+            "translation_or_legalisation": "Certified by Lebanese mission abroad, or notarized and authenticated by the Ministries of Justice and Foreign Affairs",
+            "source_url": "https://www.general-security.gov.lb/en/posts/565",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "document_name": "Residence permit abroad or foreign passport (certified colour copy)",
+            "requiredness": "conditional",
+            "conditions": "Abroad, first-time application, used together with a Lebanese ID or Family Civil Status Record, per the three cases listed on the page.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Certified colour copy",
+            "translation_or_legalisation": "Certified",
+            "source_url": "https://www.general-security.gov.lb/en/posts/565",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "document_name": "Family Civil Status Record (issued within the last 3 months) or Lebanese ID issued within the last 10 years",
+            "requiredness": "conditional",
+            "conditions": "Abroad, first-time application without a 2003-model passport: Family Civil Status Record or ID, each combined with a residence permit or foreign passport copy.",
+            "accepted_alternatives": [
+              "Lebanese ID issued within the last 10 years"
+            ],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.general-security.gov.lb/en/posts/565",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "document_name": "Applicable fee",
+            "requiredness": "required",
+            "conditions": "See fee records.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not applicable",
+            "translation_or_legalisation": "Not applicable",
+            "source_url": "https://www.general-security.gov.lb/en/posts/11",
+            "last_reviewed": "2026-12-01"
+          }
+        ],
+        "photo_rules": {
+          "captured_live": true,
+          "details": "Domestic page says the applicant is photographed each time a substitute passport is requested, but also lists a 4.5 x 3.5 white-background colour photo certified by the mayor. Abroad: one white-background photo certified by the mission. The separate Passport picture requirements page was not read."
+        },
+        "fees": {
+          "currency": "LBP",
+          "fee_records": [
+            {
+              "currency": "LBP",
+              "amount": 6000000,
+              "base_amount": 6000000,
+              "emergency_surcharge": 0,
+              "total_payable": 6000000,
+              "applicant_category": "standard_5yr",
+              "application_channel": "domestic_normal",
+              "validity_period": "5_years",
+              "discount_eligibility": "None stated.",
+              "applicable_conditions": "Fee table on the General Security Biometric passport page; the page states no effective date or last-updated date. Standard 5-year biometric passport.",
+              "official_source_url": "https://www.general-security.gov.lb/en/posts/11",
+              "effective_date": null,
+              "verification_date": "2026-12-01",
+              "date_checked": "2026-12-01",
+              "verification_status": "verified"
+            },
+            {
+              "currency": "LBP",
+              "amount": 10000000,
+              "base_amount": 10000000,
+              "emergency_surcharge": 0,
+              "total_payable": 10000000,
+              "applicant_category": "standard_10yr",
+              "application_channel": "domestic_normal",
+              "validity_period": "10_years",
+              "discount_eligibility": "None stated.",
+              "applicable_conditions": "Fee table on the General Security Biometric passport page; the page states no effective date or last-updated date. Standard 10-year biometric passport.",
+              "official_source_url": "https://www.general-security.gov.lb/en/posts/11",
+              "effective_date": null,
+              "verification_date": "2026-12-01",
+              "date_checked": "2026-12-01",
+              "verification_status": "verified"
+            },
+            {
+              "currency": "LBP",
+              "amount": 20000000,
+              "base_amount": 20000000,
+              "emergency_surcharge": 0,
+              "total_payable": 20000000,
+              "applicant_category": "second_class_5yr",
+              "application_channel": "domestic_normal",
+              "validity_period": "5_years",
+              "discount_eligibility": "None stated.",
+              "applicable_conditions": "Fee table on the General Security Biometric passport page; the page states no effective date or last-updated date. 'Second class, 5 years'; the page does not explain what 'class' means or who qualifies.",
+              "official_source_url": "https://www.general-security.gov.lb/en/posts/11",
+              "effective_date": null,
+              "verification_date": "2026-12-01",
+              "date_checked": "2026-12-01",
+              "verification_status": "verified"
+            },
+            {
+              "currency": "LBP",
+              "amount": 30000000,
+              "base_amount": 30000000,
+              "emergency_surcharge": 0,
+              "total_payable": 30000000,
+              "applicant_category": "first_class_5yr",
+              "application_channel": "domestic_normal",
+              "validity_period": "5_years",
+              "discount_eligibility": "None stated.",
+              "applicable_conditions": "Fee table on the General Security Biometric passport page; the page states no effective date or last-updated date. 'First class, 5 years'; the page does not explain what 'class' means or who qualifies.",
+              "official_source_url": "https://www.general-security.gov.lb/en/posts/11",
+              "effective_date": null,
+              "verification_date": "2026-12-01",
+              "date_checked": "2026-12-01",
+              "verification_status": "verified"
+            },
+            {
+              "currency": "LBP",
+              "amount": 40000000,
+              "base_amount": 40000000,
+              "emergency_surcharge": 0,
+              "total_payable": 40000000,
+              "applicant_category": "second_class_10yr",
+              "application_channel": "domestic_normal",
+              "validity_period": "10_years",
+              "discount_eligibility": "None stated.",
+              "applicable_conditions": "Fee table on the General Security Biometric passport page; the page states no effective date or last-updated date. 'Second class, 10 years'; class not explained.",
+              "official_source_url": "https://www.general-security.gov.lb/en/posts/11",
+              "effective_date": null,
+              "verification_date": "2026-12-01",
+              "date_checked": "2026-12-01",
+              "verification_status": "verified"
+            },
+            {
+              "currency": "LBP",
+              "amount": 60000000,
+              "base_amount": 60000000,
+              "emergency_surcharge": 0,
+              "total_payable": 60000000,
+              "applicant_category": "first_class_10yr",
+              "application_channel": "domestic_normal",
+              "validity_period": "10_years",
+              "discount_eligibility": "None stated.",
+              "applicable_conditions": "Fee table on the General Security Biometric passport page; the page states no effective date or last-updated date. 'First class, 10 years'; class not explained.",
+              "official_source_url": "https://www.general-security.gov.lb/en/posts/11",
+              "effective_date": null,
+              "verification_date": "2026-12-01",
+              "date_checked": "2026-12-01",
+              "verification_status": "verified"
+            },
+            {
+              "currency": "LBP",
+              "amount": 9800000,
+              "base_amount": 9800000,
+              "emergency_surcharge": null,
+              "total_payable": null,
+              "applicant_category": "immediate_issuance_surcharge",
+              "application_channel": "domestic_immediate",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "Holders of a social security card are exempt from the additional immediate-issuance fee (posts/73).",
+              "applicable_conditions": "Biometric passport page: same-day collection via the public relations department costs an additional 9,800,000 LBP. The 'Personal attendance required' page cites an 'additional fee of 4,900,000 L.L.' for immediate issuance at the General Director's department. The two official pages conflict, so the amount is not confirmed.",
+              "official_source_url": "https://www.general-security.gov.lb/en/posts/11",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-01",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": null,
+              "amount": null,
+              "base_amount": null,
+              "emergency_surcharge": null,
+              "total_payable": null,
+              "applicant_category": "standard_adult_passport",
+              "application_channel": "consular_overseas",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "None stated.",
+              "applicable_conditions": "The General Security pages read for overseas first-time and replacement applications (posts/565) list documents but give no fee. Consular fees abroad were not found on an official page.",
+              "official_source_url": "https://www.general-security.gov.lb/en/posts/565",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-01",
+              "verification_status": "unverified"
+            }
+          ]
+        },
+        "processing_times": {
+          "domestic_normal": "Not stated on the pages read.",
+          "domestic_immediate": "Same-day collection available for an additional fee.",
+          "consular_overseas": "Not stated on the pages read."
+        },
+        "sources": [
+          {
+            "url": "https://www.general-security.gov.lb/en/posts/11",
+            "publisher": "General Directorate of General Security, Lebanon",
+            "page_title": "Biometric passport",
+            "checked_at": "2026-12-01",
+            "claims": [
+              "fees",
+              "eligibility",
+              "documents",
+              "validity"
+            ]
+          },
+          {
+            "url": "https://www.general-security.gov.lb/en/posts/565",
+            "publisher": "General Directorate of General Security, Lebanon",
+            "page_title": "Biometric passport applications abroad",
+            "checked_at": "2026-12-01",
+            "claims": [
+              "documents",
+              "eligibility",
+              "steps"
+            ]
+          },
+          {
+            "url": "https://www.general-security.gov.lb/en/posts/73",
+            "publisher": "General Directorate of General Security, Lebanon",
+            "page_title": "Personal attendance required",
+            "checked_at": "2026-12-01",
+            "claims": [
+              "steps",
+              "eligibility"
+            ]
+          }
+        ]
+      },
+      "renewal_reissue": {
+        "availability_status": "available",
+        "eligibility": [
+          {
+            "rule": "Regular substitution (replacement/renewal) of the biometric passport can be requested; the old passport must be submitted if available and the applicant is photographed again.",
+            "source_url": "https://www.general-security.gov.lb/en/posts/11",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "rule": "Abroad: replacement of a biometric passport can be requested through the Lebanese mission; a still-valid passport stays with the applicant and is cancelled by the mission on delivery of the new one.",
+            "source_url": "https://www.general-security.gov.lb/en/posts/565",
+            "last_reviewed": "2026-12-01"
+          }
+        ],
+        "steps": [
+          {
+            "step": "Domestic: follow the same in-person procedure at the regional General Security center, submitting the old passport and being photographed again.",
+            "source_url": "https://www.general-security.gov.lb/en/posts/11"
+          },
+          {
+            "step": "Abroad: submit the application through the Lebanese mission with the documents listed.",
+            "source_url": "https://www.general-security.gov.lb/en/posts/565"
+          }
+        ],
+        "documents": [
+          {
+            "document_name": "Old passport and copies of non-blank pages",
+            "requiredness": "conditional",
+            "conditions": "Submit if available.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original and copies (A4)",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.general-security.gov.lb/en/posts/11",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "document_name": "Application form (A4) certified by the mayor, ID card and/or civil status extract, certified photo, fee",
+            "requiredness": "required",
+            "conditions": "Domestic requirements as for a first application; the page gives no separate renewal list.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original",
+            "translation_or_legalisation": "Certified by the mayor",
+            "source_url": "https://www.general-security.gov.lb/en/posts/11",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "document_name": "Expired biometric passport (abroad)",
+            "requiredness": "conditional",
+            "conditions": "Abroad replacement: expired passport; if still valid it stays with the applicant until the new one is delivered.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.general-security.gov.lb/en/posts/565",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "document_name": "Colour copy of identity page and additional information page (pages 2 and 3) (abroad)",
+            "requiredness": "required",
+            "conditions": "Abroad replacement.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Colour copy",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.general-security.gov.lb/en/posts/565",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "document_name": "One white-background photo certified by the mission (abroad)",
+            "requiredness": "required",
+            "conditions": "Abroad replacement.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original",
+            "translation_or_legalisation": "Certified by the mission",
+            "source_url": "https://www.general-security.gov.lb/en/posts/565",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "document_name": "Lebanese ID card or Individual Civil Status Record (any issue date) (abroad)",
+            "requiredness": "required",
+            "conditions": "Abroad replacement; if details differ, a new Individual Civil Status Record issued within the last 3 months is required.",
+            "accepted_alternatives": [
+              "Lebanese ID card",
+              "Individual Civil Status Record"
+            ],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.general-security.gov.lb/en/posts/565",
+            "last_reviewed": "2026-12-01"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.general-security.gov.lb/en/posts/11",
+            "publisher": "General Directorate of General Security, Lebanon",
+            "page_title": "Biometric passport",
+            "checked_at": "2026-12-01"
+          },
+          {
+            "url": "https://www.general-security.gov.lb/en/posts/565",
+            "publisher": "General Directorate of General Security, Lebanon",
+            "page_title": "Biometric passport applications abroad",
+            "checked_at": "2026-12-01"
+          }
+        ]
+      }
+    },
+    "sources": [
+      {
+        "url": "https://www.general-security.gov.lb/en/posts/11",
+        "publisher": "General Directorate of General Security, Lebanon",
+        "page_title": "Biometric passport",
+        "checked_at": "2026-12-01"
+      },
+      {
+        "url": "https://www.general-security.gov.lb/en/posts/565",
+        "publisher": "General Directorate of General Security, Lebanon",
+        "page_title": "Biometric passport applications abroad",
+        "checked_at": "2026-12-01"
+      },
+      {
+        "url": "https://www.general-security.gov.lb/en/posts/73",
+        "publisher": "General Directorate of General Security, Lebanon",
+        "page_title": "Personal attendance required",
+        "checked_at": "2026-12-01"
+      }
+    ],
+    "trusted_domains": [
+      "general-security.gov.lb"
+    ],
+    "fee_review_notes": [
+      "Fees read from the General Security Biometric passport page (posts/11). The page shows no effective date or update date, so effective_date is null for all records; validity is 5 or 10 years as listed in the fee table.",
+      "Immediate (same-day) issuance: posts/11 says an additional 9,800,000 LBP; posts/73 mentions an additional fee of 4,900,000 L.L. for immediate issuance (social security card holders exempt). The conflict is unresolved, so that record is unverified.",
+      "First and second class fees are listed without any explanation of the classes; kept as read.",
+      "Overseas consular fees were not found on any official page read; placeholder record is unverified.",
+      "Validity of power of attorney differs between pages (1 month on posts/11 vs 1 year on posts/565); not reconciled.",
+      "Fees are in LBP and may be revised; confirm with General Security before publishing."
+    ]
+  },
+  "OM": {
+    "country_code": "OM",
+    "country_name": "Oman",
+    "authority_name": "Royal Oman Police (ROP) - passport issuance; Ministry of Foreign Affairs - emergency travel permits abroad",
+    "official_portal_url": "https://www.rop.gov.om/english/e_passport.aspx",
+    "rule_pack_status": "review_pending",
+    "last_reviewed": "2026-12-01",
+    "reviewed_by": "Automated research draft - pending human review",
+    "jurisdictions": [
+      {
+        "name": "Domestic (Royal Oman Police e-service and service centers)",
+        "application_channel": "domestic",
+        "source_url": "https://www.rop.gov.om/english/e_passport.aspx"
+      },
+      {
+        "name": "Consular (Omani embassies and consulates abroad - Laissez Passer emergency permit only)",
+        "application_channel": "consular",
+        "source_url": "https://www.fm.gov.om/en/citizens/passport-problems/"
+      }
+    ],
+    "age_bands": [
+      {
+        "label": "Minor (under 18)",
+        "min_age": 0,
+        "max_age": 17,
+        "age_basis_source": "https://gov.om/en/w/get-omani-passport-for-the-first-time"
+      },
+      {
+        "label": "Adult (18 and over)",
+        "min_age": 18,
+        "max_age": null,
+        "age_basis_source": "https://gov.om/en/w/get-omani-passport-for-the-first-time"
+      }
+    ],
+    "services": {
+      "first_passport": {
+        "availability_status": "available",
+        "eligibility": [
+          {
+            "rule": "Applicant must have a valid ID card and the applying person must be present in the Sultanate of Oman; applications must be submitted before the applicant's ID expires.",
+            "source_url": "https://www.rop.gov.om/english/e_passport.aspx",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "rule": "Applicants aged 18 or older with an ID card apply for themselves. For applicants under 18 (or without an ID card) a first-degree relative (father) applies; if the guardian has died or is outside Oman the request goes through a service center.",
+            "source_url": "https://www.rop.gov.om/english/e_passport.aspx",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "rule": "The page states the applying person must be present in Oman; the Ministry of Foreign Affairs page only describes a one-time Laissez Passer emergency travel permit for citizens abroad, not a regular passport.",
+            "source_url": "https://www.fm.gov.om/en/citizens/passport-problems/",
+            "last_reviewed": "2026-12-01"
+          }
+        ],
+        "steps": [
+          {
+            "step": "Activate e-authentication (PKI), log in to the ROP e-service, fill in the applicant's data and submit; the service verifies the applicant and relationship, then the fee is paid through the e-payment portal.",
+            "source_url": "https://www.rop.gov.om/english/e_passport.aspx"
+          },
+          {
+            "step": "Attend a service center in person with the e-application number and the original ID card (guardian attends for applicants under 18); applicants aged 15 or over must wear Omani uniform.",
+            "source_url": "https://www.rop.gov.om/english/e_passport.aspx"
+          },
+          {
+            "step": "Service stages listed on Gov.om: submit the application; verify the accuracy of the data; issue and print the passport.",
+            "source_url": "https://gov.om/en/w/get-omani-passport-for-the-first-time"
+          }
+        ],
+        "documents": [
+          {
+            "document_name": "Valid Omani ID card of the applying person (original)",
+            "requiredness": "required",
+            "conditions": "Must be valid; the applicant (or guardian for under 18) presents the original at the service center.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.rop.gov.om/english/e_passport.aspx",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "document_name": "E-application number",
+            "requiredness": "required",
+            "conditions": "Needed in person for new and renewal passports.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.rop.gov.om/english/e_passport.aspx",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "document_name": "Birth certificate",
+            "requiredness": "required",
+            "conditions": "Listed by Gov.om as a required document for a first Omani passport; the ROP page does not list it. Exact conditions not stated.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://gov.om/en/w/get-omani-passport-for-the-first-time",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "document_name": "Personal photographs",
+            "requiredness": "required",
+            "conditions": "Listed by Gov.om as 'personal photos'; number and specifications not stated.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://gov.om/en/w/get-omani-passport-for-the-first-time",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "document_name": "Passports (as listed on Gov.om)",
+            "requiredness": "unknown",
+            "conditions": "Gov.om lists 'passports' without explanation (possibly parents' or previous passports); not clarified on the page.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://gov.om/en/w/get-omani-passport-for-the-first-time",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "document_name": "Personal attendance",
+            "requiredness": "required",
+            "conditions": "Applicant or guardian must attend in person at a service center.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not applicable",
+            "translation_or_legalisation": "Not applicable",
+            "source_url": "https://gov.om/en/w/get-omani-passport-for-the-first-time",
+            "last_reviewed": "2026-12-01"
+          }
+        ],
+        "photo_rules": {
+          "captured_live": null,
+          "details": "Gov.om lists 'personal photos' as required; no size, number or live-capture rules were stated on the pages read."
+        },
+        "fees": {
+          "currency": "OMR",
+          "fee_records": [
+            {
+              "currency": "OMR",
+              "amount": 5,
+              "base_amount": 5,
+              "emergency_surcharge": 0,
+              "total_payable": 5,
+              "applicant_category": "minor_under_18",
+              "application_channel": "domestic_service_center",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "Reduced fee for minors.",
+              "applicable_conditions": "Gov.om lists OMR 5 for applicants under 18; ROP page says '5 For those aged 18 and under' with no currency, so the age boundary differs between pages. Gov.om also labels cost as 'varying'.",
+              "official_source_url": "https://gov.om/en/w/get-omani-passport-for-the-first-time",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-01",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "OMR",
+              "amount": 10,
+              "base_amount": 10,
+              "emergency_surcharge": 0,
+              "total_payable": 10,
+              "applicant_category": "adult_18_plus",
+              "application_channel": "domestic_service_center",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "Standard adult fee.",
+              "applicable_conditions": "Gov.om lists OMR 10 for applicants 18 and over (ROP page: '10 for those over the age of 18', no currency). Gov.om also labels cost as 'varying'.",
+              "official_source_url": "https://gov.om/en/w/get-omani-passport-for-the-first-time",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-01",
+              "verification_status": "unverified"
+            }
+          ]
+        },
+        "processing_times": {
+          "domestic": "Gov.om service summary lists 5 minutes (likely online submission step only); end-to-end delivery time not stated.",
+          "consular_overseas": "Not stated."
+        },
+        "sources": [
+          {
+            "url": "https://gov.om/en/w/get-omani-passport-for-the-first-time",
+            "publisher": "Royal Oman Police via Gov.om",
+            "page_title": "Get Omani Passport for the First Time (last updated 28 Mar 2025)",
+            "checked_at": "2026-12-01",
+            "claims": [
+              "fee",
+              "documents",
+              "steps"
+            ]
+          },
+          {
+            "url": "https://www.rop.gov.om/english/e_passport.aspx",
+            "publisher": "Royal Oman Police",
+            "page_title": "Omani Passport Issuance",
+            "checked_at": "2026-12-01",
+            "claims": [
+              "eligibility",
+              "documents",
+              "steps",
+              "fee"
+            ]
+          }
+        ]
+      },
+      "renewal_reissue": {
+        "availability_status": "available",
+        "eligibility": [
+          {
+            "rule": "Renewal: the applicant logs in with PKI, submits data, and pays via e-payment portal; the applicant must be in Oman, ID must be valid, and must apply before the ID expires.",
+            "source_url": "https://www.rop.gov.om/english/e_passport.aspx",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "rule": "Lost or damaged passport replacement (inside or outside Oman): applicant must be Omani and attend in person with identification documents after reporting the loss or damage.",
+            "source_url": "https://gov.om/en/w/get-replacement-for-lost-or-damaged-passport",
+            "last_reviewed": "2026-12-01"
+          }
+        ],
+        "steps": [
+          {
+            "step": "Renewal: PKI login, fill in data, submit, pay through the e-payment portal, then attend in person with original ID card and old passport (Omani uniform required).",
+            "source_url": "https://www.rop.gov.om/english/e_passport.aspx"
+          },
+          {
+            "step": "Lost/damaged: report the loss or damage; examination and review; approval and printing of the passport.",
+            "source_url": "https://gov.om/en/w/get-replacement-for-lost-or-damaged-passport"
+          },
+          {
+            "step": "Abroad with no valid passport: contact the nearest Omani mission for a one-time Laissez Passer (emergency travel permit); this is not a passport.",
+            "source_url": "https://www.fm.gov.om/en/citizens/passport-problems/"
+          }
+        ],
+        "documents": [
+          {
+            "document_name": "Original ID card",
+            "requiredness": "required",
+            "conditions": "Required for renewal and for lost/damaged replacement.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.rop.gov.om/english/e_passport.aspx",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "document_name": "Old passport",
+            "requiredness": "required",
+            "conditions": "Renewal: presented in person. Not applicable for a lost passport.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.rop.gov.om/english/e_passport.aspx",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "document_name": "Damaged passport or loss report",
+            "requiredness": "conditional",
+            "conditions": "Damaged passport, or for a lost passport the report filed in its place.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://gov.om/en/w/get-replacement-for-lost-or-damaged-passport",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "document_name": "E-application number",
+            "requiredness": "required",
+            "conditions": "Needed in person for renewal.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.rop.gov.om/english/e_passport.aspx",
+            "last_reviewed": "2026-12-01"
+          }
+        ],
+        "fees": {
+          "currency": "OMR",
+          "fee_records": [
+            {
+              "currency": "OMR",
+              "amount": 10,
+              "base_amount": 10,
+              "emergency_surcharge": 0,
+              "total_payable": 10,
+              "applicant_category": "lost_or_damaged_minor_under_18",
+              "application_channel": "domestic_service_center",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "Replacement fee.",
+              "applicable_conditions": "Gov.om lists OMR 10 for under 18 for replacement of lost/damaged passport; also labelled 'varying cost'.",
+              "official_source_url": "https://gov.om/en/w/get-replacement-for-lost-or-damaged-passport",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-01",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "OMR",
+              "amount": 20,
+              "base_amount": 20,
+              "emergency_surcharge": 0,
+              "total_payable": 20,
+              "applicant_category": "lost_or_damaged_adult_18_plus",
+              "application_channel": "domestic_service_center",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "Replacement fee.",
+              "applicable_conditions": "Gov.om lists OMR 20 for 18 and over for replacement of lost/damaged passport; also labelled 'varying cost'.",
+              "official_source_url": "https://gov.om/en/w/get-replacement-for-lost-or-damaged-passport",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-01",
+              "verification_status": "unverified"
+            }
+          ]
+        },
+        "processing_times": {
+          "lost_or_damaged": "14 days (Gov.om)"
+        },
+        "sources": [
+          {
+            "url": "https://www.rop.gov.om/english/e_passport.aspx",
+            "publisher": "Royal Oman Police",
+            "page_title": "Omani Passport Issuance",
+            "checked_at": "2026-12-01"
+          },
+          {
+            "url": "https://gov.om/en/w/get-replacement-for-lost-or-damaged-passport",
+            "publisher": "Royal Oman Police via Gov.om",
+            "page_title": "Get Replacement for Lost or Damaged Passport (last updated 28 Mar 2025)",
+            "checked_at": "2026-12-01"
+          },
+          {
+            "url": "https://www.fm.gov.om/en/citizens/passport-problems/",
+            "publisher": "Ministry of Foreign Affairs, Oman",
+            "page_title": "Passport problems",
+            "checked_at": "2026-12-01"
+          }
+        ]
+      }
+    },
+    "sources": [
+      {
+        "url": "https://gov.om/en/w/get-omani-passport-for-the-first-time",
+        "publisher": "Royal Oman Police via Gov.om",
+        "page_title": "Get Omani Passport for the First Time",
+        "checked_at": "2026-12-01"
+      },
+      {
+        "url": "https://gov.om/en/w/get-replacement-for-lost-or-damaged-passport",
+        "publisher": "Royal Oman Police via Gov.om",
+        "page_title": "Get Replacement for Lost or Damaged Passport",
+        "checked_at": "2026-12-01"
+      },
+      {
+        "url": "https://www.rop.gov.om/english/e_passport.aspx",
+        "publisher": "Royal Oman Police",
+        "page_title": "Omani Passport Issuance",
+        "checked_at": "2026-12-01"
+      },
+      {
+        "url": "https://www.fm.gov.om/en/citizens/passport-problems/",
+        "publisher": "Ministry of Foreign Affairs, Oman",
+        "page_title": "Passport problems",
+        "checked_at": "2026-12-01"
+      }
+    ],
+    "trusted_domains": [
+      "rop.gov.om",
+      "gov.om",
+      "fm.gov.om"
+    ],
+    "fee_review_notes": [
+      "All fee records are unverified: the Gov.om pages state OMR 5/10 (first passport) and OMR 10/20 (lost/damaged) but also label cost as 'varying', and the ROP page gives 5/10 without a currency and with a different age boundary ('18 and under'). No effective date or validity period is stated, so effective_date and verification_date are null and validity_period is 'not_stated_on_official_page'.",
+      "No explicit renewal fee was found on pages read; no renewal fee record is included. Passport validity period not stated. Eligibility and documents for first passport differ between Gov.om (birth certificate, passports, photos) and ROP (ID card, e-application number); 'Passports' item is unclear. Lost/damaged fees are placed under renewal_reissue.fees (extra key vs the TH example). Dates were not independently checked against ROP service-center practice."
+    ]
+  },
+  "PT": {
+    "country_code": "PT",
+    "country_name": "Portugal",
+    "authority_name": "Instituto dos Registos e do Notariado (IRN) and Imprensa Nacional-Casa da Moeda (issuance); Direcao-Geral dos Assuntos Consulares e das Comunidades Portuguesas (consulates abroad)",
+    "official_portal_url": "https://www.gov.pt/pt/servicos/pedir-o-passaporte-eletronico-portugues",
+    "rule_pack_status": "review_pending",
+    "last_reviewed": "2026-12-01",
+    "reviewed_by": "Automated research draft - pending human review",
+    "jurisdictions": [
+      {
+        "name": "Domestic (Passport Bureaus at Lisbon and Porto airports, IRN desks, Azores and Madeira regional governments)",
+        "application_channel": "domestic",
+        "source_url": "https://www2.gov.pt/en/servicos/pedir-o-passaporte-eletronico-portugues"
+      },
+      {
+        "name": "Overseas (Portuguese consular posts)",
+        "application_channel": "consular",
+        "source_url": "https://www.gov.pt/en/servicos/emitir-o-passaporte-eletronico-portugues-no-estrangeiro"
+      }
+    ],
+    "age_bands": [
+      {
+        "label": "Minor (under 18, as modelled; no age stated on pages read)",
+        "min_age": 0,
+        "max_age": 17,
+        "age_basis_source": "https://www2.gov.pt/en/servicos/pedir-o-passaporte-eletronico-portugues"
+      },
+      {
+        "label": "Adult (18 and over, as modelled)",
+        "min_age": 18,
+        "max_age": null,
+        "age_basis_source": "https://www2.gov.pt/en/servicos/pedir-o-passaporte-eletronico-portugues"
+      }
+    ],
+    "services": {
+      "first_passport": {
+        "availability_status": "available",
+        "eligibility": [
+          {
+            "rule": "Any person of Portuguese nationality may request the electronic passport; it must be requested by the individual in person.",
+            "source_url": "https://www2.gov.pt/en/servicos/pedir-o-passaporte-eletronico-portugues",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "rule": "For minors, prohibited or disabled persons, both the person and their legal guardian/representative must be present; proof of parental responsibility or guardianship issued within the last six months where applicable.",
+            "source_url": "https://www.gov.pt/en/servicos/emitir-o-passaporte-eletronico-portugues-no-estrangeiro",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "rule": "Abroad: consulates issue to Portuguese residents abroad and, in exceptional situations, to citizens there only temporarily.",
+            "source_url": "https://www.gov.pt/en/servicos/emitir-o-passaporte-eletronico-portugues-no-estrangeiro",
+            "last_reviewed": "2026-12-01"
+          }
+        ],
+        "steps": [
+          {
+            "step": "Go in person to a service desk (airport Passport Bureau, IRN desk offering the service, Azores/Madeira regional government desk, or the consulate for your area of residence).",
+            "source_url": "https://www2.gov.pt/en/servicos/pedir-o-passaporte-eletronico-portugues"
+          },
+          {
+            "step": "Bring the required documents.",
+            "source_url": "https://www2.gov.pt/en/servicos/pedir-o-passaporte-eletronico-portugues"
+          },
+          {
+            "step": "Pay the fee (cash or Multibanco).",
+            "source_url": "https://www2.gov.pt/en/servicos/pedir-o-passaporte-eletronico-portugues"
+          },
+          {
+            "step": "Collect the passport at the desk, or have it mailed if you give an address and pay the shipping fee.",
+            "source_url": "https://www2.gov.pt/en/servicos/pedir-o-passaporte-eletronico-portugues"
+          }
+        ],
+        "documents": [
+          {
+            "document_name": "Valid Cartao de Cidadao (Citizen Card) or Bilhete de Identidade",
+            "requiredness": "required",
+            "conditions": "The consular page states no other document can substitute for it. The legacy page does not separately list first-time versus renewal documents.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.gov.pt/en/servicos/emitir-o-passaporte-eletronico-portugues-no-estrangeiro",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "document_name": "Previous passport",
+            "requiredness": "conditional",
+            "conditions": "Legacy page: bring previous passport if you have one.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www2.gov.pt/en/servicos/pedir-o-passaporte-eletronico-portugues",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "document_name": "Parent/guardian identity document (Citizen Card, passport or other official ID with full name and photo)",
+            "requiredness": "conditional",
+            "conditions": "Minors, prohibited or disabled persons. Foreign guardians may use passport, visa or residence permit.",
+            "accepted_alternatives": [
+              "Passport",
+              "Residence permit"
+            ],
+            "original_or_copy": "Original",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.gov.pt/en/servicos/emitir-o-passaporte-eletronico-portugues-no-estrangeiro",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "document_name": "Proof of parental responsibility or guardianship issued within the last six months",
+            "requiredness": "conditional",
+            "conditions": "Where applicable (minors, interdicted persons).",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.gov.pt/en/servicos/emitir-o-passaporte-eletronico-portugues-no-estrangeiro",
+            "last_reviewed": "2026-12-01"
+          }
+        ],
+        "photo_rules": {
+          "captured_live": false,
+          "details": "Photo requirements are not covered on any page read; unknown."
+        },
+        "fees": {
+          "currency": "EUR",
+          "fee_records": [
+            {
+              "currency": "EUR",
+              "amount": 65,
+              "base_amount": 65,
+              "emergency_surcharge": 0,
+              "total_payable": 65,
+              "applicant_category": "standard_normal",
+              "application_channel": "mainland_madeira_sao_miguel_terceira_normal",
+              "validity_period": "five_years_per_legacy_page",
+              "discount_eligibility": "Normal service (5 business days).",
+              "applicable_conditions": "Mainland Portugal, Madeira, Sao Miguel, Terceira; collected at the counter; home delivery +EUR 10. Source www2.gov.pt page has no stated update date and the current gov.pt page (updated 19.10.2026) lists no fees; amount unconfirmed. Applies to the standard electronic passport; separate minor fees not listed.",
+              "official_source_url": "https://www2.gov.pt/en/servicos/pedir-o-passaporte-eletronico-portugues",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-01",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "EUR",
+              "amount": 85,
+              "base_amount": 85,
+              "emergency_surcharge": 0,
+              "total_payable": 85,
+              "applicant_category": "standard_express",
+              "application_channel": "mainland_madeira_sao_miguel_terceira_express",
+              "validity_period": "five_years_per_legacy_page",
+              "discount_eligibility": "Express service.",
+              "applicable_conditions": "Express, 2 business days. Source www2.gov.pt page has no stated update date and the current gov.pt page (updated 19.10.2026) lists no fees; amount unconfirmed. Applies to the standard electronic passport; separate minor fees not listed.",
+              "official_source_url": "https://www2.gov.pt/en/servicos/pedir-o-passaporte-eletronico-portugues",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-01",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "EUR",
+              "amount": 95,
+              "base_amount": 95,
+              "emergency_surcharge": 0,
+              "total_payable": 95,
+              "applicant_category": "standard_urgent",
+              "application_channel": "mainland_madeira_sao_miguel_terceira_urgent",
+              "validity_period": "five_years_per_legacy_page",
+              "discount_eligibility": "Urgent service.",
+              "applicable_conditions": "Urgent, 1 business day (EUR 100 at Lisbon Airport). Source www2.gov.pt page has no stated update date and the current gov.pt page (updated 19.10.2026) lists no fees; amount unconfirmed. Applies to the standard electronic passport; separate minor fees not listed.",
+              "official_source_url": "https://www2.gov.pt/en/servicos/pedir-o-passaporte-eletronico-portugues",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-01",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "EUR",
+              "amount": 105,
+              "base_amount": 105,
+              "emergency_surcharge": 0,
+              "total_payable": 105,
+              "applicant_category": "standard_normal",
+              "application_channel": "consular_abroad_normal_home_delivery",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "Normal service, home delivery abroad.",
+              "applicable_conditions": "Normal, 5th business day from receipt at INCM. Fee read on the Portuguese consular service page (last updated 23 May 2025); consistent with the legacy page (EUR 75 + EUR 30 home delivery abroad = EUR 105). No effective date stated; validity not stated on that page. Rest-of-world amounts apply broadly but mission-specific exceptions exist on the legacy page.",
+              "official_source_url": "https://www.gov.pt/en/servicos/emitir-o-passaporte-eletronico-portugues-no-estrangeiro",
+              "effective_date": null,
+              "verification_date": "2026-12-01",
+              "date_checked": "2026-12-01",
+              "verification_status": "verified"
+            },
+            {
+              "currency": "EUR",
+              "amount": 110,
+              "base_amount": 110,
+              "emergency_surcharge": 0,
+              "total_payable": 110,
+              "applicant_category": "standard_express",
+              "application_channel": "consular_abroad_express",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "Express service (consulate or home delivery).",
+              "applicable_conditions": "Express; 2nd (EU) or 4th (rest of world) business day if collected at consulate. Fee read on the Portuguese consular service page (last updated 23 May 2025); consistent with the legacy page (EUR 75 + EUR 30 home delivery abroad = EUR 105). No effective date stated; validity not stated on that page. Rest-of-world amounts apply broadly but mission-specific exceptions exist on the legacy page.",
+              "official_source_url": "https://www.gov.pt/en/servicos/emitir-o-passaporte-eletronico-portugues-no-estrangeiro",
+              "effective_date": null,
+              "verification_date": "2026-12-01",
+              "date_checked": "2026-12-01",
+              "verification_status": "verified"
+            },
+            {
+              "currency": "EUR",
+              "amount": 120,
+              "base_amount": 120,
+              "emergency_surcharge": 0,
+              "total_payable": 120,
+              "applicant_category": "standard_urgent",
+              "application_channel": "consular_abroad_urgent",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "Urgent service (consulate or home delivery).",
+              "applicable_conditions": "Urgent; 1st (EU) or 3rd (rest of world) business day if collected at consulate. Fee read on the Portuguese consular service page (last updated 23 May 2025); consistent with the legacy page (EUR 75 + EUR 30 home delivery abroad = EUR 105). No effective date stated; validity not stated on that page. Rest-of-world amounts apply broadly but mission-specific exceptions exist on the legacy page.",
+              "official_source_url": "https://www.gov.pt/en/servicos/emitir-o-passaporte-eletronico-portugues-no-estrangeiro",
+              "effective_date": null,
+              "verification_date": "2026-12-01",
+              "date_checked": "2026-12-01",
+              "verification_status": "verified"
+            }
+          ]
+        },
+        "processing_times": {
+          "domestic_mainland": "Normal 5 business days; express 2; urgent 1 (legacy page, unconfirmed date).",
+          "consular_abroad": "Normal 5th business day; express 2nd (EU) or 4th (rest of world); urgent 1st (EU) or 3rd (rest of world), counted from receipt at INCM (consular page, 23 May 2025). Some countries via diplomatic bag have no estimate."
+        },
+        "sources": [
+          {
+            "url": "https://www2.gov.pt/en/servicos/pedir-o-passaporte-eletronico-portugues",
+            "publisher": "Portal gov.pt (legacy www2 host)",
+            "page_title": "Pedir ou renovar o passaporte eletronico portugues",
+            "checked_at": "2026-12-01",
+            "claims": [
+              "documents",
+              "steps",
+              "fees",
+              "processing_times"
+            ]
+          },
+          {
+            "url": "https://www.gov.pt/en/servicos/emitir-o-passaporte-eletronico-portugues-no-estrangeiro",
+            "publisher": "Portal gov.pt / DGACCP",
+            "page_title": "Emitir o passaporte eletronico portugues no estrangeiro (updated 23 May 2025)",
+            "checked_at": "2026-12-01",
+            "claims": [
+              "eligibility",
+              "documents",
+              "fees",
+              "processing_times"
+            ]
+          }
+        ]
+      },
+      "renewal_reissue": {
+        "availability_status": "available",
+        "eligibility": [
+          {
+            "rule": "Anyone who has or had a passport may renew or replace it at any time; no duplicates are issued, only new passports.",
+            "source_url": "https://www.gov.pt/pt/servicos/pedir-o-passaporte-eletronico-portugues",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "rule": "Abroad, apply when the passport has expired or will expire within six months (one year in exceptional justified cases), details are out of date, visa pages are full, it is damaged/lost/stolen, or it is a previous model.",
+            "source_url": "https://www.gov.pt/en/servicos/emitir-o-passaporte-eletronico-portugues-no-estrangeiro",
+            "last_reviewed": "2026-12-01"
+          }
+        ],
+        "steps": [
+          {
+            "step": "Same channels and process as a first passport: attend in person with the Citizen Card and previous passport, pay (cash or Multibanco), collect or have it mailed.",
+            "source_url": "https://www2.gov.pt/en/servicos/pedir-o-passaporte-eletronico-portugues"
+          }
+        ],
+        "documents": [
+          {
+            "document_name": "Valid Cartao de Cidadao or Bilhete de Identidade",
+            "requiredness": "required",
+            "conditions": "Same as first passport.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.gov.pt/en/servicos/emitir-o-passaporte-eletronico-portugues-no-estrangeiro",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "document_name": "Previous passport",
+            "requiredness": "conditional",
+            "conditions": "Legacy page: bring if you have one; for lost/stolen passports requirements are not detailed on the pages read.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www2.gov.pt/en/servicos/pedir-o-passaporte-eletronico-portugues",
+            "last_reviewed": "2026-12-01"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.gov.pt/pt/servicos/pedir-o-passaporte-eletronico-portugues",
+            "publisher": "Instituto dos Registos e do Notariado via gov.pt",
+            "page_title": "Pedir ou renovar o passaporte eletronico portugues (updated 19.10.2026)",
+            "checked_at": "2026-12-01",
+            "claims": [
+              "eligibility"
+            ]
+          },
+          {
+            "url": "https://www.gov.pt/en/servicos/emitir-o-passaporte-eletronico-portugues-no-estrangeiro",
+            "publisher": "Portal gov.pt / DGACCP",
+            "page_title": "Emitir o passaporte eletronico portugues no estrangeiro",
+            "checked_at": "2026-12-01",
+            "claims": [
+              "eligibility"
+            ]
+          },
+          {
+            "url": "https://www2.gov.pt/en/servicos/pedir-o-passaporte-eletronico-portugues",
+            "publisher": "Portal gov.pt (legacy www2 host)",
+            "page_title": "Pedir ou renovar o passaporte eletronico portugues",
+            "checked_at": "2026-12-01",
+            "claims": [
+              "steps",
+              "documents"
+            ]
+          }
+        ]
+      }
+    },
+    "sources": [
+      {
+        "url": "https://www2.gov.pt/en/servicos/pedir-o-passaporte-eletronico-portugues",
+        "publisher": "Portal gov.pt (legacy www2 host)",
+        "page_title": "Pedir ou renovar o passaporte eletronico portugues",
+        "checked_at": "2026-12-01"
+      },
+      {
+        "url": "https://www.gov.pt/en/servicos/emitir-o-passaporte-eletronico-portugues-no-estrangeiro",
+        "publisher": "Portal gov.pt / DGACCP",
+        "page_title": "Emitir o passaporte eletronico portugues no estrangeiro",
+        "checked_at": "2026-12-01"
+      },
+      {
+        "url": "https://www.gov.pt/pt/servicos/pedir-o-passaporte-eletronico-portugues",
+        "publisher": "Instituto dos Registos e do Notariado via gov.pt",
+        "page_title": "Pedir ou renovar o passaporte eletronico portugues",
+        "checked_at": "2026-12-01"
+      }
+    ],
+    "trusted_domains": [
+      "gov.pt",
+      "www2.gov.pt",
+      "irn.mj.pt",
+      "incm.pt",
+      "portaldascomunidades.mne.gov.pt"
+    ],
+    "fee_review_notes": [
+      "Mainland/domestic fees (65/85/95) come only from the legacy www2.gov.pt page, which shows no update date; the current gov.pt page (updated 19.10.2026) lists no fees. Marked unverified.",
+      "Consular fees (105/110/120) read on the 23 May 2025 consular page and match the legacy page (75 + 30 delivery); no effective date stated. Other regional/country-specific fees (Azores islands, USA, diplomatic bag countries, etc.) on the legacy page are not modelled.",
+      "Validity: legacy page says five years; the consular page does not say; minor validity and photo rules not stated on pages read. PRADO (consilium.europa.eu, not a government source of Portugal) not used.",
+      "Home delivery extra (+EUR 10 Portugal, +EUR 30 abroad) not modelled separately in domestic records."
+    ]
+  },
+  "GR": {
+    "country_code": "GR",
+    "country_name": "Greece",
+    "authority_name": "Hellenic Police, Passport Directorate / Passport Offices (domestic) and Hellenic Ministry of Foreign Affairs consular authorities (abroad)",
+    "official_portal_url": "https://www.passport.gov.gr/en/",
+    "rule_pack_status": "review_pending",
+    "last_reviewed": "2026-12-01",
+    "reviewed_by": "Automated research draft - pending human review",
+    "jurisdictions": [
+      {
+        "name": "Domestic (Passport Offices in Greece)",
+        "application_channel": "domestic",
+        "source_url": "https://www.passport.gov.gr/en/tools/faq/erotiseisdikaiologitika.html"
+      },
+      {
+        "name": "Overseas (designated Hellenic consular authorities)",
+        "application_channel": "consular",
+        "source_url": "https://www.passport.gov.gr/en/diadikasia-ekdosis/documents/dikaiologitika.html"
+      }
+    ],
+    "age_bands": [
+      {
+        "label": "Minor (under 18, as modelled)",
+        "min_age": 0,
+        "max_age": 17,
+        "age_basis_source": "https://www.passport.gov.gr/en/diadikasia-ekdosis/documents/dikaiologitika.html"
+      },
+      {
+        "label": "Adult (18 and over, as modelled)",
+        "min_age": 18,
+        "max_age": null,
+        "age_basis_source": "https://www.passport.gov.gr/en/diadikasia-ekdosis/documents/dikaiologitika.html"
+      }
+    ],
+    "services": {
+      "first_passport": {
+        "availability_status": "available",
+        "eligibility": [
+          {
+            "rule": "Application is submitted in person at a Passport Office in Greece or a designated Hellenic consular authority. Travel agencies cannot submit, no one else may submit on the applicant's behalf (including for infants), and electronic applications for renewal are not accepted. Exception: for serious health reasons confirmed by a public hospital testimonial, a Passport Office employee visits the applicant to collect documents.",
+            "source_url": "https://www.passport.gov.gr/en/tools/faq/erotiseisdikaiologitika.html",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "rule": "Minors: the minor's presence is compulsory. If only one parent attends, the other parent's written consent with validated signature is required. If parents cannot attend for reasons beyond their control, a relative may attend with written authorisation from one parent and written consent from the other, signatures validated by local authorities; otherwise a guardian is appointed (Civil Code Articles 1601 and 1602). For applicants under 13 the guardian makes the statement of truth; over 13 the applicant does.",
+            "source_url": "https://www.passport.gov.gr/en/tools/faq/erotiseisdikaiologitika.html",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "rule": "Validity tiers: 10-year passport for adults and minors over 14; 3-year passport for minors up to 14; shorter 13-, 8- and 3-month passports in special cases.",
+            "source_url": "https://www.passport.gov.gr/en/diadikasia-ekdosis/documents/dikaiologitika.html",
+            "last_reviewed": "2026-12-01"
+          }
+        ],
+        "steps": [
+          {
+            "step": "Gather the documents for your case (adult or minor; new, renewal, replacement, or lost/stolen).",
+            "source_url": "https://www.passport.gov.gr/en/tools/faq/erotiseisdikaiologitika.html"
+          },
+          {
+            "step": "Obtain the administrative fee stamps through the e-Administrative fees (e-paravolo) system of the Ministry of Finance.",
+            "source_url": "https://www.passport.gov.gr/en/tools/faq/erotiseisdikaiologitika.html"
+          },
+          {
+            "step": "Submit the documents in person at a Passport Office in Greece (appointment not required; served at the competent Passport Office) or at a designated Hellenic consular authority abroad (contact it for appointments). The application form/statement of truth is completed electronically by Passport Office staff.",
+            "source_url": "https://www.passport.gov.gr/en/tools/faq/erotiseisdikaiologitika.html"
+          }
+        ],
+        "documents": [
+          {
+            "document_name": "Application form / statement of truth",
+            "requiredness": "required",
+            "conditions": "Completed electronically by Passport Office staff; applicant declares matters such as convictions, exit bans, draft status, detention and permanent address. For applicants under 13 the legal guardian makes the declarations.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.passport.gov.gr/en/diadikasia-ekdosis/documents/dikaiologitika.html",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "document_name": "Valid Greek identity card or digital identity (Gov.gr Wallet / digital copy of identity card)",
+            "requiredness": "required",
+            "conditions": "Adults and minors over 12. From 03.08.2026 identity cards not complying with Council Regulation (EU) 2025/1208 are not accepted, except those valid until 31.08.2031. The FAQ page describes a digital copy issued by passport office staff via gov.gr.",
+            "accepted_alternatives": [
+              "Digital identity via Gov.gr Wallet"
+            ],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.passport.gov.gr/en/diadikasia-ekdosis/documents/dikaiologitika.html",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "document_name": "Birth certificate or family/civil status certificate",
+            "requiredness": "conditional",
+            "conditions": "Minors under 12 without an identity card (issued within last 6 months, with recent colour photo affixed and validated by local authorities); also permanent overseas residents without a compliant Greek ID applying at a consulate.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.passport.gov.gr/en/tools/faq/erotiseisdikaiologitika.html",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "document_name": "Recent colour photo (40x60 mm per FAQ page, ICAO 9303 specifications)",
+            "requiredness": "required",
+            "conditions": "Taken within the last six months, civilian clothing. In Greece submitted digitally via gov.gr myPhoto; abroad uploaded via the Ministry of Foreign Affairs platform or printed on analogue photo paper. Under 12: one additional printed colour photo to be affixed to the birth certificate. A medical certificate is needed if specifications cannot be met.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Digital upload (print for under 12 and in some consular cases)",
+            "translation_or_legalisation": "Not applicable",
+            "source_url": "https://www.passport.gov.gr/en/diadikasia-ekdosis/documents/dikaiologitika.html",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "document_name": "Receipt of paid administrative fees (e-paravolo)",
+            "requiredness": "required",
+            "conditions": "Fee stamps purchased via e-Administrative fees.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not applicable",
+            "source_url": "https://www.passport.gov.gr/en/tools/faq/erotiseisdikaiologitika.html",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "document_name": "Written consent of the second parent with validated signature",
+            "requiredness": "conditional",
+            "conditions": "Minors: required when only one parent attends; other arrangements for relatives/guardians apply.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original",
+            "translation_or_legalisation": "Signature validated by competent authority",
+            "source_url": "https://www.passport.gov.gr/en/tools/faq/erotiseisdikaiologitika.html",
+            "last_reviewed": "2026-12-01"
+          }
+        ],
+        "photo_rules": {
+          "captured_live": false,
+          "details": "Applicant-supplied colour photo, taken within 6 months, ICAO 9303; digital via gov.gr myPhoto in Greece (printed photos accepted until 31/01/2026 per page); abroad digital upload or analogue photo print. The FAQ page says 40x60 mm."
+        },
+        "fees": {
+          "currency": "EUR",
+          "fee_records": [
+            {
+              "currency": "EUR",
+              "amount": 80,
+              "base_amount": 80,
+              "emergency_surcharge": 0,
+              "total_payable": 80,
+              "applicant_category": "adult_10yr",
+              "application_channel": "domestic_passport_office_and_consular",
+              "validity_period": "10_years",
+              "discount_eligibility": "Standard adult fee.",
+              "applicable_conditions": "Adults. Breakdown stated: administrative stamp EUR 22.0, booklet EUR 53.00, postal EUR 5.00. Same table on both passport.gov.gr pages read; no effective date stated.",
+              "official_source_url": "https://www.passport.gov.gr/en/diadikasia-ekdosis/documents/dikaiologitika.html",
+              "effective_date": null,
+              "verification_date": "2026-12-01",
+              "date_checked": "2026-12-01",
+              "verification_status": "verified"
+            },
+            {
+              "currency": "EUR",
+              "amount": 80,
+              "base_amount": 80,
+              "emergency_surcharge": 0,
+              "total_payable": 80,
+              "applicant_category": "minor_over_14_10yr",
+              "application_channel": "domestic_passport_office_and_consular",
+              "validity_period": "10_years",
+              "discount_eligibility": "Standard fee.",
+              "applicable_conditions": "Minors over 14. Breakdown stated: administrative stamp EUR 22.0, booklet EUR 53.00, postal EUR 5.00. Same table on both passport.gov.gr pages read; no effective date stated.",
+              "official_source_url": "https://www.passport.gov.gr/en/diadikasia-ekdosis/documents/dikaiologitika.html",
+              "effective_date": null,
+              "verification_date": "2026-12-01",
+              "date_checked": "2026-12-01",
+              "verification_status": "verified"
+            },
+            {
+              "currency": "EUR",
+              "amount": 71,
+              "base_amount": 71,
+              "emergency_surcharge": 0,
+              "total_payable": 71,
+              "applicant_category": "minor_up_to_14_3yr",
+              "application_channel": "domestic_passport_office_and_consular",
+              "validity_period": "3_years",
+              "discount_eligibility": "Reduced fee for minors up to 14.",
+              "applicable_conditions": "Minors up to 14. Breakdown stated: administrative stamp EUR 13.0, booklet EUR 53.00, postal EUR 5.00. Same table on both passport.gov.gr pages read; no effective date stated.",
+              "official_source_url": "https://www.passport.gov.gr/en/diadikasia-ekdosis/documents/dikaiologitika.html",
+              "effective_date": null,
+              "verification_date": "2026-12-01",
+              "date_checked": "2026-12-01",
+              "verification_status": "verified"
+            },
+            {
+              "currency": "EUR",
+              "amount": 67,
+              "base_amount": 67,
+              "emergency_surcharge": 0,
+              "total_payable": 67,
+              "applicant_category": "limited_validity_13_months",
+              "application_channel": "domestic_passport_office_and_consular",
+              "validity_period": "13_months",
+              "discount_eligibility": "None stated.",
+              "applicable_conditions": "Adults and minors (minor eligibility not specified for these tiers). PD 25/2022 Art. 1 par. 3 and Art. 4 par. 3 cases. Breakdown stated: administrative stamp EUR 9.0, booklet EUR 53.00, postal EUR 5.00. Same table on both passport.gov.gr pages read; no effective date stated.",
+              "official_source_url": "https://www.passport.gov.gr/en/diadikasia-ekdosis/documents/dikaiologitika.html",
+              "effective_date": null,
+              "verification_date": "2026-12-01",
+              "date_checked": "2026-12-01",
+              "verification_status": "verified"
+            },
+            {
+              "currency": "EUR",
+              "amount": 62.5,
+              "base_amount": 62.5,
+              "emergency_surcharge": 0,
+              "total_payable": 62.5,
+              "applicant_category": "limited_validity_8_months",
+              "application_channel": "domestic_passport_office_and_consular",
+              "validity_period": "8_months",
+              "discount_eligibility": "None stated.",
+              "applicable_conditions": "Adults and minors (minor eligibility not specified for these tiers). Issued when fingerprinting is unavailable. Breakdown stated: administrative stamp EUR 4.5, booklet EUR 53.00, postal EUR 5.00. Same table on both passport.gov.gr pages read; no effective date stated.",
+              "official_source_url": "https://www.passport.gov.gr/en/diadikasia-ekdosis/documents/dikaiologitika.html",
+              "effective_date": null,
+              "verification_date": "2026-12-01",
+              "date_checked": "2026-12-01",
+              "verification_status": "verified"
+            },
+            {
+              "currency": "EUR",
+              "amount": 62.5,
+              "base_amount": 62.5,
+              "emergency_surcharge": 0,
+              "total_payable": 62.5,
+              "applicant_category": "limited_validity_3_months",
+              "application_channel": "domestic_passport_office_and_consular",
+              "validity_period": "3_months",
+              "discount_eligibility": "None stated.",
+              "applicable_conditions": "Adults and minors (minor eligibility not specified for these tiers). PD 25/2022 Art. 1 par. 4 case b. Breakdown stated: administrative stamp EUR 4.5, booklet EUR 53.00, postal EUR 5.00. Same table on both passport.gov.gr pages read; no effective date stated.",
+              "official_source_url": "https://www.passport.gov.gr/en/diadikasia-ekdosis/documents/dikaiologitika.html",
+              "effective_date": null,
+              "verification_date": "2026-12-01",
+              "date_checked": "2026-12-01",
+              "verification_status": "verified"
+            },
+            {
+              "currency": "EUR",
+              "amount": 58,
+              "base_amount": 58,
+              "emergency_surcharge": 0,
+              "total_payable": 58,
+              "applicant_category": "replacement_passport",
+              "application_channel": "domestic_passport_office_and_consular",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "None stated.",
+              "applicable_conditions": "Replacement passport (listed under renewal_reissue scenarios). Booklet EUR 53.00 + postal EUR 5.00. Validity of the replacement passport is not stated.",
+              "official_source_url": "https://www.passport.gov.gr/en/diadikasia-ekdosis/documents/dikaiologitika.html",
+              "effective_date": null,
+              "verification_date": "2026-12-01",
+              "date_checked": "2026-12-01",
+              "verification_status": "verified"
+            }
+          ]
+        },
+        "processing_times": {
+          "domestic_standard": "No general processing time stated on the pages read.",
+          "medical_priority": "Passports for serious medical treatment abroad can be issued within one working day of submission (passport.gov.gr documents page)."
+        },
+        "sources": [
+          {
+            "url": "https://www.passport.gov.gr/en/diadikasia-ekdosis/documents/dikaiologitika.html",
+            "publisher": "Hellenic Police, Passport Directorate",
+            "page_title": "Supporting documents (passport.gov.gr)",
+            "checked_at": "2026-12-01",
+            "claims": [
+              "documents",
+              "fees",
+              "photo_rules",
+              "eligibility"
+            ]
+          },
+          {
+            "url": "https://www.passport.gov.gr/en/tools/faq/erotiseisdikaiologitika.html",
+            "publisher": "Hellenic Police, Passport Directorate",
+            "page_title": "FAQ: supporting documents, fees etc",
+            "checked_at": "2026-12-01",
+            "claims": [
+              "documents",
+              "fees",
+              "steps",
+              "eligibility"
+            ]
+          }
+        ]
+      },
+      "renewal_reissue": {
+        "availability_status": "available",
+        "eligibility": [
+          {
+            "rule": "Renewal: same documents as a first passport plus the valid old passport; documents can be deposited up to 12 months before the old passport expires. Electronic applications for renewal are not accepted. The old passport's validity ends when the new one is received.",
+            "source_url": "https://www.passport.gov.gr/en/tools/faq/erotiseisdikaiologitika.html",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "rule": "Replacement: same documents as renewal plus the old passport, and a EUR 58.00 replacement fee.",
+            "source_url": "https://www.passport.gov.gr/en/tools/faq/erotiseisdikaiologitika.html",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "rule": "Lost, stolen or destroyed passport: same documents as a first passport plus a report to a competent Greek authority (Police or Consulate) and certification of the investigation result, under Article 4 of PD 25/2022.",
+            "source_url": "https://www.passport.gov.gr/en/diadikasia-ekdosis/documents/dikaiologitika.html",
+            "last_reviewed": "2026-12-01"
+          }
+        ],
+        "steps": [
+          {
+            "step": "Gather renewal documents including the old passport, pay fee stamps via e-Administrative fees, and submit in person at a Passport Office or Hellenic consular authority.",
+            "source_url": "https://www.passport.gov.gr/en/tools/faq/erotiseisdikaiologitika.html"
+          }
+        ],
+        "documents": [
+          {
+            "document_name": "Valid old passport (photocopy submitted)",
+            "requiredness": "conditional",
+            "conditions": "Renewal and replacement; for lost/stolen passports a report/certification from Police or Consulate is provided instead.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original shown, photocopy submitted",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.passport.gov.gr/en/diadikasia-ekdosis/documents/dikaiologitika.html",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "document_name": "Standard first-passport documents (form, ID/digital identity, photo, fee receipt)",
+            "requiredness": "required",
+            "conditions": "Same as first passport.",
+            "accepted_alternatives": [],
+            "original_or_copy": "As for first passport",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.passport.gov.gr/en/diadikasia-ekdosis/documents/dikaiologitika.html",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "document_name": "Certification from Hellenic authorities (Police or Consulate) on investigation result",
+            "requiredness": "conditional",
+            "conditions": "Lost or stolen passport only.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.passport.gov.gr/en/tools/faq/erotiseisdikaiologitika.html",
+            "last_reviewed": "2026-12-01"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.passport.gov.gr/en/diadikasia-ekdosis/documents/dikaiologitika.html",
+            "publisher": "Hellenic Police, Passport Directorate",
+            "page_title": "Supporting documents (passport.gov.gr)",
+            "checked_at": "2026-12-01",
+            "claims": [
+              "documents",
+              "eligibility"
+            ]
+          },
+          {
+            "url": "https://www.passport.gov.gr/en/tools/faq/erotiseisdikaiologitika.html",
+            "publisher": "Hellenic Police, Passport Directorate",
+            "page_title": "FAQ: supporting documents, fees etc",
+            "checked_at": "2026-12-01",
+            "claims": [
+              "documents",
+              "eligibility",
+              "steps"
+            ]
+          }
+        ]
+      }
+    },
+    "sources": [
+      {
+        "url": "https://www.passport.gov.gr/en/diadikasia-ekdosis/documents/dikaiologitika.html",
+        "publisher": "Hellenic Police, Passport Directorate",
+        "page_title": "Supporting documents (passport.gov.gr)",
+        "checked_at": "2026-12-01"
+      },
+      {
+        "url": "https://www.passport.gov.gr/en/tools/faq/erotiseisdikaiologitika.html",
+        "publisher": "Hellenic Police, Passport Directorate",
+        "page_title": "FAQ: supporting documents, fees etc",
+        "checked_at": "2026-12-01"
+      }
+    ],
+    "trusted_domains": [
+      "passport.gov.gr",
+      "gov.gr",
+      "mfa.gr",
+      "astynomia.gr"
+    ],
+    "fee_review_notes": [
+      "All fees read from two passport.gov.gr pages that agree; neither states an effective date, so effective_date is null. Fees treated as the same domestic and abroad but consular-specific fees were not read (mfa.gr consulate pages not opened).",
+      "Minor age thresholds are inconsistent on the pages: 3-year tier up to age 14 and 10-year tier over 14; ID needed over 12 versus declarations over 13. Age bands modelled as 18 only for convenience; no majority age was read on the pages.",
+      "Not read: processing times (other than medical priority), appointment systems at consulates, fees for lost-passport penalty (none stated). Pack kept review_pending for human check."
     ]
   }
 };
