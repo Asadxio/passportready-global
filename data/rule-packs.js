@@ -1,6 +1,6 @@
 // Generated rule packs bundle for PassportReady — do not edit directly
 // Source of truth: data/country-rules.json
-// Last generated: 2026-11-29T15:32:10.456Z
+// Last generated: 2026-11-30T10:05:15.632Z
 window.RULE_PACKS = {
   "IN": {
     "country_code": "IN",
@@ -18326,6 +18326,2208 @@ window.RULE_PACKS = {
       "Fee page has no separate lost/stolen/damaged fee; 'Replacement' tables are the closest match but the page does not say which cases they cover.",
       "Consulates may charge an additional processing and remittance fee overseas; local fees are payable in Jamaican dollars.",
       "Fee page also shows regional expedited fees (5/7 day) at May Pen, Fairview, Mandeville, Portland, St. Ann's Bay."
+    ]
+  },
+  "UA": {
+    "country_code": "UA",
+    "country_name": "Ukraine",
+    "authority_name": "State Migration Service of Ukraine (DMS), Ministry of Internal Affairs (domestic) / diplomatic missions and consulates of Ukraine (abroad)",
+    "official_portal_url": "https://dmsu.gov.ua/poslugi/dokumenti-dlya-vijzdu-za-kordon/vidacha-pasporta-gromadyanina-ukrajni-dlya-vijzdu-za-kordon.html",
+    "rule_pack_status": "review_pending",
+    "last_reviewed": "2026-11-30",
+    "reviewed_by": "Automated research draft - pending human review",
+    "jurisdictions": [
+      {
+        "name": "Domestic (DMS territorial units, administrative services centres (TsNAP) and Passport Service centres of DP Dokument)",
+        "application_channel": "domestic",
+        "source_url": "https://dmsu.gov.ua/poslugi/dokumenti-dlya-vijzdu-za-kordon/vidacha-pasporta-gromadyanina-ukrajni-dlya-vijzdu-za-kordon.html"
+      },
+      {
+        "name": "Overseas (Ukrainian diplomatic missions and consulates)",
+        "application_channel": "consular",
+        "source_url": "https://dmsu.gov.ua/poslugi/dokumenti-dlya-vijzdu-za-kordon/vidacha-pasporta-gromadyanina-ukrajni-dlya-vijzdu-za-kordon.html"
+      }
+    ],
+    "age_bands": [
+      {
+        "label": "Child (under 14, applied for by a representative)",
+        "min_age": 0,
+        "max_age": 13,
+        "age_basis_source": "https://dmsu.gov.ua/poslugi/dokumenti-dlya-vijzdu-za-kordon/vidacha-pasporta-gromadyanina-ukrajni-dlya-vijzdu-za-kordon.html"
+      },
+      {
+        "label": "Minor (14 to 15, applies in person)",
+        "min_age": 14,
+        "max_age": 15,
+        "age_basis_source": "https://dmsu.gov.ua/poslugi/dokumenti-dlya-vijzdu-za-kordon/vidacha-pasporta-gromadyanina-ukrajni-dlya-vijzdu-za-kordon.html"
+      },
+      {
+        "label": "Adult (16 and over, 10-year passport)",
+        "min_age": 16,
+        "max_age": null,
+        "age_basis_source": "https://dmsu.gov.ua/poslugi/dokumenti-dlya-vijzdu-za-kordon/vidacha-pasporta-gromadyanina-ukrajni-dlya-vijzdu-za-kordon.html"
+      }
+    ],
+    "services": {
+      "first_passport": {
+        "availability_status": "available",
+        "eligibility": [
+          {
+            "rule": "Applicant must be a citizen of Ukraine; applying is voluntary. A citizen may not hold more than two valid passports for travel abroad at once (exceptions exist in the regulation).",
+            "source_url": "https://dmsu.gov.ua/poslugi/dokumenti-dlya-vijzdu-za-kordon/vidacha-pasporta-gromadyanina-ukrajni-dlya-vijzdu-za-kordon.html",
+            "last_reviewed": "2026-11-30"
+          },
+          {
+            "rule": "Applicants aged 14 and over must apply in person. For applicants under 14, a parent (including adoptive), guardian, trustee or other legal representative applies; the other parent's consent is not required.",
+            "source_url": "https://dmsu.gov.ua/poslugi/dokumenti-dlya-vijzdu-za-kordon/vidacha-pasporta-gromadyanina-ukrajni-dlya-vijzdu-za-kordon.html",
+            "last_reviewed": "2026-11-30"
+          },
+          {
+            "rule": "Validity: 4 years for children from birth; 10 years for citizens aged 16 and over.",
+            "source_url": "https://dmsu.gov.ua/poslugi/dokumenti-dlya-vijzdu-za-kordon/vidacha-pasporta-gromadyanina-ukrajni-dlya-vijzdu-za-kordon.html",
+            "last_reviewed": "2026-11-30"
+          },
+          {
+            "rule": "A person may apply for an ID card and a foreign passport at the same time, and a parent may apply for own and child's (under 14) passport documents together; a 12-year-old child must be present.",
+            "source_url": "https://mvs.gov.ua/en/news/iak-odnocasno-oformiti-pasportni-dokumenti-sobi-ta-ditiam",
+            "last_reviewed": "2026-11-30"
+          }
+        ],
+        "steps": [
+          {
+            "step": "Optionally book a time via the electronic queue service on the DMS website (or attend in the current queue).",
+            "source_url": "https://dmsu.gov.ua/poslugi/dokumenti-dlya-vijzdu-za-kordon/vidacha-pasporta-gromadyanina-ukrajni-dlya-vijzdu-za-kordon.html"
+          },
+          {
+            "step": "Submit the application and documents at a DMS territorial office, administrative services centre (TsNAP) or Passport Service centre of DP Dokument; applicants living abroad apply at the relevant diplomatic mission. Services are not provided during air raid alerts.",
+            "source_url": "https://dmsu.gov.ua/poslugi/dokumenti-dlya-vijzdu-za-kordon/vidacha-pasporta-gromadyanina-ukrajni-dlya-vijzdu-za-kordon.html"
+          },
+          {
+            "step": "Index fingerprints are scanned (children from age 12).",
+            "source_url": "https://dmsu.gov.ua/poslugi/dokumenti-dlya-vijzdu-za-kordon/vidacha-pasporta-gromadyanina-ukrajni-dlya-vijzdu-za-kordon.html"
+          },
+          {
+            "step": "Check personal data in the application form, especially the Latin transliteration of surname and first name, and confirm with a signature.",
+            "source_url": "https://dmsu.gov.ua/poslugi/dokumenti-dlya-vijzdu-za-kordon/vidacha-pasporta-gromadyanina-ukrajni-dlya-vijzdu-za-kordon.html"
+          },
+          {
+            "step": "Collect the passport at the office where the application was submitted, bringing the Ukrainian passport.",
+            "source_url": "https://dmsu.gov.ua/poslugi/dokumenti-dlya-vijzdu-za-kordon/vidacha-pasporta-gromadyanina-ukrajni-dlya-vijzdu-za-kordon.html"
+          },
+          {
+            "step": "Track readiness via the online document status service.",
+            "source_url": "https://mvs.gov.ua/en/news/oformiti-abo-vidnoviti-pasport-bez-cerg-vartist-poslugi"
+          }
+        ],
+        "documents": [
+          {
+            "document_name": "Application form",
+            "requiredness": "required",
+            "conditions": "Printed by the staff member accepting the documents; applicant checks the Latin transliteration of names and signs.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original",
+            "translation_or_legalisation": "Not applicable",
+            "source_url": "https://dmsu.gov.ua/poslugi/dokumenti-dlya-vijzdu-za-kordon/vidacha-pasporta-gromadyanina-ukrajni-dlya-vijzdu-za-kordon.html",
+            "last_reviewed": "2026-11-30"
+          },
+          {
+            "document_name": "Ukrainian passport (ID card or paper passport) of the applicant",
+            "requiredness": "conditional",
+            "conditions": "Required for applicants aged 14 and over; applicants aged 14+ must apply in person.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original, presented in person",
+            "translation_or_legalisation": "Not applicable",
+            "source_url": "https://dmsu.gov.ua/poslugi/dokumenti-dlya-vijzdu-za-kordon/vidacha-pasporta-gromadyanina-ukrajni-dlya-vijzdu-za-kordon.html",
+            "last_reviewed": "2026-11-30"
+          },
+          {
+            "document_name": "Birth document (Ukrainian birth certificate or foreign-issued document confirming birth)",
+            "requiredness": "required",
+            "conditions": "If a parent was a foreigner or stateless at the time of birth, a certificate of registration as a Ukrainian citizen is also required (first-time passports issued through the Register).",
+            "accepted_alternatives": [
+              "Foreign-issued birth document"
+            ],
+            "original_or_copy": "Original (returned after application)",
+            "translation_or_legalisation": "Foreign documents must be legalised and accompanied by a notarised Ukrainian translation unless an international treaty provides otherwise",
+            "source_url": "https://dmsu.gov.ua/poslugi/dokumenti-dlya-vijzdu-za-kordon/vidacha-pasporta-gromadyanina-ukrajni-dlya-vijzdu-za-kordon.html",
+            "last_reviewed": "2026-11-30"
+          },
+          {
+            "document_name": "Proof of fee payment or original document granting fee exemption",
+            "requiredness": "required",
+            "conditions": "Receipt for the administrative service fee and blank; the page mentions exemptions but does not list them.",
+            "accepted_alternatives": [
+              "Document granting exemption from the fee"
+            ],
+            "original_or_copy": "Original (retained)",
+            "translation_or_legalisation": "Not applicable",
+            "source_url": "https://dmsu.gov.ua/poslugi/dokumenti-dlya-vijzdu-za-kordon/vidacha-pasporta-gromadyanina-ukrajni-dlya-vijzdu-za-kordon.html",
+            "last_reviewed": "2026-11-30"
+          },
+          {
+            "document_name": "One 10x15 cm photo",
+            "requiredness": "conditional",
+            "conditions": "Only for a child under 12, or a person unable to move independently due to a serious condition needing urgent treatment abroad (medical certificate). The page states no other photo requirement.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Photo for scanning",
+            "translation_or_legalisation": "Not applicable",
+            "source_url": "https://dmsu.gov.ua/poslugi/dokumenti-dlya-vijzdu-za-kordon/vidacha-pasporta-gromadyanina-ukrajni-dlya-vijzdu-za-kordon.html",
+            "last_reviewed": "2026-11-30"
+          },
+          {
+            "document_name": "Orphans/children without parental care (under 16): document of authority (children's home director contract, foster family agreement, family-type home agreement, guardianship decision or court decision, or patronage agreement)",
+            "requiredness": "conditional",
+            "conditions": "Only for orphans and children deprived of parental care under 16.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original or certified copy",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://dmsu.gov.ua/poslugi/dokumenti-dlya-vijzdu-za-kordon/vidacha-pasporta-gromadyanina-ukrajni-dlya-vijzdu-za-kordon.html",
+            "last_reviewed": "2026-11-30"
+          }
+        ],
+        "photo_rules": {
+          "captured_live": null,
+          "details": "The DMS page states no general photo specification; it mentions only a 10x15 cm photo for children under 12 or urgent medical cases. Fingerprints are scanned at the office."
+        },
+        "fees": {
+          "currency": "UAH",
+          "standard_20_working_days": 1147,
+          "urgent_7_working_days": 1787,
+          "fee_records": [
+            {
+              "currency": "UAH",
+              "applicant_category": "first_time_foreign_passport_standard_20_working_days",
+              "application_channel": "domestic_normal",
+              "amount": 1147,
+              "base_amount": 795,
+              "emergency_surcharge": null,
+              "total_payable": 1147,
+              "validity_period": "10 years (age 16 and over); 4 years (children under 16)",
+              "discount_eligibility": "Standard processing within 20 working days (352 UAH administrative service fee + 795 UAH blank).",
+              "applicable_conditions": "Domestic offices only; consular fees abroad are separate. Page lists no exemptions.",
+              "official_source_url": "https://dmsu.gov.ua/news/dms/19633.html",
+              "effective_date": "2026-01-01",
+              "verification_date": "2026-11-30",
+              "date_checked": "2026-11-30",
+              "verification_status": "verified"
+            },
+            {
+              "currency": "UAH",
+              "applicant_category": "first_time_foreign_passport_urgent_7_working_days",
+              "application_channel": "domestic_urgent",
+              "amount": 1787,
+              "base_amount": 795,
+              "emergency_surcharge": 992,
+              "total_payable": 1787,
+              "validity_period": "10 years (age 16 and over); 4 years (children under 16)",
+              "discount_eligibility": "Urgent processing within 7 working days (992 UAH administrative service fee + 795 UAH blank); same amount listed for 3 working days in cases set by law.",
+              "applicable_conditions": "Domestic offices only.",
+              "official_source_url": "https://dmsu.gov.ua/news/dms/19633.html",
+              "effective_date": "2026-01-01",
+              "verification_date": "2026-11-30",
+              "date_checked": "2026-11-30",
+              "verification_status": "verified"
+            },
+            {
+              "currency": "UAH",
+              "applicant_category": "foreign_passport_consular_abroad",
+              "application_channel": "consular_overseas",
+              "amount": null,
+              "base_amount": null,
+              "emergency_surcharge": null,
+              "total_payable": null,
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "Consular fees abroad are set separately.",
+              "applicable_conditions": "DMS page states consular fees abroad are separate; no amount was read.",
+              "official_source_url": "https://dmsu.gov.ua/poslugi/dokumenti-dlya-vijzdu-za-kordon/vidacha-pasporta-gromadyanina-ukrajni-dlya-vijzdu-za-kordon.html",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-11-30",
+              "verification_status": "unverified"
+            }
+          ]
+        },
+        "processing_times": {
+          "domestic_normal": "No later than 20 working days from application date",
+          "domestic_urgent": "No later than 7 working days (3 working days in cases set by law)",
+          "consular_overseas": "Not stated on pages read"
+        },
+        "sources": [
+          {
+            "url": "https://dmsu.gov.ua/poslugi/dokumenti-dlya-vijzdu-za-kordon/vidacha-pasporta-gromadyanina-ukrajni-dlya-vijzdu-za-kordon.html",
+            "publisher": "State Migration Service of Ukraine",
+            "page_title": "Issuance of passport of a citizen of Ukraine for travel abroad",
+            "checked_at": "2026-11-30",
+            "claims": [
+              "eligibility",
+              "documents",
+              "steps",
+              "fee",
+              "processing_times"
+            ]
+          },
+          {
+            "url": "https://dmsu.gov.ua/news/dms/19633.html",
+            "publisher": "State Migration Service of Ukraine",
+            "page_title": "From 1 January 2026 blank prices of biometric documents changed (31.12.2025)",
+            "checked_at": "2026-11-30",
+            "claims": [
+              "fee",
+              "effective_date"
+            ]
+          },
+          {
+            "url": "https://mvs.gov.ua/en/news/iak-odnocasno-oformiti-pasportni-dokumenti-sobi-ta-ditiam",
+            "publisher": "Ministry of Internal Affairs of Ukraine",
+            "page_title": "How to issue passport documents for yourself and children at the same time",
+            "checked_at": "2026-11-30",
+            "claims": [
+              "eligibility",
+              "steps"
+            ]
+          }
+        ]
+      },
+      "renewal_reissue": {
+        "availability_status": "available",
+        "eligibility": [
+          {
+            "rule": "Exchange of a passport for travel abroad or reissue after loss or theft is available to citizens; the same 'at most two valid passports' and in-person (14+) rules apply. Documents supporting the reason for exchange are needed in cases listed in the regulation.",
+            "source_url": "https://dmsu.gov.ua/poslugi/dokumenti-dlya-vijzdu-za-kordon/vidacha-pasporta-gromadyanina-ukrajni-dlya-vijzdu-za-kordon.html",
+            "last_reviewed": "2026-11-30"
+          }
+        ],
+        "steps": [
+          {
+            "step": "Apply at the same offices as for a first passport, submitting the exchange or loss documents; the old passport being exchanged is retained (a statement agreeing to return it after annulment is needed if it holds visas or underpins foreign residence permits).",
+            "source_url": "https://dmsu.gov.ua/poslugi/dokumenti-dlya-vijzdu-za-kordon/vidacha-pasporta-gromadyanina-ukrajni-dlya-vijzdu-za-kordon.html"
+          }
+        ],
+        "documents": [
+          {
+            "document_name": "Travel passport being exchanged",
+            "requiredness": "conditional",
+            "conditions": "Required for exchange.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original (retained)",
+            "translation_or_legalisation": "Not applicable",
+            "source_url": "https://dmsu.gov.ua/poslugi/dokumenti-dlya-vijzdu-za-kordon/vidacha-pasporta-gromadyanina-ukrajni-dlya-vijzdu-za-kordon.html",
+            "last_reviewed": "2026-11-30"
+          },
+          {
+            "document_name": "Documents supporting the reason for exchange",
+            "requiredness": "conditional",
+            "conditions": "In the cases listed in clauses 1 and 2 of clause 6 of the Procedure.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://dmsu.gov.ua/poslugi/dokumenti-dlya-vijzdu-za-kordon/vidacha-pasporta-gromadyanina-ukrajni-dlya-vijzdu-za-kordon.html",
+            "last_reviewed": "2026-11-30"
+          },
+          {
+            "document_name": "Written free-form statement about loss or theft",
+            "requiredness": "conditional",
+            "conditions": "For loss or theft; if stolen in Ukraine, also an extract from the Unified Register of Pre-trial Investigations.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://dmsu.gov.ua/poslugi/dokumenti-dlya-vijzdu-za-kordon/vidacha-pasporta-gromadyanina-ukrajni-dlya-vijzdu-za-kordon.html",
+            "last_reviewed": "2026-11-30"
+          },
+          {
+            "document_name": "Application form, Ukrainian passport (14+), birth document, proof of fee payment",
+            "requiredness": "required",
+            "conditions": "Same as first passport.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original",
+            "translation_or_legalisation": "As for first passport",
+            "source_url": "https://dmsu.gov.ua/poslugi/dokumenti-dlya-vijzdu-za-kordon/vidacha-pasporta-gromadyanina-ukrajni-dlya-vijzdu-za-kordon.html",
+            "last_reviewed": "2026-11-30"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://dmsu.gov.ua/poslugi/dokumenti-dlya-vijzdu-za-kordon/vidacha-pasporta-gromadyanina-ukrajni-dlya-vijzdu-za-kordon.html",
+            "publisher": "State Migration Service of Ukraine",
+            "page_title": "Issuance of passport of a citizen of Ukraine for travel abroad",
+            "checked_at": "2026-11-30"
+          }
+        ]
+      }
+    },
+    "sources": [
+      {
+        "url": "https://dmsu.gov.ua/poslugi/dokumenti-dlya-vijzdu-za-kordon/vidacha-pasporta-gromadyanina-ukrajni-dlya-vijzdu-za-kordon.html",
+        "publisher": "State Migration Service of Ukraine",
+        "page_title": "Issuance of passport of a citizen of Ukraine for travel abroad (Ukrainian)",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://dmsu.gov.ua/news/dms/19633.html",
+        "publisher": "State Migration Service of Ukraine",
+        "page_title": "From 1 January 2026 blank prices changed (31.12.2025)",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://dmsu.gov.ua/assets/files/doc/price_2026.pdf",
+        "publisher": "State Migration Service of Ukraine",
+        "page_title": "Price list 2026 (PDF)",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://mvs.gov.ua/en/news/iak-odnocasno-oformiti-pasportni-dokumenti-sobi-ta-ditiam",
+        "publisher": "Ministry of Internal Affairs of Ukraine",
+        "page_title": "How to issue passport documents for yourself and children at the same time",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://mvs.gov.ua/en/news/oformiti-abo-vidnoviti-pasport-bez-cerg-vartist-poslugi",
+        "publisher": "Ministry of Internal Affairs of Ukraine",
+        "page_title": "Issue or renew a passport without queues: the cost of the service",
+        "checked_at": "2026-11-30"
+      }
+    ],
+    "trusted_domains": [
+      "dmsu.gov.ua",
+      "mvs.gov.ua",
+      "mfa.gov.ua"
+    ],
+    "fee_review_notes": [
+      "Domestic first-time fees (1,147 UAH standard / 1,787 UAH urgent) come from the DMS notice dated 31.12.2025 stating they apply from 1 January 2026; confirmed by the DMS 2026 price PDF (first-time set) and the service page. The fee does not vary by age on the pages read.",
+      "The older mvs.gov.ua page (856 / 1,496 UAH, from Resolution 1180 of 1 Nov 2022) is superseded and was not used for amounts.",
+      "Consular fees abroad are stated to be separate and no amount was read, so that record is unverified; this is why the pack is review_pending.",
+      "The DMS service page is in Ukrainian and carries no date; the page and notice were read via automated summary. Wartime rules (for example men of military age abroad) were not read from an official page and are not modelled.",
+      "The Cabinet Resolution 231 text on kmu.gov.ua (1995, 10-year, 2 photos 3.5x4.5) appears outdated and was not used. A passport service portal (pasport.org.ua) was not used because its operator could not be confirmed as official."
+    ]
+  },
+  "ZW": {
+    "country_code": "ZW",
+    "country_name": "Zimbabwe",
+    "authority_name": "Registrar General's Office (passport processing, Harare) / Embassies of Zimbabwe abroad (Ministry of Foreign Affairs and International Trade)",
+    "official_portal_url": "https://zimembassydc.org/passport-information",
+    "rule_pack_status": "review_pending",
+    "last_reviewed": "2026-11-30",
+    "reviewed_by": "Automated research draft - pending human review",
+    "jurisdictions": [
+      {
+        "name": "Overseas (Embassies of Zimbabwe: Washington DC, Berlin, Ottawa, Paris, New Delhi pages read)",
+        "application_channel": "consular",
+        "source_url": "https://zimembassydc.org/passport-information"
+      }
+    ],
+    "age_bands": [
+      {
+        "label": "Minor (under 18, parent or guardian signs Section 5)",
+        "min_age": 0,
+        "max_age": 17,
+        "age_basis_source": "https://zimembassydc.org/passport-information"
+      },
+      {
+        "label": "Adult (18 and over; National ID required from 16)",
+        "min_age": 18,
+        "max_age": null,
+        "age_basis_source": "https://www.zimembassyottawa.com/passport-services"
+      }
+    ],
+    "services": {
+      "first_passport": {
+        "availability_status": "available",
+        "eligibility": [
+          {
+            "rule": "Applicant must be a Zimbabwean national; citizens by registration, citizens by descent and persons born abroad must also provide a citizenship certificate. National ID is required from age 16.",
+            "source_url": "https://zimembassyberlin.gov.zw/?p=793",
+            "last_reviewed": "2026-11-30"
+          },
+          {
+            "rule": "Applicants must attend the embassy in person for fingerprinting and authentication of documents; minors under 18 need a parent or guardian present to sign Section 5.",
+            "source_url": "https://www.zimembassyottawa.com/passport-services",
+            "last_reviewed": "2026-11-30"
+          }
+        ],
+        "steps": [
+          {
+            "step": "Book an appointment with the embassy (online at Washington and Berlin; by email or phone at Paris).",
+            "source_url": "https://zimembassydc.org/passport-information"
+          },
+          {
+            "step": "Attend in person; forms are issued at the embassy (not mailable; downloaded P1 forms not accepted) and fingerprints and document authentication are done.",
+            "source_url": "https://zimembassyberlin.gov.zw/?p=793"
+          },
+          {
+            "step": "Forms, documents and original passport (if any) are sent to a relative in Zimbabwe who submits them to the passport office, pays the processing fee there, and ships the passport to the embassy by courier (Washington and Ottawa). Forms expire 6 months after completion.",
+            "source_url": "https://www.zimembassyottawa.com/passport-services"
+          },
+          {
+            "step": "Domestic application procedure inside Zimbabwe was not read from an official page.",
+            "source_url": "https://zimembassydc.org/passport-information"
+          }
+        ],
+        "documents": [
+          {
+            "document_name": "Long (full) birth certificate",
+            "requiredness": "required",
+            "conditions": "Listed by Zimbabwe embassies for passport applications (pages do not separate first-time from renewal). Ottawa: a short certificate can be upgraded via a written authorisation to a relative for the Registrar of Births in Harare.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original plus two photocopies (Berlin); original plus photocopy (Washington)",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.zimembassyottawa.com/passport-services",
+            "last_reviewed": "2026-11-30"
+          },
+          {
+            "document_name": "Zimbabwean National Identity Card",
+            "requiredness": "conditional",
+            "conditions": "Required for applicants aged 16 and over; driver's licence not accepted. Married women's ID should carry spouse's surname with marriage certificate (New Delhi).",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original plus photocopies",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.zimembassyottawa.com/passport-services",
+            "last_reviewed": "2026-11-30"
+          },
+          {
+            "document_name": "Current or expired passport",
+            "requiredness": "conditional",
+            "conditions": "Listed in the embassy lists (renewal context); presumably not applicable to a first-time applicant but the pages do not say so.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.zimembassyottawa.com/passport-services",
+            "last_reviewed": "2026-11-30"
+          },
+          {
+            "document_name": "Marriage certificate, divorce order or spouse's death certificate",
+            "requiredness": "conditional",
+            "conditions": "Only where applicable.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original plus photocopies",
+            "translation_or_legalisation": "Court orders obtained abroad for identity changes must be authenticated and sealed (Berlin)",
+            "source_url": "https://zimembassyberlin.gov.zw/?p=793",
+            "last_reviewed": "2026-11-30"
+          },
+          {
+            "document_name": "Citizenship certificate",
+            "requiredness": "conditional",
+            "conditions": "For citizens by registration, those with a parent who is a citizen by descent, or those born outside Zimbabwe.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original plus photocopies",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://zimembassyberlin.gov.zw/?p=793",
+            "last_reviewed": "2026-11-30"
+          },
+          {
+            "document_name": "Police report for lost or stolen passport",
+            "requiredness": "conditional",
+            "conditions": "Only for a lost or stolen passport.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.zimembassyottawa.com/passport-services",
+            "last_reviewed": "2026-11-30"
+          },
+          {
+            "document_name": "Parent or legal guardian present to sign Section 5, with their documents",
+            "requiredness": "conditional",
+            "conditions": "For minors under 18 (child must attend in person); Berlin lists parent's residence permit, birth certificate, ID and passport, two copies each. Ottawa also lists adoption order or proof of guardianship where applicable.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original plus two photocopies",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://zimembassyberlin.gov.zw/?p=793",
+            "last_reviewed": "2026-11-30"
+          },
+          {
+            "document_name": "Passport application form (issued by the embassy on arrival)",
+            "requiredness": "required",
+            "conditions": "Issued at the embassy; downloaded P1 forms are not accepted (Berlin). Forms expire 6 months after completion.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original",
+            "translation_or_legalisation": "Not applicable",
+            "source_url": "https://zimembassyberlin.gov.zw/?p=793",
+            "last_reviewed": "2026-11-30"
+          }
+        ],
+        "photo_rules": {
+          "captured_live": false,
+          "details": "Two colour photos 3.5 x 4.5 cm on a white background; dark top; no glasses or jewellery; hair tied back, both ears visible (Ottawa, Paris, Berlin pages). Washington says white or cream clothing not acceptable."
+        },
+        "fees": {
+          "currency": "USD",
+          "fee_records": [
+            {
+              "currency": null,
+              "applicant_category": "standard_adult_passport",
+              "application_channel": "consular_overseas",
+              "amount": null,
+              "base_amount": null,
+              "emergency_surcharge": null,
+              "total_payable": null,
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "Fees differ by mission and are paid partly in Zimbabwe, partly to the embassy.",
+              "applicable_conditions": "No single fee confirmed. Read: Washington US$270 processing + US$45 embassy fee; Berlin EUR 50 embassy + US$170 ordinary / US$250 emergency processing; Ottawa CAD 100 + US$260 (4-5 days); Paris EUR 15 admin; New Delhi fee text not captured. No effective dates stated.",
+              "official_source_url": "https://www.zimembassyottawa.com/passport-services",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-11-30",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": null,
+              "applicant_category": "emergency_express_passport",
+              "application_channel": "consular_overseas",
+              "amount": null,
+              "base_amount": null,
+              "emergency_surcharge": null,
+              "total_payable": null,
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "Fees differ by mission and are paid partly in Zimbabwe, partly to the embassy.",
+              "applicable_conditions": "No single fee confirmed. Read: Washington US$270 processing + US$45 embassy fee; Berlin EUR 50 embassy + US$170 ordinary / US$250 emergency processing; Ottawa CAD 100 + US$260 (4-5 days); Paris EUR 15 admin; New Delhi fee text not captured. No effective dates stated.",
+              "official_source_url": "https://www.zimembassyottawa.com/passport-services",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-11-30",
+              "verification_status": "unverified"
+            }
+          ],
+          "fee_review_notes": [
+            "Currency shown as USD because the embassy pages quote USD; no amount is confirmed."
+          ]
+        },
+        "processing_times": {
+          "consular_overseas": "Ottawa page: passport office processing 4-5 days; other pages state processing is determined in Zimbabwe and give no duration.",
+          "domestic": "Not read"
+        },
+        "sources": [
+          {
+            "url": "https://www.zimembassyottawa.com/passport-services",
+            "publisher": "Embassy of Zimbabwe, Ottawa",
+            "page_title": "Passport Services",
+            "checked_at": "2026-11-30",
+            "claims": [
+              "documents",
+              "steps",
+              "photo",
+              "fee",
+              "processing_times"
+            ]
+          },
+          {
+            "url": "https://zimembassyberlin.gov.zw/?p=793",
+            "publisher": "Embassy of Zimbabwe, Berlin",
+            "page_title": "Passports",
+            "checked_at": "2026-11-30",
+            "claims": [
+              "documents",
+              "steps",
+              "fee",
+              "photo"
+            ]
+          },
+          {
+            "url": "https://zimembassydc.org/passport-information",
+            "publisher": "Embassy of Zimbabwe, Washington DC",
+            "page_title": "Passport Application Requirements",
+            "checked_at": "2026-11-30",
+            "claims": [
+              "documents",
+              "fee",
+              "steps"
+            ]
+          },
+          {
+            "url": "https://zimembassyparis.fr/?p=19",
+            "publisher": "Embassy of Zimbabwe, Paris",
+            "page_title": "Passport Requirements",
+            "checked_at": "2026-11-30",
+            "claims": [
+              "documents",
+              "fee",
+              "photo"
+            ]
+          }
+        ]
+      },
+      "renewal_reissue": {
+        "availability_status": "available",
+        "eligibility": [
+          {
+            "rule": "Renewal is done at the embassy with the current or expired passport; lost or stolen passports require a police report. Passport validity and renewal eligibility rules are not stated on the pages read.",
+            "source_url": "https://zimembassydc.org/passport-information",
+            "last_reviewed": "2026-11-30"
+          }
+        ],
+        "steps": [
+          {
+            "step": "Follow the same embassy process as above: book, attend in person for fingerprints and document authentication, and send forms with the original current or expired passport to a relative in Zimbabwe for submission.",
+            "source_url": "https://zimembassydc.org/passport-information"
+          }
+        ],
+        "documents": [
+          {
+            "document_name": "Current or expired passport",
+            "requiredness": "required",
+            "conditions": "Original must be sent with the forms for renewal.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://zimembassydc.org/passport-information",
+            "last_reviewed": "2026-11-30"
+          },
+          {
+            "document_name": "Long birth certificate, National ID (16+), and applicable marriage/citizenship/police documents",
+            "requiredness": "required",
+            "conditions": "As listed for renewal by Washington, Berlin and New Delhi.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original plus photocopies",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.zimnewdelhi.gov.zw/?p=255",
+            "last_reviewed": "2026-11-30"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://zimembassydc.org/passport-information",
+            "publisher": "Embassy of Zimbabwe, Washington DC",
+            "page_title": "Passport Application Requirements",
+            "checked_at": "2026-11-30"
+          },
+          {
+            "url": "https://www.zimnewdelhi.gov.zw/?p=255",
+            "publisher": "Embassy of Zimbabwe, New Delhi",
+            "page_title": "Consular Services",
+            "checked_at": "2026-11-30"
+          }
+        ]
+      }
+    },
+    "sources": [
+      {
+        "url": "https://www.zimembassyottawa.com/passport-services",
+        "publisher": "Embassy of Zimbabwe, Ottawa",
+        "page_title": "Passport Services",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://zimembassyberlin.gov.zw/?p=793",
+        "publisher": "Embassy of Zimbabwe, Berlin",
+        "page_title": "Passports",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://zimembassydc.org/passport-information",
+        "publisher": "Embassy of Zimbabwe, Washington DC",
+        "page_title": "Passport Application Requirements",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://zimembassyparis.fr/?p=19",
+        "publisher": "Embassy of Zimbabwe, Paris",
+        "page_title": "Passport Requirements",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://www.zimnewdelhi.gov.zw/?p=255",
+        "publisher": "Embassy of Zimbabwe, New Delhi",
+        "page_title": "Consular Services",
+        "checked_at": "2026-11-30"
+      }
+    ],
+    "trusted_domains": [
+      "zimembassydc.org",
+      "zimembassyberlin.gov.zw",
+      "zimembassyottawa.com",
+      "zimembassyparis.fr",
+      "zimnewdelhi.gov.zw",
+      "gov.zw"
+    ],
+    "fee_review_notes": [
+      "No fee is confirmed. Embassy pages give inconsistent amounts (Washington US$270 processing + US$45 embassy; Berlin US$170 ordinary / US$250 emergency + EUR 50; Ottawa US$260 + CAD 100) with no effective dates, so all fee records are unverified with null amounts.",
+      "No domestic Zimbabwe government page (Registrar General / Ministry of Home Affairs) could be read; two gov.zw pages failed (empty or robots blocked). All content is from embassy pages abroad.",
+      "Embassy pages mostly list a single document set and do not separate first-time from renewal applications; Berlin says only to book for a new application. Document requiredness for first-time applicants is therefore partly inferred from the shared list and needs human review.",
+      "Passport validity and eligibility age limits are not stated on the pages read."
+    ]
+  },
+  "ZM": {
+    "country_code": "ZM",
+    "country_name": "Zambia",
+    "authority_name": "Department of National Registration, Passport and Citizenship (DNRPC), Ministry of Home Affairs and Internal Security / Zambian missions abroad (Ministry of Foreign Affairs)",
+    "official_portal_url": "https://eservices.dnrpc.gov.zm/faq",
+    "rule_pack_status": "review_pending",
+    "last_reviewed": "2026-11-30",
+    "reviewed_by": "Automated research draft - pending human review",
+    "jurisdictions": [
+      {
+        "name": "Domestic (DNRPC passport and citizenship offices; GSB online portal)",
+        "application_channel": "domestic",
+        "source_url": "https://eservices.dnrpc.gov.zm/faq"
+      },
+      {
+        "name": "Overseas (Zambian High Commissions and Embassies)",
+        "application_channel": "consular",
+        "source_url": "https://www.zambiaembassy.org/page/passport-application"
+      }
+    ],
+    "age_bands": [
+      {
+        "label": "Minor (under 16)",
+        "min_age": 0,
+        "max_age": 15,
+        "age_basis_source": "https://www.mohais.gov.zm/?page_id=1610"
+      },
+      {
+        "label": "Adult (16 and over)",
+        "min_age": 16,
+        "max_age": null,
+        "age_basis_source": "https://www.mohais.gov.zm/?page_id=1610"
+      }
+    ],
+    "services": {
+      "first_passport": {
+        "availability_status": "available",
+        "eligibility": [
+          {
+            "rule": "Applicants must apply in person at the passport and citizenship office, or the nearest Zambian mission abroad or consulate; an interview is part of the process.",
+            "source_url": "https://www.mohais.gov.zm/?page_id=1610",
+            "last_reviewed": "2026-11-30"
+          },
+          {
+            "rule": "An NRC is needed for adults (age 16 and over); applicants under 16 apply through a biological parent or legal guardian.",
+            "source_url": "https://www.mohais.gov.zm/?page_id=1610",
+            "last_reviewed": "2026-11-30"
+          },
+          {
+            "rule": "The Washington embassy page applies to 'eligible Zambians' resident in the US and its countries of extra accreditation.",
+            "source_url": "https://www.zambiaembassy.org/page/passport-application",
+            "last_reviewed": "2026-11-30"
+          }
+        ],
+        "steps": [
+          {
+            "step": "Visit the passport and citizenship office, the nearest Zambian mission abroad, or a consulate (applicants must attend in person).",
+            "source_url": "https://www.mohais.gov.zm/?page_id=1610"
+          },
+          {
+            "step": "Complete the forms and make payment (DNRPC FAQ: apply online on the Government Service Bus (GSB) portal, upload scanned documents and pay the fee online).",
+            "source_url": "https://eservices.dnrpc.gov.zm/faq"
+          },
+          {
+            "step": "Attend an interview / biometric capture at a DNRPC office on a scheduled appointment.",
+            "source_url": "https://eservices.dnrpc.gov.zm/faq"
+          },
+          {
+            "step": "Submit the application and track it using the reference number.",
+            "source_url": "https://eservices.dnrpc.gov.zm/faq"
+          },
+          {
+            "step": "Collect the passport in person with the NRC and acknowledgment slip; the FAQ says passports uncollected after 6 months may be destroyed.",
+            "source_url": "https://eservices.dnrpc.gov.zm/faq"
+          },
+          {
+            "step": "Overseas (Washington): request forms by email or mail, receive the package, attend a consular interview and pay fees in USD.",
+            "source_url": "https://www.zambiaembassy.org/page/passport-application"
+          }
+        ],
+        "documents": [
+          {
+            "document_name": "Passport bar code form",
+            "requiredness": "required",
+            "conditions": "Per the Ministry page, applicants 16+ complete the bar code form. The DNRPC FAQ describes an online form on the Government Service Bus (GSB) portal.",
+            "accepted_alternatives": [
+              "Online application form on the GSB portal (DNRPC FAQ)"
+            ],
+            "original_or_copy": "Original completed form",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.mohais.gov.zm/?page_id=1610",
+            "last_reviewed": "2026-11-30"
+          },
+          {
+            "document_name": "Form A (passport application)",
+            "requiredness": "required",
+            "conditions": "Applicants aged 16 and over.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original completed form",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.mohais.gov.zm/?page_id=1610",
+            "last_reviewed": "2026-11-30"
+          },
+          {
+            "document_name": "Affidavit Form N",
+            "requiredness": "required",
+            "conditions": "Applicants aged 16 and over.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original completed form",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.mohais.gov.zm/?page_id=1610",
+            "last_reviewed": "2026-11-30"
+          },
+          {
+            "document_name": "Two passport-size photographs, white background",
+            "requiredness": "required",
+            "conditions": "One photo must be endorsed by a recommender who has known the applicant for at least 2 years and is not a family member (DNRPC: professional of standing, not a relative).",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original photographs",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.mohais.gov.zm/?page_id=1610",
+            "last_reviewed": "2026-11-30"
+          },
+          {
+            "document_name": "National Registration Card (NRC) - photocopy",
+            "requiredness": "required",
+            "conditions": "DNRPC FAQ says a certified NRC copy is uploaded when applying online.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Photocopy certified as true copy by a Commissioner of Oaths",
+            "translation_or_legalisation": "Certification by Commissioner of Oaths",
+            "source_url": "https://www.mohais.gov.zm/?page_id=1610",
+            "last_reviewed": "2026-11-30"
+          },
+          {
+            "document_name": "Birth certificate - copy",
+            "requiredness": "required",
+            "conditions": "Certified copy (DNRPC FAQ: certified birth certificate).",
+            "accepted_alternatives": [],
+            "original_or_copy": "Photocopy certified as true copy by a Commissioner of Oaths",
+            "translation_or_legalisation": "Certification by Commissioner of Oaths",
+            "source_url": "https://www.mohais.gov.zm/?page_id=1610",
+            "last_reviewed": "2026-11-30"
+          },
+          {
+            "document_name": "Details of any previous passport",
+            "requiredness": "conditional",
+            "conditions": "Only if the applicant held a previous passport.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.mohais.gov.zm/?page_id=1610",
+            "last_reviewed": "2026-11-30"
+          },
+          {
+            "document_name": "Marriage certificate - copy (or affidavit if certificate unavailable)",
+            "requiredness": "conditional",
+            "conditions": "Married applicants; DNRPC FAQ lists it where a name is being changed.",
+            "accepted_alternatives": [
+              "Affidavit if the certificate is unavailable"
+            ],
+            "original_or_copy": "Photocopy certified by a Commissioner of Oaths",
+            "translation_or_legalisation": "Certification by Commissioner of Oaths",
+            "source_url": "https://www.mohais.gov.zm/?page_id=1610",
+            "last_reviewed": "2026-11-30"
+          },
+          {
+            "document_name": "Minors under 16: Form B, affidavit Form M and bar code form completed by parent or legal guardian",
+            "requiredness": "conditional",
+            "conditions": "Only for applicants under 16.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original completed forms",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.mohais.gov.zm/?page_id=1610",
+            "last_reviewed": "2026-11-30"
+          },
+          {
+            "document_name": "Minors under 16: photocopies of parent's or guardian's NRC and passport",
+            "requiredness": "conditional",
+            "conditions": "Only for applicants under 16; parents' marriage certificate where necessary.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Photocopies certified by a Commissioner of Oaths",
+            "translation_or_legalisation": "Certification by Commissioner of Oaths",
+            "source_url": "https://www.mohais.gov.zm/?page_id=1610",
+            "last_reviewed": "2026-11-30"
+          },
+          {
+            "document_name": "Deed poll or statutory declaration (cap 126) for name change; court, adoption and welfare documents for adoptees",
+            "requiredness": "conditional",
+            "conditions": "Only for name change or adoption.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Copy",
+            "translation_or_legalisation": "Certification by Commissioner of Oaths",
+            "source_url": "https://www.mohais.gov.zm/?page_id=1610",
+            "last_reviewed": "2026-11-30"
+          },
+          {
+            "document_name": "Biometric capture appointment confirmation",
+            "requiredness": "unknown",
+            "conditions": "DNRPC FAQ says biometrics are captured at a DNRPC office on a scheduled appointment after online application; the Ministry page says the service is not online. Not reconciled.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://eservices.dnrpc.gov.zm/faq",
+            "last_reviewed": "2026-11-30"
+          }
+        ],
+        "photo_rules": {
+          "captured_live": false,
+          "details": "Two passport-size photos with white background supplied by applicant, one endorsed by a recommender. Minors: 38mm x 51mm or 51mm x 64mm (Ministry page). Biometrics are captured at the DNRPC appointment per the FAQ."
+        },
+        "fees": {
+          "currency": "ZMW",
+          "fee_records": [
+            {
+              "currency": "ZMW",
+              "amount": 320,
+              "base_amount": 320,
+              "emergency_surcharge": 0,
+              "total_payable": 320,
+              "applicant_category": "ordinary_32_page",
+              "application_channel": "domestic_standard",
+              "validity_period": "10_years_adults_5_years_children",
+              "discount_eligibility": "None stated",
+              "applicable_conditions": "32-page ordinary passport. Fee shown as 'K320'; K read as Zambian kwacha. Validity per Ministry page: 10 years adults, 5 years children.",
+              "official_source_url": "https://eservices.dnrpc.gov.zm/faq",
+              "effective_date": null,
+              "verification_date": "2026-11-30",
+              "date_checked": "2026-11-30",
+              "verification_status": "verified"
+            },
+            {
+              "currency": "ZMW",
+              "amount": 520,
+              "base_amount": 520,
+              "emergency_surcharge": 0,
+              "total_payable": 520,
+              "applicant_category": "ordinary_48_page",
+              "application_channel": "domestic_standard",
+              "validity_period": "10_years_adults_5_years_children",
+              "discount_eligibility": "None stated",
+              "applicable_conditions": "48-page ordinary passport ('K520').",
+              "official_source_url": "https://eservices.dnrpc.gov.zm/faq",
+              "effective_date": null,
+              "verification_date": "2026-11-30",
+              "date_checked": "2026-11-30",
+              "verification_status": "verified"
+            },
+            {
+              "currency": "ZMW",
+              "amount": 520,
+              "base_amount": 320,
+              "emergency_surcharge": 200,
+              "total_payable": 520,
+              "applicant_category": "ordinary_32_page",
+              "application_channel": "domestic_express",
+              "validity_period": "10_years_adults_5_years_children",
+              "discount_eligibility": "Express service (3-5 working days)",
+              "applicable_conditions": "32-page standard fee K320 plus additional K200 express fee.",
+              "official_source_url": "https://eservices.dnrpc.gov.zm/faq",
+              "effective_date": null,
+              "verification_date": "2026-11-30",
+              "date_checked": "2026-11-30",
+              "verification_status": "verified"
+            },
+            {
+              "currency": "ZMW",
+              "amount": 720,
+              "base_amount": 520,
+              "emergency_surcharge": 200,
+              "total_payable": 720,
+              "applicant_category": "ordinary_48_page",
+              "application_channel": "domestic_express",
+              "validity_period": "10_years_adults_5_years_children",
+              "discount_eligibility": "Express service (3-5 working days)",
+              "applicable_conditions": "48-page standard fee K520 plus additional K200 express fee.",
+              "official_source_url": "https://eservices.dnrpc.gov.zm/faq",
+              "effective_date": null,
+              "verification_date": "2026-11-30",
+              "date_checked": "2026-11-30",
+              "verification_status": "verified"
+            },
+            {
+              "currency": "USD",
+              "amount": 80,
+              "base_amount": 80,
+              "emergency_surcharge": 0,
+              "total_payable": 80,
+              "applicant_category": "ordinary_32_page",
+              "application_channel": "consular_washington_dc",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "None stated",
+              "applicable_conditions": "Embassy of Zambia, Washington DC fee list; paid at consular interview. Page gives no validity.",
+              "official_source_url": "https://www.zambiaembassy.org/page/passport-application",
+              "effective_date": null,
+              "verification_date": "2026-11-30",
+              "date_checked": "2026-11-30",
+              "verification_status": "verified"
+            },
+            {
+              "currency": "USD",
+              "amount": 100,
+              "base_amount": 100,
+              "emergency_surcharge": 0,
+              "total_payable": 100,
+              "applicant_category": "ordinary_48_page",
+              "application_channel": "consular_washington_dc",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "None stated",
+              "applicable_conditions": "Embassy of Zambia, Washington DC fee list.",
+              "official_source_url": "https://www.zambiaembassy.org/page/passport-application",
+              "effective_date": null,
+              "verification_date": "2026-11-30",
+              "date_checked": "2026-11-30",
+              "verification_status": "verified"
+            },
+            {
+              "currency": null,
+              "amount": null,
+              "base_amount": null,
+              "emergency_surcharge": null,
+              "total_payable": null,
+              "applicant_category": "ordinary_adult_passport",
+              "application_channel": "consular_overseas_other_missions",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "Overseas fees are set per mission in local currency.",
+              "applicable_conditions": "No single overseas fee. Only Washington (USD) was read as a current page; Stockholm (SEK) and Tokyo (JPY) pages are undated/old and not used as verified.",
+              "official_source_url": "https://www.zambiaembassy.org/page/passport-application",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-11-30",
+              "verification_status": "unverified"
+            }
+          ]
+        },
+        "processing_times": {
+          "domestic_normal": "2-3 weeks (DNRPC FAQ)",
+          "domestic_urgent": "3-5 working days with additional K200 (DNRPC FAQ)",
+          "consular_overseas": "Not stated on Washington page; older Stockholm (90 days) and Tokyo (30 days) pages not treated as verified."
+        },
+        "sources": [
+          {
+            "url": "https://www.mohais.gov.zm/?page_id=1610",
+            "publisher": "Ministry of Home Affairs and Internal Security, Zambia",
+            "page_title": "Passport Service (Department of National Registration, Passport and Citizenship)",
+            "checked_at": "2026-11-30",
+            "claims": [
+              "fees",
+              "eligibility",
+              "steps",
+              "documents",
+              "validity",
+              "photo_rules"
+            ]
+          },
+          {
+            "url": "https://eservices.dnrpc.gov.zm/faq",
+            "publisher": "Department of National Registration, Passport and Citizenship (DNRPC), Zambia",
+            "page_title": "FAQ",
+            "checked_at": "2026-11-30",
+            "claims": [
+              "fees",
+              "steps",
+              "documents",
+              "processing_times"
+            ]
+          },
+          {
+            "url": "https://www.zambiaembassy.org/page/passport-application",
+            "publisher": "Embassy of the Republic of Zambia, Washington DC",
+            "page_title": "Passport Application",
+            "checked_at": "2026-11-30",
+            "claims": [
+              "fees",
+              "steps",
+              "eligibility"
+            ]
+          },
+          {
+            "url": "https://zambiaembassy.se/wp-content/uploads/2019/05/PROCEDURE-FOR-APPLYING-FOR-ZAMBIAN-PASSPORT-AND-TRAVEL-DOCUMENT-OF-IDENTITY.pdf",
+            "publisher": "Zambian Embassy, Stockholm",
+            "page_title": "Procedure for applying for Zambian passport and Travel Document of Identity (2019 upload)",
+            "checked_at": "2026-11-30",
+            "claims": [
+              "documents_reference_only"
+            ]
+          },
+          {
+            "url": "https://www.zambia.or.jp/visa4.html",
+            "publisher": "Embassy of the Republic of Zambia, Tokyo",
+            "page_title": "Passport information",
+            "checked_at": "2026-11-30",
+            "claims": [
+              "documents_reference_only"
+            ]
+          }
+        ]
+      },
+      "renewal_reissue": {
+        "availability_status": "available",
+        "eligibility": [
+          {
+            "rule": "Renewals follow the same process as first applications; no separate renewal fee is listed.",
+            "source_url": "https://www.mohais.gov.zm/?page_id=1610",
+            "last_reviewed": "2026-11-30"
+          },
+          {
+            "rule": "The current passport is required when renewing (DNRPC FAQ).",
+            "source_url": "https://eservices.dnrpc.gov.zm/faq",
+            "last_reviewed": "2026-11-30"
+          }
+        ],
+        "steps": [
+          {
+            "step": "Follow the same process as a first application (in person at the passport office or mission; online forms via GSB portal per DNRPC FAQ).",
+            "source_url": "https://www.mohais.gov.zm/?page_id=1610"
+          },
+          {
+            "step": "Present the current passport with the application; for a lost passport provide a police report and sworn affidavit (Form L for applicants under 16).",
+            "source_url": "https://www.mohais.gov.zm/?page_id=1610"
+          },
+          {
+            "step": "Overseas (Washington): request forms by email or mail; lost passport penalty is USD 20.",
+            "source_url": "https://www.zambiaembassy.org/page/passport-application"
+          }
+        ],
+        "documents": [
+          {
+            "document_name": "Current passport (details or copy)",
+            "requiredness": "required",
+            "conditions": "Required for renewals per DNRPC FAQ; Ministry page asks for details of any previous passport.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://eservices.dnrpc.gov.zm/faq",
+            "last_reviewed": "2026-11-30"
+          },
+          {
+            "document_name": "Forms, photos, NRC and birth certificate as for first application",
+            "requiredness": "required",
+            "conditions": "Ministry page says renewal follows the first-application process.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Certified copies",
+            "translation_or_legalisation": "Certification by Commissioner of Oaths",
+            "source_url": "https://www.mohais.gov.zm/?page_id=1610",
+            "last_reviewed": "2026-11-30"
+          },
+          {
+            "document_name": "Police report on the loss",
+            "requiredness": "conditional",
+            "conditions": "Only if the passport was lost.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.mohais.gov.zm/?page_id=1610",
+            "last_reviewed": "2026-11-30"
+          },
+          {
+            "document_name": "Sworn affidavit explaining the loss",
+            "requiredness": "conditional",
+            "conditions": "Only if the passport was lost.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.mohais.gov.zm/?page_id=1610",
+            "last_reviewed": "2026-11-30"
+          },
+          {
+            "document_name": "Form L (lost passport description)",
+            "requiredness": "conditional",
+            "conditions": "Ministry page lists it for lost passports of applicants under 16.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.mohais.gov.zm/?page_id=1610",
+            "last_reviewed": "2026-11-30"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.mohais.gov.zm/?page_id=1610",
+            "publisher": "Ministry of Home Affairs and Internal Security, Zambia",
+            "page_title": "Passport Service (Department of National Registration, Passport and Citizenship)",
+            "checked_at": "2026-11-30",
+            "claims": [
+              "fees",
+              "eligibility",
+              "steps",
+              "documents",
+              "validity",
+              "photo_rules"
+            ]
+          },
+          {
+            "url": "https://eservices.dnrpc.gov.zm/faq",
+            "publisher": "Department of National Registration, Passport and Citizenship (DNRPC), Zambia",
+            "page_title": "FAQ",
+            "checked_at": "2026-11-30",
+            "claims": [
+              "fees",
+              "steps",
+              "documents",
+              "processing_times"
+            ]
+          },
+          {
+            "url": "https://www.zambiaembassy.org/page/passport-application",
+            "publisher": "Embassy of the Republic of Zambia, Washington DC",
+            "page_title": "Passport Application",
+            "checked_at": "2026-11-30",
+            "claims": [
+              "fees",
+              "steps",
+              "eligibility"
+            ]
+          }
+        ]
+      }
+    },
+    "sources": [
+      {
+        "url": "https://www.mohais.gov.zm/?page_id=1610",
+        "publisher": "Ministry of Home Affairs and Internal Security, Zambia",
+        "page_title": "Passport Service (Department of National Registration, Passport and Citizenship)",
+        "checked_at": "2026-11-30",
+        "claims": [
+          "fees",
+          "eligibility",
+          "steps",
+          "documents",
+          "validity",
+          "photo_rules"
+        ]
+      },
+      {
+        "url": "https://eservices.dnrpc.gov.zm/faq",
+        "publisher": "Department of National Registration, Passport and Citizenship (DNRPC), Zambia",
+        "page_title": "FAQ",
+        "checked_at": "2026-11-30",
+        "claims": [
+          "fees",
+          "steps",
+          "documents",
+          "processing_times"
+        ]
+      },
+      {
+        "url": "https://www.zambiaembassy.org/page/passport-application",
+        "publisher": "Embassy of the Republic of Zambia, Washington DC",
+        "page_title": "Passport Application",
+        "checked_at": "2026-11-30",
+        "claims": [
+          "fees",
+          "steps",
+          "eligibility"
+        ]
+      },
+      {
+        "url": "https://zambiaembassy.se/wp-content/uploads/2019/05/PROCEDURE-FOR-APPLYING-FOR-ZAMBIAN-PASSPORT-AND-TRAVEL-DOCUMENT-OF-IDENTITY.pdf",
+        "publisher": "Zambian Embassy, Stockholm",
+        "page_title": "Procedure for applying for Zambian passport and Travel Document of Identity (2019 upload)",
+        "checked_at": "2026-11-30",
+        "claims": [
+          "documents_reference_only"
+        ]
+      },
+      {
+        "url": "https://www.zambia.or.jp/visa4.html",
+        "publisher": "Embassy of the Republic of Zambia, Tokyo",
+        "page_title": "Passport information",
+        "checked_at": "2026-11-30",
+        "claims": [
+          "documents_reference_only"
+        ]
+      }
+    ],
+    "trusted_domains": [
+      "mohais.gov.zm",
+      "dnrpc.gov.zm",
+      "zambiaembassy.org",
+      "mofaic.gov.zm",
+      "zambiaimmigration.gov.zm",
+      "grz.gov.zm"
+    ],
+    "notes": [
+      "Ministry page and DNRPC FAQ differ: Ministry says the service is not online; DNRPC FAQ says applications are online via the GSB portal. Both are shown, not reconciled."
+    ],
+    "fee_review_notes": [
+      "Domestic fees (K320 32-page, K520 48-page, K200 express) are stated on two official pages (mohais.gov.zm and eservices.dnrpc.gov.zm); neither gives an effective date, so effective_date is null. Currency printed as 'K', read as ZMW.",
+      "Passport validity (10 years adults, 5 years children) comes from the Ministry page only; the FAQ does not state it. Fee records carry that text for validity.",
+      "Overseas fees vary by mission. Only Washington DC (USD 80/100) is recorded as verified; Stockholm (SEK, 2019 upload) and Tokyo (JPY, undated) pages disagree on age cut-offs (under 10 vs under 16) and processing times and were used only as reference, hence an unverified overseas placeholder record and review_pending status.",
+      "Child fee, 'minor under 16' fee differences and any renewal-specific fee are not stated. The mofaic.gov.zm diaspora guidelines PDF and missions.grz.gov.zm passport page gave no usable content / could not be read."
+    ]
+  },
+  "CM": {
+    "country_code": "CM",
+    "country_name": "Cameroon",
+    "authority_name": "Direction Generale de la Surete Nationale (DGSN), Delegation Generale a la Surete Nationale / Cameroonian embassies and consulates abroad",
+    "official_portal_url": "https://www.dgsn.cm/wp-content/uploads/2025/05/Depliant-Passport-2025.pdf",
+    "rule_pack_status": "review_pending",
+    "last_reviewed": "2026-11-30",
+    "reviewed_by": "Automated research draft - pending human review",
+    "jurisdictions": [
+      {
+        "name": "Domestic (police enrollment centres in the 10 regional capitals, National Passport Production Center Yaounde, Border Police Directorate)",
+        "application_channel": "domestic",
+        "source_url": "https://www.dgsn.cm/wp-content/uploads/2025/05/Depliant-Passport-2025.pdf"
+      },
+      {
+        "name": "Overseas (Cameroonian embassies and consulates)",
+        "application_channel": "consular",
+        "source_url": "https://www.dgsn.cm/wp-content/uploads/2025/05/Depliant-Passport-2025.pdf"
+      }
+    ],
+    "age_bands": [
+      {
+        "label": "Minor (under 21, parental authorization needed)",
+        "min_age": 0,
+        "max_age": 20,
+        "age_basis_source": "https://www.dgsn.cm/wp-content/uploads/2025/05/Depliant-Passport-2025.pdf"
+      },
+      {
+        "label": "Adult (21 and over)",
+        "min_age": 21,
+        "max_age": null,
+        "age_basis_source": "https://www.dgsn.cm/wp-content/uploads/2025/05/Depliant-Passport-2025.pdf"
+      }
+    ],
+    "services": {
+      "first_passport": {
+        "availability_status": "available",
+        "eligibility": [
+          {
+            "rule": "Ordinary passport applicants over 15 must provide a CNI; minors under 21 need parental authorization.",
+            "source_url": "https://www.dgsn.cm/wp-content/uploads/2025/05/Depliant-Passport-2025.pdf",
+            "last_reviewed": "2026-11-30"
+          },
+          {
+            "rule": "Applicant enrolls in person (photo, fingerprints, signature and height captured) at a police enrollment centre in Cameroon or at an embassy or consulate abroad, after online pre-enrollment.",
+            "source_url": "https://www.dgsn.cm/wp-content/uploads/2025/05/Depliant-Passport-2025.pdf",
+            "last_reviewed": "2026-11-30"
+          }
+        ],
+        "steps": [
+          {
+            "step": "Online pre-enrollment at www.passcam.cm: choose language, enter email or phone code, select 'Nouvelle demande', complete the form.",
+            "source_url": "https://www.dgsn.cm/wp-content/uploads/2025/05/Depliant-Passport-2025.pdf"
+          },
+          {
+            "step": "Pay online (Yoomee, MTN Mobile Money, Orange Money, Yup, Express Union or credit card), choose an enrollment place and date, print the PDF form. Enrollment date can be changed once.",
+            "source_url": "https://www.dgsn.cm/wp-content/uploads/2025/05/Depliant-Passport-2025.pdf"
+          },
+          {
+            "step": "Physical enrollment: bring printed form, certified copies and originals; officers verify the file and capture photo, fingerprints, signature and height; you receive a receipt.",
+            "source_url": "https://www.dgsn.cm/wp-content/uploads/2025/05/Depliant-Passport-2025.pdf"
+          },
+          {
+            "step": "Passport produced within 48 hours after enrollment if not rejected; notified by SMS or email, then collect in person at the enrollment centre after identity check (a third party needs a legalized proxy). Uncollected passports return to the Border Police six months after production.",
+            "source_url": "https://www.dgsn.cm/wp-content/uploads/2025/05/Depliant-Passport-2025.pdf"
+          },
+          {
+            "step": "In Cameroon, enrollment is at police commissariats in the 10 regional capitals, the National Passport Production Center in Yaounde and the Border Police Directorate; abroad at embassies and consulates.",
+            "source_url": "https://www.dgsn.cm/wp-content/uploads/2025/05/Depliant-Passport-2025.pdf"
+          }
+        ],
+        "documents": [
+          {
+            "document_name": "Pre-enrollment receipt (recepisse printed during online pre-enrollment)",
+            "requiredness": "required",
+            "conditions": "Printed after online pre-enrollment and payment.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Printed original",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.dgsn.cm/wp-content/uploads/2025/05/Depliant-Passport-2025.pdf",
+            "last_reviewed": "2026-11-30"
+          },
+          {
+            "document_name": "Birth certificate - certified photocopy",
+            "requiredness": "required",
+            "conditions": "First request.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Certified photocopy (originals also brought to enrollment)",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.dgsn.cm/wp-content/uploads/2025/05/Depliant-Passport-2025.pdf",
+            "last_reviewed": "2026-11-30"
+          },
+          {
+            "document_name": "National identity card (CNI) - certified photocopy",
+            "requiredness": "conditional",
+            "conditions": "Required for applicants over 15.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Certified photocopy",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.dgsn.cm/wp-content/uploads/2025/05/Depliant-Passport-2025.pdf",
+            "last_reviewed": "2026-11-30"
+          },
+          {
+            "document_name": "Proof of profession",
+            "requiredness": "conditional",
+            "conditions": "If applicable.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.dgsn.cm/wp-content/uploads/2025/05/Depliant-Passport-2025.pdf",
+            "last_reviewed": "2026-11-30"
+          },
+          {
+            "document_name": "Marriage certificate - certified photocopy",
+            "requiredness": "conditional",
+            "conditions": "If applicable.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Certified photocopy",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.dgsn.cm/wp-content/uploads/2025/05/Depliant-Passport-2025.pdf",
+            "last_reviewed": "2026-11-30"
+          },
+          {
+            "document_name": "Parental authorization from a parent, legal guardian or duly legalized proxy",
+            "requiredness": "conditional",
+            "conditions": "Minors under 21.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Proxy must be duly legalized",
+            "source_url": "https://www.dgsn.cm/wp-content/uploads/2025/05/Depliant-Passport-2025.pdf",
+            "last_reviewed": "2026-11-30"
+          },
+          {
+            "document_name": "CNI of parent, guardian or proxy - certified photocopy",
+            "requiredness": "conditional",
+            "conditions": "Minors under 21.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Certified photocopy",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.dgsn.cm/wp-content/uploads/2025/05/Depliant-Passport-2025.pdf",
+            "last_reviewed": "2026-11-30"
+          }
+        ],
+        "photo_rules": {
+          "captured_live": true,
+          "details": "Photo, fingerprints, signature and height are captured live at physical enrollment; the leaflet gives no photo specifications."
+        },
+        "fees": {
+          "currency": "XAF",
+          "fee_records": [
+            {
+              "currency": "XAF",
+              "amount": 110000,
+              "base_amount": 110000,
+              "emergency_surcharge": 0,
+              "total_payable": 110000,
+              "applicant_category": "ordinary_passport_all_applicants",
+              "application_channel": "domestic_and_enrollment_centres",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "Diplomatic and service passports are free (DGSN leaflet).",
+              "applicable_conditions": "Ordinary passport fee 'Frais de passeport : 110.000 FCFA' (DGSN leaflet, 2025). MINFI page states stamp duty on delivery, renewal and extension of ordinary passports rose from 75,000 to 110,000 FCFA effective 1 July 2021 (ordinance of 7 June 2021). Currency XAF (FCFA).",
+              "official_source_url": "https://www.dgsn.cm/wp-content/uploads/2025/05/Depliant-Passport-2025.pdf",
+              "effective_date": "2021-07-01",
+              "verification_date": "2026-11-30",
+              "date_checked": "2026-11-30",
+              "verification_status": "verified"
+            },
+            {
+              "currency": null,
+              "amount": null,
+              "base_amount": null,
+              "emergency_surcharge": null,
+              "total_payable": null,
+              "applicant_category": "ordinary_passport_all_applicants",
+              "application_channel": "consular_overseas",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "Not stated",
+              "applicable_conditions": "Leaflet says enrollment abroad is at embassies and consulates but does not state whether the fee is the same or whether any consular surcharge applies.",
+              "official_source_url": "https://www.dgsn.cm/wp-content/uploads/2025/05/Depliant-Passport-2025.pdf",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-11-30",
+              "verification_status": "unverified"
+            }
+          ]
+        },
+        "processing_times": {
+          "domestic_normal": "Produced within 48 hours after enrollment if no rejection (DGSN leaflet).",
+          "consular_overseas": "Not stated."
+        },
+        "sources": [
+          {
+            "url": "https://www.dgsn.cm/wp-content/uploads/2025/05/Depliant-Passport-2025.pdf",
+            "publisher": "Direction Generale de la Surete Nationale (DGSN), Cameroon",
+            "page_title": "Depliant Passport 2025 (passport leaflet)",
+            "checked_at": "2026-11-30",
+            "claims": [
+              "eligibility",
+              "steps",
+              "documents",
+              "fees",
+              "processing_times"
+            ]
+          },
+          {
+            "url": "https://minfi.gov.cm/augmentation-du-prix-du-passeport-les-explications-du-minfi-devant-le-parlement/",
+            "publisher": "Ministere des Finances (MINFI), Cameroon",
+            "page_title": "Augmentation du prix du passeport : les explications du MINFI devant le Parlement",
+            "checked_at": "2026-11-30",
+            "claims": [
+              "fees",
+              "effective_date"
+            ]
+          }
+        ]
+      },
+      "renewal_reissue": {
+        "availability_status": "available",
+        "eligibility": [
+          {
+            "rule": "Renewal uses the same pre-enrollment and physical enrollment process; the leaflet lists a separate renewal document set.",
+            "source_url": "https://www.dgsn.cm/wp-content/uploads/2025/05/Depliant-Passport-2025.pdf",
+            "last_reviewed": "2026-11-30"
+          },
+          {
+            "rule": "MINFI states the 110,000 FCFA stamp duty covers delivery, renewal and extension of ordinary passports.",
+            "source_url": "https://minfi.gov.cm/augmentation-du-prix-du-passeport-les-explications-du-minfi-devant-le-parlement/",
+            "last_reviewed": "2026-11-30"
+          }
+        ],
+        "steps": [
+          {
+            "step": "Online pre-enrollment at www.passcam.cm: choose language, enter email or phone code, select 'Nouvelle demande', complete the form.",
+            "source_url": "https://www.dgsn.cm/wp-content/uploads/2025/05/Depliant-Passport-2025.pdf"
+          },
+          {
+            "step": "Pay online (Yoomee, MTN Mobile Money, Orange Money, Yup, Express Union or credit card), choose an enrollment place and date, print the PDF form. Enrollment date can be changed once.",
+            "source_url": "https://www.dgsn.cm/wp-content/uploads/2025/05/Depliant-Passport-2025.pdf"
+          },
+          {
+            "step": "Physical enrollment: bring printed form, certified copies and originals; officers verify the file and capture photo, fingerprints, signature and height; you receive a receipt.",
+            "source_url": "https://www.dgsn.cm/wp-content/uploads/2025/05/Depliant-Passport-2025.pdf"
+          },
+          {
+            "step": "Passport produced within 48 hours after enrollment if not rejected; notified by SMS or email, then collect in person at the enrollment centre after identity check (a third party needs a legalized proxy). Uncollected passports return to the Border Police six months after production.",
+            "source_url": "https://www.dgsn.cm/wp-content/uploads/2025/05/Depliant-Passport-2025.pdf"
+          }
+        ],
+        "documents": [
+          {
+            "document_name": "Pre-enrollment receipt",
+            "requiredness": "required",
+            "conditions": "Printed during online pre-enrollment.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Printed original",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.dgsn.cm/wp-content/uploads/2025/05/Depliant-Passport-2025.pdf",
+            "last_reviewed": "2026-11-30"
+          },
+          {
+            "document_name": "Previous passport - photocopy",
+            "requiredness": "conditional",
+            "conditions": "Photocopy of previous passport, or a declaration of loss or theft showing the passport number.",
+            "accepted_alternatives": [
+              "Declaration of loss or theft with passport number"
+            ],
+            "original_or_copy": "Photocopy",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.dgsn.cm/wp-content/uploads/2025/05/Depliant-Passport-2025.pdf",
+            "last_reviewed": "2026-11-30"
+          },
+          {
+            "document_name": "CNI - certified photocopy",
+            "requiredness": "required",
+            "conditions": "Renewal list.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Certified photocopy",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.dgsn.cm/wp-content/uploads/2025/05/Depliant-Passport-2025.pdf",
+            "last_reviewed": "2026-11-30"
+          },
+          {
+            "document_name": "Birth certificate - certified photocopy",
+            "requiredness": "required",
+            "conditions": "Renewal list.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Certified photocopy",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.dgsn.cm/wp-content/uploads/2025/05/Depliant-Passport-2025.pdf",
+            "last_reviewed": "2026-11-30"
+          },
+          {
+            "document_name": "Marriage certificate - certified photocopy",
+            "requiredness": "conditional",
+            "conditions": "If applicable.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Certified photocopy",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.dgsn.cm/wp-content/uploads/2025/05/Depliant-Passport-2025.pdf",
+            "last_reviewed": "2026-11-30"
+          },
+          {
+            "document_name": "Proof of profession",
+            "requiredness": "conditional",
+            "conditions": "If applicable.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.dgsn.cm/wp-content/uploads/2025/05/Depliant-Passport-2025.pdf",
+            "last_reviewed": "2026-11-30"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.dgsn.cm/wp-content/uploads/2025/05/Depliant-Passport-2025.pdf",
+            "publisher": "Direction Generale de la Surete Nationale (DGSN), Cameroon",
+            "page_title": "Depliant Passport 2025 (passport leaflet)",
+            "checked_at": "2026-11-30",
+            "claims": [
+              "eligibility",
+              "steps",
+              "documents",
+              "fees",
+              "processing_times"
+            ]
+          },
+          {
+            "url": "https://minfi.gov.cm/augmentation-du-prix-du-passeport-les-explications-du-minfi-devant-le-parlement/",
+            "publisher": "Ministere des Finances (MINFI), Cameroon",
+            "page_title": "Augmentation du prix du passeport : les explications du MINFI devant le Parlement",
+            "checked_at": "2026-11-30",
+            "claims": [
+              "fees",
+              "effective_date"
+            ]
+          }
+        ]
+      }
+    },
+    "sources": [
+      {
+        "url": "https://www.dgsn.cm/wp-content/uploads/2025/05/Depliant-Passport-2025.pdf",
+        "publisher": "Direction Generale de la Surete Nationale (DGSN), Cameroon",
+        "page_title": "Depliant Passport 2025 (passport leaflet)",
+        "checked_at": "2026-11-30",
+        "claims": [
+          "eligibility",
+          "steps",
+          "documents",
+          "fees",
+          "processing_times"
+        ]
+      },
+      {
+        "url": "https://minfi.gov.cm/augmentation-du-prix-du-passeport-les-explications-du-minfi-devant-le-parlement/",
+        "publisher": "Ministere des Finances (MINFI), Cameroon",
+        "page_title": "Augmentation du prix du passeport : les explications du MINFI devant le Parlement",
+        "checked_at": "2026-11-30",
+        "claims": [
+          "fees",
+          "effective_date"
+        ]
+      }
+    ],
+    "trusted_domains": [
+      "dgsn.cm",
+      "minfi.gov.cm",
+      "prc.cm",
+      "passcam.cm"
+    ],
+    "notes": [
+      "Online pre-enrollment portal www.passcam.cm is named in the DGSN leaflet but was not opened."
+    ],
+    "fee_review_notes": [
+      "110,000 FCFA is stated on the DGSN 2025 leaflet; MINFI page (undated) gives the 1 July 2021 effective date and legal basis (ordinance of 7 June 2021), which is the only source of effective_date.",
+      "Passport validity is not stated on the leaflet; validity_period is not_stated_on_official_page. The leaflet gives no photo specifications or overseas fee, so an unverified overseas record is included and the pack is review_pending.",
+      "Age bands use the leaflet's under-21 parental authorization rule and the over-15 CNI rule; no formal minor/adult passport age cut-off was found. The DGSN leaflet 2020 version and dgsn.cm page 2190 could not be read (server error)."
+    ]
+  },
+  "SN": {
+    "country_code": "SN",
+    "country_name": "Senegal",
+    "authority_name": "Ministry of the Interior - Direction de la Police des Etrangers et des Titres de Voyage (DPETV, domestic) / Senegalese embassies and consulates (overseas)",
+    "official_portal_url": "https://interieur.gouv.sn/services/services-aux-usagers/passeport-ordinaire",
+    "rule_pack_status": "review_pending",
+    "last_reviewed": "2026-11-30",
+    "reviewed_by": "Automated research draft - pending human review",
+    "jurisdictions": [
+      {
+        "name": "Domestic (police stations; appointment required in Dakar)",
+        "application_channel": "domestic",
+        "source_url": "https://interieur.gouv.sn/services/services-aux-usagers/passeport-ordinaire"
+      },
+      {
+        "name": "Overseas (Senegalese embassies and consulates, e.g. Paris and Bordeaux)",
+        "application_channel": "consular",
+        "source_url": "https://consulsen-paris.gouv.sn/demande-de-passeport/"
+      }
+    ],
+    "age_bands": [
+      {
+        "label": "Child (0 to 4)",
+        "min_age": 0,
+        "max_age": 4,
+        "age_basis_source": "https://consulsen-paris.gouv.sn/demande-de-passeport/"
+      },
+      {
+        "label": "Minor (5 to 17)",
+        "min_age": 5,
+        "max_age": 17,
+        "age_basis_source": "https://consulsen-paris.gouv.sn/demande-de-passeport/"
+      },
+      {
+        "label": "Adult (18 and over)",
+        "min_age": 18,
+        "max_age": null,
+        "age_basis_source": "https://consulsen-paris.gouv.sn/demande-de-passeport/"
+      }
+    ],
+    "services": {
+      "first_passport": {
+        "availability_status": "available",
+        "eligibility": [
+          {
+            "rule": "Any Senegalese citizen may apply for an ordinary passport from birth.",
+            "source_url": "https://interieur.gouv.sn/services/services-aux-usagers/passeport-ordinaire",
+            "last_reviewed": "2026-11-30"
+          },
+          {
+            "rule": "Minors need parental authorization, a certified copy of a parent's national ID card and a care certificate from the mairie or the courts (domestic application).",
+            "source_url": "https://interieur.gouv.sn/services/services-aux-usagers/passeport-ordinaire",
+            "last_reviewed": "2026-11-30"
+          },
+          {
+            "rule": "Senegalese citizens living abroad apply at the Senegalese embassy or consulate of their country of residence; the Paris page distinguishes adults born abroad, adults born in Senegal, minors 5 to 17 and children 0 to 5.",
+            "source_url": "https://consulsen-paris.gouv.sn/demande-de-passeport/",
+            "last_reviewed": "2026-11-30"
+          },
+          {
+            "rule": "The biometric passport issued through the consulates is valid 5 years; the Ministry page states 4 years (see fee_review_notes).",
+            "source_url": "https://consulsen-bordeaux.gouv.sn/?page_id=22",
+            "last_reviewed": "2026-11-30"
+          }
+        ],
+        "steps": [
+          {
+            "step": "Pay the 20,000 FCFA fee at the Direction de l'Enregistrement, des Domaines et du Timbre and keep the receipt (domestic).",
+            "source_url": "https://interieur.gouv.sn/services/services-aux-usagers/passeport-ordinaire"
+          },
+          {
+            "step": "Submit the application at the police station (commissariat) for your home area. In Dakar an appointment is required via the Africatel AVS voice server 88 628 19 01 using the receipt number (wait 2 to 25 days depending on demand).",
+            "source_url": "https://interieur.gouv.sn/services/services-aux-usagers/passeport-ordinaire"
+          },
+          {
+            "step": "Overseas: book an appointment through the consulate website (Paris: paris.consulat.sn, 'Prendre rendez-vous'), bring the documents for your category and pay the tax stamp (EUR 30.50).",
+            "source_url": "https://consulsen-paris.gouv.sn/demande-de-passeport/"
+          },
+          {
+            "step": "Bordeaux: drop-off 9:00 to 12:00; stamp paid on site in cash or by card.",
+            "source_url": "https://consulsen-bordeaux.gouv.sn/?page_id=22"
+          }
+        ],
+        "documents": [
+          {
+            "document_name": "Original national identity card (CNI); biometric CEDEAO card for consular applications",
+            "requiredness": "required",
+            "conditions": "Domestic: original plus a certified copy to leave with the file. Consulates (Paris/Bordeaux): biometric CEDEAO CNI, original plus one copy; minors 5-17 use their digitized CEDEAO CNI.",
+            "accepted_alternatives": [
+              "CEDEAO biometric national ID card"
+            ],
+            "original_or_copy": "Original + copy (certified copy domestically)",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://interieur.gouv.sn/services/services-aux-usagers/passeport-ordinaire",
+            "last_reviewed": "2026-11-30"
+          },
+          {
+            "document_name": "Three colour passport photos",
+            "requiredness": "required",
+            "conditions": "Stated for the domestic application (Ministry page). Consulate pages read do not list photos.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://interieur.gouv.sn/services/services-aux-usagers/passeport-ordinaire",
+            "last_reviewed": "2026-11-30"
+          },
+          {
+            "document_name": "Payment receipt (quittance) from the Direction de l'Enregistrement, des Domaines et du Timbre",
+            "requiredness": "required",
+            "conditions": "Domestic applicants only; fee paid before filing at the police station.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original receipt",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://interieur.gouv.sn/services/services-aux-usagers/passeport-ordinaire",
+            "last_reviewed": "2026-11-30"
+          },
+          {
+            "document_name": "Fiscal stamp (EUR 30.50)",
+            "requiredness": "required",
+            "conditions": "Consular applications in France (Paris, Bordeaux).",
+            "accepted_alternatives": [],
+            "original_or_copy": "Stamp",
+            "translation_or_legalisation": "Not applicable",
+            "source_url": "https://consulsen-paris.gouv.sn/demande-de-passeport/",
+            "last_reviewed": "2026-11-30"
+          },
+          {
+            "document_name": "Birth extract (extrait de naissance)",
+            "requiredness": "conditional",
+            "conditions": "Paris: adults born in Senegal within the last 3 months; adults born abroad within 12 months from the competent Senegalese embassy/consulate; minors within the last year. Not listed on the domestic page or for Bordeaux adults.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://consulsen-paris.gouv.sn/demande-de-passeport/",
+            "last_reviewed": "2026-11-30"
+          },
+          {
+            "document_name": "Certificate of Senegalese nationality or certified copy from the Tribunal",
+            "requiredness": "conditional",
+            "conditions": "Adults born in Senegal (Paris and Bordeaux pages).",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://consulsen-paris.gouv.sn/demande-de-passeport/",
+            "last_reviewed": "2026-11-30"
+          },
+          {
+            "document_name": "Proof of residence in the country of residence",
+            "requiredness": "conditional",
+            "conditions": "Consular applications (Paris/Bordeaux).",
+            "accepted_alternatives": [
+              "Utility bill",
+              "Rent receipt"
+            ],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://consulsen-paris.gouv.sn/demande-de-passeport/",
+            "last_reviewed": "2026-11-30"
+          },
+          {
+            "document_name": "Identity document of a Senegalese parent (passport or CNI)",
+            "requiredness": "conditional",
+            "conditions": "Consular applications: adults born abroad (parent ID) and born in Senegal (copy of the biometric CNI of the petitioning parent); minors: front/back copy of the authorizing parent's ID, or both parents' documents if the father is not Senegalese.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Copy (front and back)",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://consulsen-paris.gouv.sn/demande-de-passeport/",
+            "last_reviewed": "2026-11-30"
+          },
+          {
+            "document_name": "Parental authorization (legalized)",
+            "requiredness": "conditional",
+            "conditions": "Minors. Domestic page: parental authorization plus certified copy of a parent's national ID and a care certificate from the mairie or the courts. Consulates: signed and legalized by the parent holding parental authority.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original",
+            "translation_or_legalisation": "Legalization at the consulate (consular applications)",
+            "source_url": "https://consulsen-paris.gouv.sn/demande-de-passeport/",
+            "last_reviewed": "2026-11-30"
+          },
+          {
+            "document_name": "Care certificate (mairie or courts)",
+            "requiredness": "conditional",
+            "conditions": "Minors, domestic application only, as stated on the Ministry page.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://interieur.gouv.sn/services/services-aux-usagers/passeport-ordinaire",
+            "last_reviewed": "2026-11-30"
+          },
+          {
+            "document_name": "National registration form from the Direction de l'Automatisation des Fichiers (DAF)",
+            "requiredness": "conditional",
+            "conditions": "Children aged 0 to 5 at consulates (replaces the CNI); sent directly to production centre staff.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://consulsen-paris.gouv.sn/demande-de-passeport/",
+            "last_reviewed": "2026-11-30"
+          }
+        ],
+        "photo_rules": {
+          "captured_live": false,
+          "details": "Domestic application requires three colour passport photos (Ministry page). Photo specifications and whether consulates capture biometrics on site are not stated on the pages read."
+        },
+        "fees": {
+          "currency": "EUR",
+          "fee_records": [
+            {
+              "currency": "EUR",
+              "amount": 30.5,
+              "base_amount": 30.5,
+              "emergency_surcharge": 0,
+              "total_payable": 30.5,
+              "applicant_category": "adult_or_minor_first_passport_5yr",
+              "application_channel": "consular_france_paris_bordeaux",
+              "validity_period": "5_years",
+              "discount_eligibility": "Fiscal stamp for a first biometric passport; same amount for all age categories on the Paris page.",
+              "applicable_conditions": "Senegalese consulates general in Paris and Bordeaux (France). Paid as a fiscal stamp; Bordeaux page says paid on site in cash or by bank card. Biometric passport valid 5 years.",
+              "official_source_url": "https://consulsen-paris.gouv.sn/demande-de-passeport/",
+              "effective_date": null,
+              "verification_date": "2026-11-30",
+              "date_checked": "2026-11-30",
+              "verification_status": "verified"
+            },
+            {
+              "currency": "EUR",
+              "amount": 30.5,
+              "base_amount": 30.5,
+              "emergency_surcharge": 0,
+              "total_payable": 30.5,
+              "applicant_category": "renewal_expired_passport_5yr",
+              "application_channel": "consular_france_paris_bordeaux",
+              "validity_period": "5_years",
+              "discount_eligibility": "Fiscal stamp for renewal of an expired passport.",
+              "applicable_conditions": "Paris consulate renewal page (expired passport). Validity of the new passport is the 5 years stated for the biometric passport.",
+              "official_source_url": "https://consulsen-paris.gouv.sn/renouvellement-de-passeport/",
+              "effective_date": null,
+              "verification_date": "2026-11-30",
+              "date_checked": "2026-11-30",
+              "verification_status": "verified"
+            },
+            {
+              "currency": "EUR",
+              "amount": 61,
+              "base_amount": 61,
+              "emergency_surcharge": 0,
+              "total_payable": 61,
+              "applicant_category": "renewal_lost_passport",
+              "application_channel": "consular_france_paris_bordeaux",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "Fiscal stamp for replacement of a lost passport.",
+              "applicable_conditions": "Paris consulate renewal page (lost passport). Requires a police/gendarmerie loss certificate.",
+              "official_source_url": "https://consulsen-paris.gouv.sn/renouvellement-de-passeport/",
+              "effective_date": null,
+              "verification_date": "2026-11-30",
+              "date_checked": "2026-11-30",
+              "verification_status": "verified"
+            },
+            {
+              "currency": "EUR",
+              "amount": 61,
+              "base_amount": 61,
+              "emergency_surcharge": 0,
+              "total_payable": 61,
+              "applicant_category": "renewal_damaged_passport",
+              "application_channel": "consular_france_paris_bordeaux",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "Fiscal stamp for replacement of a damaged passport.",
+              "applicable_conditions": "Paris consulate renewal page (damaged passport).",
+              "official_source_url": "https://consulsen-paris.gouv.sn/renouvellement-de-passeport/",
+              "effective_date": null,
+              "verification_date": "2026-11-30",
+              "date_checked": "2026-11-30",
+              "verification_status": "verified"
+            },
+            {
+              "currency": "XOF",
+              "amount": 20000,
+              "base_amount": 20000,
+              "emergency_surcharge": 0,
+              "total_payable": 20000,
+              "applicant_category": "ordinary_passport_domestic",
+              "application_channel": "domestic_senegal",
+              "validity_period": "4_years",
+              "discount_eligibility": "Ministry page states 20,000 FCFA paid at the Enregistrement, Domaines et Timbre office.",
+              "applicable_conditions": "Page text is for the ordinary passport and states 4-year validity, which conflicts with the 5-year biometric passport on consulate pages; not confirmed as the current biometric passport fee.",
+              "official_source_url": "https://interieur.gouv.sn/services/services-aux-usagers/passeport-ordinaire",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-11-30",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": null,
+              "amount": null,
+              "base_amount": null,
+              "emergency_surcharge": null,
+              "total_payable": null,
+              "applicant_category": "standard_adult_passport",
+              "application_channel": "consular_other_missions",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "Fee is set per consulate/embassy; only Paris and Bordeaux (EUR 30.50) were read.",
+              "applicable_conditions": "No generic overseas fee found; other missions' pages not opened.",
+              "official_source_url": "https://consulsen-paris.gouv.sn/renouvellement-de-passeport/",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-11-30",
+              "verification_status": "unverified"
+            }
+          ]
+        },
+        "processing_times": {
+          "domestic_normal": "About 2 weeks; Dakar appointment wait 2 to 25 days (Ministry page). Students, pupils and medical evacuations are prioritized.",
+          "consular_overseas": "Bordeaux: 10 working days on average, urgent cases handled case by case on the day (Bordeaux page). Paris page does not state a delay."
+        },
+        "sources": [
+          {
+            "url": "https://interieur.gouv.sn/services/services-aux-usagers/passeport-ordinaire",
+            "publisher": "Ministry of the Interior, Senegal",
+            "page_title": "Passeport ordinaire",
+            "checked_at": "2026-11-30"
+          },
+          {
+            "url": "https://consulsen-paris.gouv.sn/demande-de-passeport/",
+            "publisher": "Consulat general du Senegal a Paris",
+            "page_title": "Premiere demande de passeport",
+            "checked_at": "2026-11-30"
+          },
+          {
+            "url": "https://consulsen-paris.gouv.sn/renouvellement-de-passeport/",
+            "publisher": "Consulat general du Senegal a Paris",
+            "page_title": "Renouvellement de passeport",
+            "checked_at": "2026-11-30"
+          },
+          {
+            "url": "https://consulsen-bordeaux.gouv.sn/?page_id=22",
+            "publisher": "Consulat general du Senegal a Bordeaux",
+            "page_title": "Demande de passeport",
+            "checked_at": "2026-11-30"
+          }
+        ]
+      },
+      "renewal_reissue": {
+        "availability_status": "available",
+        "eligibility": [
+          {
+            "rule": "Domestic: the passport is renewable once, with the old passport and a 20,000 FCFA receipt. A lost or stolen passport requires a loss report and a new application; no duplicate is issued.",
+            "source_url": "https://interieur.gouv.sn/services/services-aux-usagers/passeport-ordinaire",
+            "last_reviewed": "2026-11-30"
+          },
+          {
+            "rule": "Consulate renewal applies when the passport has expired, its pages are full, or it is damaged or lost; start about 6 months before expiry.",
+            "source_url": "https://consulsen-paris.gouv.sn/renouvellement-de-passeport/",
+            "last_reviewed": "2026-11-30"
+          },
+          {
+            "rule": "Minors: parental authorization signed by the person holding parental authority, legalized at the consulate, with a copy of the signer's valid Senegalese ID (both parents' IDs if the father is not Senegalese).",
+            "source_url": "https://consulsen-paris.gouv.sn/renouvellement-de-passeport/",
+            "last_reviewed": "2026-11-30"
+          }
+        ],
+        "steps": [
+          {
+            "step": "Domestic: bring the old passport and a 20,000 FCFA payment receipt to the police station (see first passport steps).",
+            "source_url": "https://interieur.gouv.sn/services/services-aux-usagers/passeport-ordinaire"
+          },
+          {
+            "step": "Overseas: book an appointment on the consulate website (paris.consulat.sn).",
+            "source_url": "https://consulsen-paris.gouv.sn/renouvellement-de-passeport/"
+          },
+          {
+            "step": "Prepare the documents for your case (expired, lost or damaged) and the tax stamp (EUR 30.50 expired; EUR 61 lost or damaged).",
+            "source_url": "https://consulsen-paris.gouv.sn/renouvellement-de-passeport/"
+          }
+        ],
+        "documents": [
+          {
+            "document_name": "Original expired or damaged passport plus photocopy of the data page",
+            "requiredness": "conditional",
+            "conditions": "Expired or damaged passport renewal (Paris).",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original + copy",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://consulsen-paris.gouv.sn/renouvellement-de-passeport/",
+            "last_reviewed": "2026-11-30"
+          },
+          {
+            "document_name": "Police or gendarmerie loss certificate",
+            "requiredness": "conditional",
+            "conditions": "Lost passport, issued in the country of residence (Paris). Domestic: loss report, then a new application.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://consulsen-paris.gouv.sn/renouvellement-de-passeport/",
+            "last_reviewed": "2026-11-30"
+          },
+          {
+            "document_name": "Biometric CEDEAO national ID card (CNI)",
+            "requiredness": "required",
+            "conditions": "Original plus front/back copy (Paris).",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original + copy",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://consulsen-paris.gouv.sn/renouvellement-de-passeport/",
+            "last_reviewed": "2026-11-30"
+          },
+          {
+            "document_name": "Proof of address in the country of residence",
+            "requiredness": "required",
+            "conditions": "Consular renewal (Paris).",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://consulsen-paris.gouv.sn/renouvellement-de-passeport/",
+            "last_reviewed": "2026-11-30"
+          },
+          {
+            "document_name": "Tax stamp",
+            "requiredness": "required",
+            "conditions": "EUR 30.50 expired passport; EUR 61 lost or damaged.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Stamp",
+            "translation_or_legalisation": "Not applicable",
+            "source_url": "https://consulsen-paris.gouv.sn/renouvellement-de-passeport/",
+            "last_reviewed": "2026-11-30"
+          },
+          {
+            "document_name": "Old passport and 20,000 FCFA receipt",
+            "requiredness": "conditional",
+            "conditions": "Domestic renewal (Ministry page).",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://interieur.gouv.sn/services/services-aux-usagers/passeport-ordinaire",
+            "last_reviewed": "2026-11-30"
+          },
+          {
+            "document_name": "Parental authorization and parent ID copy",
+            "requiredness": "conditional",
+            "conditions": "Minors.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original + copy",
+            "translation_or_legalisation": "Legalized at the consulate",
+            "source_url": "https://consulsen-paris.gouv.sn/renouvellement-de-passeport/",
+            "last_reviewed": "2026-11-30"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://interieur.gouv.sn/services/services-aux-usagers/passeport-ordinaire",
+            "publisher": "Ministry of the Interior, Senegal",
+            "page_title": "Passeport ordinaire",
+            "checked_at": "2026-11-30"
+          },
+          {
+            "url": "https://consulsen-paris.gouv.sn/renouvellement-de-passeport/",
+            "publisher": "Consulat general du Senegal a Paris",
+            "page_title": "Renouvellement de passeport",
+            "checked_at": "2026-11-30"
+          }
+        ]
+      }
+    },
+    "sources": [
+      {
+        "url": "https://interieur.gouv.sn/services/services-aux-usagers/passeport-ordinaire",
+        "publisher": "Ministry of the Interior, Senegal",
+        "page_title": "Passeport ordinaire",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://consulsen-paris.gouv.sn/demande-de-passeport/",
+        "publisher": "Consulat general du Senegal a Paris",
+        "page_title": "Premiere demande de passeport",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://consulsen-paris.gouv.sn/renouvellement-de-passeport/",
+        "publisher": "Consulat general du Senegal a Paris",
+        "page_title": "Renouvellement de passeport",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://consulsen-bordeaux.gouv.sn/?page_id=22",
+        "publisher": "Consulat general du Senegal a Bordeaux",
+        "page_title": "Demande de passeport",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://www.policenationale.gouv.sn/2024/05/22/direction-de-la-police-des-etrangers-et-des-titres-de-voyages-dpetv-2/",
+        "publisher": "Police nationale du Senegal",
+        "page_title": "Direction de la Police des Etrangers et des Titres de Voyages (DPETV)",
+        "checked_at": "2026-11-30"
+      }
+    ],
+    "trusted_domains": [
+      "gouv.sn",
+      "interieur.gouv.sn",
+      "policenationale.gouv.sn",
+      "consulsen-paris.gouv.sn",
+      "consulsen-bordeaux.gouv.sn"
+    ],
+    "notes": [
+      "Only official Senegalese government pages were used; news and blog sites were ignored.",
+      "The servicepublic.gouv.sn page and the interieur.sec.gouv.sn mirror could not be opened (robots.txt unreachable) and the interieur.gouv.sn /pour-vous/ page failed to load.",
+      "Overseas information covers only the Paris and Bordeaux consulates; other missions were not opened."
+    ],
+    "fee_review_notes": [
+      "Consular fees EUR 30.50 (first and expired-passport renewal) and EUR 61 (lost/damaged) are read from the Paris consulate pages; Bordeaux confirms EUR 30.50 and 5-year validity. The pages show no effective date, so effective_date is null.",
+      "Domestic fee 20,000 FCFA and 4-year validity come from the Ministry of the Interior ordinary passport page (footer 2026, no effective date). It conflicts with the 5-year biometric passport on consulate pages and does not mention biometrics, so the record is unverified (verification_date null).",
+      "No generic overseas fee exists; other missions' fees were not read, hence the unverified placeholder record. This is why the pack is review_pending.",
+      "Renewal fee records are placed in first_passport.fees because the schema has fees only there; they carry renewal_* applicant categories."
     ]
   }
 };

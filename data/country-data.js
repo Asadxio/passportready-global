@@ -563,11 +563,13 @@ window.PASSPORT_COUNTRIES = [
     "official_name": "Republic of Cameroon",
     "authority_url": "https://www.passcam.cm/en/faq",
     "authority_label": "Délégation Générale à la Sûreté Nationale (PASSCAM)",
-    "portal_status": "official_portal_linked_rules_not_fully_audited",
+    "portal_status": "partially_verified",
     "last_source_reviewed": "2026-11-28",
     "notes": "ISO 3166-1 entry; this code list can include territories and special areas that may not issue their own sovereign passports.",
     "search_terms": [],
-    "link_checked": false
+    "link_checked": false,
+    "fees_total": 2,
+    "fees_confirmed": 1
   },
   {
     "name": "Canada",
@@ -2778,10 +2780,12 @@ window.PASSPORT_COUNTRIES = [
     "official_name": "Republic of Senegal",
     "authority_url": null,
     "authority_label": "Direction de la Police des Frontières (Senegal)",
-    "portal_status": "official_source_needs_research",
+    "portal_status": "partially_verified",
     "last_source_reviewed": null,
     "notes": "ISO 3166-1 entry; this code list can include territories and special areas that may not issue their own sovereign passports.",
-    "search_terms": []
+    "search_terms": [],
+    "fees_total": 6,
+    "fees_confirmed": 4
   },
   {
     "name": "Serbia",
@@ -3327,11 +3331,13 @@ window.PASSPORT_COUNTRIES = [
     "official_name": null,
     "authority_url": "https://mvs.gov.ua/en",
     "authority_label": "State Migration Service of Ukraine / Ministry of Internal Affairs",
-    "portal_status": "official_portal_linked_rules_not_fully_audited",
+    "portal_status": "partially_verified",
     "last_source_reviewed": "2026-11-28",
     "notes": "ISO 3166-1 entry; this code list can include territories and special areas that may not issue their own sovereign passports.",
     "search_terms": [],
-    "link_checked": false
+    "link_checked": false,
+    "fees_total": 3,
+    "fees_confirmed": 2
   },
   {
     "name": "United Arab Emirates",
@@ -3544,11 +3550,13 @@ window.PASSPORT_COUNTRIES = [
     "official_name": "Republic of Zambia",
     "authority_url": "https://zamportal.gov.zm/service-category/for-immigrants/",
     "authority_label": "Zambia Department of Immigration (via ZamPortal)",
-    "portal_status": "official_portal_linked_rules_not_fully_audited",
+    "portal_status": "partially_verified",
     "last_source_reviewed": "2026-11-28",
     "notes": "ISO 3166-1 entry; this code list can include territories and special areas that may not issue their own sovereign passports.",
     "search_terms": [],
-    "link_checked": false
+    "link_checked": false,
+    "fees_total": 7,
+    "fees_confirmed": 6
   },
   {
     "name": "Zimbabwe",
@@ -3558,10 +3566,12 @@ window.PASSPORT_COUNTRIES = [
     "official_name": "Republic of Zimbabwe",
     "authority_url": null,
     "authority_label": "Zimbabwe Registrar General's Office",
-    "portal_status": "official_source_needs_research",
+    "portal_status": "partially_verified",
     "last_source_reviewed": null,
     "notes": "ISO 3166-1 entry; this code list can include territories and special areas that may not issue their own sovereign passports.",
-    "search_terms": []
+    "search_terms": [],
+    "fees_total": 2,
+    "fees_confirmed": 0
   },
   {
     "name": "Åland Islands",
