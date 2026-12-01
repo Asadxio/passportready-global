@@ -1,6 +1,6 @@
 // Generated rule packs bundle for PassportReady — do not edit directly
 // Source of truth: data/country-rules.json
-// Last generated: 2026-11-30T21:11:26.953Z
+// Last generated: 2026-12-01T11:35:22.255Z
 window.RULE_PACKS = {
   "IN": {
     "country_code": "IN",
@@ -22173,6 +22173,3127 @@ window.RULE_PACKS = {
       "All fees read from two passport.gov.gr pages that agree; neither states an effective date, so effective_date is null. Fees treated as the same domestic and abroad but consular-specific fees were not read (mfa.gr consulate pages not opened).",
       "Minor age thresholds are inconsistent on the pages: 3-year tier up to age 14 and 10-year tier over 14; ID needed over 12 versus declarations over 13. Age bands modelled as 18 only for convenience; no majority age was read on the pages.",
       "Not read: processing times (other than medical priority), appointment systems at consulates, fees for lost-passport penalty (none stated). Pack kept review_pending for human check."
+    ]
+  },
+  "SE": {
+    "country_code": "SE",
+    "country_name": "Sweden",
+    "authority_name": "Swedish Police Authority (Polisen), passport offices (domestic); Swedish embassies and consulates under the Ministry for Foreign Affairs (abroad)",
+    "official_portal_url": "https://polisen.se/en/services-and-permits/passport-and-national-id-card/",
+    "rule_pack_status": "review_pending",
+    "last_reviewed": "2026-12-01",
+    "reviewed_by": "Automated research draft - pending human review",
+    "jurisdictions": [
+      {
+        "name": "Domestic (police passport offices in Sweden)",
+        "application_channel": "domestic",
+        "source_url": "https://polisen.se/en/services-and-permits/passport-and-national-id-card/"
+      },
+      {
+        "name": "Overseas (Swedish embassies and consulates)",
+        "application_channel": "consular",
+        "source_url": "https://www.swedenabroad.se/en/about-abroad-for-swedish-citizens/singapore/consular-service-for-swedish-citizens/passport-in-singapore/checklist-passportid-card-applications-adults-over-18"
+      }
+    ],
+    "age_bands": [
+      {
+        "label": "Child under 12 (3-year validity)",
+        "min_age": 0,
+        "max_age": 11,
+        "age_basis_source": "https://polisen.se/tjanster-tillstand/pass-och-nationellt-id-kort/svar-pa-vanliga-fragor-om-pass/"
+      },
+      {
+        "label": "Minor 12-17 (guardian consent required)",
+        "min_age": 12,
+        "max_age": 17,
+        "age_basis_source": "https://polisen.se/tjanster-tillstand/pass-och-nationellt-id-kort/barn-och-ungdomar-pass/"
+      },
+      {
+        "label": "Adult (18 and over)",
+        "min_age": 18,
+        "max_age": null,
+        "age_basis_source": "https://polisen.se/en/services-and-permits/passport-and-national-id-card/"
+      }
+    ],
+    "services": {
+      "first_passport": {
+        "availability_status": "available",
+        "eligibility": [
+          {
+            "rule": "Swedish citizens can get a passport from any police passport office in Sweden. Everyone, including children, must apply in person and an appointment is required.",
+            "source_url": "https://polisen.se/en/services-and-permits/passport-and-national-id-card/",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "rule": "Applicants under 18 need written consent from all guardians; there is no minimum age to apply.",
+            "source_url": "https://polisen.se/tjanster-tillstand/pass-och-nationellt-id-kort/barn-och-ungdomar-pass/",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "rule": "Passport validity: 5 years for people over 12, 3 years for children under 12. Up to three regular passports may be issued in a five-year period; a fourth requires special reasons.",
+            "source_url": "https://polisen.se/tjanster-tillstand/pass-och-nationellt-id-kort/svar-pa-vanliga-fragor-om-pass/",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "rule": "A provisional passport (980 SEK, valid for the trip only, max seven months) is issued only for an imminent journey by certain offices; this pack does not model it as a first passport.",
+            "source_url": "https://polisen.se/tjanster-tillstand/pass-och-nationellt-id-kort/svar-pa-vanliga-fragor-om-pass/",
+            "last_reviewed": "2026-12-01"
+          }
+        ],
+        "steps": [
+          {
+            "step": "Book an appointment at a police passport office (BankID, Mobile BankID, Freja eID+, or by phone 114 14). Walk-in applications are not accepted.",
+            "source_url": "https://polisen.se/tjanster-tillstand/pass-och-nationellt-id-kort/svar-pa-vanliga-fragor-om-pass/"
+          },
+          {
+            "step": "Attend in person (including children) with valid physical ID, old valid passport if any, and for minors consent from all guardians. The photo is taken at the passport office; do not bring your own photo.",
+            "source_url": "https://polisen.se/en/services-and-permits/passport-and-national-id-card/"
+          },
+          {
+            "step": "Give fingerprints (children under six and people with permanent finger injuries are exempt) and sign digitally at the biometric station; pay the fee at application (cards accepted).",
+            "source_url": "https://polisen.se/tjanster-tillstand/pass-och-nationellt-id-kort/svar-pa-vanliga-fragor-om-pass/"
+          },
+          {
+            "step": "Collect the passport at a passport office (normally about one week after approval) after SMS notification, bringing the receipt and any existing valid passport/ID; sign again at collection.",
+            "source_url": "https://polisen.se/tjanster-tillstand/pass-och-nationellt-id-kort/svar-pa-vanliga-fragor-om-pass/"
+          },
+          {
+            "step": "Applicants abroad: book an appointment at the Swedish embassy/consulate, apply in person with biometrics and pay the fee; processing normally about 2-3 weeks (Singapore embassy page).",
+            "source_url": "https://www.swedenabroad.se/en/about-abroad-for-swedish-citizens/singapore/consular-service-for-swedish-citizens/passport-in-singapore/checklist-passportid-card-applications-adults-over-18"
+          }
+        ],
+        "documents": [
+          {
+            "document_name": "Valid physical photo identification",
+            "requiredness": "required",
+            "conditions": "Must be a valid, unexpired physical Swedish ID (digital ID such as BankID app card is not accepted). If the applicant has no valid ID, a spouse, parent, grandparent, adult sibling, adult child or guardian with approved ID can confirm identity (witness).",
+            "accepted_alternatives": [
+              "Valid Swedish passport (not provisional)",
+              "Swedish national ID card",
+              "Swedish driving licence",
+              "SIS-marked ID card or government-issued ID",
+              "ID card for people registered in Sweden",
+              "Identity confirmation by approved certifier/witness"
+            ],
+            "original_or_copy": "Original",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://polisen.se/en/services-and-permits/passport-and-national-id-card/",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "document_name": "Written consent from all guardians (minors under 18)",
+            "requiredness": "conditional",
+            "conditions": "Applicants under 18 need consent from all guardians, even when the child attends alone. Digital consent via Mina sidor (e-ID, guardian over 18, valid 60 days) or paper form witnessed by a person over 15 who is not a guardian, no more than one month old at submission. Polisen pages cite form numbers 531-13 and 531-2.",
+            "accepted_alternatives": [
+              "Digital consent via Mina sidor"
+            ],
+            "original_or_copy": "Original paper form or digital consent",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://polisen.se/tjanster-tillstand/pass-och-nationellt-id-kort/barn-och-ungdomar-pass/",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "document_name": "Existing valid passport (if held)",
+            "requiredness": "conditional",
+            "conditions": "Applicants over 18 living in Sweden must bring their old passport if it is still valid. Applicants should also bring a valid passport/ID when collecting the new document.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original",
+            "translation_or_legalisation": "Not applicable",
+            "source_url": "https://polisen.se/en/services-and-permits/passport-and-national-id-card/",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "document_name": "Proof of Swedish citizenship and identity documents (applicants living abroad)",
+            "requiredness": "conditional",
+            "conditions": "Applicants living abroad must prove identity, Swedish citizenship and other personal details; may need citizenship certificate, residence permit or documents from parents/earlier generations, and must complete the form 'Background data for investigation of Swedish citizenship'. At Singapore embassy: Swedish ID/coordination number, citizenship verification form, original birth certificate with both parents' names if never lived in Sweden; originals or certified copies; third-country documents legalised.",
+            "accepted_alternatives": [
+              "Citizenship certificate",
+              "Residence permit"
+            ],
+            "original_or_copy": "Originals or certified copies (per embassy checklist)",
+            "translation_or_legalisation": "Documents from a third country must be legalised by that country's authorities (Singapore embassy checklist)",
+            "source_url": "https://polisen.se/en/services-and-permits/passport-and-national-id-card/",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "document_name": "Application receipt (for collection)",
+            "requiredness": "conditional",
+            "conditions": "Receipt from the application is recommended/needed when collecting the document, especially if the police IT system is down.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original receipt",
+            "translation_or_legalisation": "Not applicable",
+            "source_url": "https://polisen.se/tjanster-tillstand/pass-och-nationellt-id-kort/barn-och-ungdomar-pass/",
+            "last_reviewed": "2026-12-01"
+          }
+        ],
+        "photo_rules": {
+          "captured_live": true,
+          "details": "Photo is taken at the passport office (or embassy) during the application; applicants cannot bring their own photo. Children do not need to bring a photo."
+        },
+        "fees": {
+          "currency": "SEK",
+          "fee_records": [
+            {
+              "currency": "SEK",
+              "amount": 500,
+              "base_amount": 500,
+              "emergency_surcharge": 0,
+              "total_payable": 500,
+              "applicant_category": "standard_passport",
+              "application_channel": "domestic_police_passport_office",
+              "validity_period": "5_years_age_12_and_over_3_years_under_12",
+              "discount_eligibility": "None stated.",
+              "applicable_conditions": "Polisen lists a single passport fee of 500 SEK paid at application and does not list a separate child fee; validity is 5 years for people over 12 and 3 years under 12 (FAQ page). No effective date stated on the pages read.",
+              "official_source_url": "https://polisen.se/en/services-and-permits/passport-and-national-id-card/",
+              "effective_date": null,
+              "verification_date": "2026-12-01",
+              "date_checked": "2026-12-01",
+              "verification_status": "verified"
+            },
+            {
+              "currency": "SEK",
+              "amount": 1600,
+              "base_amount": 1600,
+              "emergency_surcharge": 0,
+              "total_payable": 1600,
+              "applicant_category": "standard_passport_adult",
+              "application_channel": "consular_embassy_singapore_only",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "None stated.",
+              "applicable_conditions": "Embassy of Sweden Singapore checklist for adults over 18: ordinary passport costs 'the equivalent of SEK 1,600' in local currency, paid at application. Embassy-specific; other missions' fees were not read, and extra fees apply for collecting at a different authority or courier forwarding.",
+              "official_source_url": "https://www.swedenabroad.se/en/about-abroad-for-swedish-citizens/singapore/consular-service-for-swedish-citizens/passport-in-singapore/checklist-passportid-card-applications-adults-over-18",
+              "effective_date": null,
+              "verification_date": "2026-12-01",
+              "date_checked": "2026-12-01",
+              "verification_status": "verified"
+            }
+          ]
+        },
+        "processing_times": {
+          "domestic_standard": "About one week after approval; applications needing investigation take longer (polisen FAQ page). If no SMS after about a week, call 114 14.",
+          "consular": "Normally about 2-3 weeks at the Singapore embassy (embassy-specific page)."
+        },
+        "sources": [
+          {
+            "url": "https://polisen.se/en/services-and-permits/passport-and-national-id-card/",
+            "publisher": "Swedish Police Authority",
+            "page_title": "Passport and National ID card | The Swedish Police Authority",
+            "checked_at": "2026-12-01",
+            "claims": [
+              "eligibility",
+              "documents",
+              "fees",
+              "steps"
+            ]
+          },
+          {
+            "url": "https://polisen.se/tjanster-tillstand/pass-och-nationellt-id-kort/svar-pa-vanliga-fragor-om-pass/",
+            "publisher": "Swedish Police Authority",
+            "page_title": "Svar på vanliga frågor om pass och nationellt id-kort | Polisen",
+            "checked_at": "2026-12-01",
+            "claims": [
+              "validity",
+              "fees",
+              "photo_rules",
+              "processing_times",
+              "steps",
+              "documents"
+            ]
+          },
+          {
+            "url": "https://polisen.se/tjanster-tillstand/pass-och-nationellt-id-kort/barn-och-ungdomar-pass/",
+            "publisher": "Swedish Police Authority",
+            "page_title": "Pass och id-kort för barn och ungdomar | Polisen",
+            "checked_at": "2026-12-01",
+            "claims": [
+              "minors",
+              "consent",
+              "validity",
+              "documents"
+            ]
+          },
+          {
+            "url": "https://www.swedenabroad.se/en/about-abroad-for-swedish-citizens/singapore/consular-service-for-swedish-citizens/passport-in-singapore/checklist-passportid-card-applications-adults-over-18",
+            "publisher": "Sweden Abroad (Ministry for Foreign Affairs), Embassy of Sweden Singapore",
+            "page_title": "Checklist: Passport/ID-card applications adults (over 18) - Sweden Abroad",
+            "checked_at": "2026-12-01",
+            "claims": [
+              "consular_documents",
+              "consular_fee",
+              "consular_processing"
+            ]
+          }
+        ]
+      },
+      "renewal_reissue": {
+        "availability_status": "available",
+        "eligibility": [
+          {
+            "rule": "A new passport can be applied for before the current one expires; same booking, in-person and consent rules as a first passport.",
+            "source_url": "https://polisen.se/tjanster-tillstand/pass-och-nationellt-id-kort/svar-pa-vanliga-fragor-om-pass/",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "rule": "A passport must be replaced after a name change or a new personal/coordination number. Up to three regular passports per five-year period.",
+            "source_url": "https://polisen.se/tjanster-tillstand/pass-och-nationellt-id-kort/svar-pa-vanliga-fragor-om-pass/",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "rule": "Lost in Sweden: report to the police and the document is blocked. Lost abroad: contact the nearest Swedish embassy/consulate (police report needed at embassy application).",
+            "source_url": "https://polisen.se/en/services-and-permits/passport-and-national-id-card/",
+            "last_reviewed": "2026-12-01"
+          }
+        ],
+        "steps": [
+          {
+            "step": "Book an appointment and apply in person as for a first passport, bringing valid ID and your old passport if still valid.",
+            "source_url": "https://polisen.se/en/services-and-permits/passport-and-national-id-card/"
+          },
+          {
+            "step": "Hand in/destroy the old passport as instructed when collecting; invalid documents may be handed in for destruction.",
+            "source_url": "https://polisen.se/tjanster-tillstand/pass-och-nationellt-id-kort/barn-och-ungdomar-pass/"
+          }
+        ],
+        "documents": [
+          {
+            "document_name": "Valid physical photo identification",
+            "requiredness": "required",
+            "conditions": "As for first passport.",
+            "accepted_alternatives": [
+              "Valid Swedish passport",
+              "Swedish national ID card",
+              "Swedish driving licence",
+              "SIS-marked ID card"
+            ],
+            "original_or_copy": "Original",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://polisen.se/en/services-and-permits/passport-and-national-id-card/",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "document_name": "Existing passport",
+            "requiredness": "conditional",
+            "conditions": "Bring if still valid; for lost/stolen passport at an embassy a police report is required.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original",
+            "translation_or_legalisation": "Not applicable",
+            "source_url": "https://polisen.se/en/services-and-permits/passport-and-national-id-card/",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "document_name": "Written consent from all guardians (minors under 18)",
+            "requiredness": "conditional",
+            "conditions": "As for first passport.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original or digital",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://polisen.se/tjanster-tillstand/pass-och-nationellt-id-kort/barn-och-ungdomar-pass/",
+            "last_reviewed": "2026-12-01"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://polisen.se/en/services-and-permits/passport-and-national-id-card/",
+            "publisher": "Swedish Police Authority",
+            "page_title": "Passport and National ID card | The Swedish Police Authority",
+            "checked_at": "2026-12-01",
+            "claims": [
+              "eligibility",
+              "documents",
+              "fees",
+              "steps"
+            ]
+          },
+          {
+            "url": "https://polisen.se/tjanster-tillstand/pass-och-nationellt-id-kort/svar-pa-vanliga-fragor-om-pass/",
+            "publisher": "Swedish Police Authority",
+            "page_title": "Svar på vanliga frågor om pass och nationellt id-kort | Polisen",
+            "checked_at": "2026-12-01",
+            "claims": [
+              "validity",
+              "fees",
+              "photo_rules",
+              "processing_times",
+              "steps",
+              "documents"
+            ]
+          },
+          {
+            "url": "https://polisen.se/tjanster-tillstand/pass-och-nationellt-id-kort/barn-och-ungdomar-pass/",
+            "publisher": "Swedish Police Authority",
+            "page_title": "Pass och id-kort för barn och ungdomar | Polisen",
+            "checked_at": "2026-12-01",
+            "claims": [
+              "minors",
+              "consent",
+              "validity",
+              "documents"
+            ]
+          }
+        ]
+      }
+    },
+    "sources": [
+      {
+        "url": "https://polisen.se/en/services-and-permits/passport-and-national-id-card/",
+        "publisher": "Swedish Police Authority",
+        "page_title": "Passport and National ID card | The Swedish Police Authority",
+        "checked_at": "2026-12-01",
+        "claims": [
+          "eligibility",
+          "documents",
+          "fees",
+          "steps"
+        ]
+      },
+      {
+        "url": "https://polisen.se/tjanster-tillstand/pass-och-nationellt-id-kort/svar-pa-vanliga-fragor-om-pass/",
+        "publisher": "Swedish Police Authority",
+        "page_title": "Svar på vanliga frågor om pass och nationellt id-kort | Polisen",
+        "checked_at": "2026-12-01",
+        "claims": [
+          "validity",
+          "fees",
+          "photo_rules",
+          "processing_times",
+          "steps",
+          "documents"
+        ]
+      },
+      {
+        "url": "https://polisen.se/tjanster-tillstand/pass-och-nationellt-id-kort/barn-och-ungdomar-pass/",
+        "publisher": "Swedish Police Authority",
+        "page_title": "Pass och id-kort för barn och ungdomar | Polisen",
+        "checked_at": "2026-12-01",
+        "claims": [
+          "minors",
+          "consent",
+          "validity",
+          "documents"
+        ]
+      },
+      {
+        "url": "https://www.swedenabroad.se/en/about-abroad-for-swedish-citizens/singapore/consular-service-for-swedish-citizens/passport-in-singapore/checklist-passportid-card-applications-adults-over-18",
+        "publisher": "Sweden Abroad (Ministry for Foreign Affairs), Embassy of Sweden Singapore",
+        "page_title": "Checklist: Passport/ID-card applications adults (over 18) - Sweden Abroad",
+        "checked_at": "2026-12-01",
+        "claims": [
+          "consular_documents",
+          "consular_fee",
+          "consular_processing"
+        ]
+      }
+    ],
+    "trusted_domains": [
+      "polisen.se",
+      "swedenabroad.se"
+    ],
+    "fee_review_notes": [
+      "Domestic fee of 500 SEK read on two polisen.se pages (English page reviewed 2026-11-30, Swedish FAQ reviewed 2026-11-30); no effective date stated, so effective_date is null. An older embassy news item (2021) stated 400 SEK; it is outdated and not used.",
+      "Polisen does not list a separate child fee or fees for renewal/replacement; the 500 SEK is modelled as applying to all standard passports but this is not explicitly confirmed for children. Pack kept review_pending.",
+      "The 1,600 SEK equivalent consular fee is from the Singapore embassy page only; other missions' fees and delivery/courier surcharges (about 200 SEK for pickup abroad per FAQ) not verified. No express/urgent fee was found.",
+      "Swedish FAQ and Singapore pages were read via sub-pages; the booking page could not be fetched. Provisional passport fee 980 SEK not modelled."
+    ]
+  },
+  "NO": {
+    "country_code": "NO",
+    "country_name": "Norway",
+    "authority_name": "Norwegian Police Service (Politiet), passport and ID offices (domestic); Norwegian Foreign Service missions (abroad)",
+    "official_portal_url": "https://www.politiet.no/tjenester/pass-og-id-kort",
+    "rule_pack_status": "review_pending",
+    "last_reviewed": "2026-12-01",
+    "reviewed_by": "Automated research draft - pending human review",
+    "jurisdictions": [
+      {
+        "name": "Domestic (police passport and ID offices in Norway)",
+        "application_channel": "domestic",
+        "source_url": "https://politiet.no/tjenester/pass-og-id-kort/bestille-endre-eller-avbestille-time-til-pass-og-id-kort/"
+      },
+      {
+        "name": "Overseas (Norwegian embassies and consulates)",
+        "application_channel": "consular",
+        "source_url": "https://www.norway.no/en/australia/services-info/passport-and-citizenship/applying-for-passport/"
+      }
+    ],
+    "age_bands": [
+      {
+        "label": "Child under 16 (reduced fee)",
+        "min_age": 0,
+        "max_age": 15,
+        "age_basis_source": "https://politiet.no/tjenester/pass-og-id-kort/pris-og-betaling"
+      },
+      {
+        "label": "Minor 16-17 (guardian consent required)",
+        "min_age": 16,
+        "max_age": 17,
+        "age_basis_source": "https://politiet.no/tjenester/pass-og-id-kort/bestille-endre-eller-avbestille-time-til-pass-og-id-kort/"
+      },
+      {
+        "label": "Adult (18 and over)",
+        "min_age": 18,
+        "max_age": null,
+        "age_basis_source": "https://politiet.no/tjenester/pass-og-id-kort/bestille-endre-eller-avbestille-time-til-pass-og-id-kort/"
+      }
+    ],
+    "services": {
+      "first_passport": {
+        "availability_status": "available",
+        "eligibility": [
+          {
+            "rule": "Only Norwegian citizens can get a Norwegian passport; applicants must apply in person (including children) by prior appointment.",
+            "source_url": "https://politiet.no/tjenester/pass-og-id-kort/bestille-endre-eller-avbestille-time-til-pass-og-id-kort/",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "rule": "Applicants under 18: both parents/guardians must give consent in person; at least one must attend the appointment. A child cannot apply alone for a passport.",
+            "source_url": "https://www.ung.no/reise/234_S%C3%B8k_om_pass.html",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "rule": "A Norwegian personal number is needed (embassy pages); applicants abroad prove identity and citizenship.",
+            "source_url": "https://www.norway.no/en/australia/services-info/passport-and-citizenship/applying-for-passport/",
+            "last_reviewed": "2026-12-01"
+          }
+        ],
+        "steps": [
+          {
+            "step": "Book an appointment at a passport and ID office in Norway (booking needs an EEA/EFTA/UK mobile number, otherwise phone the office); you may book at any office. Norwegian citizens abroad apply at a Norwegian passport office or a foreign mission.",
+            "source_url": "https://politiet.no/tjenester/pass-og-id-kort/bestille-endre-eller-avbestille-time-til-pass-og-id-kort/"
+          },
+          {
+            "step": "Attend in person with the required documents (all applicants including children); for under-18s both guardians give consent in person. The photo is taken by the police; do not bring your own.",
+            "source_url": "https://www.ung.no/reise/234_S%C3%B8k_om_pass.html"
+          },
+          {
+            "step": "Biometrics are captured at the appointment (embassy page: under 10 photo only; 10-12 photo and signature; 12 and over photo, fingerprints and signature).",
+            "source_url": "https://www.norway.no/en/australia/services-info/passport-and-citizenship/applying-for-passport/"
+          },
+          {
+            "step": "Pay at the appointment (card, cash, Google Pay/Apple Pay; Vipps and invoice not accepted).",
+            "source_url": "https://politiet.no/tjenester/pass-og-id-kort/pris-og-betaling"
+          },
+          {
+            "step": "Receive the passport by mail or collect it at the police station.",
+            "source_url": "https://www.ung.no/reise/234_S%C3%B8k_om_pass.html"
+          }
+        ],
+        "documents": [
+          {
+            "document_name": "Old passport (if you have one)",
+            "requiredness": "conditional",
+            "conditions": "For applicants under 18, bring the old passport even if expired, unless it is the first passport.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.ung.no/reise/234_S%C3%B8k_om_pass.html",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "document_name": "Valid ID with Norwegian national ID number and photo",
+            "requiredness": "conditional",
+            "conditions": "Needed if you do not have a passport (ung.no page).",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.ung.no/reise/234_S%C3%B8k_om_pass.html",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "document_name": "Consent from both parents/guardians (applicants under 18)",
+            "requiredness": "conditional",
+            "conditions": "Both guardians with joint parental responsibility must attend in person and give consent before or during the appointment (they need not come together or to the same office per ung.no). Paper consent forms discontinued since 1 November 2022. If one parent has sole responsibility, bring proof.",
+            "accepted_alternatives": [],
+            "original_or_copy": "In person (no paper form)",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.politiet.no/tjenester/pass-og-id-kort/samtykke-for-pass-og-id-kort-til-barn-og-unge/",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "document_name": "Parents' valid passport or national ID card (applicants under 18)",
+            "requiredness": "conditional",
+            "conditions": "Both parents need a passport or national ID card (ung.no).",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.ung.no/reise/234_S%C3%B8k_om_pass.html",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "document_name": "Proof of sole parental responsibility",
+            "requiredness": "conditional",
+            "conditions": "Only if one parent has sole responsibility.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.ung.no/reise/234_S%C3%B8k_om_pass.html",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "document_name": "Evidence of eligibility (citizenship, identity, Norwegian personal number) - applicants abroad",
+            "requiredness": "conditional",
+            "conditions": "Applicants at a Norwegian embassy must prove eligibility; originals required, electronic documents printed on A4; a Norwegian personal number is needed. The specific checklist is generated by an online questionnaire per applicant and varies by situation. Copies, where accepted, must be stamped 'rett kopi' (police booking page).",
+            "accepted_alternatives": [],
+            "original_or_copy": "Originals",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.norway.no/en/australia/services-info/passport-and-citizenship/applying-for-passport/",
+            "last_reviewed": "2026-12-01"
+          }
+        ],
+        "photo_rules": {
+          "captured_live": true,
+          "details": "Photo taken at the police appointment for an ordinary passport (applicants do not bring their own); ung.no page. Biometrics: under 10 photo only; 10-12 photo and signature; 12+ photo, fingerprints and signature (embassy page)."
+        },
+        "fees": {
+          "currency": "NOK",
+          "fee_records": [
+            {
+              "currency": "NOK",
+              "amount": 840,
+              "base_amount": 840,
+              "emergency_surcharge": 0,
+              "total_payable": 840,
+              "applicant_category": "adult_16_and_over",
+              "application_channel": "domestic_police_passport_office",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "Reduced combined price when passport and ID card applied for together (1,340 NOK, age 16+).",
+              "applicable_conditions": "Ordinary passport, age 16 and over. Validity not stated on the price page (ung.no says over 16: ten years). Price page states prices apply from 1 January 2026.",
+              "official_source_url": "https://politiet.no/tjenester/pass-og-id-kort/pris-og-betaling",
+              "effective_date": "2026-01-01",
+              "verification_date": "2026-12-01",
+              "date_checked": "2026-12-01",
+              "verification_status": "verified"
+            },
+            {
+              "currency": "NOK",
+              "amount": 510,
+              "base_amount": 510,
+              "emergency_surcharge": 0,
+              "total_payable": 510,
+              "applicant_category": "under_16",
+              "application_channel": "domestic_police_passport_office",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "Reduced combined price when passport and ID card applied for together (1,080 NOK age 10-16; 820 NOK under 10).",
+              "applicable_conditions": "Ordinary passport, under 16. Validity not stated on the price page. Prices apply from 1 January 2026.",
+              "official_source_url": "https://politiet.no/tjenester/pass-og-id-kort/pris-og-betaling",
+              "effective_date": "2026-01-01",
+              "verification_date": "2026-12-01",
+              "date_checked": "2026-12-01",
+              "verification_status": "verified"
+            },
+            {
+              "currency": "NOK",
+              "amount": 1320,
+              "base_amount": 1320,
+              "emergency_surcharge": 0,
+              "total_payable": 1320,
+              "applicant_category": "emergency_passport_any_age",
+              "application_channel": "domestic_police_passport_office",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "None stated.",
+              "applicable_conditions": "Emergency passport (nødpass), same price at any age; not eligible for combined discount. Prices apply from 1 January 2026.",
+              "official_source_url": "https://politiet.no/tjenester/pass-og-id-kort/pris-og-betaling",
+              "effective_date": "2026-01-01",
+              "verification_date": "2026-12-01",
+              "date_checked": "2026-12-01",
+              "verification_status": "verified"
+            }
+          ]
+        },
+        "processing_times": {
+          "domestic_standard": "Not stated on the current politiet.no pages read.",
+          "consular": "Generally up to 4 weeks at the Canberra embassy (embassy-specific, includes production and shipping); may be longer."
+        },
+        "sources": [
+          {
+            "url": "https://politiet.no/tjenester/pass-og-id-kort/pris-og-betaling",
+            "publisher": "Norwegian Police (Politiet)",
+            "page_title": "Priser for pass og ID-kort - Politiet.no",
+            "checked_at": "2026-12-01",
+            "claims": [
+              "fees"
+            ]
+          },
+          {
+            "url": "https://politiet.no/tjenester/pass-og-id-kort/bestille-endre-eller-avbestille-time-til-pass-og-id-kort/",
+            "publisher": "Norwegian Police (Politiet)",
+            "page_title": "Bestille, endre eller avbestille time til pass og ID-kort - Politiet.no",
+            "checked_at": "2026-12-01",
+            "claims": [
+              "eligibility",
+              "steps",
+              "jurisdictions"
+            ]
+          },
+          {
+            "url": "https://www.politiet.no/tjenester/pass-og-id-kort/samtykke-for-pass-og-id-kort-til-barn-og-unge/",
+            "publisher": "Norwegian Police (Politiet)",
+            "page_title": "Samtykke for pass og ID-kort til barn og unge - Politiet.no",
+            "checked_at": "2026-12-01",
+            "claims": [
+              "consent"
+            ]
+          },
+          {
+            "url": "https://www.ung.no/reise/234_S%C3%B8k_om_pass.html",
+            "publisher": "ung.no (Norwegian government youth information portal)",
+            "page_title": "Skal du søke om pass? (Viktig å vite om pass), last updated 2025-01-28",
+            "checked_at": "2026-12-01",
+            "claims": [
+              "documents",
+              "photo_rules",
+              "validity",
+              "consent"
+            ]
+          },
+          {
+            "url": "https://www.norway.no/en/australia/services-info/passport-and-citizenship/applying-for-passport/",
+            "publisher": "Norwegian Embassy in Canberra (norway.no, Foreign Service)",
+            "page_title": "Applying for passport",
+            "checked_at": "2026-12-01",
+            "claims": [
+              "consular_steps",
+              "documents",
+              "processing_times"
+            ]
+          }
+        ]
+      },
+      "renewal_reissue": {
+        "availability_status": "available",
+        "eligibility": [
+          {
+            "rule": "Renewal follows the same procedure as a first application (embassy page); same in-person and consent rules apply.",
+            "source_url": "https://www.norway.no/en/australia/services-info/passport-and-citizenship/applying-for-passport/",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "rule": "Lost or stolen passports are reported to the police (politiet.no has a dedicated page not read).",
+            "source_url": "https://politiet.no/tjenester/pass-og-id-kort/bestille-endre-eller-avbestille-time-til-pass-og-id-kort/",
+            "last_reviewed": "2026-12-01"
+          }
+        ],
+        "steps": [
+          {
+            "step": "Book an appointment and apply in person as for a first passport, bringing the old passport.",
+            "source_url": "https://www.ung.no/reise/234_S%C3%B8k_om_pass.html"
+          },
+          {
+            "step": "Pay at the appointment and receive the passport by mail or at the police station.",
+            "source_url": "https://www.ung.no/reise/234_S%C3%B8k_om_pass.html"
+          }
+        ],
+        "documents": [
+          {
+            "document_name": "Old passport",
+            "requiredness": "conditional",
+            "conditions": "Bring the old passport if you have one.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.ung.no/reise/234_S%C3%B8k_om_pass.html",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "document_name": "Valid ID with Norwegian national ID number and photo",
+            "requiredness": "conditional",
+            "conditions": "Needed if you do not have a passport.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.ung.no/reise/234_S%C3%B8k_om_pass.html",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "document_name": "Consent from both parents/guardians (applicants under 18)",
+            "requiredness": "conditional",
+            "conditions": "As for first passport.",
+            "accepted_alternatives": [],
+            "original_or_copy": "In person",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.politiet.no/tjenester/pass-og-id-kort/samtykke-for-pass-og-id-kort-til-barn-og-unge/",
+            "last_reviewed": "2026-12-01"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://politiet.no/tjenester/pass-og-id-kort/bestille-endre-eller-avbestille-time-til-pass-og-id-kort/",
+            "publisher": "Norwegian Police (Politiet)",
+            "page_title": "Bestille, endre eller avbestille time til pass og ID-kort - Politiet.no",
+            "checked_at": "2026-12-01",
+            "claims": [
+              "eligibility",
+              "steps",
+              "jurisdictions"
+            ]
+          },
+          {
+            "url": "https://www.politiet.no/tjenester/pass-og-id-kort/samtykke-for-pass-og-id-kort-til-barn-og-unge/",
+            "publisher": "Norwegian Police (Politiet)",
+            "page_title": "Samtykke for pass og ID-kort til barn og unge - Politiet.no",
+            "checked_at": "2026-12-01",
+            "claims": [
+              "consent"
+            ]
+          },
+          {
+            "url": "https://www.ung.no/reise/234_S%C3%B8k_om_pass.html",
+            "publisher": "ung.no (Norwegian government youth information portal)",
+            "page_title": "Skal du søke om pass? (Viktig å vite om pass), last updated 2025-01-28",
+            "checked_at": "2026-12-01",
+            "claims": [
+              "documents",
+              "photo_rules",
+              "validity",
+              "consent"
+            ]
+          }
+        ]
+      }
+    },
+    "sources": [
+      {
+        "url": "https://politiet.no/tjenester/pass-og-id-kort/pris-og-betaling",
+        "publisher": "Norwegian Police (Politiet)",
+        "page_title": "Priser for pass og ID-kort - Politiet.no",
+        "checked_at": "2026-12-01",
+        "claims": [
+          "fees"
+        ]
+      },
+      {
+        "url": "https://politiet.no/tjenester/pass-og-id-kort/bestille-endre-eller-avbestille-time-til-pass-og-id-kort/",
+        "publisher": "Norwegian Police (Politiet)",
+        "page_title": "Bestille, endre eller avbestille time til pass og ID-kort - Politiet.no",
+        "checked_at": "2026-12-01",
+        "claims": [
+          "eligibility",
+          "steps",
+          "jurisdictions"
+        ]
+      },
+      {
+        "url": "https://www.politiet.no/tjenester/pass-og-id-kort/samtykke-for-pass-og-id-kort-til-barn-og-unge/",
+        "publisher": "Norwegian Police (Politiet)",
+        "page_title": "Samtykke for pass og ID-kort til barn og unge - Politiet.no",
+        "checked_at": "2026-12-01",
+        "claims": [
+          "consent"
+        ]
+      },
+      {
+        "url": "https://www.ung.no/reise/234_S%C3%B8k_om_pass.html",
+        "publisher": "ung.no (Norwegian government youth information portal)",
+        "page_title": "Skal du søke om pass? (Viktig å vite om pass), last updated 2025-01-28",
+        "checked_at": "2026-12-01",
+        "claims": [
+          "documents",
+          "photo_rules",
+          "validity",
+          "consent"
+        ]
+      },
+      {
+        "url": "https://www.norway.no/en/australia/services-info/passport-and-citizenship/applying-for-passport/",
+        "publisher": "Norwegian Embassy in Canberra (norway.no, Foreign Service)",
+        "page_title": "Applying for passport",
+        "checked_at": "2026-12-01",
+        "claims": [
+          "consular_steps",
+          "documents",
+          "processing_times"
+        ]
+      }
+    ],
+    "trusted_domains": [
+      "politiet.no",
+      "norway.no",
+      "ung.no"
+    ],
+    "fee_review_notes": [
+      "Fees read on the politiet.no price page, which states prices apply from 1 January 2026 (effective_date set from that statement). Page lists no urgent/express fee other than the emergency passport.",
+      "Passport validity is NOT stated on the politiet.no pages read; ung.no says 10-16: five years, over 16: ten years, which does not align exactly with the under-16 fee band, so fee-record validity_period is 'not_stated_on_official_page'.",
+      "The politiet.no document checklist ('Huskeliste') and children/consent detail pages returned no usable body text; documents come from ung.no (government youth portal, updated 2025-01-28), the police booking/consent pages and Norwegian embassy pages. Consular fees were read only on a Saudi Arabia embassy page (older 2022 rates, not used). Human review should check the politiet.no checklist and delivery time. Pack kept review_pending."
+    ]
+  },
+  "DK": {
+    "country_code": "DK",
+    "country_name": "Denmark",
+    "authority_name": "Danish municipalities (borgerservice) issue passports, via Borger.dk; Ministry of Foreign Affairs of Denmark (embassies/consulates) abroad",
+    "official_portal_url": "https://www.borger.dk/transport-trafik-rejser/udlandsrejser/pas/ansoeg-om-eller-forny-dansk-pas",
+    "rule_pack_status": "review_pending",
+    "last_reviewed": "2026-12-01",
+    "reviewed_by": "Automated research draft - pending human review",
+    "jurisdictions": [
+      {
+        "name": "Domestic (borgerservice in any Danish municipality)",
+        "application_channel": "domestic",
+        "source_url": "https://www.borger.dk/transport-trafik-rejser/udlandsrejser/pas/ansoeg-om-eller-forny-dansk-pas"
+      },
+      {
+        "name": "Overseas (Danish embassies/consulates)",
+        "application_channel": "consular",
+        "source_url": "https://www.borger.dk/transport-trafik-rejser/udlandsrejser/pas/ansoeg-om-eller-forny-dansk-pas"
+      }
+    ],
+    "age_bands": [
+      {
+        "label": "Child 0-11 (no fingerprints; under 2 = 2-year passport)",
+        "min_age": 0,
+        "max_age": 11,
+        "age_basis_source": "https://www.borger.dk/transport-trafik-rejser/udlandsrejser/pas/ansoeg-om-eller-forny-dansk-pas"
+      },
+      {
+        "label": "Child 12-17",
+        "min_age": 12,
+        "max_age": 17,
+        "age_basis_source": "https://www.borger.dk/transport-trafik-rejser/udlandsrejser/pas/ansoeg-om-eller-forny-dansk-pas"
+      },
+      {
+        "label": "Adult (18 and over; reduced price from pension age)",
+        "min_age": 18,
+        "max_age": null,
+        "age_basis_source": "https://www.borger.dk/transport-trafik-rejser/udlandsrejser/pas/ansoeg-om-eller-forny-dansk-pas"
+      }
+    ],
+    "services": {
+      "first_passport": {
+        "availability_status": "available",
+        "eligibility": [
+          {
+            "rule": "Any Danish citizen can apply at borgerservice in any municipality (no residency connection needed) and must appear in person. Children need their own passport at any age and must also attend in person. Some municipalities require booking a time first.",
+            "source_url": "https://www.borger.dk/transport-trafik-rejser/udlandsrejser/pas/ansoeg-om-eller-forny-dansk-pas",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "rule": "Children: with joint custody both parents must sign the application; only one needs to attend. Children under 12 do not give fingerprints for now.",
+            "source_url": "https://www.borger.dk/transport-trafik-rejser/udlandsrejser/pas/ansoeg-om-eller-forny-dansk-pas",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "rule": "Validity: age 18 and over 10 years; ages 2 to 18 five years; under 2 two years.",
+            "source_url": "https://www.borger.dk/transport-trafik-rejser/udlandsrejser/pas/ansoeg-om-eller-forny-dansk-pas",
+            "last_reviewed": "2026-12-01"
+          }
+        ],
+        "steps": [
+          {
+            "step": "Check whether your municipality requires booking a time in its self-service system; book if so.",
+            "source_url": "https://www.borger.dk/transport-trafik-rejser/udlandsrejser/pas/ansoeg-om-eller-forny-dansk-pas"
+          },
+          {
+            "step": "Attend borgerservice in person (children must attend too) with the required ID documents and a passport photo; digital fingerprints are taken (not for children under 12).",
+            "source_url": "https://www.borger.dk/transport-trafik-rejser/udlandsrejser/pas/ansoeg-om-eller-forny-dansk-pas"
+          },
+          {
+            "step": "Pay the fee and wait for delivery: standard 11 to 15 weekdays from the visit; urgent ('hastelevering') about 5 weekdays.",
+            "source_url": "https://www.borger.dk/transport-trafik-rejser/udlandsrejser/pas/ansoeg-om-eller-forny-dansk-pas"
+          }
+        ],
+        "documents": [
+          {
+            "document_name": "Two forms of ID: original baptism, name or birth certificate, health card or other suitable ID, plus a photo ID",
+            "requiredness": "required",
+            "conditions": "New passport (not a renewal). Child: bring the child's ID; if the child is not yet named bring the original birth certificate.",
+            "accepted_alternatives": [
+              "Baptism certificate",
+              "Name certificate",
+              "Birth certificate",
+              "Health card (sundhedskort)",
+              "Other suitable ID"
+            ],
+            "original_or_copy": "Original (per page wording for certificates)",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.borger.dk/transport-trafik-rejser/udlandsrejser/pas/ansoeg-om-eller-forny-dansk-pas",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "document_name": "Passport photo",
+            "requiredness": "required",
+            "conditions": "35 x 45 mm, head height 30-36 mm, straight on, even lighting, eyes visible, mouth closed, light background, no tinted glasses. Some municipalities take the photo for you (new photo costs extra).",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not applicable",
+            "source_url": "https://www.borger.dk/transport-trafik-rejser/udlandsrejser/pas/ansoeg-om-eller-forny-dansk-pas",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "document_name": "Proof of Danish citizenship (e.g. citizenship certificate)",
+            "requiredness": "conditional",
+            "conditions": "Only for first-time Danish citizens after naturalisation.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.borger.dk/transport-trafik-rejser/udlandsrejser/pas/ansoeg-om-eller-forny-dansk-pas",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "document_name": "Second parent's signature on application (joint custody)",
+            "requiredness": "conditional",
+            "conditions": "Children with joint custody: both parents must sign; only one needs to attend.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.borger.dk/transport-trafik-rejser/udlandsrejser/pas/ansoeg-om-eller-forny-dansk-pas",
+            "last_reviewed": "2026-12-01"
+          }
+        ],
+        "photo_rules": {
+          "captured_live": false,
+          "details": "Applicant supplies a 35x45 mm photo (head height 30-36 mm, straight on, even lighting, eyes visible, mouth closed, light background, no tinted glasses); some municipalities take the photo for you at extra cost."
+        },
+        "fees": {
+          "currency": "DKK",
+          "fee_records": [
+            {
+              "currency": "DKK",
+              "amount": 150,
+              "base_amount": 150,
+              "emergency_surcharge": 0,
+              "total_payable": 150,
+              "applicant_category": "child_0_11_standard",
+              "application_channel": "domestic_borgerservice",
+              "validity_period": "2_years_under_2_else_5_years",
+              "discount_eligibility": "Standard price, children 0-11.",
+              "applicable_conditions": "Includes 32 kr fingerprint fee. Validity per page: under 2 = 2 years; ages 2-18 = 5 years.",
+              "official_source_url": "https://www.borger.dk/transport-trafik-rejser/udlandsrejser/pas/ansoeg-om-eller-forny-dansk-pas",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-01",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "DKK",
+              "amount": 300,
+              "base_amount": 150,
+              "emergency_surcharge": 150,
+              "total_payable": 300,
+              "applicant_category": "child_0_11_doubled",
+              "application_channel": "domestic_borgerservice",
+              "validity_period": "2_years_under_2_else_5_years",
+              "discount_eligibility": "Doubled price.",
+              "applicable_conditions": "Applies if most recently issued passport (even expired) is not brought or is damaged.",
+              "official_source_url": "https://www.borger.dk/transport-trafik-rejser/udlandsrejser/pas/ansoeg-om-eller-forny-dansk-pas",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-01",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "DKK",
+              "amount": 182,
+              "base_amount": 182,
+              "emergency_surcharge": 0,
+              "total_payable": 182,
+              "applicant_category": "child_12_17_standard",
+              "application_channel": "domestic_borgerservice",
+              "validity_period": "5_years",
+              "discount_eligibility": "Standard price, children 12-17.",
+              "applicable_conditions": "Includes 32 kr fingerprint fee.",
+              "official_source_url": "https://www.borger.dk/transport-trafik-rejser/udlandsrejser/pas/ansoeg-om-eller-forny-dansk-pas",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-01",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "DKK",
+              "amount": 364,
+              "base_amount": 182,
+              "emergency_surcharge": 182,
+              "total_payable": 364,
+              "applicant_category": "child_12_17_doubled",
+              "application_channel": "domestic_borgerservice",
+              "validity_period": "5_years",
+              "discount_eligibility": "Doubled price.",
+              "applicable_conditions": "Applies if most recently issued passport (even expired) is not brought or is damaged.",
+              "official_source_url": "https://www.borger.dk/transport-trafik-rejser/udlandsrejser/pas/ansoeg-om-eller-forny-dansk-pas",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-01",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "DKK",
+              "amount": 894,
+              "base_amount": 894,
+              "emergency_surcharge": 0,
+              "total_payable": 894,
+              "applicant_category": "adult_18_to_pension_age_standard",
+              "application_channel": "domestic_borgerservice",
+              "validity_period": "10_years",
+              "discount_eligibility": "Standard price, age 18 to pension age.",
+              "applicable_conditions": "Includes 32 kr fingerprint fee.",
+              "official_source_url": "https://www.borger.dk/transport-trafik-rejser/udlandsrejser/pas/ansoeg-om-eller-forny-dansk-pas",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-01",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "DKK",
+              "amount": 1788,
+              "base_amount": 894,
+              "emergency_surcharge": 894,
+              "total_payable": 1788,
+              "applicant_category": "adult_18_to_pension_age_doubled",
+              "application_channel": "domestic_borgerservice",
+              "validity_period": "10_years",
+              "discount_eligibility": "Doubled price.",
+              "applicable_conditions": "Applies if most recently issued passport (even expired) is not brought or is damaged; page also says doubled for lost/forgotten (temporary passport).",
+              "official_source_url": "https://www.borger.dk/transport-trafik-rejser/udlandsrejser/pas/ansoeg-om-eller-forny-dansk-pas",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-01",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "DKK",
+              "amount": 382,
+              "base_amount": 382,
+              "emergency_surcharge": 0,
+              "total_payable": 382,
+              "applicant_category": "pension_age_and_over_standard",
+              "application_channel": "domestic_borgerservice",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "Reduced price for pension age and over.",
+              "applicable_conditions": "Includes 32 kr fingerprint fee. Page states 10 years for age 18 and over but does not restate validity for the pension-age price.",
+              "official_source_url": "https://www.borger.dk/transport-trafik-rejser/udlandsrejser/pas/ansoeg-om-eller-forny-dansk-pas",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-01",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "DKK",
+              "amount": 764,
+              "base_amount": 382,
+              "emergency_surcharge": 382,
+              "total_payable": 764,
+              "applicant_category": "pension_age_and_over_doubled",
+              "application_channel": "domestic_borgerservice",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "Doubled price.",
+              "applicable_conditions": "Applies if most recently issued passport (even expired) is not brought or is damaged.",
+              "official_source_url": "https://www.borger.dk/transport-trafik-rejser/udlandsrejser/pas/ansoeg-om-eller-forny-dansk-pas",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-01",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "DKK",
+              "amount": null,
+              "base_amount": null,
+              "emergency_surcharge": 0,
+              "total_payable": null,
+              "applicant_category": "urgent_delivery_hastelevering",
+              "application_channel": "domestic_borgerservice",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "None stated.",
+              "applicable_conditions": "Page says urgent processing takes about 5 weekdays but states no fee for it.",
+              "official_source_url": "https://www.borger.dk/transport-trafik-rejser/udlandsrejser/pas/ansoeg-om-eller-forny-dansk-pas",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-01",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "DKK",
+              "amount": null,
+              "base_amount": null,
+              "emergency_surcharge": 0,
+              "total_payable": null,
+              "applicant_category": "consular_application_abroad",
+              "application_channel": "consular",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "None stated.",
+              "applicable_conditions": "Page says Danish citizens abroad can apply at an embassy/consulate but states no fee; embassy fee page not read.",
+              "official_source_url": "https://www.borger.dk/transport-trafik-rejser/udlandsrejser/pas/ansoeg-om-eller-forny-dansk-pas",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-01",
+              "verification_status": "unverified"
+            }
+          ],
+          "fee_review_notes": [
+            "Fee table was read through a summarising tool from borger.dk and needs a human cross-check before being shown as confirmed."
+          ]
+        },
+        "processing_times": {
+          "domestic_standard": "11 to 15 weekdays from the visit to borgerservice",
+          "domestic_urgent": "About 5 weekdays (hastelevering; fee not stated on page)"
+        },
+        "sources": [
+          {
+            "url": "https://www.borger.dk/transport-trafik-rejser/udlandsrejser/pas/ansoeg-om-eller-forny-dansk-pas",
+            "publisher": "Borger.dk (Danish public portal)",
+            "page_title": "Ansøg om eller forny dansk pas",
+            "checked_at": "2026-12-01",
+            "claims": [
+              "documents",
+              "fees",
+              "steps",
+              "eligibility",
+              "photo_rules"
+            ]
+          }
+        ]
+      },
+      "renewal_reissue": {
+        "availability_status": "available",
+        "eligibility": [
+          {
+            "rule": "Renewal: bring your existing passport (even if expired). If it is not brought or is damaged the price doubles.",
+            "source_url": "https://www.borger.dk/transport-trafik-rejser/udlandsrejser/pas/ansoeg-om-eller-forny-dansk-pas",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "rule": "Lost/stolen: in Denmark report to the municipality (and to police if stolen), then apply for a new passport at full price. Abroad: file a police report and go to the Danish embassy with the report and 2 compliant photos; the embassy can issue a temporary passport.",
+            "source_url": "https://www.borger.dk/transport-trafik-rejser/udlandsrejser/pas/ansoeg-om-eller-forny-dansk-pas",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "rule": "Free one-time extension by stamp is possible only if a new passport cannot be ordered in time (passport expired within 3 months or expires shortly before travel); lasts until return, max 1 year; not accepted by all countries. Temporary passports are valid only for the trip, max 1 year.",
+            "source_url": "https://www.borger.dk/transport-trafik-rejser/udlandsrejser/pas/ansoeg-om-eller-forny-dansk-pas",
+            "last_reviewed": "2026-12-01"
+          }
+        ],
+        "steps": [
+          {
+            "step": "Attend borgerservice in person with your existing passport (even if expired) and a compliant photo; fingerprints are taken.",
+            "source_url": "https://www.borger.dk/transport-trafik-rejser/udlandsrejser/pas/ansoeg-om-eller-forny-dansk-pas"
+          },
+          {
+            "step": "If lost/stolen in Denmark: report it to the municipality (and police if stolen), then apply for a new passport.",
+            "source_url": "https://www.borger.dk/transport-trafik-rejser/udlandsrejser/pas/ansoeg-om-eller-forny-dansk-pas"
+          }
+        ],
+        "documents": [
+          {
+            "document_name": "Existing passport (even if expired)",
+            "requiredness": "required",
+            "conditions": "Renewal. Price doubles if not brought or if damaged.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original",
+            "translation_or_legalisation": "Not applicable",
+            "source_url": "https://www.borger.dk/transport-trafik-rejser/udlandsrejser/pas/ansoeg-om-eller-forny-dansk-pas",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "document_name": "Passport photo",
+            "requiredness": "required",
+            "conditions": "35 x 45 mm per photo rules (same as first passport).",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not applicable",
+            "source_url": "https://www.borger.dk/transport-trafik-rejser/udlandsrejser/pas/ansoeg-om-eller-forny-dansk-pas",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "document_name": "Two forms of ID (certificate/health card plus photo ID)",
+            "requiredness": "conditional",
+            "conditions": "Lost passport / no passport to hand in: same ID requirements as a new passport.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.borger.dk/transport-trafik-rejser/udlandsrejser/pas/ansoeg-om-eller-forny-dansk-pas",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "document_name": "Police report",
+            "requiredness": "conditional",
+            "conditions": "Stolen passport in Denmark; abroad a police report plus 2 compliant photos is needed at the embassy for a temporary passport.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.borger.dk/transport-trafik-rejser/udlandsrejser/pas/ansoeg-om-eller-forny-dansk-pas",
+            "last_reviewed": "2026-12-01"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.borger.dk/transport-trafik-rejser/udlandsrejser/pas/ansoeg-om-eller-forny-dansk-pas",
+            "publisher": "Borger.dk (Danish public portal)",
+            "page_title": "Ansøg om eller forny dansk pas",
+            "checked_at": "2026-12-01",
+            "claims": [
+              "documents",
+              "eligibility",
+              "steps"
+            ]
+          }
+        ]
+      }
+    },
+    "sources": [
+      {
+        "url": "https://www.borger.dk/transport-trafik-rejser/udlandsrejser/pas/ansoeg-om-eller-forny-dansk-pas",
+        "publisher": "Borger.dk (Danish public portal)",
+        "page_title": "Ansøg om eller forny dansk pas",
+        "checked_at": "2026-12-01"
+      }
+    ],
+    "trusted_domains": [
+      "borger.dk",
+      "politi.dk",
+      "um.dk",
+      "denmarkabroad.um.dk"
+    ],
+    "fee_review_notes": [
+      "Fees (2026) read from borger.dk, a single official portal page; no effective date stated, so effective_date null. Prices include the 32 kr fingerprint fee; new photo costs extra (amount not stated).",
+      "Fee for urgent delivery and fees at embassies/consulates abroad are not stated on the page read: records kept unverified with null amounts. Pension-age validity not separately stated.",
+      "Not read: municipal sites (e.g. kk.dk), um.dk embassy pages, separate page for foreign nationals in Denmark, retsinformation fee notice. Page was read through a summarising fetch tool; recommend human check of the price table.",
+      "Pack kept review_pending."
+    ]
+  },
+  "FI": {
+    "country_code": "FI",
+    "country_name": "Finland",
+    "authority_name": "Finnish Police (licence services) in Finland; Ministry for Foreign Affairs of Finland (missions) abroad",
+    "official_portal_url": "https://poliisi.fi/en/getting-a-passport",
+    "rule_pack_status": "review_pending",
+    "last_reviewed": "2026-12-01",
+    "reviewed_by": "Automated research draft - pending human review",
+    "jurisdictions": [
+      {
+        "name": "Domestic (online application; any police station / licence service point in Finland)",
+        "application_channel": "domestic",
+        "source_url": "https://poliisi.fi/en/getting-a-passport"
+      },
+      {
+        "name": "Overseas (Finnish missions abroad)",
+        "application_channel": "consular",
+        "source_url": "https://um.fi/types-of-passport-and-processing-fees"
+      }
+    ],
+    "age_bands": [
+      {
+        "label": "Minor (under 18; guardian consent required; under 12 no fingerprints; under 15 accompanied by a guardian)",
+        "min_age": 0,
+        "max_age": 17,
+        "age_basis_source": "https://poliisi.fi/en/minors-passport"
+      },
+      {
+        "label": "Adult (18 and over; men 18-30 need conscription clearance)",
+        "min_age": 18,
+        "max_age": null,
+        "age_basis_source": "https://www.suomi.fi/services/passport-application-the-police/eb496f06-13e6-44f1-83db-52cb5c6571f9"
+      }
+    ],
+    "services": {
+      "first_passport": {
+        "availability_status": "available",
+        "eligibility": [
+          {
+            "rule": "Finnish citizens. Children need their own passport. Applicants under 18 need the written consent of all guardians.",
+            "source_url": "https://www.suomi.fi/services/passport-application-the-police/eb496f06-13e6-44f1-83db-52cb5c6571f9",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "rule": "Men aged 18-30 need proof that conscription is not an impediment; conscripts can get a passport expiring no later than the end of the year they turn 28. The clearance check is gradually being automated so a separate certificate is not always required.",
+            "source_url": "https://poliisi.fi/en/getting-a-passport",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "rule": "Minors: the minor must attend in person; under 15 with at least one guardian, 15 and over may go alone with written parental consent and verifiable identity. Guardian applies online under own e-identification.",
+            "source_url": "https://poliisi.fi/en/minors-passport",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "rule": "In standard cases a passport is valid five years.",
+            "source_url": "https://www.suomi.fi/services/passport-application-the-police/eb496f06-13e6-44f1-83db-52cb5c6571f9",
+            "last_reviewed": "2026-12-01"
+          }
+        ],
+        "steps": [
+          {
+            "step": "Have a digital passport photo taken at a photography studio (sent electronically to the police) and note the photo retrieval code.",
+            "source_url": "https://www.suomi.fi/services/passport-application-the-police/eb496f06-13e6-44f1-83db-52cb5c6571f9"
+          },
+          {
+            "step": "Complete the online application with e-identification (online banking ID, mobile ID or Citizen Certificate), attach the retrieval code, choose delivery speed and collection point, and pay online. Alternatively apply in person at a police station.",
+            "source_url": "https://poliisi.fi/en/getting-a-passport"
+          },
+          {
+            "step": "If the system requires it, book and attend an identification visit at a police licence service point (fingerprints taken; not for under 12). Processing starts after the visit.",
+            "source_url": "https://www.suomi.fi/services/passport-application-the-police/eb496f06-13e6-44f1-83db-52cb5c6571f9"
+          },
+          {
+            "step": "Collect the passport from the chosen delivery point with proof of identity and the delivery tracking number.",
+            "source_url": "https://www.suomi.fi/services/passport-application-the-police/eb496f06-13e6-44f1-83db-52cb5c6571f9"
+          }
+        ],
+        "documents": [
+          {
+            "document_name": "Digital passport photo / photo retrieval code",
+            "requiredness": "required",
+            "conditions": "Photo taken no more than 6 months before applying. Electronic submission must be exactly 500 x 653 px JPEG under 250 KB, neutral expression, light plain background. Abroad, applicant uploads the photo to the police photo server. A photo from a passport/ID issued <6 months ago can be reused. Printed photo accepted for walk-in applications per police page.",
+            "accepted_alternatives": [
+              "Printed photo (walk-in at police station)"
+            ],
+            "original_or_copy": "Digital",
+            "translation_or_legalisation": "Not applicable",
+            "source_url": "https://poliisi.fi/en/getting-a-passport",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "document_name": "Proof of identity for identification visit (current or previous passport or ID card)",
+            "requiredness": "conditional",
+            "conditions": "Needed only if the system requires an identification visit. If none, bring an expired passport, ID card or driving licence plus other identity-verifying documents.",
+            "accepted_alternatives": [
+              "Expired passport",
+              "Expired ID card",
+              "Driving licence"
+            ],
+            "original_or_copy": "Original",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://poliisi.fi/en/getting-a-passport",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "document_name": "Written consent of all guardians",
+            "requiredness": "conditional",
+            "conditions": "Applicants under 18. Can be given online, in writing to a police station or in person; absent guardians must consent in writing. Exceptions exist when a guardian is unreachable or unreasonably refuses.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Written (template downloadable)",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://poliisi.fi/en/minors-passport",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "document_name": "Conscription clearance certificate",
+            "requiredness": "conditional",
+            "conditions": "Men aged 18-30 (accepted: military passport, civilian service certificate, clearance from military official, or exemption certificate); not always needed as check is being automated.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://poliisi.fi/en/getting-a-passport",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "document_name": "Payment of fee",
+            "requiredness": "required",
+            "conditions": "Paid online by card or online banking (unpaid online applications not processed) or by card/cash at a police station.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not applicable",
+            "translation_or_legalisation": "Not applicable",
+            "source_url": "https://poliisi.fi/en/getting-a-passport",
+            "last_reviewed": "2026-12-01"
+          }
+        ],
+        "photo_rules": {
+          "captured_live": false,
+          "details": "Studio photo sent electronically to the police with a retrieval code; not older than 6 months; 500x653 px JPEG under 250 KB; crown-to-chin 445-500 px; light, plain background; neutral expression, eyes open; tinted glasses only for medical reasons. (Instructions PDF dated 2020 - check currency.)"
+        },
+        "fees": {
+          "currency": "EUR",
+          "fee_records": [
+            {
+              "currency": "EUR",
+              "amount": 48,
+              "base_amount": 48,
+              "emergency_surcharge": 0,
+              "total_payable": 48,
+              "applicant_category": "standard_in_person",
+              "application_channel": "domestic_police_station",
+              "validity_period": "5_years",
+              "discount_eligibility": "Standard price (includes DVV fee).",
+              "applicable_conditions": "Amount from Interior Ministry decree 96/2026 (Finlex; in force 1 March 2026), but the police page poliisi.fi/en/getting-a-passport read the same day listed older amounts (57/53 EUR standard) - conflict unresolved, so kept unverified. Validity 5 years stated for standard cases on suomi.fi; not stated per type.",
+              "official_source_url": "https://www.finlex.fi/api/media/statute/908434/mainPdf/main.pdf",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-01",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "EUR",
+              "amount": 42,
+              "base_amount": 42,
+              "emergency_surcharge": 0,
+              "total_payable": 42,
+              "applicant_category": "standard_online",
+              "application_channel": "domestic_online",
+              "validity_period": "5_years",
+              "discount_eligibility": "Online application price (includes DVV fee).",
+              "applicable_conditions": "Amount from Interior Ministry decree 96/2026 (Finlex; in force 1 March 2026), but the police page poliisi.fi/en/getting-a-passport read the same day listed older amounts (57/53 EUR standard) - conflict unresolved, so kept unverified. Validity 5 years stated for standard cases on suomi.fi; not stated per type.",
+              "official_source_url": "https://www.finlex.fi/api/media/statute/908434/mainPdf/main.pdf",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-01",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "EUR",
+              "amount": 67,
+              "base_amount": 67,
+              "emergency_surcharge": 0,
+              "total_payable": 67,
+              "applicant_category": "rapid_pikapassi_in_person",
+              "application_channel": "domestic_police_station",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "Rapid passport.",
+              "applicable_conditions": "Amount from Interior Ministry decree 96/2026 (Finlex; in force 1 March 2026), but the police page poliisi.fi/en/getting-a-passport read the same day listed older amounts (57/53 EUR standard) - conflict unresolved, so kept unverified.",
+              "official_source_url": "https://www.finlex.fi/api/media/statute/908434/mainPdf/main.pdf",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-01",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "EUR",
+              "amount": 61,
+              "base_amount": 61,
+              "emergency_surcharge": 0,
+              "total_payable": 61,
+              "applicant_category": "rapid_pikapassi_online",
+              "application_channel": "domestic_online",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "Rapid passport, online.",
+              "applicable_conditions": "Amount from Interior Ministry decree 96/2026 (Finlex; in force 1 March 2026), but the police page poliisi.fi/en/getting-a-passport read the same day listed older amounts (57/53 EUR standard) - conflict unresolved, so kept unverified.",
+              "official_source_url": "https://www.finlex.fi/api/media/statute/908434/mainPdf/main.pdf",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-01",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "EUR",
+              "amount": 87,
+              "base_amount": 87,
+              "emergency_surcharge": 0,
+              "total_payable": 87,
+              "applicant_category": "express_in_person",
+              "application_channel": "domestic_police_station",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "Express passport.",
+              "applicable_conditions": "Amount from Interior Ministry decree 96/2026 (Finlex; in force 1 March 2026), but the police page poliisi.fi/en/getting-a-passport read the same day listed older amounts (57/53 EUR standard) - conflict unresolved, so kept unverified.",
+              "official_source_url": "https://www.finlex.fi/api/media/statute/908434/mainPdf/main.pdf",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-01",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "EUR",
+              "amount": 81,
+              "base_amount": 81,
+              "emergency_surcharge": 0,
+              "total_payable": 81,
+              "applicant_category": "express_online",
+              "application_channel": "domestic_online",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "Express passport, online.",
+              "applicable_conditions": "Amount from Interior Ministry decree 96/2026 (Finlex; in force 1 March 2026), but the police page poliisi.fi/en/getting-a-passport read the same day listed older amounts (57/53 EUR standard) - conflict unresolved, so kept unverified.",
+              "official_source_url": "https://www.finlex.fi/api/media/statute/908434/mainPdf/main.pdf",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-01",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "EUR",
+              "amount": 83,
+              "base_amount": 83,
+              "emergency_surcharge": 0,
+              "total_payable": 83,
+              "applicant_category": "temporary_passport",
+              "application_channel": "domestic_police_station",
+              "validity_period": "up_to_12_months",
+              "discount_eligibility": "Temporary passport (online application not available).",
+              "applicable_conditions": "Amount from Interior Ministry decree 96/2026 (Finlex; in force 1 March 2026), but the police page poliisi.fi/en/getting-a-passport read the same day listed older amounts (57/53 EUR standard) - conflict unresolved, so kept unverified.",
+              "official_source_url": "https://www.finlex.fi/api/media/statute/908434/mainPdf/main.pdf",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-01",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "EUR",
+              "amount": 25,
+              "base_amount": 25,
+              "emergency_surcharge": 0,
+              "total_payable": 25,
+              "applicant_category": "standard_war_veteran_in_person",
+              "application_channel": "domestic_police_station",
+              "validity_period": "5_years",
+              "discount_eligibility": "Passport for veterans of Finland's wars.",
+              "applicable_conditions": "Amount from Interior Ministry decree 96/2026 (Finlex; in force 1 March 2026), but the police page poliisi.fi/en/getting-a-passport read the same day listed older amounts (57/53 EUR standard) - conflict unresolved, so kept unverified. Validity 5 years stated for standard cases on suomi.fi; not stated per type.",
+              "official_source_url": "https://www.finlex.fi/api/media/statute/908434/mainPdf/main.pdf",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-01",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "EUR",
+              "amount": 22,
+              "base_amount": 22,
+              "emergency_surcharge": 0,
+              "total_payable": 22,
+              "applicant_category": "standard_war_veteran_online",
+              "application_channel": "domestic_online",
+              "validity_period": "5_years",
+              "discount_eligibility": "Passport for veterans of Finland's wars, online.",
+              "applicable_conditions": "Amount from Interior Ministry decree 96/2026 (Finlex; in force 1 March 2026), but the police page poliisi.fi/en/getting-a-passport read the same day listed older amounts (57/53 EUR standard) - conflict unresolved, so kept unverified. Validity 5 years stated for standard cases on suomi.fi; not stated per type.",
+              "official_source_url": "https://www.finlex.fi/api/media/statute/908434/mainPdf/main.pdf",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-01",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "EUR",
+              "amount": null,
+              "base_amount": null,
+              "emergency_surcharge": 0,
+              "total_payable": null,
+              "applicant_category": "consular_abroad",
+              "application_channel": "consular",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "None stated.",
+              "applicable_conditions": "um.fi page says fees abroad follow the service price list and gives no amounts; price list not read.",
+              "official_source_url": "https://um.fi/types-of-passport-and-processing-fees",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-01",
+              "verification_status": "unverified"
+            }
+          ]
+        },
+        "processing_times": {
+          "domestic_standard": "Not stated on pages read; delivery options standard, rapid and express are chosen at application.",
+          "temporary_passport": "Usually issued while you wait (poliisi.fi)."
+        },
+        "sources": [
+          {
+            "url": "https://www.suomi.fi/services/passport-application-the-police/eb496f06-13e6-44f1-83db-52cb5c6571f9",
+            "publisher": "Finnish Police (poliisi.fi) via Suomi.fi",
+            "page_title": "Passport application (Police)",
+            "checked_at": "2026-12-01",
+            "claims": [
+              "eligibility",
+              "steps",
+              "documents",
+              "fees"
+            ]
+          },
+          {
+            "url": "https://poliisi.fi/en/getting-a-passport",
+            "publisher": "Finnish Police (poliisi.fi)",
+            "page_title": "Getting a passport",
+            "checked_at": "2026-12-01",
+            "claims": [
+              "steps",
+              "documents",
+              "fees",
+              "eligibility",
+              "photo_rules"
+            ]
+          },
+          {
+            "url": "https://poliisi.fi/en/minors-passport",
+            "publisher": "Finnish Police (poliisi.fi)",
+            "page_title": "Minor's passport",
+            "checked_at": "2026-12-01",
+            "claims": [
+              "eligibility",
+              "documents"
+            ]
+          },
+          {
+            "url": "https://poliisi.fi/documents/25235045/31329600/Passport-photograph-instructions-by-the-police-2020-EN-fixed.pdf",
+            "publisher": "Finnish Police (poliisi.fi)",
+            "page_title": "Passport photograph instructions",
+            "checked_at": "2026-12-01",
+            "claims": [
+              "photo_rules"
+            ]
+          },
+          {
+            "url": "https://www.finlex.fi/api/media/statute/908434/mainPdf/main.pdf",
+            "publisher": "Finlex (Interior Ministry decree 96/2026)",
+            "page_title": "Sisäministeriön asetus 96/2026",
+            "checked_at": "2026-12-01",
+            "claims": [
+              "fees"
+            ]
+          }
+        ]
+      },
+      "renewal_reissue": {
+        "availability_status": "available",
+        "eligibility": [
+          {
+            "rule": "Renewal can be done online; often every second passport can be renewed without a police visit if fingerprints were taken in the last 6 years, the name is unchanged and old and new photos can be matched. The previous passport need not be valid.",
+            "source_url": "https://poliisi.fi/en/getting-a-passport",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "rule": "A second passport while keeping the first is possible only for special work or personal reasons, with proof such as an employer certificate; requires a police visit.",
+            "source_url": "https://poliisi.fi/en/getting-a-passport",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "rule": "Lost or stolen passports must be reported promptly to the police (electronic crime report or police station). Abroad, a copy of the police report is needed to apply for a new passport at a Finnish mission.",
+            "source_url": "https://um.fi/lost-passport",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "rule": "Name or personal identity code change: apply for a new passport once the change is confirmed.",
+            "source_url": "https://poliisi.fi/en/getting-a-passport",
+            "last_reviewed": "2026-12-01"
+          }
+        ],
+        "steps": [
+          {
+            "step": "Apply online (or at a police station) as for a first passport; attend an identification visit only if the system requires it.",
+            "source_url": "https://poliisi.fi/en/getting-a-passport"
+          },
+          {
+            "step": "Lost/stolen: report to the police, keep a copy of the report, then apply for the new passport (abroad at a Finnish mission that issues passports).",
+            "source_url": "https://um.fi/lost-passport"
+          }
+        ],
+        "documents": [
+          {
+            "document_name": "Previous passport or ID card",
+            "requiredness": "conditional",
+            "conditions": "Used for identity verification at a visit; it does not need to be valid. If none, an expired passport, ID card or driving licence may be used.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://poliisi.fi/en/getting-a-passport",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "document_name": "Digital passport photo / retrieval code",
+            "requiredness": "required",
+            "conditions": "As for a first passport; photo from a recently issued document (<6 months) can be reused automatically.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Digital",
+            "translation_or_legalisation": "Not applicable",
+            "source_url": "https://poliisi.fi/en/getting-a-passport",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "document_name": "Police report / investigation document",
+            "requiredness": "conditional",
+            "conditions": "Lost or stolen passport abroad: copy of the report is needed for a new passport.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Copy",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://um.fi/lost-passport",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "document_name": "Proof for keeping existing passport valid (e.g. employer certificate)",
+            "requiredness": "conditional",
+            "conditions": "Second passport only.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://poliisi.fi/en/getting-a-passport",
+            "last_reviewed": "2026-12-01"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://poliisi.fi/en/getting-a-passport",
+            "publisher": "Finnish Police (poliisi.fi)",
+            "page_title": "Getting a passport",
+            "checked_at": "2026-12-01",
+            "claims": [
+              "eligibility",
+              "steps",
+              "documents"
+            ]
+          },
+          {
+            "url": "https://um.fi/lost-passport",
+            "publisher": "Ministry for Foreign Affairs of Finland",
+            "page_title": "If you lose your passport or identity card abroad",
+            "checked_at": "2026-12-01",
+            "claims": [
+              "eligibility",
+              "documents"
+            ]
+          }
+        ]
+      }
+    },
+    "sources": [
+      {
+        "url": "https://www.suomi.fi/services/passport-application-the-police/eb496f06-13e6-44f1-83db-52cb5c6571f9",
+        "publisher": "Finnish Police (poliisi.fi) via Suomi.fi",
+        "page_title": "Passport application (Police)",
+        "checked_at": "2026-12-01"
+      },
+      {
+        "url": "https://poliisi.fi/en/getting-a-passport",
+        "publisher": "Finnish Police (poliisi.fi)",
+        "page_title": "Getting a passport",
+        "checked_at": "2026-12-01"
+      },
+      {
+        "url": "https://poliisi.fi/en/minors-passport",
+        "publisher": "Finnish Police (poliisi.fi)",
+        "page_title": "Minor's passport",
+        "checked_at": "2026-12-01"
+      },
+      {
+        "url": "https://poliisi.fi/documents/25235045/31329600/Passport-photograph-instructions-by-the-police-2020-EN-fixed.pdf",
+        "publisher": "Finnish Police (poliisi.fi)",
+        "page_title": "Passport photograph instructions",
+        "checked_at": "2026-12-01"
+      },
+      {
+        "url": "https://www.finlex.fi/api/media/statute/908434/mainPdf/main.pdf",
+        "publisher": "Finlex",
+        "page_title": "Sisäministeriön asetus 96/2026",
+        "checked_at": "2026-12-01"
+      },
+      {
+        "url": "https://um.fi/lost-passport",
+        "publisher": "Ministry for Foreign Affairs of Finland",
+        "page_title": "If you lose your passport or identity card abroad",
+        "checked_at": "2026-12-01"
+      },
+      {
+        "url": "https://um.fi/types-of-passport-and-processing-fees",
+        "publisher": "Ministry for Foreign Affairs of Finland",
+        "page_title": "Passport types and passport fees abroad",
+        "checked_at": "2026-12-01"
+      }
+    ],
+    "trusted_domains": [
+      "poliisi.fi",
+      "police.fi",
+      "suomi.fi",
+      "um.fi",
+      "finlandabroad.fi",
+      "finlex.fi",
+      "valtioneuvosto.fi"
+    ],
+    "fee_review_notes": [
+      "Fee amounts come from Finlex Interior Ministry decree 96/2026 (published 27 Jan 2026, in force 1 March 2026): standard 48 EUR (42 online), rapid 67/61, express 87/81, temporary 83, veterans 25/22. The police page poliisi.fi/en/getting-a-passport, read the same day, still showed older amounts (standard 57/53, rapid 76/72, express 96/92, temporary 92). Conflict not resolved, so all records are unverified with verification_date and effective_date null (decree states 2026-03-01 as in force date).",
+      "The decree has no separate fee for minors; the Finlex text summary was obtained through a summarising fetch and the decree annex should be checked by a human. The decree amends 1335/2025 (not read).",
+      "Validity of 5 years is from suomi.fi (updated 23 Apr 2026); a Yle news headline suggested a move to 10-year passports - not an official source and not read; check for future change.",
+      "Consular fees abroad are not listed (um.fi refers to a price list not read). poliisi.fi/en/passport and valtioneuvosto.fi pages could not be fetched. Photo PDF is dated 2020.",
+      "Pack kept review_pending."
+    ]
+  },
+  "BE": {
+    "country_code": "BE",
+    "country_name": "Belgium",
+    "authority_name": "Municipal passport service (communes) for applicants domiciled in Belgium; FPS Foreign Affairs, Foreign Trade and Development Cooperation / Belgian embassies and consulates for Belgians abroad",
+    "official_portal_url": "https://diplomatie.belgium.be/en/belgians-abroad/belgian-passport",
+    "rule_pack_status": "review_pending",
+    "last_reviewed": "2026-12-01",
+    "reviewed_by": "Automated research draft - pending human review",
+    "jurisdictions": [
+      {
+        "name": "Domestic (municipal passport service, Belgium)",
+        "application_channel": "domestic",
+        "source_url": "https://diplomatie.belgium.be/en/belgians-abroad/belgian-passport/applying-passport/belgian-citizen-belgium"
+      },
+      {
+        "name": "Overseas (Belgian embassies and consulates, registered Belgians)",
+        "application_channel": "consular",
+        "source_url": "https://diplomatie.belgium.be/en/belgians-abroad/belgian-passport/applying-passport/belgian-abroad"
+      }
+    ],
+    "age_bands": [
+      {
+        "label": "Minor (under 18)",
+        "min_age": 0,
+        "max_age": 17,
+        "age_basis_source": "https://diplomatie.belgium.be/en/belgians-abroad/belgian-passport/ordinary-urgent-and-very-urgent-procedures-tariffs"
+      },
+      {
+        "label": "Adult (18 and over)",
+        "min_age": 18,
+        "max_age": null,
+        "age_basis_source": "https://diplomatie.belgium.be/en/belgians-abroad/belgian-passport/ordinary-urgent-and-very-urgent-procedures-tariffs"
+      }
+    ],
+    "services": {
+      "first_passport": {
+        "availability_status": "available",
+        "eligibility": [
+          {
+            "rule": "Domestic route: Belgian citizen registered in a Belgian municipality applies at the municipality's passport service.",
+            "source_url": "https://diplomatie.belgium.be/en/belgians-abroad/belgian-passport/applying-passport/belgian-citizen-belgium",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "rule": "Abroad route: applicants from age 6 apply in person at the embassy/consulate where registered; since 15 June 2014 a standard biometric passport cannot be requested at a consular post unless officially registered there (unregistered Belgians can get a temporary passport valid up to one year, or contact their municipality).",
+            "source_url": "https://diplomatie.belgium.be/en/belgians-abroad/belgian-passport/applying-passport/belgian-abroad",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "rule": "Minors: child must be present when applying regardless of age; form signed by the minor (from age 6) and one parent. Fingerprints of two fingers from age 12; signature from age 6.",
+            "source_url": "https://diplomatie.belgium.be/en/belgians-abroad/belgian-passport/applying-passport/belgian-citizen-belgium",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "rule": "Passport validity: adults 7 years, minors 5 years.",
+            "source_url": "https://diplomatie.belgium.be/en/belgians-abroad/belgian-passport/ordinary-passport",
+            "last_reviewed": "2026-12-01"
+          }
+        ],
+        "steps": [
+          {
+            "step": "Go to your municipality's passport service with an identity document, one ICAO-compliant colour photo and (for minors) the signed application form.",
+            "source_url": "https://diplomatie.belgium.be/en/belgians-abroad/belgian-passport/applying-passport/belgian-citizen-belgium"
+          },
+          {
+            "step": "Staff verify identity and photo; municipality records fingerprints of two fingers (from age 12) and signature (from age 6).",
+            "source_url": "https://diplomatie.belgium.be/en/belgians-abroad/belgian-passport/applying-passport/belgian-citizen-belgium"
+          },
+          {
+            "step": "Pay the fee (depends on page count, age and normal/urgent procedure). Normal: passport reaches the municipality within 5 working days; urgent: next working day if application reaches the manufacturer before 15:00. Collect in person (or by power of attorney).",
+            "source_url": "https://diplomatie.belgium.be/en/belgians-abroad/belgian-passport/applying-passport/belgian-citizen-belgium"
+          },
+          {
+            "step": "Abroad: complete the application form and send it to your registered consular post, then book an appointment for signature, photo (from age 6) and fingerprints (from age 12); passport arrives at the post within 10 working days (children under 6: form with attached colour photo, no appointment needed).",
+            "source_url": "https://diplomatie.belgium.be/en/belgians-abroad/belgian-passport/applying-passport/belgian-abroad"
+          }
+        ],
+        "documents": [
+          {
+            "document_name": "Identity document (identity card or other document proving identity)",
+            "requiredness": "required",
+            "conditions": "Verified by municipal staff at the counter. For Belgians abroad, application is made via registered consular post (registration required).",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original (presented)",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://diplomatie.belgium.be/en/belgians-abroad/belgian-passport/applying-passport/belgian-citizen-belgium",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "document_name": "One colour identity photo meeting ICAO standards",
+            "requiredness": "required",
+            "conditions": "Neutral expression mouth closed, head and shoulders straight facing camera, face fully uncovered, eyes clearly visible; municipality refuses non-compliant photos. Abroad: photo taken on site from age 6 (a photo is attached only for children under 6).",
+            "accepted_alternatives": [],
+            "original_or_copy": "Printed photo (municipality); taken on site at consular posts from age 6",
+            "translation_or_legalisation": "Not applicable",
+            "source_url": "https://diplomatie.belgium.be/en/belgians-abroad/belgian-passport/applying-passport/belgian-citizen-belgium",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "document_name": "Application form signed by the minor (from age 6) and one parent",
+            "requiredness": "conditional",
+            "conditions": "Minors only. Child must be present when applying regardless of age. Municipality may in sensitive cases ask the other parent for written consent.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://diplomatie.belgium.be/en/belgians-abroad/belgian-passport/applying-passport/belgian-citizen-belgium",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "document_name": "Written consent of the other parent",
+            "requiredness": "conditional",
+            "conditions": "Only in some sensitive cases at municipality discretion.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://diplomatie.belgium.be/en/belgians-abroad/belgian-passport/applying-passport/belgian-citizen-belgium",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "document_name": "Consular application form (adult/over-6 form, or under-6 form with attached colour photo)",
+            "requiredness": "conditional",
+            "conditions": "Belgians applying at an embassy/consulate abroad; must be registered at that post.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Form sent to registered consular post",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://diplomatie.belgium.be/en/belgians-abroad/belgian-passport/applying-passport/belgian-abroad",
+            "last_reviewed": "2026-12-01"
+          }
+        ],
+        "photo_rules": {
+          "captured_live": false,
+          "details": "One colour ICAO photo: neutral expression with mouth closed, head and shoulders straight facing the camera, face fully uncovered, eyes clearly visible; municipality refuses non-compliant photos. At consular posts the photo is taken on site from age 6 (scanned photos only exceptionally); children under 6 attach a colour photo."
+        },
+        "fees": {
+          "currency": "EUR",
+          "fee_records": [
+            {
+              "currency": "EUR",
+              "amount": 65,
+              "base_amount": 65,
+              "emergency_surcharge": 0,
+              "total_payable": 65,
+              "applicant_category": "adult_34p_ordinary",
+              "application_channel": "domestic_municipality_ordinary",
+              "validity_period": "7_years",
+              "discount_eligibility": "None stated.",
+              "applicable_conditions": "Federal tariff amounts as printed; municipalities may charge an additional fee (amount not stated), so the amount paid at the counter can be higher. Adult (18+), 34-page, ordinary procedure (delivery no later than 5th working day). Includes EUR 30 federal tax per page footnote. Validity (7 years adults) is from the ordinary-passport page, not the tariff page. No effective date stated on the page (page says 'Last updated on February 6, 2026').",
+              "official_source_url": "https://diplomatie.belgium.be/en/belgians-abroad/belgian-passport/ordinary-urgent-and-very-urgent-procedures-tariffs",
+              "effective_date": null,
+              "verification_date": "2026-12-01",
+              "date_checked": "2026-12-01",
+              "verification_status": "verified"
+            },
+            {
+              "currency": "EUR",
+              "amount": 35,
+              "base_amount": 35,
+              "emergency_surcharge": 0,
+              "total_payable": 35,
+              "applicant_category": "minor_34p_ordinary",
+              "application_channel": "domestic_municipality_ordinary",
+              "validity_period": "5_years",
+              "discount_eligibility": "None stated.",
+              "applicable_conditions": "Federal tariff amounts as printed; municipalities may charge an additional fee (amount not stated), so the amount paid at the counter can be higher. Minor (under 18), 34-page, ordinary procedure. Validity (5 years minors) is from the ordinary-passport page, not the tariff page. No effective date stated on the page (page says 'Last updated on February 6, 2026').",
+              "official_source_url": "https://diplomatie.belgium.be/en/belgians-abroad/belgian-passport/ordinary-urgent-and-very-urgent-procedures-tariffs",
+              "effective_date": null,
+              "verification_date": "2026-12-01",
+              "date_checked": "2026-12-01",
+              "verification_status": "verified"
+            },
+            {
+              "currency": "EUR",
+              "amount": 240,
+              "base_amount": 65,
+              "emergency_surcharge": 175,
+              "total_payable": 240,
+              "applicant_category": "adult_34p_urgent",
+              "application_channel": "domestic_municipality_urgent",
+              "validity_period": "7_years",
+              "discount_eligibility": "None stated.",
+              "applicable_conditions": "Federal tariff amounts as printed; municipalities may charge an additional fee (amount not stated), so the amount paid at the counter can be higher. Adult, 34-page, urgent (next working day if applied before 15:00). Validity per ordinary-passport page. No effective date stated on the page (page says 'Last updated on February 6, 2026').",
+              "official_source_url": "https://diplomatie.belgium.be/en/belgians-abroad/belgian-passport/ordinary-urgent-and-very-urgent-procedures-tariffs",
+              "effective_date": null,
+              "verification_date": "2026-12-01",
+              "date_checked": "2026-12-01",
+              "verification_status": "verified"
+            },
+            {
+              "currency": "EUR",
+              "amount": 210,
+              "base_amount": 35,
+              "emergency_surcharge": 175,
+              "total_payable": 210,
+              "applicant_category": "minor_34p_urgent",
+              "application_channel": "domestic_municipality_urgent",
+              "validity_period": "5_years",
+              "discount_eligibility": "None stated.",
+              "applicable_conditions": "Federal tariff amounts as printed; municipalities may charge an additional fee (amount not stated), so the amount paid at the counter can be higher. Minor, 34-page, urgent (next working day if applied before 15:00). Validity per ordinary-passport page. No effective date stated on the page (page says 'Last updated on February 6, 2026').",
+              "official_source_url": "https://diplomatie.belgium.be/en/belgians-abroad/belgian-passport/ordinary-urgent-and-very-urgent-procedures-tariffs",
+              "effective_date": null,
+              "verification_date": "2026-12-01",
+              "date_checked": "2026-12-01",
+              "verification_status": "verified"
+            },
+            {
+              "currency": "EUR",
+              "amount": 300,
+              "base_amount": 300,
+              "emergency_surcharge": 0,
+              "total_payable": 300,
+              "applicant_category": "adult_very_urgent_counter",
+              "application_channel": "domestic_municipality_very_urgent",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "None stated.",
+              "applicable_conditions": "Federal tariff amounts as printed; municipalities may charge an additional fee (amount not stated), so the amount paid at the counter can be higher. Adult, 34- or 66-page, very urgent counter (within 4.5 hours if applied Mon-Fri before 15:00). Validity not stated on tariff page. No effective date stated on the page (page says 'Last updated on February 6, 2026').",
+              "official_source_url": "https://diplomatie.belgium.be/en/belgians-abroad/belgian-passport/ordinary-urgent-and-very-urgent-procedures-tariffs",
+              "effective_date": null,
+              "verification_date": "2026-12-01",
+              "date_checked": "2026-12-01",
+              "verification_status": "verified"
+            },
+            {
+              "currency": "EUR",
+              "amount": 270,
+              "base_amount": 270,
+              "emergency_surcharge": 0,
+              "total_payable": 270,
+              "applicant_category": "minor_very_urgent_counter",
+              "application_channel": "domestic_municipality_very_urgent",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "None stated.",
+              "applicable_conditions": "Federal tariff amounts as printed; municipalities may charge an additional fee (amount not stated), so the amount paid at the counter can be higher. Minor, 34- or 66-page, very urgent counter. Validity not stated on tariff page. No effective date stated on the page (page says 'Last updated on February 6, 2026').",
+              "official_source_url": "https://diplomatie.belgium.be/en/belgians-abroad/belgian-passport/ordinary-urgent-and-very-urgent-procedures-tariffs",
+              "effective_date": null,
+              "verification_date": "2026-12-01",
+              "date_checked": "2026-12-01",
+              "verification_status": "verified"
+            },
+            {
+              "currency": "EUR",
+              "amount": 350,
+              "base_amount": 350,
+              "emergency_surcharge": 0,
+              "total_payable": 350,
+              "applicant_category": "adult_very_urgent_brussels_counter",
+              "application_channel": "domestic_brussels_very_urgent",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "None stated.",
+              "applicable_conditions": "Federal tariff amounts as printed; municipalities may charge an additional fee (amount not stated), so the amount paid at the counter can be higher. Adult, 34- or 66-page, very urgent Brussels counter. Validity not stated. No effective date stated on the page (page says 'Last updated on February 6, 2026').",
+              "official_source_url": "https://diplomatie.belgium.be/en/belgians-abroad/belgian-passport/ordinary-urgent-and-very-urgent-procedures-tariffs",
+              "effective_date": null,
+              "verification_date": "2026-12-01",
+              "date_checked": "2026-12-01",
+              "verification_status": "verified"
+            },
+            {
+              "currency": "EUR",
+              "amount": 320,
+              "base_amount": 320,
+              "emergency_surcharge": 0,
+              "total_payable": 320,
+              "applicant_category": "minor_very_urgent_brussels_counter",
+              "application_channel": "domestic_brussels_very_urgent",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "None stated.",
+              "applicable_conditions": "Federal tariff amounts as printed; municipalities may charge an additional fee (amount not stated), so the amount paid at the counter can be higher. Minor, 34- or 66-page, very urgent Brussels counter. Validity not stated. No effective date stated on the page (page says 'Last updated on February 6, 2026').",
+              "official_source_url": "https://diplomatie.belgium.be/en/belgians-abroad/belgian-passport/ordinary-urgent-and-very-urgent-procedures-tariffs",
+              "effective_date": null,
+              "verification_date": "2026-12-01",
+              "date_checked": "2026-12-01",
+              "verification_status": "verified"
+            },
+            {
+              "currency": "EUR",
+              "amount": 75,
+              "base_amount": 75,
+              "emergency_surcharge": 0,
+              "total_payable": 75,
+              "applicant_category": "adult_34p_consular",
+              "application_channel": "consular",
+              "validity_period": "7_years",
+              "discount_eligibility": "None stated.",
+              "applicable_conditions": "Adult, 34-page, embassy/consulate, delivery approx. 2 weeks per tariff page. Includes EUR 10 shipping (footnote 4). Validity (7 years adults) is from the ordinary-passport page. No effective date stated (page says 'Last updated on February 6, 2026').",
+              "official_source_url": "https://diplomatie.belgium.be/en/belgians-abroad/belgian-passport/ordinary-urgent-and-very-urgent-procedures-tariffs",
+              "effective_date": null,
+              "verification_date": "2026-12-01",
+              "date_checked": "2026-12-01",
+              "verification_status": "verified"
+            },
+            {
+              "currency": "EUR",
+              "amount": 35,
+              "base_amount": 35,
+              "emergency_surcharge": 0,
+              "total_payable": 35,
+              "applicant_category": "minor_34p_consular",
+              "application_channel": "consular",
+              "validity_period": "5_years",
+              "discount_eligibility": "None stated.",
+              "applicable_conditions": "Minor, 34-page, embassy/consulate. Validity (5 years minors) is from the ordinary-passport page. No effective date stated (page says 'Last updated on February 6, 2026').",
+              "official_source_url": "https://diplomatie.belgium.be/en/belgians-abroad/belgian-passport/ordinary-urgent-and-very-urgent-procedures-tariffs",
+              "effective_date": null,
+              "verification_date": "2026-12-01",
+              "date_checked": "2026-12-01",
+              "verification_status": "verified"
+            },
+            {
+              "currency": "EUR",
+              "amount": 240,
+              "base_amount": 240,
+              "emergency_surcharge": 0,
+              "total_payable": 240,
+              "applicant_category": "adult_66p_consular",
+              "application_channel": "consular",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "None stated.",
+              "applicable_conditions": "Adult, 66-page, embassy/consulate. Validity not stated. No effective date stated (page says 'Last updated on February 6, 2026').",
+              "official_source_url": "https://diplomatie.belgium.be/en/belgians-abroad/belgian-passport/ordinary-urgent-and-very-urgent-procedures-tariffs",
+              "effective_date": null,
+              "verification_date": "2026-12-01",
+              "date_checked": "2026-12-01",
+              "verification_status": "verified"
+            },
+            {
+              "currency": "EUR",
+              "amount": 210,
+              "base_amount": 210,
+              "emergency_surcharge": 0,
+              "total_payable": 210,
+              "applicant_category": "minor_66p_consular",
+              "application_channel": "consular",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "None stated.",
+              "applicable_conditions": "Minor, 66-page, embassy/consulate. Validity not stated. No effective date stated (page says 'Last updated on February 6, 2026').",
+              "official_source_url": "https://diplomatie.belgium.be/en/belgians-abroad/belgian-passport/ordinary-urgent-and-very-urgent-procedures-tariffs",
+              "effective_date": null,
+              "verification_date": "2026-12-01",
+              "date_checked": "2026-12-01",
+              "verification_status": "verified"
+            }
+          ]
+        },
+        "processing_times": {
+          "domestic_ordinary": "Delivered no later than the 5th working day after application (weekends and holidays excluded).",
+          "domestic_urgent": "Next working day if applied before 15:00.",
+          "domestic_very_urgent": "Within 4.5 hours if applied Mon-Fri before 15:00; otherwise next working day or Saturday 8:30.",
+          "consular": "About 2 weeks (34-page) per tariff page; abroad page says within 10 working days at the post."
+        },
+        "sources": [
+          {
+            "url": "https://diplomatie.belgium.be/en/belgians-abroad/belgian-passport/ordinary-urgent-and-very-urgent-procedures-tariffs",
+            "publisher": "FPS Foreign Affairs, Foreign Trade and Development Cooperation (diplomatie.belgium.be)",
+            "page_title": "Belgian passport - ordinary, urgent and very urgent procedures and tariffs",
+            "checked_at": "2026-12-01",
+            "claims": [
+              "fees",
+              "processing_times"
+            ]
+          },
+          {
+            "url": "https://diplomatie.belgium.be/en/belgians-abroad/belgian-passport/applying-passport/belgian-citizen-belgium",
+            "publisher": "FPS Foreign Affairs, Foreign Trade and Development Cooperation (diplomatie.belgium.be)",
+            "page_title": "Belgian citizen in Belgium",
+            "checked_at": "2026-12-01",
+            "claims": [
+              "documents",
+              "steps",
+              "eligibility",
+              "photo_rules"
+            ]
+          },
+          {
+            "url": "https://diplomatie.belgium.be/en/belgians-abroad/belgian-passport/applying-passport/belgian-abroad",
+            "publisher": "FPS Foreign Affairs, Foreign Trade and Development Cooperation (diplomatie.belgium.be)",
+            "page_title": "Belgian abroad",
+            "checked_at": "2026-12-01",
+            "claims": [
+              "documents",
+              "steps",
+              "eligibility",
+              "fees"
+            ]
+          },
+          {
+            "url": "https://diplomatie.belgium.be/en/belgians-abroad/belgian-passport/ordinary-passport",
+            "publisher": "FPS Foreign Affairs, Foreign Trade and Development Cooperation (diplomatie.belgium.be)",
+            "page_title": "Belgian passport (ordinary)",
+            "checked_at": "2026-12-01",
+            "claims": [
+              "eligibility",
+              "validity"
+            ]
+          }
+        ]
+      },
+      "renewal_reissue": {
+        "availability_status": "available",
+        "eligibility": [
+          {
+            "rule": "A passport can be replaced at any time, even well before expiry. It may lose usability early if the photo no longer resembles the holder, it is damaged, reported lost/stolen, or full.",
+            "source_url": "https://diplomatie.belgium.be/en/belgians-abroad/belgian-passport/ordinary-passport",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "rule": "If two or more passports in the applicant's name were reported lost or stolen in the 5 years before the application, FPS Foreign Affairs reviews first, which may lengthen delivery.",
+            "source_url": "https://diplomatie.belgium.be/en/belgians-abroad/belgian-passport/ordinary-passport",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "rule": "Previous passport issued in the past 10 years must be handed in; stolen: provide copy of police report; lost: submit declaration of loss form.",
+            "source_url": "https://diplomatie.belgium.be/en/belgians-abroad/belgian-passport/applying-passport/belgian-citizen-belgium",
+            "last_reviewed": "2026-12-01"
+          }
+        ],
+        "steps": [
+          {
+            "step": "Apply as for a first passport at the municipality (or registered consular post), handing in the previous passport, or the police report (stolen) / declaration of loss (lost).",
+            "source_url": "https://diplomatie.belgium.be/en/belgians-abroad/belgian-passport/applying-passport/belgian-citizen-belgium"
+          }
+        ],
+        "documents": [
+          {
+            "document_name": "Previous passport (if issued in the past 10 years)",
+            "requiredness": "conditional",
+            "conditions": "Must be handed in; if it holds valid visas or applicant wants to keep it, the municipality can cancel and return it.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://diplomatie.belgium.be/en/belgians-abroad/belgian-passport/applying-passport/belgian-citizen-belgium",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "document_name": "Identity document and ICAO colour photo",
+            "requiredness": "required",
+            "conditions": "Same as first passport.",
+            "accepted_alternatives": [],
+            "original_or_copy": "As for first passport",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://diplomatie.belgium.be/en/belgians-abroad/belgian-passport/applying-passport/belgian-citizen-belgium",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "document_name": "Copy of police report",
+            "requiredness": "conditional",
+            "conditions": "Stolen passport only.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Copy",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://diplomatie.belgium.be/en/belgians-abroad/belgian-passport/applying-passport/belgian-citizen-belgium",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "document_name": "Declaration of loss form (French or Dutch)",
+            "requiredness": "conditional",
+            "conditions": "Lost passport only; submitted to the municipality.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Form",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://diplomatie.belgium.be/en/belgians-abroad/belgian-passport/applying-passport/belgian-citizen-belgium",
+            "last_reviewed": "2026-12-01"
+          }
+        ],
+        "fees": {
+          "currency": "EUR",
+          "fee_records": [
+            {
+              "currency": "EUR",
+              "amount": 79,
+              "base_amount": 79,
+              "emergency_surcharge": 0,
+              "total_payable": 79,
+              "applicant_category": "lost_or_stolen_replacement_adult_abroad",
+              "application_channel": "consular",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "None stated.",
+              "applicable_conditions": "Replacement after loss/theft, stated for passport with 7-year data storage. Conflicts in scope with EUR 75 adult consular fee on tariff page; unclear whether it replaces or adds. Not confirmed.",
+              "official_source_url": "https://diplomatie.belgium.be/en/belgians-abroad/belgian-passport/applying-passport/belgian-abroad",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-01",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "EUR",
+              "amount": 35,
+              "base_amount": 35,
+              "emergency_surcharge": 0,
+              "total_payable": 35,
+              "applicant_category": "lost_or_stolen_replacement_minor_abroad",
+              "application_channel": "consular",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "None stated.",
+              "applicable_conditions": "Replacement after loss/theft, minor. Scope unclear; not confirmed.",
+              "official_source_url": "https://diplomatie.belgium.be/en/belgians-abroad/belgian-passport/applying-passport/belgian-abroad",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-01",
+              "verification_status": "unverified"
+            }
+          ]
+        },
+        "sources": [
+          {
+            "url": "https://diplomatie.belgium.be/en/belgians-abroad/belgian-passport/applying-passport/belgian-citizen-belgium",
+            "publisher": "FPS Foreign Affairs, Foreign Trade and Development Cooperation (diplomatie.belgium.be)",
+            "page_title": "Belgian citizen in Belgium",
+            "checked_at": "2026-12-01",
+            "claims": [
+              "documents",
+              "eligibility",
+              "steps"
+            ]
+          },
+          {
+            "url": "https://diplomatie.belgium.be/en/belgians-abroad/belgian-passport/ordinary-passport",
+            "publisher": "FPS Foreign Affairs, Foreign Trade and Development Cooperation (diplomatie.belgium.be)",
+            "page_title": "Belgian passport (ordinary)",
+            "checked_at": "2026-12-01",
+            "claims": [
+              "eligibility"
+            ]
+          },
+          {
+            "url": "https://diplomatie.belgium.be/en/belgians-abroad/belgian-passport/applying-passport/belgian-abroad",
+            "publisher": "FPS Foreign Affairs, Foreign Trade and Development Cooperation (diplomatie.belgium.be)",
+            "page_title": "Belgian abroad",
+            "checked_at": "2026-12-01",
+            "claims": [
+              "fees"
+            ]
+          }
+        ]
+      }
+    },
+    "sources": [
+      {
+        "url": "https://diplomatie.belgium.be/en/belgians-abroad/belgian-passport/ordinary-urgent-and-very-urgent-procedures-tariffs",
+        "publisher": "FPS Foreign Affairs, Foreign Trade and Development Cooperation (diplomatie.belgium.be)",
+        "page_title": "Belgian passport - tariffs",
+        "checked_at": "2026-12-01"
+      },
+      {
+        "url": "https://diplomatie.belgium.be/en/belgians-abroad/belgian-passport/applying-passport/belgian-citizen-belgium",
+        "publisher": "FPS Foreign Affairs, Foreign Trade and Development Cooperation (diplomatie.belgium.be)",
+        "page_title": "Belgian citizen in Belgium",
+        "checked_at": "2026-12-01"
+      },
+      {
+        "url": "https://diplomatie.belgium.be/en/belgians-abroad/belgian-passport/applying-passport/belgian-abroad",
+        "publisher": "FPS Foreign Affairs, Foreign Trade and Development Cooperation (diplomatie.belgium.be)",
+        "page_title": "Belgian abroad",
+        "checked_at": "2026-12-01"
+      },
+      {
+        "url": "https://diplomatie.belgium.be/en/belgians-abroad/belgian-passport/ordinary-passport",
+        "publisher": "FPS Foreign Affairs, Foreign Trade and Development Cooperation (diplomatie.belgium.be)",
+        "page_title": "Belgian passport (ordinary)",
+        "checked_at": "2026-12-01"
+      }
+    ],
+    "trusted_domains": [
+      "diplomatie.belgium.be",
+      "belgium.be",
+      "ibz.be",
+      "ibz.rrn.fgov.be",
+      "fgov.be"
+    ],
+    "fee_review_notes": [
+      "Fees are the federal tariff table on diplomatie.belgium.be (page says last updated 6 Feb 2026; no effective date stated, so effective_date is null). Municipalities may charge an additional fee (amount not stated), so municipal total_payable values are minimum figures. Adult fees include a EUR 30 federal tax per page footnote.",
+      "Validity (adults 7 years, minors 5 years) comes from the ordinary-passport page, not the tariff page. Validity of 66-page and urgent/very-urgent passports was not stated, so those fee records use not_stated_on_official_page.",
+      "Inconsistency: tariff page lists adult embassy/consulate 34-page fee EUR 75 (incl. EUR 10 shipping) while the 'Belgian abroad' page states a lost/stolen replacement of EUR 79 adult / EUR 35 minor (scope unclear); the replacement records are therefore unverified.",
+      "Not read: municipal-level pages (e.g. individual commune fees), ibz.be, temporary/emergency passport page, appointment systems. Pack kept review_pending for human check."
+    ]
+  },
+  "AT": {
+    "country_code": "AT",
+    "country_name": "Austria",
+    "authority_name": "Passbehoerden (district administrative authorities, Landespolizeidirektionen/city authorities, participating municipalities) under the Federal Ministry of the Interior; Austrian embassies and consulates abroad (BMEIA)",
+    "official_portal_url": "https://www.oesterreich.gv.at/reisepass",
+    "rule_pack_status": "review_pending",
+    "last_reviewed": "2026-12-01",
+    "reviewed_by": "Automated research draft - pending human review",
+    "jurisdictions": [
+      {
+        "name": "Domestic (any Passbehoerde in Austria)",
+        "application_channel": "domestic",
+        "source_url": "https://www.oesterreich.gv.at/themen/persoenliche_dokumente_und_bestaetigungen/reisepass/Seite.020100.html"
+      },
+      {
+        "name": "Overseas (Austrian embassies/consulates)",
+        "application_channel": "consular",
+        "source_url": "https://www.oesterreich.gv.at/de/themen/eu_und_international/erhalt-von-urkunden-und-ausweisen-im-ausland/Seite.480902"
+      }
+    ],
+    "age_bands": [
+      {
+        "label": "Child under 2",
+        "min_age": 0,
+        "max_age": 1,
+        "age_basis_source": "https://www.oesterreich.gv.at/themen/persoenliche_dokumente_und_bestaetigungen/reisepass/Seite.020450.html"
+      },
+      {
+        "label": "Child 2 to under 12",
+        "min_age": 2,
+        "max_age": 11,
+        "age_basis_source": "https://www.oesterreich.gv.at/themen/persoenliche_dokumente_und_bestaetigungen/reisepass/Seite.020450.html"
+      },
+      {
+        "label": "Minor 12 to 17",
+        "min_age": 12,
+        "max_age": 17,
+        "age_basis_source": "https://www.oesterreich.gv.at/themen/persoenliche_dokumente_und_bestaetigungen/reisepass/Seite.020450.html"
+      },
+      {
+        "label": "Adult (18 and over)",
+        "min_age": 18,
+        "max_age": null,
+        "age_basis_source": "https://www.oesterreich.gv.at/themen/persoenliche_dokumente_und_bestaetigungen/reisepass/Seite.020450.html"
+      }
+    ],
+    "services": {
+      "first_passport": {
+        "availability_status": "available",
+        "eligibility": [
+          {
+            "rule": "Austrian citizenship is required. Application must be made in person at any Passbehoerde in Austria regardless of residence; some municipalities in Lower Austria, Upper Austria, Salzburg, Styria, Tyrol and Vorarlberg accept and forward applications for residents.",
+            "source_url": "https://www.oesterreich.gv.at/themen/persoenliche_dokumente_und_bestaetigungen/reisepass/Seite.020100.html",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "rule": "Minors: child must be present from birth. Children under 14 are applied for by the legal representative; minors 14-17 may apply with the representative's consent.",
+            "source_url": "https://www.oesterreich.gv.at/themen/persoenliche_dokumente_und_bestaetigungen/reisepass/Seite.020450.html",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "rule": "Validity: generally 10 years; minors: under 2 years old = 2 years, from 2nd birthday = 5 years, from 12th birthday = 10 years. Fingerprints taken from age 12.",
+            "source_url": "https://www.oesterreich.gv.at/themen/persoenliche_dokumente_und_bestaetigungen/reisepass/Seite.020450.html",
+            "last_reviewed": "2026-12-01"
+          }
+        ],
+        "steps": [
+          {
+            "step": "Check whether your Passbehoerde requires or offers an appointment (varies by authority).",
+            "source_url": "https://www.oesterreich.gv.at/themen/persoenliche_dokumente_und_bestaetigungen/reisepass/Seite.020100.html"
+          },
+          {
+            "step": "Apply in person with the required documents; no form is needed, the authority records the application in a Niederschrift. Fingerprints (usually two index fingers) are taken from age 12.",
+            "source_url": "https://www.oesterreich.gv.at/themen/persoenliche_dokumente_und_bestaetigungen/reisepass/Seite.020100.html"
+          },
+          {
+            "step": "Pay the fee and choose normal (about 5 working days by registered post), Expresspass (about 2-3 working days) or one-day Expresspass (courier next working day).",
+            "source_url": "https://www.oesterreich.gv.at/themen/persoenliche_dokumente_und_bestaetigungen/reisepass/Seite.020100.html"
+          },
+          {
+            "step": "Abroad: book an appointment and apply in person at the responsible Austrian mission; hand in old passport for cancellation.",
+            "source_url": "https://www.oesterreich.gv.at/de/themen/eu_und_international/erhalt-von-urkunden-und-ausweisen-im-ausland/Seite.480902"
+          }
+        ],
+        "documents": [
+          {
+            "document_name": "Old passport (not expired more than 5 years, or still identifiable by photo)",
+            "requiredness": "conditional",
+            "conditions": "One of three identity routes; alternatively ID card (Personalausweis) on same terms, or another official photo ID plus birth certificate and proof of citizenship.",
+            "accepted_alternatives": [
+              "Personalausweis (ID card)"
+            ],
+            "original_or_copy": "Original or certified copy",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.oesterreich.gv.at/themen/persoenliche_dokumente_und_bestaetigungen/reisepass/Seite.020100.html",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "document_name": "Passport photo 35 x 45 mm, portrait, colour, taken not more than 6 months before application",
+            "requiredness": "required",
+            "conditions": "Must meet official passport photo criteria.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original photo",
+            "translation_or_legalisation": "Not applicable",
+            "source_url": "https://www.oesterreich.gv.at/themen/persoenliche_dokumente_und_bestaetigungen/reisepass/Seite.020100.html",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "document_name": "Official photo ID plus birth certificate and proof of Austrian citizenship",
+            "requiredness": "conditional",
+            "conditions": "Applicants with neither old passport nor Personalausweis.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Originals or certified copies",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.oesterreich.gv.at/themen/persoenliche_dokumente_und_bestaetigungen/reisepass/Seite.020100.html",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "document_name": "Identity witness (Identitaetszeuge) with official photo ID, plus birth certificate and proof of citizenship",
+            "requiredness": "conditional",
+            "conditions": "Applicants with no passport, ID card or other official photo ID.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Originals or certified copies",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.oesterreich.gv.at/themen/persoenliche_dokumente_und_bestaetigungen/reisepass/Seite.020100.html",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "document_name": "Marriage/partnership certificate or name change decision",
+            "requiredness": "conditional",
+            "conditions": "Name change, or unclear name spelling/format/birthplace.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original or certified copy",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.oesterreich.gv.at/themen/persoenliche_dokumente_und_bestaetigungen/reisepass/Seite.020100.html",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "document_name": "Proof of academic degree / Ing. title and award certificate",
+            "requiredness": "conditional",
+            "conditions": "Only if a degree or title Ingenieur is to be entered.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original or certified copy",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.oesterreich.gv.at/themen/persoenliche_dokumente_und_bestaetigungen/reisepass/Seite.020100.html",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "document_name": "Applicant's official photo ID (parent/legal representative) and proof of representation authority",
+            "requiredness": "conditional",
+            "conditions": "Minors under 18 (birth/marriage certificates, joint custody declaration or custody decision with legal-force note). Child must attend in person from birth; under 14 applied for by representative; 14-17 may apply with representative's written or in-person consent.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Originals; copies certified by court or notary",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.oesterreich.gv.at/themen/persoenliche_dokumente_und_bestaetigungen/reisepass/Seite.020450.html",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "document_name": "Written power of attorney and photo ID of the person granting it",
+            "requiredness": "conditional",
+            "conditions": "Minors: third parties (e.g. relatives) applying.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.oesterreich.gv.at/themen/persoenliche_dokumente_und_bestaetigungen/reisepass/Seite.020450.html",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "document_name": "Consular application form (separate form for minors), proof of main residence and personal status declaration",
+            "requiredness": "conditional",
+            "conditions": "Applicants applying at an Austrian mission abroad; some missions need residence proof under four weeks old and originals plus copies.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original/copy per mission",
+            "translation_or_legalisation": "Foreign documents must be certified or apostilled unless not needed for that country",
+            "source_url": "https://www.oesterreich.gv.at/de/themen/eu_und_international/erhalt-von-urkunden-und-ausweisen-im-ausland/Seite.480902",
+            "last_reviewed": "2026-12-01"
+          }
+        ],
+        "photo_rules": {
+          "captured_live": false,
+          "details": "Applicant-supplied colour photo, 35 x 45 mm portrait, taken no more than 6 months before application, must meet official passport photo criteria (criteria detail not read)."
+        },
+        "fees": {
+          "currency": "EUR",
+          "fee_records": [
+            {
+              "currency": "EUR",
+              "amount": 112,
+              "base_amount": 112,
+              "emergency_surcharge": 0,
+              "total_payable": 112,
+              "applicant_category": "adult_12plus_normal",
+              "application_channel": "domestic_normal",
+              "validity_period": "10_years",
+              "discount_eligibility": "Standard fee.",
+              "applicable_conditions": "Applicants aged 12 and over; delivery by post about 5 working days (longer via municipality). Page: passports generally valid 10 years. No effective date stated (page 'Letzte Aktualisierung' only).",
+              "official_source_url": "https://www.oesterreich.gv.at/themen/persoenliche_dokumente_und_bestaetigungen/reisepass/Seite.020100.html",
+              "effective_date": null,
+              "verification_date": "2026-12-01",
+              "date_checked": "2026-12-01",
+              "verification_status": "verified"
+            },
+            {
+              "currency": "EUR",
+              "amount": 148,
+              "base_amount": 112,
+              "emergency_surcharge": 36,
+              "total_payable": 148,
+              "applicant_category": "adult_12plus_express",
+              "application_channel": "domestic_express",
+              "validity_period": "10_years",
+              "discount_eligibility": "None stated.",
+              "applicable_conditions": "Express (Expresspass), aged 12+; about 2-3 working days, post to address of choice. No effective date stated (page 'Letzte Aktualisierung' only).",
+              "official_source_url": "https://www.oesterreich.gv.at/themen/persoenliche_dokumente_und_bestaetigungen/reisepass/Seite.020100.html",
+              "effective_date": null,
+              "verification_date": "2026-12-01",
+              "date_checked": "2026-12-01",
+              "verification_status": "verified"
+            },
+            {
+              "currency": "EUR",
+              "amount": 326,
+              "base_amount": 112,
+              "emergency_surcharge": 214,
+              "total_payable": 326,
+              "applicant_category": "adult_12plus_one_day_express",
+              "application_channel": "domestic_one_day_express",
+              "validity_period": "10_years",
+              "discount_eligibility": "None stated.",
+              "applicable_conditions": "One-day express (Ein-Tages-Expresspass), aged 12+; courier next working day Mon-Fri excl. public holidays. No effective date stated (page 'Letzte Aktualisierung' only).",
+              "official_source_url": "https://www.oesterreich.gv.at/themen/persoenliche_dokumente_und_bestaetigungen/reisepass/Seite.020100.html",
+              "effective_date": null,
+              "verification_date": "2026-12-01",
+              "date_checked": "2026-12-01",
+              "verification_status": "verified"
+            },
+            {
+              "currency": "EUR",
+              "amount": 44,
+              "base_amount": 44,
+              "emergency_surcharge": 0,
+              "total_payable": 44,
+              "applicant_category": "minor_2_to_11_normal",
+              "application_channel": "domestic_normal",
+              "validity_period": "5_years",
+              "discount_eligibility": "Reduced child fee.",
+              "applicable_conditions": "Children from 2nd birthday up to 12th birthday, normal delivery. Validity 5 years (from 2nd birthday). No effective date stated (page 'Letzte Aktualisierung' only).",
+              "official_source_url": "https://www.oesterreich.gv.at/themen/persoenliche_dokumente_und_bestaetigungen/reisepass/Seite.020450.html",
+              "effective_date": null,
+              "verification_date": "2026-12-01",
+              "date_checked": "2026-12-01",
+              "verification_status": "verified"
+            },
+            {
+              "currency": "EUR",
+              "amount": 67,
+              "base_amount": 44,
+              "emergency_surcharge": 23,
+              "total_payable": 67,
+              "applicant_category": "minor_2_to_11_express",
+              "application_channel": "domestic_express",
+              "validity_period": "5_years",
+              "discount_eligibility": "None stated.",
+              "applicable_conditions": "Children from 2nd birthday to under 12, express. No effective date stated (page 'Letzte Aktualisierung' only).",
+              "official_source_url": "https://www.oesterreich.gv.at/themen/persoenliche_dokumente_und_bestaetigungen/reisepass/Seite.020450.html",
+              "effective_date": null,
+              "verification_date": "2026-12-01",
+              "date_checked": "2026-12-01",
+              "verification_status": "verified"
+            },
+            {
+              "currency": "EUR",
+              "amount": 245,
+              "base_amount": 44,
+              "emergency_surcharge": 201,
+              "total_payable": 245,
+              "applicant_category": "minor_2_to_11_one_day_express",
+              "application_channel": "domestic_one_day_express",
+              "validity_period": "5_years",
+              "discount_eligibility": "None stated.",
+              "applicable_conditions": "Children from 2nd birthday to under 12, one-day express. No effective date stated (page 'Letzte Aktualisierung' only).",
+              "official_source_url": "https://www.oesterreich.gv.at/themen/persoenliche_dokumente_und_bestaetigungen/reisepass/Seite.020450.html",
+              "effective_date": null,
+              "verification_date": "2026-12-01",
+              "date_checked": "2026-12-01",
+              "verification_status": "verified"
+            },
+            {
+              "currency": "EUR",
+              "amount": 0,
+              "base_amount": 0,
+              "emergency_surcharge": 0,
+              "total_payable": 0,
+              "applicant_category": "minor_under_2_first_issue_normal",
+              "application_channel": "domestic_normal",
+              "validity_period": "2_years",
+              "discount_eligibility": "Free: first issuance up to and including the 2nd birthday, normal delivery.",
+              "applicable_conditions": "Exemption applies to only one document if several are issued at once. No effective date stated (page 'Letzte Aktualisierung' only).",
+              "official_source_url": "https://www.oesterreich.gv.at/themen/persoenliche_dokumente_und_bestaetigungen/reisepass/Seite.020450.html",
+              "effective_date": null,
+              "verification_date": "2026-12-01",
+              "date_checked": "2026-12-01",
+              "verification_status": "verified"
+            },
+            {
+              "currency": "EUR",
+              "amount": 44,
+              "base_amount": 44,
+              "emergency_surcharge": 0,
+              "total_payable": 44,
+              "applicant_category": "minor_under_2_additional_normal",
+              "application_channel": "domestic_normal",
+              "validity_period": "2_years",
+              "discount_eligibility": "None stated.",
+              "applicable_conditions": "Children up to 2nd birthday, additional passport (e.g. name change), normal delivery. No effective date stated (page 'Letzte Aktualisierung' only).",
+              "official_source_url": "https://www.oesterreich.gv.at/themen/persoenliche_dokumente_und_bestaetigungen/reisepass/Seite.020450.html",
+              "effective_date": null,
+              "verification_date": "2026-12-01",
+              "date_checked": "2026-12-01",
+              "verification_status": "verified"
+            },
+            {
+              "currency": "EUR",
+              "amount": 67,
+              "base_amount": 67,
+              "emergency_surcharge": 0,
+              "total_payable": 67,
+              "applicant_category": "minor_under_2_express",
+              "application_channel": "domestic_express",
+              "validity_period": "2_years",
+              "discount_eligibility": "None stated.",
+              "applicable_conditions": "Children up to 2nd birthday, express. No effective date stated (page 'Letzte Aktualisierung' only).",
+              "official_source_url": "https://www.oesterreich.gv.at/themen/persoenliche_dokumente_und_bestaetigungen/reisepass/Seite.020450.html",
+              "effective_date": null,
+              "verification_date": "2026-12-01",
+              "date_checked": "2026-12-01",
+              "verification_status": "verified"
+            },
+            {
+              "currency": "EUR",
+              "amount": 245,
+              "base_amount": 245,
+              "emergency_surcharge": 0,
+              "total_payable": 245,
+              "applicant_category": "minor_under_2_one_day_express",
+              "application_channel": "domestic_one_day_express",
+              "validity_period": "2_years",
+              "discount_eligibility": "None stated.",
+              "applicable_conditions": "Children up to 2nd birthday, one-day express. No effective date stated (page 'Letzte Aktualisierung' only).",
+              "official_source_url": "https://www.oesterreich.gv.at/themen/persoenliche_dokumente_und_bestaetigungen/reisepass/Seite.020450.html",
+              "effective_date": null,
+              "verification_date": "2026-12-01",
+              "date_checked": "2026-12-01",
+              "verification_status": "verified"
+            },
+            {
+              "currency": "EUR",
+              "amount": 112,
+              "base_amount": 112,
+              "emergency_surcharge": 0,
+              "total_payable": 112,
+              "applicant_category": "minor_12_to_17_normal",
+              "application_channel": "domestic_normal",
+              "validity_period": "10_years",
+              "discount_eligibility": "Standard fee.",
+              "applicable_conditions": "From 12th birthday; validity 10 years per minors page. No effective date stated (page 'Letzte Aktualisierung' only).",
+              "official_source_url": "https://www.oesterreich.gv.at/themen/persoenliche_dokumente_und_bestaetigungen/reisepass/Seite.020450.html",
+              "effective_date": null,
+              "verification_date": "2026-12-01",
+              "date_checked": "2026-12-01",
+              "verification_status": "verified"
+            },
+            {
+              "currency": "EUR",
+              "amount": 148,
+              "base_amount": 112,
+              "emergency_surcharge": 36,
+              "total_payable": 148,
+              "applicant_category": "minor_12_to_17_express",
+              "application_channel": "domestic_express",
+              "validity_period": "10_years",
+              "discount_eligibility": "None stated.",
+              "applicable_conditions": "From 12th birthday, express. No effective date stated (page 'Letzte Aktualisierung' only).",
+              "official_source_url": "https://www.oesterreich.gv.at/themen/persoenliche_dokumente_und_bestaetigungen/reisepass/Seite.020450.html",
+              "effective_date": null,
+              "verification_date": "2026-12-01",
+              "date_checked": "2026-12-01",
+              "verification_status": "verified"
+            },
+            {
+              "currency": "EUR",
+              "amount": 326,
+              "base_amount": 112,
+              "emergency_surcharge": 214,
+              "total_payable": 326,
+              "applicant_category": "minor_12_to_17_one_day_express",
+              "application_channel": "domestic_one_day_express",
+              "validity_period": "10_years",
+              "discount_eligibility": "None stated.",
+              "applicable_conditions": "From 12th birthday, one-day express. No effective date stated (page 'Letzte Aktualisierung' only).",
+              "official_source_url": "https://www.oesterreich.gv.at/themen/persoenliche_dokumente_und_bestaetigungen/reisepass/Seite.020450.html",
+              "effective_date": null,
+              "verification_date": "2026-12-01",
+              "date_checked": "2026-12-01",
+              "verification_status": "verified"
+            },
+            {
+              "currency": "EUR",
+              "amount": 112,
+              "base_amount": 112,
+              "emergency_surcharge": 0,
+              "total_payable": 112,
+              "applicant_category": "adult_additional_passport",
+              "application_channel": "domestic_normal",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "None stated.",
+              "applicable_conditions": "Weiterer Reisepass (additional passport) for credibly shown personal/professional reasons; page states maximum validity 3 or 5 years. No effective date stated (page 'Letzte Aktualisierung' only).",
+              "official_source_url": "https://www.oesterreich.gv.at/themen/persoenliche_dokumente_und_bestaetigungen/reisepass/Seite.020100.html",
+              "effective_date": null,
+              "verification_date": "2026-12-01",
+              "date_checked": "2026-12-01",
+              "verification_status": "verified"
+            },
+            {
+              "currency": "EUR",
+              "amount": 112,
+              "base_amount": 112,
+              "emergency_surcharge": 0,
+              "total_payable": 112,
+              "applicant_category": "consular_adult",
+              "application_channel": "consular",
+              "validity_period": "10_years",
+              "discount_eligibility": "None stated.",
+              "applicable_conditions": "Passport via Austrian mission abroad (Konsulargebuehr). Validity per domestic page; consular page gives no validity. No effective date stated (page 'Letzte Aktualisierung' only).",
+              "official_source_url": "https://www.oesterreich.gv.at/de/themen/eu_und_international/erhalt-von-urkunden-und-ausweisen-im-ausland/Seite.480902",
+              "effective_date": null,
+              "verification_date": "2026-12-01",
+              "date_checked": "2026-12-01",
+              "verification_status": "verified"
+            },
+            {
+              "currency": "EUR",
+              "amount": 44,
+              "base_amount": 44,
+              "emergency_surcharge": 0,
+              "total_payable": 44,
+              "applicant_category": "consular_child_2_to_12",
+              "application_channel": "consular",
+              "validity_period": "5_years",
+              "discount_eligibility": "None stated.",
+              "applicable_conditions": "Child passport ages 2 to 12 at mission (consular page wording 'ages 2 to 12'). Validity per minors page. No effective date stated (page 'Letzte Aktualisierung' only).",
+              "official_source_url": "https://www.oesterreich.gv.at/de/themen/eu_und_international/erhalt-von-urkunden-und-ausweisen-im-ausland/Seite.480902",
+              "effective_date": null,
+              "verification_date": "2026-12-01",
+              "date_checked": "2026-12-01",
+              "verification_status": "verified"
+            },
+            {
+              "currency": "EUR",
+              "amount": 0,
+              "base_amount": 0,
+              "emergency_surcharge": 0,
+              "total_payable": 0,
+              "applicant_category": "consular_child_under_2",
+              "application_channel": "consular",
+              "validity_period": "2_years",
+              "discount_eligibility": "Free until 2nd birthday.",
+              "applicable_conditions": "Child passport until 2nd birthday at mission. No effective date stated (page 'Letzte Aktualisierung' only).",
+              "official_source_url": "https://www.oesterreich.gv.at/de/themen/eu_und_international/erhalt-von-urkunden-und-ausweisen-im-ausland/Seite.480902",
+              "effective_date": null,
+              "verification_date": "2026-12-01",
+              "date_checked": "2026-12-01",
+              "verification_status": "verified"
+            },
+            {
+              "currency": "EUR",
+              "amount": 30,
+              "base_amount": 30,
+              "emergency_surcharge": 0,
+              "total_payable": 30,
+              "applicant_category": "consular_honorary_surcharge",
+              "application_channel": "consular_honorary_consulate",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "None stated.",
+              "applicable_conditions": "Surcharge (+EUR 30) when applying at an honorary consulate with passport acceptance authority; added to the passport fee. No effective date stated (page 'Letzte Aktualisierung' only).",
+              "official_source_url": "https://www.oesterreich.gv.at/de/themen/eu_und_international/erhalt-von-urkunden-und-ausweisen-im-ausland/Seite.480902",
+              "effective_date": null,
+              "verification_date": "2026-12-01",
+              "date_checked": "2026-12-01",
+              "verification_status": "verified"
+            },
+            {
+              "currency": "EUR",
+              "amount": 326,
+              "base_amount": 326,
+              "emergency_surcharge": 0,
+              "total_payable": 326,
+              "applicant_category": "consular_express_adult",
+              "application_channel": "consular_express",
+              "validity_period": "10_years",
+              "discount_eligibility": "None stated.",
+              "applicable_conditions": "BMEIA express passport at selected missions, next working day, sent by DHL. No effective date stated (page 'Letzte Aktualisierung' only).",
+              "official_source_url": "https://www.oesterreich.gv.at/de/themen/eu_und_international/erhalt-von-urkunden-und-ausweisen-im-ausland/Seite.480902",
+              "effective_date": null,
+              "verification_date": "2026-12-01",
+              "date_checked": "2026-12-01",
+              "verification_status": "verified"
+            },
+            {
+              "currency": "EUR",
+              "amount": 245,
+              "base_amount": 245,
+              "emergency_surcharge": 0,
+              "total_payable": 245,
+              "applicant_category": "consular_express_under_12",
+              "application_channel": "consular_express",
+              "validity_period": "5_years",
+              "discount_eligibility": "None stated.",
+              "applicable_conditions": "BMEIA express passport for applicants under 12 at selected missions. No effective date stated (page 'Letzte Aktualisierung' only).",
+              "official_source_url": "https://www.oesterreich.gv.at/de/themen/eu_und_international/erhalt-von-urkunden-und-ausweisen-im-ausland/Seite.480902",
+              "effective_date": null,
+              "verification_date": "2026-12-01",
+              "date_checked": "2026-12-01",
+              "verification_status": "verified"
+            }
+          ]
+        },
+        "processing_times": {
+          "domestic_normal": "About 5 working days by post (applications via a municipality may take longer).",
+          "domestic_express": "About 2-3 working days.",
+          "domestic_one_day_express": "Courier next working day (Mon-Fri excl. public holidays).",
+          "emergency_passport": "Notpass usually issued on the spot, limited validity, no chip; fee not stated.",
+          "consular": "Postal delivery 3-7 days only for Germany, UK, Switzerland, Liechtenstein; express next working day at selected missions."
+        },
+        "sources": [
+          {
+            "url": "https://www.oesterreich.gv.at/themen/persoenliche_dokumente_und_bestaetigungen/reisepass/Seite.020100.html",
+            "publisher": "Bundesministerium fuer Inneres / oesterreich.gv.at",
+            "page_title": "Reisepass - Neuausstellung",
+            "checked_at": "2026-12-01",
+            "claims": [
+              "documents",
+              "fees",
+              "photo_rules",
+              "eligibility",
+              "steps"
+            ]
+          },
+          {
+            "url": "https://www.oesterreich.gv.at/themen/persoenliche_dokumente_und_bestaetigungen/reisepass/Seite.020450.html",
+            "publisher": "Bundesministerium fuer Inneres / oesterreich.gv.at",
+            "page_title": "Reisepass fuer Minderjaehrige unter 18 Jahren",
+            "checked_at": "2026-12-01",
+            "claims": [
+              "documents",
+              "fees",
+              "eligibility"
+            ]
+          },
+          {
+            "url": "https://www.oesterreich.gv.at/themen/persoenliche_dokumente_und_bestaetigungen/reisepass/Seite.020950.html",
+            "publisher": "Bundesministerium fuer Inneres / oesterreich.gv.at",
+            "page_title": "Reisepass dringend benoetigt",
+            "checked_at": "2026-12-01",
+            "claims": [
+              "processing_times"
+            ]
+          },
+          {
+            "url": "https://www.oesterreich.gv.at/de/themen/eu_und_international/erhalt-von-urkunden-und-ausweisen-im-ausland/Seite.480902",
+            "publisher": "Bundesministerium fuer Inneres / oesterreich.gv.at",
+            "page_title": "Ausstellung eines Reisepasses - Auslandsoesterreicher",
+            "checked_at": "2026-12-01",
+            "claims": [
+              "documents",
+              "fees",
+              "steps"
+            ]
+          }
+        ]
+      },
+      "renewal_reissue": {
+        "availability_status": "available",
+        "eligibility": [
+          {
+            "rule": "Passports cannot be extended; a new passport is issued once expired, and may be requested at any time even while the current one is valid. The old passport must be presented to be voided.",
+            "source_url": "https://www.oesterreich.gv.at/themen/persoenliche_dokumente_und_bestaetigungen/reisepass/Seite.020100.html",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "rule": "Stolen passport: Austrian police report required. Lost: report to the Passbehoerde. Found again: report to the Passbehoerde immediately.",
+            "source_url": "https://www.oesterreich.gv.at/themen/persoenliche_dokumente_und_bestaetigungen/reisepass/Seite.020100.html",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "rule": "Changes or additions to an existing passport cost EUR 42; a name change requires a new passport rather than an amendment.",
+            "source_url": "https://www.oesterreich.gv.at/de/themen/persoenliche_dokumente_und_bestaetigungen/reisepass/Seite.020300",
+            "last_reviewed": "2026-12-01"
+          }
+        ],
+        "steps": [
+          {
+            "step": "Apply in person as for a first passport, presenting the old passport (or police theft report / loss report).",
+            "source_url": "https://www.oesterreich.gv.at/themen/persoenliche_dokumente_und_bestaetigungen/reisepass/Seite.020100.html"
+          }
+        ],
+        "documents": [
+          {
+            "document_name": "Old passport (to be voided)",
+            "requiredness": "conditional",
+            "conditions": "Must be presented for invalidation; accepted if not expired more than 5 years or identifiable by photo. Passports cannot be extended; a new one can be requested any time.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.oesterreich.gv.at/themen/persoenliche_dokumente_und_bestaetigungen/reisepass/Seite.020100.html",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "document_name": "Passport photo 35 x 45 mm, colour, max 6 months old",
+            "requiredness": "required",
+            "conditions": "As for first passport.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original photo",
+            "translation_or_legalisation": "Not applicable",
+            "source_url": "https://www.oesterreich.gv.at/themen/persoenliche_dokumente_und_bestaetigungen/reisepass/Seite.020100.html",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "document_name": "Austrian police theft report (inlaendische Diebstahlsanzeige)",
+            "requiredness": "conditional",
+            "conditions": "Stolen passport only.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.oesterreich.gv.at/themen/persoenliche_dokumente_und_bestaetigungen/reisepass/Seite.020100.html",
+            "last_reviewed": "2026-12-01"
+          },
+          {
+            "document_name": "Loss report to the Passbehoerde",
+            "requiredness": "conditional",
+            "conditions": "Lost passport only.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.oesterreich.gv.at/themen/persoenliche_dokumente_und_bestaetigungen/reisepass/Seite.020100.html",
+            "last_reviewed": "2026-12-01"
+          }
+        ],
+        "fees": {
+          "currency": "EUR",
+          "fee_records": [
+            {
+              "currency": "EUR",
+              "amount": 42,
+              "base_amount": 42,
+              "emergency_surcharge": 0,
+              "total_payable": 42,
+              "applicant_category": "passport_amendment_or_addition",
+              "application_channel": "domestic",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "None stated.",
+              "applicable_conditions": "Changes/additions to an existing passport cost EUR 42 per page read. Not a new-passport fee. No effective date stated.",
+              "official_source_url": "https://www.oesterreich.gv.at/de/themen/persoenliche_dokumente_und_bestaetigungen/reisepass/Seite.020300",
+              "effective_date": null,
+              "verification_date": "2026-12-01",
+              "date_checked": "2026-12-01",
+              "verification_status": "verified"
+            }
+          ]
+        },
+        "sources": [
+          {
+            "url": "https://www.oesterreich.gv.at/themen/persoenliche_dokumente_und_bestaetigungen/reisepass/Seite.020100.html",
+            "publisher": "Bundesministerium fuer Inneres / oesterreich.gv.at",
+            "page_title": "Reisepass - Neuausstellung",
+            "checked_at": "2026-12-01",
+            "claims": [
+              "documents",
+              "eligibility",
+              "steps"
+            ]
+          },
+          {
+            "url": "https://www.oesterreich.gv.at/de/themen/persoenliche_dokumente_und_bestaetigungen/reisepass/Seite.020300",
+            "publisher": "Bundesministerium fuer Inneres / oesterreich.gv.at",
+            "page_title": "Reisepass - Nachtraegliche Aenderungen und Ergaenzungen",
+            "checked_at": "2026-12-01",
+            "claims": [
+              "fees",
+              "eligibility"
+            ]
+          }
+        ]
+      }
+    },
+    "sources": [
+      {
+        "url": "https://www.oesterreich.gv.at/themen/persoenliche_dokumente_und_bestaetigungen/reisepass/Seite.020100.html",
+        "publisher": "Bundesministerium fuer Inneres / oesterreich.gv.at",
+        "page_title": "Reisepass - Neuausstellung",
+        "checked_at": "2026-12-01"
+      },
+      {
+        "url": "https://www.oesterreich.gv.at/themen/persoenliche_dokumente_und_bestaetigungen/reisepass/Seite.020450.html",
+        "publisher": "Bundesministerium fuer Inneres / oesterreich.gv.at",
+        "page_title": "Reisepass fuer Minderjaehrige",
+        "checked_at": "2026-12-01"
+      },
+      {
+        "url": "https://www.oesterreich.gv.at/themen/persoenliche_dokumente_und_bestaetigungen/reisepass/Seite.020950.html",
+        "publisher": "Bundesministerium fuer Inneres / oesterreich.gv.at",
+        "page_title": "Reisepass dringend benoetigt",
+        "checked_at": "2026-12-01"
+      },
+      {
+        "url": "https://www.oesterreich.gv.at/de/themen/eu_und_international/erhalt-von-urkunden-und-ausweisen-im-ausland/Seite.480902",
+        "publisher": "Bundesministerium fuer Inneres / oesterreich.gv.at",
+        "page_title": "Auslandsoesterreicher Reisepass",
+        "checked_at": "2026-12-01"
+      },
+      {
+        "url": "https://www.oesterreich.gv.at/de/themen/persoenliche_dokumente_und_bestaetigungen/reisepass/Seite.020300",
+        "publisher": "Bundesministerium fuer Inneres / oesterreich.gv.at",
+        "page_title": "Reisepass - Aenderungen",
+        "checked_at": "2026-12-01"
+      }
+    ],
+    "trusted_domains": [
+      "oesterreich.gv.at",
+      "bmi.gv.at",
+      "bmeia.gv.at",
+      "gv.at"
+    ],
+    "fee_review_notes": [
+      "Fees read from oesterreich.gv.at pages (last updated 19.01.2026 for domestic pages, 01.01.2026 for the abroad page); these are update dates, not effective dates, so effective_date is null.",
+      "Express surcharge splits (base_amount/emergency_surcharge) are simple differences from the normal fee and are not stated on the pages.",
+      "The abroad page says child passport 'ages 2 to 12' and express EUR 245 for 'under 12'; the domestic page uses 'up to 12th birthday'. Treated as the same bands. Consular validity not stated on the abroad page; domestic validity applied.",
+      "The additional-passport fee (EUR 112) is stated; the 3 or 5 year maximum validity is stated without a single value. Notpass (emergency passport) fee is not stated. Passport photo criteria detail page and individual Passbehoerde fees/appointment rules were not read. Pack kept review_pending for human check."
     ]
   }
 };

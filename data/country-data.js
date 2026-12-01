@@ -195,11 +195,13 @@ window.PASSPORT_COUNTRIES = [
     "official_name": "Republic of Austria",
     "authority_url": "https://www.oesterreich.gv.at/reisepass",
     "authority_label": "Bezirkshauptmannschaften / Magistrate (oesterreich.gv.at, Federal Ministry of the Interior)",
-    "portal_status": "official_portal_linked_rules_not_fully_audited",
+    "portal_status": "partially_verified",
     "last_source_reviewed": "2026-11-28",
     "notes": "ISO 3166-1 entry; this code list can include territories and special areas that may not issue their own sovereign passports.",
     "search_terms": [],
-    "link_checked": true
+    "link_checked": true,
+    "fees_total": 21,
+    "fees_confirmed": 21
   },
   {
     "name": "Azerbaijan",
@@ -294,11 +296,13 @@ window.PASSPORT_COUNTRIES = [
     "official_name": "Kingdom of Belgium",
     "authority_url": "https://diplomatie.belgium.be/en/belgians-abroad/belgian-passport/applying-passport",
     "authority_label": "FPS Foreign Affairs (communes issue in Belgium)",
-    "portal_status": "official_portal_linked_rules_not_fully_audited",
+    "portal_status": "partially_verified",
     "last_source_reviewed": "2026-11-28",
     "notes": "ISO 3166-1 entry; this code list can include territories and special areas that may not issue their own sovereign passports.",
     "search_terms": [],
-    "link_checked": false
+    "link_checked": false,
+    "fees_total": 14,
+    "fees_confirmed": 12
   },
   {
     "name": "Belize",
@@ -856,11 +860,13 @@ window.PASSPORT_COUNTRIES = [
     "official_name": "Kingdom of Denmark",
     "authority_url": "https://www.borger.dk/transport-trafik-rejser/pas/ansoeg-om-eller-forny-dansk-pas",
     "authority_label": "Politiet / Borger.dk",
-    "portal_status": "official_portal_linked_rules_not_fully_audited",
+    "portal_status": "partially_verified",
     "last_source_reviewed": "2026-11-28",
     "notes": "ISO 3166-1 entry; this code list can include territories and special areas that may not issue their own sovereign passports.",
     "search_terms": [],
-    "link_checked": false
+    "link_checked": false,
+    "fees_total": 10,
+    "fees_confirmed": 0
   },
   {
     "name": "Djibouti",
@@ -1069,11 +1075,13 @@ window.PASSPORT_COUNTRIES = [
     "official_name": "Republic of Finland",
     "authority_url": "https://www.suomi.fi/services/passport-application-the-police/eb496f06-13e6-44f1-83db-52cb5c6571f9",
     "authority_label": "Finnish Police (Poliisi)",
-    "portal_status": "official_portal_linked_rules_not_fully_audited",
+    "portal_status": "partially_verified",
     "last_source_reviewed": "2026-11-28",
     "notes": "ISO 3166-1 entry; this code list can include territories and special areas that may not issue their own sovereign passports.",
     "search_terms": [],
-    "link_checked": false
+    "link_checked": false,
+    "fees_total": 10,
+    "fees_confirmed": 0
   },
   {
     "name": "France",
@@ -2343,11 +2351,13 @@ window.PASSPORT_COUNTRIES = [
     "official_name": "Kingdom of Norway",
     "authority_url": "https://www.politiet.no/english/passports-and-id-cards",
     "authority_label": "Politiet (Norwegian Police)",
-    "portal_status": "official_portal_linked_rules_not_fully_audited",
+    "portal_status": "partially_verified",
     "last_source_reviewed": "2026-11-28",
     "notes": "ISO 3166-1 entry; this code list can include territories and special areas that may not issue their own sovereign passports.",
     "search_terms": [],
-    "link_checked": true
+    "link_checked": true,
+    "fees_total": 3,
+    "fees_confirmed": 3
   },
   {
     "name": "Oman",
@@ -3062,11 +3072,13 @@ window.PASSPORT_COUNTRIES = [
     "official_name": "Kingdom of Sweden",
     "authority_url": "https://polisen.se/en/services-and-permits/passport-and-national-id-card/",
     "authority_label": "Swedish Police Authority (Polisen)",
-    "portal_status": "official_portal_linked_rules_not_fully_audited",
+    "portal_status": "partially_verified",
     "last_source_reviewed": "2026-11-28",
     "notes": "ISO 3166-1 entry; this code list can include territories and special areas that may not issue their own sovereign passports.",
     "search_terms": [],
-    "link_checked": false
+    "link_checked": false,
+    "fees_total": 2,
+    "fees_confirmed": 2
   },
   {
     "name": "Switzerland",
