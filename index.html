@@ -807,7 +807,7 @@
             <div style="display:grid;grid-template-columns:repeat(auto-fit, minmax(110px, 1fr));gap:8px">
               <div>
                 <label style="font-size:11px;font-weight:600;display:block;margin-bottom:2px">Calendar:</label>
-                <select id="convCalendarType" style="width:100%;padding:6px;font-size:12px;border:1px solid #cbd5e1;border-radius:6px;background:#fff">
+                <select id="convCalendarType" aria-label="Calendar type" style="width:100%;padding:6px;font-size:12px;border:1px solid #cbd5e1;border-radius:6px;background:#fff">
                   <option value="thai_buddhist">Thai Buddhist (พ.ศ.)</option>
                   <option value="bikram_sambat">Nepali Bikram Sambat (वि.सं.)</option>
                   <option value="solar_hijri">Persian Solar Hijri (هـ.ش)</option>
@@ -816,15 +816,15 @@
               </div>
               <div>
                 <label style="font-size:11px;font-weight:600;display:block;margin-bottom:2px">Year:</label>
-                <input type="number" id="convYear" placeholder="e.g. 2567" style="width:100%;padding:6px;font-size:12px;border:1px solid #cbd5e1;border-radius:6px">
+                <input type="number" id="convYear" aria-label="Year" placeholder="e.g. 2567" style="width:100%;padding:6px;font-size:12px;border:1px solid #cbd5e1;border-radius:6px">
               </div>
               <div>
                 <label style="font-size:11px;font-weight:600;display:block;margin-bottom:2px">Month:</label>
-                <input type="number" id="convMonth" min="1" max="12" value="1" style="width:100%;padding:6px;font-size:12px;border:1px solid #cbd5e1;border-radius:6px">
+                <input type="number" id="convMonth" aria-label="Month" min="1" max="12" value="1" style="width:100%;padding:6px;font-size:12px;border:1px solid #cbd5e1;border-radius:6px">
               </div>
               <div>
                 <label style="font-size:11px;font-weight:600;display:block;margin-bottom:2px">Day:</label>
-                <input type="number" id="convDay" min="1" max="31" value="1" style="width:100%;padding:6px;font-size:12px;border:1px solid #cbd5e1;border-radius:6px">
+                <input type="number" id="convDay" aria-label="Day" min="1" max="31" value="1" style="width:100%;padding:6px;font-size:12px;border:1px solid #cbd5e1;border-radius:6px">
               </div>
             </div>
             <button id="btnConvertCalendar" type="button" class="btn btn-dark" style="margin-top:10px;font-size:12px;padding:6px 12px">Convert to Gregorian →</button>
@@ -836,7 +836,7 @@
             <h5 style="margin:0 0 6px;font-size:13px;color:#0f172a">Year-Only or Approximate DOB Standardization</h5>
             <p style="font-size:11px;color:#64748b;margin:0 0 10px">Find how passport authorities standardize passport records when exact day/month is unknown.</p>
             <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap">
-              <input type="number" id="approxYearInput" placeholder="Birth Year (e.g. 1970)" style="padding:6px 10px;font-size:12px;border:1px solid #cbd5e1;border-radius:6px;width:150px">
+              <input type="number" id="approxYearInput" aria-label="Approximate birth year" placeholder="Birth Year (e.g. 1970)" style="padding:6px 10px;font-size:12px;border:1px solid #cbd5e1;border-radius:6px;width:150px">
               <button id="btnCheckApproxDob" type="button" class="btn btn-dark" style="font-size:12px;padding:6px 12px">Check Statutory Standardization →</button>
             </div>
             <div id="approxDobResult" style="margin-top:10px"></div>
@@ -882,7 +882,7 @@
 
               <!-- Upload Button & File Input -->
               <div style="margin-top:14px">
-                <input type="file" id="photoFileInput" accept="image/*" style="display:none">
+                <input type="file" id="photoFileInput" aria-label="Choose photo file" accept="image/*" style="display:none">
                 <button type="button" id="btnUploadPhoto" class="btn btn-dark" style="font-size:12px;padding:8px 16px;width:100%;display:inline-flex;align-items:center;justify-content:center;gap:6px">
                   <svg class="svg-icon svg-icon-folder" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path fill-rule="evenodd" d="M2 6a2 2 0 012-2h4l2 2h6a2 2 0 012 2v8a2 2 0 01-2 2H4a2 2 0 01-2-2V6z" clip-rule="evenodd" fill="currentColor"/></svg> <span data-i18n="btn_upload_photo">Choose Photo to Test</span>
                 </button>
