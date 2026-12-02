@@ -1978,14 +1978,16 @@
 
       const verifiedBadge = isVerified
         ? `<div style="font-size:11px;color:#166534;margin-top:4px">${getIcon('check')} Verified: ${escapeHTML(lastVerifiedDate)}</div>`
-        : `<div style="font-size:11px;color:#92400e;margin-top:4px">⏳ Awaiting research</div>`;
+        : (isLinked
+          ? `<div style="font-size:11px;color:#075985;margin-top:4px">Official portal linked · rules not audited</div>`
+          : `<div style="font-size:11px;color:#92400e;margin-top:4px">⏳ Portal not found yet</div>`);
 
       const staleBadge = isStale
         ? `<span class="status-pill status-stale" style="background:#fef3c7;color:#92400e;border:1px solid #f59e0b;font-size:9px;padding:1px 5px">${getIcon('warning')} Stale (>180d)</span>`
         : '';
 
       const sourceLink = c.authority_url
-        ? `<a href="${escapeHTML(c.authority_url)}" target="_blank" rel="noopener" class="country-source-link" onclick="event.stopPropagation()" style="font-size:11px;color:var(--forest-base);text-decoration:underline">Official Portal ↗</a>`
+        ? `<a href="${escapeHTML(c.authority_url)}" target="_blank" rel="noopener" class="country-source-link" style="font-size:11px;color:var(--forest-base);text-decoration:underline">Official Portal ↗</a>`
         : `<span style="font-size:10px;color:#94a3b8">Portal link pending</span>`;
 
       return `
@@ -2002,7 +2004,7 @@
           ${verifiedBadge}
           <div style="display:flex;align-items:center;justify-content:space-between;margin-top:10px;padding-top:8px;border-top:1px solid #f1f5f9;font-size:11px">
             ${sourceLink}
-            <span style="color:#0f5132;font-weight:700">Select →</span>
+            ${(window.PASSPORT_GUIDE_SLUGS && window.PASSPORT_GUIDE_SLUGS[c.alpha2]) ? `<a class="country-guide-link" href="passport/${window.PASSPORT_GUIDE_SLUGS[c.alpha2]}/" style="color:#0f5132;font-weight:700;text-decoration:none">Full guide →</a>` : `<span style="color:#0f5132;font-weight:700">Select →</span>`}
           </div>
         </article>
       `;
@@ -2029,6 +2031,7 @@
     if (grid && !grid.dataset.hasListener) {
       grid.dataset.hasListener = 'true';
       grid.addEventListener('click', (e) => {
+        if (e.target.closest('.country-source-link') || e.target.closest('.country-guide-link')) return;
         const card = e.target.closest('.country-card');
         if (card && card.dataset.countryCode) {
           selectCountryFromDirectory(card.dataset.countryCode);

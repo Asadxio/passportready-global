@@ -716,7 +716,7 @@ runTest('index.html applies cache-busting query strings (?v=...) to all local sc
   // Stylesheet check
   const styleMatch = html.match(/<link\s+rel="stylesheet"\s+href="([^"]+)"/);
   assert(styleMatch, 'Stylesheet link must exist');
-  assert(/(20261020_01|20261124_01|20261126_01|20261128_01)/.test(styleMatch[1]), `Stylesheet href must contain valid cache-buster (got ${styleMatch[1]})`);
+  assert(/(20261020_01|20261124_01|20261126_01|20261128_01|20261202_01)/.test(styleMatch[1]), `Stylesheet href must contain valid cache-buster (got ${styleMatch[1]})`);
   
   // Scripts check
   const scriptTags = html.match(/<script\s+src="([^"]+)"/g) || [];
@@ -724,7 +724,7 @@ runTest('index.html applies cache-busting query strings (?v=...) to all local sc
   scriptTags.forEach(tag => {
     const srcMatch = tag.match(/src="([^"]+)"/);
     if (srcMatch && !srcMatch[1].startsWith('http')) {
-      assert(/(20261020_01|20261124_01|20261126_01|20261128_01)/.test(srcMatch[1]), `Local script ${srcMatch[1]} must contain valid cache-busting query string`);
+      assert(/(20261020_01|20261124_01|20261126_01|20261128_01|20261202_01)/.test(srcMatch[1]), `Local script ${srcMatch[1]} must contain valid cache-busting query string`);
     }
   });
 });
@@ -5793,7 +5793,7 @@ runTest('Phase 3 SEO & Discoverability: Static Country & Service Pages Structure
   const dirIndex = path.join(passportDir, 'index.html');
   assert(fs.existsSync(dirIndex), '/passport/index.html must exist');
   const dirHtml = fs.readFileSync(dirIndex, 'utf8');
-  assert(dirHtml.includes('Worldwide Passport Directory'), 'Directory index must contain heading');
+  assert(dirHtml.includes('Worldwide passport directory'), 'Directory index must contain heading');
 
   // Check verified country directories
   const countryRules = JSON.parse(fs.readFileSync(path.join(__dirname, '../data/country-rules.json'), 'utf8'));
@@ -5821,9 +5821,9 @@ runTest('Phase 3 SEO & Discoverability: Static Country & Service Pages Structure
 
       const sHtml = fs.readFileSync(serviceFile, 'utf8');
       assert(sHtml.includes(cData.country_name), `Service page must contain country name`);
-      assert(sHtml.includes('Statutory Fees'), `Service page must contain Statutory Fees section`);
-      assert(sHtml.includes('Required Documents Checklist'), `Service page must contain Documents Checklist`);
-      assert(sHtml.includes('Step-by-Step Application Procedure'), `Service page must contain Steps`);
+      assert(sHtml.includes('Official fees'), `Service page must contain Official fees section`);
+      assert(sHtml.includes('Documents you need'), `Service page must contain Documents Checklist`);
+      assert(sHtml.includes('How to apply, step by step'), `Service page must contain Steps`);
       assert(sHtml.includes(cData.official_portal_url), `Service page must link to official authority portal`);
 
       // Verify JSON-LD in service page

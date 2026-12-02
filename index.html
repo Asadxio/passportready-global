@@ -9,6 +9,7 @@
   <link rel="apple-touch-icon" href="assets/icon.svg">
   <title>PassportReady — Global Passport Application &amp; Validity Guide</title>
   <meta name="description" content="Independent global passport preparation platform in public beta. Build personalized document checklists, spot name &amp; DOB mismatches, check entry validity, and link to portals.">
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self';">
   <link rel="canonical" href="https://passport.myoss.in/">
@@ -33,6 +34,24 @@
   <!-- Structured Data JSON-LD -->
   <script type="application/ld+json">
   [
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "PassportReady",
+      "url": "https://passport.myoss.in/",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://passport.myoss.in/passport/?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "PassportReady",
+      "url": "https://passport.myoss.in/",
+      "logo": "https://passport.myoss.in/assets/icon.svg"
+    },
     {
       "@context": "https://schema.org",
       "@type": "WebApplication",
@@ -116,7 +135,7 @@
   ]
   </script>
   
-  <link rel="stylesheet" href="css/styles.css?v=20261128_01">
+  <link rel="stylesheet" href="css/styles.css?v=20261202_01">
 </head>
 <body>
   <a class="skip-link" href="#checker">Skip to content</a>
@@ -133,7 +152,7 @@
   <aside class="beta-banner" role="complementary" aria-label="Public Beta Notice">
     <div class="wrap beta-banner-inner">
       <span class="beta-badge" data-i18n="beta_badge">LIMITED PUBLIC BETA</span>
-      <p class="beta-text" data-i18n="beta_notice_text">PassportReady is an independent preparation guide and <strong>not</strong> an official government service. Currently providing tested guidance for 27 verified jurisdictions; other countries display baseline international standards awaiting full research.</p>
+      <p class="beta-text" data-i18n="beta_notice_text">PassportReady is an independent preparation guide and <strong>not</strong> an official government service. Detailed guides for 57 countries (some fees still being confirmed); for other countries we link to the official government portal.</p>
       <a href="https://github.com/Asadxio/passportready-global/issues" target="_blank" rel="noopener" class="feedback-link" id="feedbackLink" data-i18n="feedback_link">Report an Error / Feedback ↗</a>
     </div>
   </aside>
@@ -145,7 +164,8 @@
         <span class="brandmark"><svg class="svg-icon svg-icon-sparkle" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 0L14.59 9.41L24 12L14.59 14.59L12 24L9.41 14.59L0 12L9.41 9.41L12 0Z" fill="currentColor"/></svg></span>
         <span>PassportReady<small data-i18n="brand_sub">Check before you apply</small></span>
       </a>
-      <div class="navlinks">
+      <button type="button" class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Menu">☰</button>
+      <div class="navlinks" id="navLinks">
         <a href="#how" data-i18n="nav_how">How It Works</a>
         <a href="#checker" data-i18n="nav_checker">Readiness Checker</a>
         <a href="#directory" data-i18n="nav_directory">Country Directory</a>
@@ -185,6 +205,13 @@
         <div class="eyebrow"><i></i> <span data-i18n="hero_eyebrow">Your Global Passport Prep Companion</span></div>
         <h1 data-i18n="hero_title">Apply with clarity.<br><em>Not guesswork.</em></h1>
         <p data-i18n="hero_desc">A smart, privacy-first way to prepare for your passport application. Spot inconsistencies before submission, understand verified document alternatives, and connect directly to official government portals.</p>
+        <form class="hero-search" id="heroSearch" role="search" autocomplete="off">
+          <label for="heroCountry" class="sr-only">Search your country</label>
+          <input id="heroCountry" type="search" list="heroCountryList" placeholder="Search your country, e.g. India, Nigeria, Brazil…" aria-describedby="heroSearchMsg">
+          <datalist id="heroCountryList"></datalist>
+          <button type="submit" class="btn btn-primary">Find my passport guide</button>
+          <span id="heroSearchMsg" class="hero-search-msg" role="status"></span>
+        </form>
         <div class="hero-actions">
           <a href="#checker" class="btn btn-primary" data-i18n="hero_btn_start">Build My Checklist →</a>
           <a href="#guides" class="btn btn-outline" style="background:rgba(255,255,255,0.08);color:#fff;border-color:rgba(255,255,255,0.25)" data-i18n="hero_btn_how">Explore Guides</a>
@@ -988,6 +1015,9 @@
     </div>
   </section>
 
+  <!-- Country guides (generated by scripts/generate-static-pages.js) -->
+  <!-- GUIDE-LINKS-START --><section class="guide-links" aria-label="Country passport guides"><div class="wrap"><h2>Passport guides by country</h2><p>Documents, fees and steps for 57 countries. <a href="passport/">See all countries and official portals →</a></p><div class="guide-links-grid"><a href="passport/argentina/">Argentina</a><a href="passport/australia/">Australia</a><a href="passport/austria/">Austria</a><a href="passport/bangladesh/">Bangladesh</a><a href="passport/belgium/">Belgium</a><a href="passport/brazil/">Brazil</a><a href="passport/cameroon/">Cameroon</a><a href="passport/canada/">Canada</a><a href="passport/china/">China (mainland, ordinary passport)</a><a href="passport/colombia/">Colombia</a><a href="passport/denmark/">Denmark</a><a href="passport/egypt/">Egypt</a><a href="passport/ethiopia/">Ethiopia</a><a href="passport/finland/">Finland</a><a href="passport/france/">France</a><a href="passport/germany/">Germany</a><a href="passport/ghana/">Ghana</a><a href="passport/greece/">Greece</a><a href="passport/india/">India</a><a href="passport/indonesia/">Indonesia</a><a href="passport/ireland/">Ireland</a><a href="passport/italy/">Italy</a><a href="passport/jamaica/">Jamaica</a><a href="passport/japan/">Japan</a><a href="passport/kenya/">Kenya</a><a href="passport/lebanon/">Lebanon</a><a href="passport/malaysia/">Malaysia</a><a href="passport/mexico/">Mexico</a><a href="passport/nepal/">Nepal</a><a href="passport/netherlands/">Netherlands</a><a href="passport/new-zealand/">New Zealand</a><a href="passport/nigeria/">Nigeria</a><a href="passport/norway/">Norway</a><a href="passport/oman/">Oman</a><a href="passport/pakistan/">Pakistan</a><a href="passport/philippines/">Philippines</a><a href="passport/poland/">Poland</a><a href="passport/portugal/">Portugal</a><a href="passport/saudi-arabia/">Saudi Arabia</a><a href="passport/senegal/">Senegal</a><a href="passport/singapore/">Singapore</a><a href="passport/south-africa/">South Africa</a><a href="passport/south-korea/">South Korea</a><a href="passport/spain/">Spain</a><a href="passport/sri-lanka/">Sri Lanka</a><a href="passport/sweden/">Sweden</a><a href="passport/tanzania/">Tanzania</a><a href="passport/thailand/">Thailand</a><a href="passport/turkey/">Turkey</a><a href="passport/uganda/">Uganda</a><a href="passport/ukraine/">Ukraine</a><a href="passport/united-arab-emirates/">United Arab Emirates</a><a href="passport/united-kingdom/">United Kingdom</a><a href="passport/united-states/">United States</a><a href="passport/vietnam/">Vietnam</a><a href="passport/zambia/">Zambia</a><a href="passport/zimbabwe/">Zimbabwe</a></div></div></section><!-- GUIDE-LINKS-END -->
+
   <!-- Footer -->
   <footer class="footer">
     <div class="wrap footergrid">
@@ -1028,14 +1058,16 @@
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
   <!-- Scripts: Loaded in dependency order with cache-busting version query string -->
-  <script src="js/site-config.js?v=20261128_01"></script>
-  <script src="data/country-data.js?v=20261128_01"></script>
-  <script src="data/rule-packs.js?v=20261128_01"></script>
-  <script src="js/i18n.js?v=20261128_01"></script>
-  <script src="js/icons.js?v=20261128_01"></script>
-  <script src="js/rules-engine.js?v=20261128_01"></script>
-  <script src="js/tools.js?v=20261128_01"></script>
-  <script src="js/guides-data.js?v=20261128_01"></script>
-  <script src="js/app.js?v=20261128_01"></script>
+  <script src="js/site-config.js?v=20261202_01"></script>
+  <script src="data/country-data.js?v=20261202_01"></script>
+  <script src="data/rule-packs.js?v=20261202_01"></script>
+  <script src="data/guide-slugs.js?v=20261202_01"></script>
+  <script src="js/i18n.js?v=20261202_01"></script>
+  <script src="js/icons.js?v=20261202_01"></script>
+  <script src="js/rules-engine.js?v=20261202_01"></script>
+  <script src="js/tools.js?v=20261202_01"></script>
+  <script src="js/guides-data.js?v=20261202_01"></script>
+  <script src="js/app.js?v=20261202_01"></script>
+  <script src="js/site-ui.js?v=20261202_01"></script>
 </body>
 </html>

@@ -1350,3 +1350,35 @@ button { cursor: pointer; }
     border: 1px solid #cbd5e1 !important;
   }
 }
+
+/* Mobile polish (2026-12) */
+@media (max-width: 720px) {
+  .topbar { display: none; }
+  .beta-banner-inner { gap: 6px; }
+  .beta-text { font-size: 0.82rem; line-height: 1.4; }
+}
+
+.nav-toggle { display: none; background: #fff; border: 1px solid var(--border-light, #e2e8f0); border-radius: 10px; font-size: 1.3rem; width: 44px; height: 44px; cursor: pointer; }
+.hero-search { display: flex; flex-wrap: wrap; gap: 10px; margin: 8px 0 22px; max-width: 560px; }
+.hero-search input { flex: 1 1 260px; min-width: 0; padding: 15px 16px; font-size: 1rem; border-radius: 12px; border: 1px solid rgba(255,255,255,.3); background: #fff; color: #0f172a; }
+.hero-search input:focus { outline: 3px solid #d9bb73; }
+.hero-search .btn { flex: 0 0 auto; }
+.hero-search-msg { flex-basis: 100%; font-size: .85rem; color: #fde68a; min-height: 1em; }
+@media (max-width: 900px) {
+  .nav-toggle { display: inline-flex; align-items: center; justify-content: center; margin-left: auto; margin-right: 10px; }
+  .navinner { flex-wrap: wrap; height: auto; padding: 10px 0; gap: 10px; }
+  .nav-actions { order: 5; flex-basis: 100%; justify-content: space-between; }
+  .nav-actions .btn { padding: 10px 16px; }
+  .navlinks { display: none; order: 10; flex-basis: 100%; flex-direction: column; gap: 0; padding: 8px 0 12px; }
+  .navlinks.open { display: flex; }
+  .navlinks { align-items: stretch; }
+  .navlinks a { padding: 12px 4px; border-top: 1px solid #e2e8f0; text-align: left; }
+  .nav-feedback { display: none; }
+}
+
+.guide-links { background: #f8fafc; border-top: 1px solid #e2e8f0; padding: 48px 0; }
+.guide-links h2 { margin: 0 0 6px; font-size: 1.5rem; color: var(--forest-dark, #0b3d2e); }
+.guide-links p { margin: 0 0 18px; color: #475569; }
+.guide-links-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 8px; }
+.guide-links-grid a { padding: 9px 12px; background: #fff; border: 1px solid #e2e8f0; border-radius: 8px; color: var(--forest-base, #0f5132); text-decoration: none; font-weight: 600; font-size: .9rem; }
+.guide-links-grid a:hover { border-color: var(--forest-base, #0f5132); }

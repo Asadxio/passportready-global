@@ -169,3 +169,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - 2026-11-30: added review_pending packs for Ukraine (DMS 2026 fees verified), Zimbabwe (fees unconfirmed; embassy figures conflict), Zambia, Cameroon, Senegal. Iraq skipped (only Kurdistan-region fee data found; no federal page). 47 detailed guides total.
 - 2026-12-01: added review_pending packs for Lebanon, Oman (fees unconfirmed), Portugal (domestic fees unconfirmed), Greece (2026 fees from passport.gov.gr). Jordan and Qatar skipped (official pages unreachable). 51 guides total.
 - 2026-12-01 (2): added review_pending packs for Sweden, Norway, Denmark (fees shown as not confirmed pending cross-check), Finland (decree vs police page conflict -> not confirmed), Belgium, Austria. 57 guides total.
+
+## 2026-12-02 — Website polish + SEO
+- Fixed broken breadcrumb links on all country/service pages; JSON-LD breadcrumbs unchanged.
+- Static pages: responsive header, mobile fee cards, quick-facts strip, on-page navigation, related-country links, skip link, print styles; internal reviewer notes moved into a collapsed "Research notes" block with jargon removed; amounts formatted (EUR 62.50).
+- /passport/ is now a full static, crawlable directory of all 249 countries/territories with search, A–Z jump links, status and official-portal links (supports ?q=).
+- Homepage: hero country search (jumps straight to a guide or the directory), mobile menu (was missing), crawlable links to all country guides, WebSite+Organization JSON-LD with SearchAction, robots meta; beta notice text corrected (57 countries); removed a CSP-blocked inline handler; directory cards link to full guides.
+- Honest wording on static pages (no "verified" claim where fees are unconfirmed). New data/guide-slugs.js is generated with the pages. Cache version 20261202_01.

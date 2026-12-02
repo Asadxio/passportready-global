@@ -154,6 +154,31 @@ function escapeHtml(str) {
     .replace(/'/g, '&#039;');
 }
 
+function fmtMoney(cur, n) {
+  if (n === null || n === undefined || n === '') return '';
+  const num = Number(n);
+  if (!isFinite(num)) return `${cur} ${n}`;
+  const s = Number.isInteger(num) ? num.toLocaleString('en-US') : num.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  return `${cur} ${s}`;
+}
+
+function humanize(str) {
+  const t = String(str || '').replace(/_/g, ' ').replace(/\s+/g, ' ').trim();
+  return t ? t.charAt(0).toUpperCase() + t.slice(1) : '';
+}
+
+// Internal reviewer notes use schema jargon; keep them out of the main reading flow.
+function publicNoteText(n) {
+  return String(n)
+    .replace(/effective_date is null/gi, 'no effective date is stated')
+    .replace(/effective_date/gi, 'effective date')
+    .replace(/verification_date/gi, 'verification date')
+    .replace(/review_pending/gi, 'pending human review')
+    .replace(/renewal_reissue/gi, 'renewal')
+    .replace(/first_passport/gi, 'first passport')
+    .replace(/\bpack\b/gi, 'guide');
+}
+
 function renderBreadcrumbs(items) {
   const crumbs = items.map((item, idx) => {
     if (idx === items.length - 1) {
@@ -186,6 +211,7 @@ function generatePageHtml(options) {
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>${escapeHtml(title)}</title>
   <meta name="description" content="${escapeHtml(metaDescription)}">
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
   <link rel="canonical" href="${canonicalUrl}">
   <link rel="icon" type="image/svg+xml" href="${relRoot}assets/icon.svg">
   <link rel="manifest" href="${relRoot}manifest.webmanifest">
@@ -198,6 +224,7 @@ function generatePageHtml(options) {
   <meta property="og:title" content="${escapeHtml(title)}">
   <meta property="og:description" content="${escapeHtml(metaDescription)}">
   <meta property="og:site_name" content="PassportReady">
+  <meta property="og:locale" content="en">
   <meta property="og:image" content="${siteConfig.siteUrl}/assets/preview.png">
 
   <!-- Twitter -->
@@ -387,9 +414,79 @@ function generatePageHtml(options) {
       color: #64748b;
       line-height: 1.4;
     }
+    /* ---- polish ---- */
+    .header .wrap, .topbar .wrap, .footer .wrap { width: min(1040px, calc(100% - 32px)); margin-left: auto; margin-right: auto; }
+    .page-container { width: min(1040px, calc(100% - 32px)); }
+    .headergrid { display: flex !important; justify-content: space-between; align-items: center; gap: 12px 20px; flex-wrap: wrap; }
+    .header-actions .btn { padding: 8px 16px; font-size: .9rem; }
+    .spec-table td:nth-child(4) { white-space: nowrap; }
+    .spec-table td { vertical-align: top; }
+
+    body { -webkit-text-size-adjust: 100%; }
+    .content-card h2 { color: var(--forest-dark); font-size: 1.35rem; margin: 36px 0 10px; scroll-margin-top: 90px; }
+    .content-card h2:first-of-type { margin-top: 28px; }
+    .fee-amt { font-weight: 700; color: var(--forest-base); white-space: nowrap; }
+    .fee-unconfirmed { color: #92400e; white-space: normal; }
+    .fee-unconfirmed small { font-weight: 500; display:block; margin-top:4px; }
+    .fee-cond { font-size: 0.82rem; color: #475569; }
+    .review-notes { margin: 10px 0 14px; border: 1px dashed #cbd5e1; border-radius: 8px; padding: 10px 14px; background: #fafcff; }
+    .review-notes summary { cursor: pointer; font-size: 0.85rem; font-weight: 600; color: #475569; }
+    .review-notes ul { margin: 10px 0 2px 18px; font-size: 0.83rem; color: #475569; line-height: 1.55; }
+    .quick-facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin: 0 0 22px; }
+    .qf { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 10px; padding: 12px 14px; }
+    .qf b { display:block; font-size: 0.72rem; text-transform: uppercase; letter-spacing: .05em; color: #64748b; margin-bottom: 4px; }
+    .qf span { font-size: 1.05rem; font-weight: 700; color: var(--forest-dark); }
+    .toc { display:flex; flex-wrap:wrap; gap:8px; margin: 0 0 8px; }
+    .toc a { font-size: 0.85rem; padding: 6px 12px; border-radius: 999px; background: #f1f5f9; color: var(--forest-dark); text-decoration: none; font-weight: 600; }
+    .toc a:hover { background: #e2e8f0; }
+    .related-grid { display:grid; grid-template-columns: repeat(auto-fill, minmax(150px,1fr)); gap:10px; margin-top:12px; }
+    .related-grid a { display:block; padding:10px 12px; border:1px solid #e2e8f0; border-radius:8px; text-decoration:none; color: var(--forest-base); font-weight:600; font-size:.9rem; background:#fff; }
+    .related-grid a:hover { border-color: var(--forest-base); }
+    .dir-search { width:100%; padding:14px 16px; font-size:1rem; border:1px solid #cbd5e1; border-radius:10px; margin: 6px 0 14px; }
+    .dir-search:focus { outline: 3px solid #a7f3d0; border-color: var(--forest-base); }
+    .dir-table { width:100%; border-collapse: collapse; font-size:.93rem; }
+    .dir-table th, .dir-table td { text-align:left; padding:10px 12px; border-bottom:1px solid #e2e8f0; vertical-align: top; }
+    .dir-table th { font-size:.75rem; text-transform:uppercase; letter-spacing:.05em; color:#64748b; }
+    .st { display:inline-block; padding:2px 9px; border-radius:999px; font-size:.72rem; font-weight:700; white-space:nowrap; }
+    .st-full { background:#ecfdf5; color:#065f46; }
+    .st-part { background:#fef3c7; color:#92400e; }
+    .st-link { background:#e0f2fe; color:#075985; }
+    .st-none { background:#f1f5f9; color:#475569; }
+    .az { display:flex; flex-wrap:wrap; gap:6px; margin: 4px 0 14px; }
+    .az a { padding:4px 9px; border-radius:6px; background:#f1f5f9; color:var(--forest-dark); text-decoration:none; font-weight:700; font-size:.85rem; }
+    .skip-link { position:absolute; left:-999px; top:0; background:#fff; color:#000; padding:8px 12px; z-index:99; }
+    .skip-link:focus { left:8px; top:8px; }
+    .header-actions { display:flex; flex-wrap:wrap; gap:8px; }
+    @media (max-width: 720px) {
+      .topbar { display: none; }
+      .headergrid { flex-direction: column; align-items: flex-start; gap: 10px; }
+      .header-actions { flex-wrap: nowrap; overflow-x: auto; width: 100%; padding-bottom: 4px; -webkit-overflow-scrolling: touch; }
+      .header-actions .btn { white-space: nowrap; padding: 8px 14px; font-size: .88rem; }
+      .content-card { padding: 20px 16px; border-radius: 12px; }
+      .content-card h1 { font-size: 1.55rem; }
+      .page-container { width: calc(100% - 24px); margin-top: 18px; }
+      .authority-box { padding: 14px; }
+      .authority-box .btn { width: 100%; text-align: center; }
+      .spec-table thead { display: none; }
+      .spec-table, .spec-table tbody, .spec-table tr, .spec-table td { display: block; width: 100%; }
+      .spec-table tr { border: 1px solid #e2e8f0; border-radius: 10px; margin-bottom: 12px; padding: 6px 2px; background:#fff; }
+      .spec-table td { border: 0; padding: 6px 12px; }
+      .spec-table td::before { content: attr(data-label); display:block; font-size:.7rem; text-transform:uppercase; letter-spacing:.05em; color:#64748b; font-weight:700; }
+      .fee-amt { white-space: normal; font-size: 1.1rem; }
+      .quick-facts { grid-template-columns: 1fr 1fr; }
+      .spec-table td:nth-child(4) { white-space: normal; }
+      .headergrid { flex-direction: column !important; align-items: flex-start !important; }
+      .dir-table thead { display:none; }
+      .dir-table, .dir-table tbody, .dir-table tr, .dir-table td { display:block; width:100%; }
+      .dir-table tr { padding: 10px 0; border-bottom:1px solid #e2e8f0; }
+      .dir-table td { border:0; padding: 2px 0; }
+    }
+    @media (max-width: 720px) { .guide-cards { grid-template-columns: 1fr 1fr !important; gap: 8px; } .guide-cards .service-nav-card { padding: 12px !important; } .guide-cards .service-nav-card p { display: none; } .guide-cards .badge-pill { display: none; } }
+    @media print { .topbar, .header, .footer, .toc, .dir-search { display:none !important; } .content-card { box-shadow:none; border:0; } }
   </style>
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
   <!-- Topbar -->
   <div class="topbar">
     <div class="wrap">
@@ -448,6 +545,16 @@ function generatePageHtml(options) {
 </html>`;
 }
 
+function buildRelatedCountries(countryData) {
+  const codes = Object.keys(countryRules).filter(c => c !== countryData.country_code).sort();
+  const names = codes.map(c => ({ c, n: countryRules[c].country_name }));
+  const idx = names.findIndex(x => x.n.localeCompare(countryData.country_name) > 0);
+  const start = idx < 0 ? Math.max(0, names.length - 6) : Math.max(0, idx - 3);
+  const picks = names.slice(start, start + 6);
+  if (!picks.length) return '';
+  return '<h2>Guides for other countries</h2><div class="related-grid">' + picks.map(x => '<a href="../../' + (COUNTRY_SLUGS[x.c] || x.c.toLowerCase()) + '/">' + escapeHtml(x.n) + '</a>').join('') + '<a href="../../">All countries →</a></div>';
+}
+
 function buildServicePageContent(countryData, serviceKey, serviceData, countrySlug, serviceSlug) {
   const meta = SERVICE_METADATA[serviceKey] || {
     title: serviceKey.replace(/_/g, ' '),
@@ -488,36 +595,36 @@ function buildServicePageContent(countryData, serviceKey, serviceData, countrySl
   if (feeRecords.length > 0) {
     const currency = (feesObj && feesObj.currency) || (feeRecords[0] && feeRecords[0].currency) || 'Local Currency';
     const feeRows = feeRecords.map(f => {
-      const amtStr = f.total_payable !== undefined
-        ? `${f.currency || currency} ${f.total_payable}`
-        : (f.amount ? `${f.currency || currency} ${f.amount}` : (f.description || 'Statutory Schedule'));
+      const amtStr = (f.total_payable !== undefined && f.total_payable !== null)
+        ? fmtMoney(f.currency || currency, f.total_payable)
+        : ((f.amount !== undefined && f.amount !== null) ? fmtMoney(f.currency || currency, f.amount) : 'Not confirmed');
       const isUnverified = f.verification_status === 'unverified';
       const verStr = isUnverified ? 'Not confirmed' : (f.verification_date || f.date_checked || f.last_reviewed || countryData.last_reviewed || '2026-10-18');
-      const catStr = f.applicant_category ? f.applicant_category.replace(/_/g, ' ') : (f.fee_type || f.name || 'Standard Application');
-      const chanStr = f.application_channel ? f.application_channel.replace(/_/g, ' ') : (f.channel || 'Domestic / Standard');
+      const catStr = humanize(f.applicant_category || f.fee_type || f.name || 'Standard application');
+      const chanStr = humanize(f.application_channel || f.channel || 'Domestic / standard');
       const authStr = f.applicable_conditions || (feesObj && feesObj.statutory_source) || 'Official Gazette / Regulations';
       return `<tr>
-        <td style="text-transform:capitalize"><strong>${escapeHtml(catStr)}</strong><br><small style="color:#64748b">${escapeHtml(f.discount_eligibility || f.conditions || '')}</small></td>
-        <td style="text-transform:capitalize">${escapeHtml(chanStr)}</td>
-        <td style="font-weight:700;color:${isUnverified ? '#92400e' : 'var(--forest-base)'}">${escapeHtml(amtStr)}${isUnverified ? '<br><small style="font-weight:500">&#9888; Not yet confirmed against an official page. Check the official portal before paying.</small>' : ''}</td>
-        <td>${escapeHtml(verStr)}</td>
-        <td style="font-size:0.8rem;color:#475569">${escapeHtml(authStr)}</td>
+        <td data-label="Category"><strong>${escapeHtml(catStr)}</strong><br><small style="color:#64748b">${escapeHtml(f.discount_eligibility || f.conditions || '')}</small></td>
+        <td data-label="Channel">${escapeHtml(chanStr)}</td>
+        <td data-label="Official fee" class="fee-amt${isUnverified ? ' fee-unconfirmed' : ''}">${escapeHtml(amtStr)}${isUnverified ? '<br><small>&#9888; Not confirmed on an official page yet. Check the official portal before paying.</small>' : ''}</td>
+        <td data-label="Last verified">${escapeHtml(verStr)}</td>
+        <td data-label="Conditions" class="fee-cond">${escapeHtml(authStr)}</td>
       </tr>`;
     }).join('');
 
     feesHtml = `
-    <h2>Statutory Fees (${escapeHtml(currency)})</h2>
+    <h2 id="fees">Official fees (${escapeHtml(currency)})</h2>
     <p style="color:#64748b;font-size:0.9rem">${feeRecords.some(x => x.verification_status === 'unverified') ? 'Fees with a check date were confirmed against an official page. Fees marked &#9888; could not be confirmed yet, so check the official portal before paying.' : 'All fees confirmed against official ' + escapeHtml(countryData.authority_name) + ' publications.'} PassportReady adds no markup or service charges.</p>
-    ${(countryData.fee_review_notes || []).length ? '<ul style="color:#475569;font-size:0.85rem;margin:8px 0 12px 18px">' + countryData.fee_review_notes.map(n => '<li>' + escapeHtml(n) + '</li>').join('') + '</ul>' : ''}
+    ${(countryData.fee_review_notes || []).length ? '<details class="review-notes"><summary>Research notes on these figures (' + countryData.fee_review_notes.length + ')</summary><ul>' + countryData.fee_review_notes.map(n => '<li>' + escapeHtml(publicNoteText(n)) + '</li>').join('') + '</ul></details>' : ''}
     <div style="overflow-x:auto">
       <table class="spec-table">
         <thead>
           <tr>
-            <th>Application Category</th>
-            <th>Channel / Type</th>
-            <th>Official Fee</th>
-            <th>Last Verified</th>
-            <th>Statutory Authority &amp; Conditions</th>
+            <th>Category</th>
+            <th>Channel</th>
+            <th>Official fee</th>
+            <th>Last verified</th>
+            <th>Conditions</th>
           </tr>
         </thead>
         <tbody>
@@ -539,7 +646,7 @@ function buildServicePageContent(countryData, serviceKey, serviceData, countrySl
     }).join('');
 
     stepsHtml = `
-    <h2>Step-by-Step Application Procedure</h2>
+    <h2 id="steps">How to apply, step by step</h2>
     <ol style="padding-left:20px;margin-bottom:24px">
       ${stepItems}
     </ol>`;
@@ -564,7 +671,7 @@ function buildServicePageContent(countryData, serviceKey, serviceData, countrySl
     }).join('');
 
     docsHtml = `
-    <h2>Required Documents Checklist</h2>
+    <h2 id="documents">Documents you need</h2>
     <p style="color:#64748b;font-size:0.9rem">Gather all original records and photocopies before visiting an acceptance facility or consular mission.</p>
     <div class="checklist-grid">
       ${docItems}
@@ -645,10 +752,27 @@ function buildServicePageContent(countryData, serviceKey, serviceData, countrySl
   </details>`).join('');
 
   const faqsHtml = `
-  <h2>Frequently Asked Questions</h2>
+  <h2 id="faq">Frequently asked questions</h2>
   <div class="faq-accordion">
     ${faqItems}
   </div>`;
+
+  const confirmedAmts = feeRecords.filter(x => x.verification_status !== 'unverified' && x.total_payable !== undefined && x.total_payable !== null && Number(x.total_payable) > 0).map(x => Number(x.total_payable));
+  const cur0 = (feesObj && feesObj.currency) || (feeRecords[0] && feeRecords[0].currency) || '';
+  const qf = [];
+  if (confirmedAmts.length) {
+    const lo = Math.min(...confirmedAmts), hi = Math.max(...confirmedAmts);
+    qf.push(['Confirmed fee range', lo === hi ? fmtMoney(cur0, lo) : fmtMoney(cur0, lo) + ' – ' + fmtMoney(cur0, hi)]);
+  } else if (feeRecords.length) {
+    qf.push(['Fees', 'Check official portal']);
+  }
+  if (processingTimes.routine) qf.push(['Routine processing', processingTimes.routine]);
+  if (processingTimes.expedited) qf.push(['Urgent processing', processingTimes.expedited]);
+  if (docs.length) qf.push(['Documents listed', String(docs.length)]);
+  qf.push(['Last reviewed', countryData.last_reviewed || '2026']);
+  const quickFactsHtml = '<div class="quick-facts">' + qf.slice(0, 5).map(([k, v]) => '<div class="qf"><b>' + escapeHtml(k) + '</b><span>' + escapeHtml(String(v).length > 60 ? String(v).slice(0, 57) + '…' : v) + '</span></div>').join('') + '</div>';
+  const tocHtml = '<nav class="toc" aria-label="On this page">' + [feesHtml && ['fees', 'Fees'], stepsHtml && ['steps', 'Steps'], docsHtml && ['documents', 'Documents'], ['faq', 'FAQ']].filter(Boolean).map(([id, l]) => '<a href="#' + id + '">' + l + '</a>').join('') + '</nav>';
+  const relatedHtml = buildRelatedCountries(countryData);
 
   return `
   <article class="content-card">
@@ -668,6 +792,8 @@ function buildServicePageContent(countryData, serviceKey, serviceData, countrySl
       </a>
     </div>
 
+    ${quickFactsHtml}
+    ${tocHtml}
     ${feesHtml}
     ${stepsHtml}
     ${docsHtml}
@@ -675,6 +801,7 @@ function buildServicePageContent(countryData, serviceKey, serviceData, countrySl
     ${procHtml}
     ${faqsHtml}
     ${otherServicesHtml}
+    ${relatedHtml}
 
     <div style="margin-top:36px;padding-top:20px;border-top:1px solid #e2e8f0;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;font-size:0.9rem;color:#64748b">
       <div>Jurisdiction: <strong>${escapeHtml(countryData.country_name)} (${countryData.country_code})</strong></div>
@@ -699,7 +826,7 @@ function buildCountryIndexContent(countryData, countrySlug) {
       ? '<span class="badge-pill badge-verified">✓ Fees confirmed · ' + escapeHtml(countryData.country_code) + '</span>'
       : '<span class="badge-pill" style="background:#fef3c7;color:#92400e;border:1px solid #fcd34d">&#9888; Partially verified · ' + st.verified + ' of ' + st.total + ' fees confirmed · ' + escapeHtml(countryData.country_code) + '</span>'; })()}
     <h1>${escapeHtml(countryData.country_name)} Passport Guide &amp; Checklists</h1>
-    <p class="lead">Prepare for your ${escapeHtml(countryData.country_name)} passport application or renewal with verified document checklists, official fee schedules, and photo rules.</p>
+    <p class="lead">Prepare for your ${escapeHtml(countryData.country_name)} passport application or renewal with document checklists, official fee schedules, and links to the government portal.</p>
 
     <div class="authority-box">
       <div class="authority-info">
@@ -720,7 +847,7 @@ function buildCountryIndexContent(countryData, countrySlug) {
     <div style="margin-top:40px;background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;padding:24px">
       <h3 style="margin:0 0 10px 0;color:var(--forest-dark)">Key Facts for ${escapeHtml(countryData.country_name)}</h3>
       <ul style="padding-left:20px;margin:0;line-height:1.7;color:#334155;font-size:0.95rem">
-        <li><strong>Verification Status:</strong> Verified against primary legislation and official portal schedules.</li>
+        <li><strong>Verification status:</strong> ${(() => { const st = feeStats(countryData); return st.unverified === 0 ? 'All listed fees were checked against official government pages.' : st.verified + ' of ' + st.total + ' listed fees were checked against official government pages; the rest are marked Not confirmed.'; })()}</li>
         <li><strong>Last Rule Review:</strong> ${escapeHtml(countryData.last_reviewed || '2026-10-18')}</li>
         <li><strong>Data Protection:</strong> 100% client-side preparation. No passport numbers or identity documents are collected.</li>
       </ul>
@@ -729,38 +856,72 @@ function buildCountryIndexContent(countryData, countrySlug) {
 }
 
 function buildDirectoryIndexContent() {
+  const dirAll = allCountries.slice().sort((a, b) => a.name.localeCompare(b.name));
+  const nFull = dirAll.filter(c => c.portal_status === 'verified').length;
+  const nPart = dirAll.filter(c => c.portal_status === 'partially_verified').length;
+  const nLink = dirAll.filter(c => c.portal_status === 'official_portal_linked_rules_not_fully_audited').length;
+  const nNone = dirAll.filter(c => c.portal_status === 'official_source_needs_research').length;
+  const slugByIso = {};
+  Object.keys(countryRules).forEach(k => { slugByIso[k] = COUNTRY_SLUGS[k] || k.toLowerCase(); });
+  let lastLetter = '';
+  const letters = [];
+  const rows = dirAll.map(c => {
+    const L = c.name.charAt(0).toUpperCase();
+    let anchor = '';
+    if (L !== lastLetter) { lastLetter = L; letters.push(L); anchor = ' id="letter-' + L + '"'; }
+    const guide = slugByIso[c.alpha2];
+    const stCls = c.portal_status === 'verified' ? 'st-full' : c.portal_status === 'partially_verified' ? 'st-part' : c.portal_status === 'official_portal_linked_rules_not_fully_audited' ? 'st-link' : 'st-none';
+    const stTxt = c.portal_status === 'verified' ? 'Full guide · fees confirmed' : c.portal_status === 'partially_verified' ? 'Full guide · some fees unconfirmed' : c.portal_status === 'official_portal_linked_rules_not_fully_audited' ? 'Official portal link' : 'Portal not found yet';
+    const portal = c.authority_url ? '<a href="' + escapeHtml(c.authority_url) + '" target="_blank" rel="noopener nofollow">' + escapeHtml(c.authority_label || 'Official portal') + ' ↗</a>' : '<span style="color:#64748b">—</span>';
+    const nameCell = guide ? '<a href="' + guide + '/"><strong>' + escapeHtml(c.name) + '</strong></a>' : '<strong>' + escapeHtml(c.name) + '</strong>';
+    return '<tr' + anchor + ' data-s="' + escapeHtml((c.name + ' ' + c.alpha2).toLowerCase()) + '"><td data-label="Country">' + nameCell + '</td><td data-label="Status"><span class="st ' + stCls + '">' + stTxt + '</span></td><td data-label="Official passport authority">' + portal + '</td></tr>';
+  }).join('');
+  const az = '<div class="az">' + letters.map(L => '<a href="#letter-' + L + '">' + L + '</a>').join('') + '</div>';
+  const allSection = `
+    <h2 id="all">All countries and official passport portals</h2>
+    <p style="color:#64748b">Every country and territory we track, with a link to its official passport authority where we found one. Only government sites are linked. PassportReady is independent and does not issue passports.</p>
+    <input class="dir-search" id="dirSearch" type="search" placeholder="Search a country…" aria-label="Search countries" autocomplete="off">
+    ${az}
+    <div style="overflow-x:auto"><table class="dir-table" id="dirTable"><thead><tr><th>Country</th><th>Status</th><th>Official passport authority</th></tr></thead><tbody>${rows}</tbody></table></div>
+    <p id="dirEmpty" style="display:none;color:#64748b">No country matches your search.</p>
+    <script>
+      (function(){var i=document.getElementById('dirSearch'),t=document.getElementById('dirTable'),e=document.getElementById('dirEmpty');
+      if(!i||!t)return;var f=function(){var q=i.value.trim().toLowerCase(),n=0;
+      t.querySelectorAll('tbody tr').forEach(function(r){var m=!q||r.getAttribute('data-s').indexOf(q)>-1;r.style.display=m?'':'none';if(m)n++;});
+      e.style.display=n?'none':'block';};i.addEventListener('input',f);var m=/[?&]q=([^&]*)/.exec(location.search);if(m){i.value=decodeURIComponent(m[1].replace(/\\+/g,' '));f();}})();
+    </script>`;
+
   const verifiedCards = Object.entries(countryRules).map(([iso2, cData]) => {
     const slug = COUNTRY_SLUGS[iso2] || iso2.toLowerCase();
     const serviceCount = Object.keys(cData.services || {}).length;
     return `<a href="${slug}/" class="service-nav-card" style="padding:18px">
       <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px">
         <span style="font-weight:700;color:var(--forest-dark);font-size:1.05rem">${escapeHtml(cData.country_name)}</span>
-        <span class="badge-pill badge-verified" style="font-size:0.75rem">${iso2}</span>
+        <span class="badge-pill" style="font-size:0.75rem">${iso2}</span>
       </div>
       <p style="font-size:0.85rem;color:#64748b;margin-bottom:8px">${escapeHtml(cData.authority_name)}</p>
-      <div style="font-size:0.8rem;color:var(--forest-base);font-weight:600">${serviceCount} verified services available →</div>
+      <div style="font-size:0.8rem;color:var(--forest-base);font-weight:600">${serviceCount} service guide${serviceCount === 1 ? '' : 's'} →</div>
     </a>`;
   }).join('');
 
   return `
   <article class="content-card">
-    <span class="badge-pill">Worldwide Passport Directory</span>
-    <h1>Verified Country Passport Guides</h1>
-    <p class="lead">Select your country to view verified statutory requirements, document checklists, fees, and direct links to official foreign ministries and passport offices.</p>
+    <span class="badge-pill">Worldwide passport directory</span>
+    <h1>Passport Requirements, Fees &amp; Official Portals by Country</h1>
+    <p class="lead">Find your country's official passport authority and, for ${Object.keys(countryRules).length} countries, a full guide: documents you need, official fees and step-by-step instructions.</p>
 
-    <div style="display:flex;flex-wrap:wrap;gap:12px;margin-bottom:24px;font-size:0.9rem">
-      <div style="background:#ecfdf5;border:1px solid #a7f3d0;color:#065f46;padding:8px 14px;border-radius:6px;font-weight:600">
-        ✓ 27 Fully Verified Rule Packs
-      </div>
-      <div style="background:#fefce8;border:1px solid #fef08a;color:#854d0e;padding:8px 14px;border-radius:6px;font-weight:600">
-        ⏳ 222 Awaiting Research (Baseline Guidance)
-      </div>
+    <div style="display:flex;flex-wrap:wrap;gap:10px;margin-bottom:8px;font-size:0.88rem">
+      <span class="st st-full" style="font-size:.85rem;padding:6px 12px">✓ ${nFull} full guides · fees confirmed</span>
+      <span class="st st-part" style="font-size:.85rem;padding:6px 12px">${nPart} full guides · some fees unconfirmed</span>
+      <span class="st st-link" style="font-size:.85rem;padding:6px 12px">${nLink} official portal links</span>
+      <span class="st st-none" style="font-size:.85rem;padding:6px 12px">${nNone} portal not found yet</span>
     </div>
 
-    <h2>Verified Sovereign Jurisdictions</h2>
-    <div class="service-nav-grid" style="grid-template-columns:repeat(auto-fit, minmax(280px, 1fr))">
+    <h2 id="guides">Detailed country guides</h2>
+    <div class="service-nav-grid guide-cards" style="grid-template-columns:repeat(auto-fit, minmax(240px, 1fr))">
       ${verifiedCards}
     </div>
+    ${allSection}
   </article>`;
 }
 
@@ -772,7 +933,7 @@ function main() {
 
   // 1. Generate top-level /passport/index.html
   const dirBreadcrumbs = [
-    { name: 'Home', url: '../../' },
+    { name: 'Home', url: '../' },
     { name: 'Directory', url: './' }
   ];
   const dirJsonLd = [
@@ -787,8 +948,8 @@ function main() {
   ];
 
   const dirHtml = generatePageHtml({
-    title: 'Global Passport Directory: Verified Country Guides & Portals',
-    metaDescription: 'Browse official passport application guides, document checklists, and verified fees for 27+ countries with direct government portal links.',
+    title: 'Passport Requirements & Fees by Country: Official Portals Directory',
+    metaDescription: `Find official passport portals for ${allCountries.length} countries and territories, plus full guides with documents, fees and steps for ${Object.keys(countryRules).length} countries.`,
     canonicalPath: '/passport/',
     breadcrumbs: dirBreadcrumbs,
     contentHtml: buildDirectoryIndexContent(),
@@ -797,6 +958,22 @@ function main() {
   });
 
   fs.writeFileSync(path.join(PASSPORT_DIR, 'index.html'), dirHtml, 'utf8');
+  // Crawlable country-guide links on the homepage (internal linking)
+  {
+    const idxPath = path.join(ROOT_DIR, 'index.html');
+    let idx = fs.readFileSync(idxPath, 'utf8');
+    const links = Object.entries(countryRules)
+      .map(([k, v]) => ({ n: v.country_name, s: COUNTRY_SLUGS[k] || k.toLowerCase() }))
+      .sort((a, b) => a.n.localeCompare(b.n))
+      .map(x => '<a href="passport/' + x.s + '/">' + escapeHtml(x.n) + '</a>').join('');
+    const block = '<!-- GUIDE-LINKS-START --><section class="guide-links" aria-label="Country passport guides"><div class="wrap"><h2>Passport guides by country</h2><p>Documents, fees and steps for ' + Object.keys(countryRules).length + ' countries. <a href="passport/">See all countries and official portals →</a></p><div class="guide-links-grid">' + links + '</div></div></section><!-- GUIDE-LINKS-END -->';
+    idx = idx.replace(/<!-- GUIDE-LINKS-START -->[\s\S]*?<!-- GUIDE-LINKS-END -->/, block);
+    fs.writeFileSync(idxPath, idx, 'utf8');
+  }
+  // Slug map for client-side search (country -> static guide URL)
+  const slugMap = {};
+  Object.keys(countryRules).forEach(k => { slugMap[k] = COUNTRY_SLUGS[k] || k.toLowerCase(); });
+  fs.writeFileSync(path.join(ROOT_DIR, 'data', 'guide-slugs.js'), 'window.PASSPORT_GUIDE_SLUGS = ' + JSON.stringify(slugMap) + ';\n', 'utf8');
   generatedUrls.push({ loc: '/passport/', priority: '0.9', changefreq: 'weekly' });
   console.log('✓ Generated /passport/index.html');
 
@@ -810,8 +987,8 @@ function main() {
 
     // Country index page (/passport/{country}/index.html)
     const countryBreadcrumbs = [
-      { name: 'Home', url: '../../../' },
-      { name: 'Directory', url: '../../' },
+      { name: 'Home', url: '../../' },
+      { name: 'Directory', url: '../' },
       { name: cData.country_name, url: './' }
     ];
 
@@ -839,7 +1016,7 @@ function main() {
     ];
 
     const countryTitle = `${cData.country_name} Passport Guide: Requirements, Fees & Portals`;
-    const countryDesc = `Verified ${cData.country_name} passport application and renewal guide. Check official document checklists, statutory fees, and government links.`;
+    const countryDesc = `${cData.country_name} passport guide: documents, fees and steps for new passports and renewals, with links to the official government portal.`;
 
     const countryHtml = generatePageHtml({
       title: countryTitle,
@@ -863,9 +1040,9 @@ function main() {
       ensureDir(serviceDir);
 
       const serviceBreadcrumbs = [
-        { name: 'Home', url: '../../../../' },
-        { name: 'Directory', url: '../../../' },
-        { name: cData.country_name, url: '../../' },
+        { name: 'Home', url: '../../../' },
+        { name: 'Directory', url: '../../' },
+        { name: cData.country_name, url: '../' },
         { name: sMeta.title, url: './' }
       ];
 
@@ -931,7 +1108,7 @@ function main() {
       ];
 
       const pageTitle = `${cData.country_name} ${sMeta.title}: Checklist & Fees (2026)`;
-      const pageDesc = `Verified ${cData.country_name} passport ${sMeta.title.toLowerCase()} guide. Check official document requirements, statutory fees, biometric photo rules, and government links.`;
+      const pageDesc = `${cData.country_name} ${sMeta.title.toLowerCase()}: documents you need, official fees, steps and photo rules, with links to the government portal. Reviewed ${cData.last_reviewed || '2026'}.`;
 
       const serviceHtml = generatePageHtml({
         title: pageTitle,
