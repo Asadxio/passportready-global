@@ -533,6 +533,7 @@ function generatePageHtml(options) {
         <a href="${relRoot}passport/">Country Directory</a>
         <a href="${relRoot}#guides">Passport Guides</a>
         <a href="${relRoot}#tools">Tools</a>
+        <a href="${relRoot}passport/avoid-scams/">Avoid Passport Scams</a>
         <a href="${relRoot}about/">About Us</a>
         <a href="${relRoot}methodology/">Methodology</a>
         <a href="${relRoot}privacy/">Privacy Policy</a>
@@ -921,6 +922,7 @@ function buildDirectoryIndexContent() {
     <div class="service-nav-grid guide-cards" style="grid-template-columns:repeat(auto-fit, minmax(240px, 1fr))">
       ${verifiedCards}
     </div>
+    <p style="margin-top:28px;padding:16px 18px;background:#fffbeb;border:1px solid #fde68a;border-radius:10px;color:#78350f"><strong>Stay safe:</strong> use only official government sites to apply or pay. <a href="avoid-scams/">How to spot fake passport websites →</a></p>
     ${allSection}
   </article>`;
 }
@@ -966,7 +968,7 @@ function main() {
       .map(([k, v]) => ({ n: v.country_name, s: COUNTRY_SLUGS[k] || k.toLowerCase() }))
       .sort((a, b) => a.n.localeCompare(b.n))
       .map(x => '<a href="passport/' + x.s + '/">' + escapeHtml(x.n) + '</a>').join('');
-    const block = '<!-- GUIDE-LINKS-START --><section class="guide-links" aria-label="Country passport guides"><div class="wrap"><h2>Passport guides by country</h2><p>Documents, fees and steps for ' + Object.keys(countryRules).length + ' countries. <a href="passport/">See all countries and official portals →</a></p><div class="guide-links-grid">' + links + '</div></div></section><!-- GUIDE-LINKS-END -->';
+    const block = '<!-- GUIDE-LINKS-START --><section class="guide-links" aria-label="Country passport guides"><div class="wrap"><h2>Passport guides by country</h2><p>Documents, fees and steps for ' + Object.keys(countryRules).length + ' countries. <a href="passport/">See all countries and official portals →</a> · <a href="passport/avoid-scams/">How to avoid fake passport sites</a></p><div class="guide-links-grid">' + links + '</div></div></section><!-- GUIDE-LINKS-END -->';
     idx = idx.replace(/<!-- GUIDE-LINKS-START -->[\s\S]*?<!-- GUIDE-LINKS-END -->/, block);
     fs.writeFileSync(idxPath, idx, 'utf8');
   }
@@ -976,6 +978,66 @@ function main() {
   fs.writeFileSync(path.join(ROOT_DIR, 'data', 'guide-slugs.js'), 'window.PASSPORT_GUIDE_SLUGS = ' + JSON.stringify(slugMap) + ';\n', 'utf8');
   generatedUrls.push({ loc: '/passport/', priority: '0.9', changefreq: 'weekly' });
   console.log('✓ Generated /passport/index.html');
+
+  // 1b. Scam-awareness page (/passport/avoid-scams/)
+  {
+    const faq = [
+      ['How can I tell if a passport website is official?', 'Official passport services are run by government bodies, so the address usually ends in a government domain (for example .gov, .gov.xx, .go.xx or a ministry name). Do not trust the address shown in an advert or a message. Instead, open your country\'s official portal from a government source, or from the country list on this site, and type or bookmark the address yourself.'],
+      ['Is it illegal to use a passport agency or visa service?', 'Not always. Some private agencies legally help with forms or courier services and charge a clearly stated service fee on top of the government fee. Problems start when a site pretends to be the government, hides its fees, or charges far more than the official amount. If you use an agent, check what the government fee is first and ask what the agent adds.'],
+      ['How should I pay for a passport?', 'Pay only on the official government payment page, at an official counter, or through the payment method named on the official portal. Be very careful with requests to pay by gift card, cryptocurrency, wire transfer to a person, or a personal bank or mobile-money account.'],
+      ['Should I send a copy of my passport or ID over chat apps?', 'Avoid sending identity documents to people you do not know, especially through WhatsApp, Telegram or social media. Government offices have their own upload or in-person process. A scan of your passport or national ID can be used for identity fraud.'],
+      ['What should I do if I think I was scammed?', 'Contact your bank or payment provider straight away, keep screenshots and receipts, and report it to your local police or consumer protection authority. Tell the real passport office if you shared documents.']
+    ];
+    const content = `
+  <article class="content-card">
+    <span class="badge-pill">Stay safe</span>
+    <h1>Passport Scams: How to Find the Official Website and Avoid Fake Ones</h1>
+    <p class="lead">Fake "passport application" websites and messages target people in many countries. Use this checklist before you pay or share any documents.</p>
+
+    <h2>Quick safety checklist</h2>
+    <ul style="line-height:1.8;padding-left:20px">
+      <li><strong>Start from an official source.</strong> Do not click the first search advert. Use your government's own website, or the <a href="../#all">country list on this site</a>, which links only to government portals.</li>
+      <li><strong>Read the address carefully.</strong> Look for small spelling changes, extra words, or unusual endings. Government sites normally use a government domain.</li>
+      <li><strong>Know the real fee.</strong> The official fee for your country is published by the government. If a site asks for much more, find out why before paying.</li>
+      <li><strong>Pay only through official channels.</strong> Be wary of gift cards, crypto, personal bank accounts and "urgent" payment requests.</li>
+      <li><strong>Protect your documents.</strong> Do not send passport or ID scans to strangers or through chat apps.</li>
+      <li><strong>Beware of pressure.</strong> Messages that say your passport will be cancelled unless you act now are a common trick.</li>
+      <li><strong>No one can guarantee approval.</strong> Only the issuing government decides. Be suspicious of anyone who promises a guaranteed or "fast-track" passport for a special payment.</li>
+    </ul>
+
+    <h2>Where PassportReady fits in</h2>
+    <p style="line-height:1.7;color:#334155">PassportReady is an independent preparation guide. We do not issue passports, take applications, sell appointments, or ask for your passport number or payments. We link to official government pages so you can apply there. Pages marked "Not confirmed" show fees we could not yet check on an official page, so always confirm on the official portal before paying.</p>
+
+    <h2>Find your official passport portal</h2>
+    <p style="line-height:1.7;color:#334155">Search for your country in our <a href="../#all">directory of official passport portals</a>.</p>
+
+    <h2 id="faq">Frequently asked questions</h2>
+    <div class="faq-accordion">
+      ${faq.map(f => '<details><summary>' + escapeHtml(f[0]) + '</summary><p>' + escapeHtml(f[1]) + '</p></details>').join('')}
+    </div>
+    <p style="color:#64748b;font-size:.9rem;margin-top:24px">Found a fake site or a wrong link on PassportReady? <a href="../../report/">Report it here</a>.</p>
+  </article>`;
+    const scamDir = path.join(PASSPORT_DIR, 'avoid-scams');
+    ensureDir(scamDir);
+    const scamHtml = generatePageHtml({
+      title: 'Passport Scams: How to Spot Fake Passport Websites',
+      metaDescription: 'How to find the official passport website for your country, avoid fake passport sites and overcharging, and what to do if you were scammed.',
+      canonicalPath: '/passport/avoid-scams/',
+      breadcrumbs: [{ name: 'Home', url: '../../' }, { name: 'Directory', url: '../' }, { name: 'Avoid passport scams', url: './' }],
+      contentHtml: content,
+      jsonLdData: [
+        { '@context': 'https://schema.org', '@type': 'FAQPage', 'mainEntity': faq.map(f => ({ '@type': 'Question', 'name': f[0], 'acceptedAnswer': { '@type': 'Answer', 'text': f[1] } })) },
+        { '@context': 'https://schema.org', '@type': 'BreadcrumbList', 'itemListElement': [
+          { '@type': 'ListItem', 'position': 1, 'name': 'Home', 'item': siteConfig.siteUrl + '/' },
+          { '@type': 'ListItem', 'position': 2, 'name': 'Directory', 'item': siteConfig.siteUrl + '/passport/' },
+          { '@type': 'ListItem', 'position': 3, 'name': 'Avoid passport scams', 'item': siteConfig.siteUrl + '/passport/avoid-scams/' } ] }
+      ],
+      depth: 2
+    });
+    fs.writeFileSync(path.join(scamDir, 'index.html'), scamHtml, 'utf8');
+    generatedUrls.push({ loc: '/passport/avoid-scams/', priority: '0.7', changefreq: 'monthly' });
+    console.log('✓ Generated /passport/avoid-scams/');
+  }
 
   // 2. Loop through all 27 verified countries
   let totalServicePages = 0;

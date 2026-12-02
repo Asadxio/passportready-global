@@ -5,6 +5,11 @@
     "changefreq": "weekly"
   },
   {
+    "loc": "/passport/avoid-scams/",
+    "priority": "0.7",
+    "changefreq": "monthly"
+  },
+  {
     "loc": "/passport/india/",
     "priority": "0.8",
     "changefreq": "weekly"
