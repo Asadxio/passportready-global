@@ -1013,5 +1013,95 @@
     "loc": "/passport/austria/renewal/",
     "priority": "0.7",
     "changefreq": "monthly"
+  },
+  {
+    "loc": "/passport/switzerland/",
+    "priority": "0.8",
+    "changefreq": "weekly"
+  },
+  {
+    "loc": "/passport/switzerland/fresh/",
+    "priority": "0.7",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/passport/switzerland/renewal/",
+    "priority": "0.7",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/passport/czechia/",
+    "priority": "0.8",
+    "changefreq": "weekly"
+  },
+  {
+    "loc": "/passport/czechia/fresh/",
+    "priority": "0.7",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/passport/czechia/renewal/",
+    "priority": "0.7",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/passport/bulgaria/",
+    "priority": "0.8",
+    "changefreq": "weekly"
+  },
+  {
+    "loc": "/passport/bulgaria/fresh/",
+    "priority": "0.7",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/passport/bulgaria/renewal/",
+    "priority": "0.7",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/passport/croatia/",
+    "priority": "0.8",
+    "changefreq": "weekly"
+  },
+  {
+    "loc": "/passport/croatia/fresh/",
+    "priority": "0.7",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/passport/croatia/renewal/",
+    "priority": "0.7",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/passport/hungary/",
+    "priority": "0.8",
+    "changefreq": "weekly"
+  },
+  {
+    "loc": "/passport/hungary/fresh/",
+    "priority": "0.7",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/passport/hungary/renewal/",
+    "priority": "0.7",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/passport/romania/",
+    "priority": "0.8",
+    "changefreq": "weekly"
+  },
+  {
+    "loc": "/passport/romania/fresh/",
+    "priority": "0.7",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/passport/romania/renewal/",
+    "priority": "0.7",
+    "changefreq": "monthly"
   }
 ]

@@ -497,11 +497,13 @@ window.PASSPORT_COUNTRIES = [
     "official_name": "Republic of Bulgaria",
     "authority_url": "https://mfa.bg/en/services-travel/consular-services/consular-services-abroad/issuing-bid",
     "authority_label": "Ministry of Foreign Affairs of Bulgaria (consular; MoI issues domestically)",
-    "portal_status": "official_portal_linked_rules_not_fully_audited",
+    "portal_status": "partially_verified",
     "last_source_reviewed": "2026-11-28",
     "notes": "ISO 3166-1 entry; this code list can include territories and special areas that may not issue their own sovereign passports.",
     "search_terms": [],
-    "link_checked": false
+    "link_checked": false,
+    "fees_total": 18,
+    "fees_confirmed": 0
   },
   {
     "name": "Burkina Faso",
@@ -756,11 +758,13 @@ window.PASSPORT_COUNTRIES = [
     "official_name": "Republic of Croatia",
     "authority_url": "https://www.gov.hr/hr/izdavanje-putovnice-u-policijskoj-upravi-ili-postaji/1890",
     "authority_label": "Ministarstvo unutarnjih poslova (MUP) via gov.hr",
-    "portal_status": "official_portal_linked_rules_not_fully_audited",
+    "portal_status": "partially_verified",
     "last_source_reviewed": "2026-11-28",
     "notes": "ISO 3166-1 entry; this code list can include territories and special areas that may not issue their own sovereign passports.",
     "search_terms": [],
-    "link_checked": false
+    "link_checked": false,
+    "fees_total": 6,
+    "fees_confirmed": 0
   },
   {
     "name": "Cuba",
@@ -811,13 +815,15 @@ window.PASSPORT_COUNTRIES = [
     "official_name": "Czech Republic",
     "authority_url": "https://portal.gov.cz/en/sluzby-vs/vydani-cestovniho-pasu-S315",
     "authority_label": "Ministerstvo vnitra (Ministry of the Interior)",
-    "portal_status": "official_portal_linked_rules_not_fully_audited",
+    "portal_status": "partially_verified",
     "last_source_reviewed": "2026-11-28",
     "notes": "ISO 3166-1 entry; this code list can include territories and special areas that may not issue their own sovereign passports.",
     "search_terms": [
       "Czech Republic"
     ],
-    "link_checked": false
+    "link_checked": false,
+    "fees_total": 9,
+    "fees_confirmed": 0
   },
   {
     "name": "Côte d’Ivoire",
@@ -1432,11 +1438,13 @@ window.PASSPORT_COUNTRIES = [
     "official_name": "Hungary",
     "authority_url": "https://www.kormanyhivatalok.hu/hirek/hogyan-igenyelhetsz-utlevelet-ugyintezes-egyszeruen",
     "authority_label": "Hungarian Government Offices (Kormányhivatalok)",
-    "portal_status": "official_portal_linked_rules_not_fully_audited",
+    "portal_status": "partially_verified",
     "last_source_reviewed": "2026-11-28",
     "notes": "ISO 3166-1 entry; this code list can include territories and special areas that may not issue their own sovereign passports.",
     "search_terms": [],
-    "link_checked": false
+    "link_checked": false,
+    "fees_total": 14,
+    "fees_confirmed": 0
   },
   {
     "name": "Iceland",
@@ -2587,11 +2595,13 @@ window.PASSPORT_COUNTRIES = [
     "official_name": null,
     "authority_url": "https://pasapoarte.mai.gov.ro",
     "authority_label": "Directia Generala de Pasapoarte (MAI)",
-    "portal_status": "official_portal_linked_rules_not_fully_audited",
+    "portal_status": "partially_verified",
     "last_source_reviewed": "2026-11-28",
     "notes": "ISO 3166-1 entry; this code list can include territories and special areas that may not issue their own sovereign passports.",
     "search_terms": [],
-    "link_checked": false
+    "link_checked": false,
+    "fees_total": 4,
+    "fees_confirmed": 0
   },
   {
     "name": "Russia",
@@ -3088,11 +3098,13 @@ window.PASSPORT_COUNTRIES = [
     "official_name": "Swiss Confederation",
     "authority_url": "https://www.bj.admin.ch/fedpol/en/home/pass---identitaetskarte/pass/auslandschweizer.html",
     "authority_label": "Federal Office of Police fedpol (Swiss Confederation)",
-    "portal_status": "official_portal_linked_rules_not_fully_audited",
+    "portal_status": "partially_verified",
     "last_source_reviewed": "2026-11-28",
     "notes": "ISO 3166-1 entry; this code list can include territories and special areas that may not issue their own sovereign passports.",
     "search_terms": [],
-    "link_checked": false
+    "link_checked": false,
+    "fees_total": 6,
+    "fees_confirmed": 0
   },
   {
     "name": "Syria",

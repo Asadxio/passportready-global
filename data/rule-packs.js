@@ -1,6 +1,6 @@
 // Generated rule packs bundle for PassportReady — do not edit directly
 // Source of truth: data/country-rules.json
-// Last generated: 2026-12-01T11:35:22.255Z
+// Last generated: 2026-12-04T11:07:28.350Z
 window.RULE_PACKS = {
   "IN": {
     "country_code": "IN",
@@ -25294,6 +25294,3469 @@ window.RULE_PACKS = {
       "Express surcharge splits (base_amount/emergency_surcharge) are simple differences from the normal fee and are not stated on the pages.",
       "The abroad page says child passport 'ages 2 to 12' and express EUR 245 for 'under 12'; the domestic page uses 'up to 12th birthday'. Treated as the same bands. Consular validity not stated on the abroad page; domestic validity applied.",
       "The additional-passport fee (EUR 112) is stated; the 3 or 5 year maximum validity is stated without a single value. Notpass (emergency passport) fee is not stated. Passport photo criteria detail page and individual Passbehoerde fees/appointment rules were not read. Pack kept review_pending for human check."
+    ]
+  },
+  "CH": {
+    "country_code": "CH",
+    "country_name": "Switzerland",
+    "authority_name": "Federal Office of Police (fedpol) with cantonal passport offices (domestic) and Swiss representations of the FDFA/EDA (abroad)",
+    "official_portal_url": "https://www.fedpol.admin.ch/en/application",
+    "rule_pack_status": "review_pending",
+    "last_reviewed": "2026-12-03",
+    "reviewed_by": "Automated research draft - pending human review",
+    "jurisdictions": [
+      {
+        "name": "Domestic (cantonal passport offices; example canton Zurich read)",
+        "application_channel": "domestic",
+        "source_url": "https://www.zh.ch/de/mobilitaet/pass-identitaetskarte/pass-kombi-beantragen.html"
+      },
+      {
+        "name": "Overseas (Swiss embassies and consulates; online application then biometric appointment)",
+        "application_channel": "consular",
+        "source_url": "https://www.fedpol.admin.ch/en/application"
+      }
+    ],
+    "age_bands": [
+      {
+        "label": "Minor (under 18)",
+        "min_age": 0,
+        "max_age": 17,
+        "age_basis_source": "https://www.ch.ch/en/passport-id-card"
+      },
+      {
+        "label": "Adult (18 and over)",
+        "min_age": 18,
+        "max_age": null,
+        "age_basis_source": "https://www.ch.ch/en/passport-id-card"
+      }
+    ],
+    "services": {
+      "first_passport": {
+        "availability_status": "available",
+        "eligibility": [
+          {
+            "rule": "Application is made online via the federal application portal, by phone, or at the cantonal passport office; people abroad apply online and then attend a Swiss representation to record biometric data (fingerprints for passports). In Canton Zurich the Passbuero does not accept walk-in applications: an application must be filed first, then an appointment is booked.",
+            "source_url": "https://www.zh.ch/de/mobilitaet/pass-identitaetskarte/pass-kombi-beantragen.html",
+            "last_reviewed": "2026-12-03"
+          },
+          {
+            "rule": "Minors: only a person with parental authority can apply; one parent's signature is usually enough where both hold authority, but the other parent's consent may be needed if joint authority is hard to prove. Children aged 12 and over give fingerprints for a passport; children aged 7 and over sign their document. At 18 the person must apply in their own name.",
+            "source_url": "https://www.ch.ch/en/passport-id-card",
+            "last_reviewed": "2026-12-03"
+          },
+          {
+            "rule": "Validity: 10 years for adults, 5 years for children and adolescents under 18; emergency passport up to 12 months, non-biometric and not accepted by all states.",
+            "source_url": "https://www.ch.ch/en/passport-id-card",
+            "last_reviewed": "2026-12-03"
+          }
+        ],
+        "steps": [
+          {
+            "step": "Submit the application online through the federal portal, by phone, or via the cantonal passport office (abroad: online, then wait for an invitation).",
+            "source_url": "https://www.fedpol.admin.ch/en/application"
+          },
+          {
+            "step": "Book the biometric appointment after your application has been reviewed (Canton Zurich: link or phone booking). Photo, signature and fingerprints are captured on site.",
+            "source_url": "https://www.zh.ch/de/mobilitaet/pass-identitaetskarte/pass-kombi-beantragen.html"
+          },
+          {
+            "step": "Bring the required documents to the appointment, including all previous passports and ID cards, and pay the fee after biometric capture (Canton Zurich: cash desks; documents not produced until paid).",
+            "source_url": "https://www.zh.ch/de/mobilitaet/pass-identitaetskarte/pass-kombi-beantragen.html"
+          },
+          {
+            "step": "Receive the document, usually in about 10 working days (up to 30 working days if living abroad); Canton Zurich sends it by registered mail.",
+            "source_url": "https://www.ch.ch/en/passport-id-card"
+          }
+        ],
+        "documents": [
+          {
+            "document_name": "Online or telephone application (prerequisite to the appointment)",
+            "requiredness": "required",
+            "conditions": "Canton Zurich states that data capture is not possible without a prior application. Other cantons may differ; ch.ch tells applicants to check with their canton for exact requirements.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.zh.ch/de/mobilitaet/pass-identitaetskarte/pass-kombi-beantragen.html",
+            "last_reviewed": "2026-12-03"
+          },
+          {
+            "document_name": "Previous passports and ID cards (valid or expired)",
+            "requiredness": "conditional",
+            "conditions": "Canton Zurich: bring all existing passports, ID cards and emergency passports; they are voided before new ones are issued. Not applicable to someone who never held a Swiss document.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.zh.ch/content/dam/zhweb/bilder-dokumente/themen/mobilitaet/reisen-pass-identitaetskarte/Mitzubringende_Dokumente_01112026.pdf",
+            "last_reviewed": "2026-12-03"
+          },
+          {
+            "document_name": "Birth certificate, family certificate/booklet or residence registration confirmation",
+            "requiredness": "conditional",
+            "conditions": "For people born Swiss who have never held Swiss documents, for example babies (Canton Zurich).",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.zh.ch/content/dam/zhweb/bilder-dokumente/themen/mobilitaet/reisen-pass-identitaetskarte/Mitzubringende_Dokumente_01112026.pdf",
+            "last_reviewed": "2026-12-03"
+          },
+          {
+            "document_name": "Foreign passport or Swiss travel document",
+            "requiredness": "conditional",
+            "conditions": "Naturalised citizens applying for their first Swiss documents (Canton Zurich). Foreign residence permit cards (types B, C, F, N) are not accepted.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.zh.ch/content/dam/zhweb/bilder-dokumente/themen/mobilitaet/reisen-pass-identitaetskarte/Mitzubringende_Dokumente_01112026.pdf",
+            "last_reviewed": "2026-12-03"
+          },
+          {
+            "document_name": "Consent of both custodial parents (written consent from the absent parent)",
+            "requiredness": "conditional",
+            "conditions": "Minors under 18. Both parents attend, or the absent parent gives written consent; if the minor attends alone or with a third party, both parents consent in writing (Canton Zurich).",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.zh.ch/content/dam/zhweb/bilder-dokumente/themen/mobilitaet/reisen-pass-identitaetskarte/Mitzubringende_Dokumente_01112026.pdf",
+            "last_reviewed": "2026-12-03"
+          },
+          {
+            "document_name": "Valid passport or ID of the accompanying adult",
+            "requiredness": "conditional",
+            "conditions": "Minors. Accompanying adult must show a foreign passport, Swiss ID or Swiss travel document; a foreign residence permit card is not enough (Canton Zurich).",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.zh.ch/content/dam/zhweb/bilder-dokumente/themen/mobilitaet/reisen-pass-identitaetskarte/Mitzubringende_Dokumente_01112026.pdf",
+            "last_reviewed": "2026-12-03"
+          },
+          {
+            "document_name": "Marriage certificate/family certificate or official proof of joint custody",
+            "requiredness": "conditional",
+            "conditions": "Minors whose parents have different surnames, if joint custody is to be entered in the passport (Canton Zurich).",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.zh.ch/content/dam/zhweb/bilder-dokumente/themen/mobilitaet/reisen-pass-identitaetskarte/Mitzubringende_Dokumente_01112026.pdf",
+            "last_reviewed": "2026-12-03"
+          }
+        ],
+        "photo_rules": {
+          "captured_live": true,
+          "details": "Biometric data (photo, signature, fingerprints) is captured at the appointment; in Canton Zurich you cannot bring your own photo. Some cantons accept a digital colour photo if declared at application (fedpol). Digital photo does not reduce the fee."
+        },
+        "fees": {
+          "currency": "CHF",
+          "fee_records": [
+            {
+              "currency": "CHF",
+              "amount": 140,
+              "base_amount": 140,
+              "emergency_surcharge": 0,
+              "total_payable": 145,
+              "applicant_category": "adult_passport",
+              "application_channel": "domestic_cantonal_and_consular",
+              "validity_period": "10_years",
+              "discount_eligibility": "None stated.",
+              "applicable_conditions": "Adults. CHF 140 plus CHF 5 postage as listed on ch.ch (total 145 is the sum of the two stated figures). Documents issued abroad cost the same amounts converted to local currency. Read only through a summarising fetch of the ch.ch page.",
+              "official_source_url": "https://www.ch.ch/en/passport-id-card",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-03",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "CHF",
+              "amount": 60,
+              "base_amount": 60,
+              "emergency_surcharge": 0,
+              "total_payable": 65,
+              "applicant_category": "minor_passport_under_18",
+              "application_channel": "domestic_cantonal_and_consular",
+              "validity_period": "5_years",
+              "discount_eligibility": "Reduced fee for children/minors up to 18.",
+              "applicable_conditions": "Children and minors up to 18. CHF 60 plus CHF 5 postage as listed on ch.ch (total is the sum of the two). Read only through a summarising fetch.",
+              "official_source_url": "https://www.ch.ch/en/passport-id-card",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-03",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "CHF",
+              "amount": 100,
+              "base_amount": 100,
+              "emergency_surcharge": 0,
+              "total_payable": null,
+              "applicant_category": "emergency_passport_adult_or_minor",
+              "application_channel": "domestic_cantonal_and_consular",
+              "validity_period": "up_to_12_months",
+              "discount_eligibility": "None stated.",
+              "applicable_conditions": "Emergency passport, listed as 'minimum 100' for both adults and minors; final amount not stated. Maximum validity 12 months, non-biometric. Read only through a summarising fetch.",
+              "official_source_url": "https://www.ch.ch/en/passport-id-card",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-03",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "CHF",
+              "amount": 150,
+              "base_amount": 150,
+              "emergency_surcharge": 0,
+              "total_payable": null,
+              "applicant_category": "emergency_passport_issued_at_airport",
+              "application_channel": "domestic_airport",
+              "validity_period": "up_to_12_months",
+              "discount_eligibility": "None stated.",
+              "applicable_conditions": "Emergency passport issued at the airport, listed as 'minimum 150'; final amount not stated. Read only through a summarising fetch.",
+              "official_source_url": "https://www.ch.ch/en/passport-id-card",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-03",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "CHF",
+              "amount": 148,
+              "base_amount": 148,
+              "emergency_surcharge": 0,
+              "total_payable": 158,
+              "applicant_category": "adult_passport_id_card_combined_offer",
+              "application_channel": "domestic_cantonal_and_consular",
+              "validity_period": "10_years",
+              "discount_eligibility": "Combined offer (passport plus ID card).",
+              "applicable_conditions": "Adults; CHF 148 plus CHF 10 postage as listed on ch.ch. Validity of the ID card part not read. Read only through a summarising fetch.",
+              "official_source_url": "https://www.ch.ch/en/passport-id-card",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-03",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "CHF",
+              "amount": 68,
+              "base_amount": 68,
+              "emergency_surcharge": 0,
+              "total_payable": 78,
+              "applicant_category": "minor_passport_id_card_combined_offer",
+              "application_channel": "domestic_cantonal_and_consular",
+              "validity_period": "5_years",
+              "discount_eligibility": "Combined offer (passport plus ID card).",
+              "applicable_conditions": "Minors up to 18; CHF 68 plus CHF 10 postage as listed on ch.ch. Read only through a summarising fetch.",
+              "official_source_url": "https://www.ch.ch/en/passport-id-card",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-03",
+              "verification_status": "unverified"
+            }
+          ]
+        },
+        "processing_times": {
+          "domestic_standard": "Usually about 10 working days (ch.ch); Canton Zurich states a maximum of 10 working days.",
+          "consular_overseas": "Up to 30 working days if living abroad (ch.ch)."
+        },
+        "sources": [
+          {
+            "url": "https://www.ch.ch/en/passport-id-card",
+            "publisher": "Swiss Confederation (ch.ch)",
+            "page_title": "Applying for a Swiss biometric passport or ID card",
+            "checked_at": "2026-12-03",
+            "claims": [
+              "eligibility",
+              "fees",
+              "processing_times",
+              "photo_rules"
+            ]
+          },
+          {
+            "url": "https://www.fedpol.admin.ch/en/application",
+            "publisher": "Federal Office of Police fedpol",
+            "page_title": "Application (passport and identity card)",
+            "checked_at": "2026-12-03",
+            "claims": [
+              "steps",
+              "photo_rules",
+              "eligibility"
+            ]
+          },
+          {
+            "url": "https://www.zh.ch/de/mobilitaet/pass-identitaetskarte/pass-kombi-beantragen.html",
+            "publisher": "Canton of Zurich, Passbuero",
+            "page_title": "Pass mit oder ohne Identitaetskarte beantragen",
+            "checked_at": "2026-12-03",
+            "claims": [
+              "documents",
+              "steps"
+            ]
+          },
+          {
+            "url": "https://www.zh.ch/content/dam/zhweb/bilder-dokumente/themen/mobilitaet/reisen-pass-identitaetskarte/Mitzubringende_Dokumente_01112026.pdf",
+            "publisher": "Canton of Zurich, Passbuero",
+            "page_title": "Mitzubringende Dokumente (valid from 01.11.2026)",
+            "checked_at": "2026-12-03",
+            "claims": [
+              "documents"
+            ]
+          }
+        ]
+      },
+      "renewal_reissue": {
+        "availability_status": "available",
+        "eligibility": [
+          {
+            "rule": "When a passport or ID card expires you apply for new documents; there is no extension. Allow time for production (about 10 working days; up to 30 if abroad).",
+            "source_url": "https://www.ch.ch/en/passport-id-card",
+            "last_reviewed": "2026-12-03"
+          },
+          {
+            "rule": "Lost or stolen documents: ch.ch refers to a separate page; Canton Zurich requires a Swiss police loss report (a foreign police report alone is not enough).",
+            "source_url": "https://www.zh.ch/de/mobilitaet/pass-identitaetskarte/pass-kombi-beantragen.html",
+            "last_reviewed": "2026-12-03"
+          },
+          {
+            "rule": "Second passport (Austauschpass) may be possible if visas or entries make travel difficult; the unused passport must be deposited with the Passbuero (Canton Zurich).",
+            "source_url": "https://www.zh.ch/de/mobilitaet/pass-identitaetskarte/pass-kombi-beantragen.html",
+            "last_reviewed": "2026-12-03"
+          }
+        ],
+        "steps": [
+          {
+            "step": "Apply online or by phone, book the biometric appointment, bring all old documents, pay after capture, and receive the new document by post (same process as a first passport).",
+            "source_url": "https://www.zh.ch/de/mobilitaet/pass-identitaetskarte/pass-kombi-beantragen.html"
+          }
+        ],
+        "documents": [
+          {
+            "document_name": "All previous passports and ID cards (valid or expired)",
+            "requiredness": "required",
+            "conditions": "Bring to the biometric appointment so they can be voided; home delivery requires that they were handed in (Canton Zurich).",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.zh.ch/content/dam/zhweb/bilder-dokumente/themen/mobilitaet/reisen-pass-identitaetskarte/Mitzubringende_Dokumente_01112026.pdf",
+            "last_reviewed": "2026-12-03"
+          },
+          {
+            "document_name": "Swiss police loss report",
+            "requiredness": "conditional",
+            "conditions": "Only if a passport or ID was lost; must be from a Swiss police station (Canton Zurich).",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.zh.ch/de/mobilitaet/pass-identitaetskarte/pass-kombi-beantragen.html",
+            "last_reviewed": "2026-12-03"
+          },
+          {
+            "document_name": "Form for second passport (original application form)",
+            "requiredness": "conditional",
+            "conditions": "Only for a second passport (Austauschpass).",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.zh.ch/de/mobilitaet/pass-identitaetskarte/pass-kombi-beantragen.html",
+            "last_reviewed": "2026-12-03"
+          },
+          {
+            "document_name": "Other first-passport documents (online application, photo/biometrics at appointment, consent for minors)",
+            "requiredness": "required",
+            "conditions": "As for a first passport.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.zh.ch/de/mobilitaet/pass-identitaetskarte/pass-kombi-beantragen.html",
+            "last_reviewed": "2026-12-03"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.ch.ch/en/passport-id-card",
+            "publisher": "Swiss Confederation (ch.ch)",
+            "page_title": "Applying for a Swiss biometric passport or ID card",
+            "checked_at": "2026-12-03",
+            "claims": [
+              "eligibility"
+            ]
+          },
+          {
+            "url": "https://www.zh.ch/de/mobilitaet/pass-identitaetskarte/pass-kombi-beantragen.html",
+            "publisher": "Canton of Zurich, Passbuero",
+            "page_title": "Pass mit oder ohne Identitaetskarte beantragen",
+            "checked_at": "2026-12-03",
+            "claims": [
+              "documents",
+              "steps"
+            ]
+          },
+          {
+            "url": "https://www.zh.ch/content/dam/zhweb/bilder-dokumente/themen/mobilitaet/reisen-pass-identitaetskarte/Mitzubringende_Dokumente_01112026.pdf",
+            "publisher": "Canton of Zurich, Passbuero",
+            "page_title": "Mitzubringende Dokumente",
+            "checked_at": "2026-12-03",
+            "claims": [
+              "documents"
+            ]
+          }
+        ]
+      }
+    },
+    "sources": [
+      {
+        "url": "https://www.ch.ch/en/passport-id-card",
+        "publisher": "Swiss Confederation (ch.ch)",
+        "page_title": "Applying for a Swiss biometric passport or ID card",
+        "checked_at": "2026-12-03"
+      },
+      {
+        "url": "https://www.fedpol.admin.ch/en/application",
+        "publisher": "Federal Office of Police fedpol",
+        "page_title": "Application",
+        "checked_at": "2026-12-03"
+      },
+      {
+        "url": "https://www.ejpd.admin.ch/fedpol/en/home/pass---identitaetskarte/pass/beantragen.html",
+        "publisher": "Federal Office of Police fedpol",
+        "page_title": "Pass beantragen (ejpd.admin.ch)",
+        "checked_at": "2026-12-03"
+      },
+      {
+        "url": "https://www.bj.admin.ch/fedpol/en/home/pass---identitaetskarte/pass.html",
+        "publisher": "Federal Office of Police fedpol",
+        "page_title": "Passport and identity card",
+        "checked_at": "2026-12-03"
+      },
+      {
+        "url": "https://www.schweiz-italien.eda.admin.ch/en/passport-and-identity-card",
+        "publisher": "FDFA / Swiss representation",
+        "page_title": "Passport and identity card (embassy page)",
+        "checked_at": "2026-12-03"
+      },
+      {
+        "url": "https://www.zh.ch/de/mobilitaet/pass-identitaetskarte/pass-kombi-beantragen.html",
+        "publisher": "Canton of Zurich, Passbuero",
+        "page_title": "Pass mit oder ohne Identitaetskarte beantragen",
+        "checked_at": "2026-12-03"
+      },
+      {
+        "url": "https://www.zh.ch/content/dam/zhweb/bilder-dokumente/themen/mobilitaet/reisen-pass-identitaetskarte/Mitzubringende_Dokumente_01112026.pdf",
+        "publisher": "Canton of Zurich, Passbuero",
+        "page_title": "Mitzubringende Dokumente",
+        "checked_at": "2026-12-03"
+      }
+    ],
+    "trusted_domains": [
+      "admin.ch",
+      "ch.ch",
+      "eda.admin.ch",
+      "fedpol.admin.ch",
+      "zh.ch"
+    ],
+    "fee_review_notes": [
+      "Every Swiss fee comes from the ch.ch page, which I could only read through a summarising tool, not as the raw table, so all fees are marked unverified and need a human to check them against the page. The page lists passport CHF 140 (adult) and CHF 60 (under 18), each plus CHF 5 postage; emergency passports are given only as a minimum (100, or 150 at the airport), so no total is known for those.",
+      "The page states no effective date for the fees, so none is recorded. Fees abroad are stated as the same amounts in local currency; the exact local amounts were not read.",
+      "Swiss document rules are set by each canton. Only Canton Zurich's document list was read, and it may differ in other cantons; the federal and ch.ch pages do not give a document checklist. Please add or confirm the list for other cantons before treating this as national.",
+      "Not read: the separate ch.ch page on lost or stolen documents, the embassy fee page for abroad (could not be opened), and any rule on first-time versus renewal processing differences."
+    ]
+  },
+  "CZ": {
+    "country_code": "CZ",
+    "country_name": "Czechia",
+    "authority_name": "Ministry of the Interior (MV) and municipal offices with extended competence (domestic); Ministry of Foreign Affairs (MZV) embassies/consulates (abroad)",
+    "official_portal_url": "https://portal.gov.cz/sluzby-vs/vydani-cestovniho-pasu-S315",
+    "rule_pack_status": "review_pending",
+    "last_reviewed": "2026-12-03",
+    "reviewed_by": "Automated research draft - pending human review",
+    "jurisdictions": [
+      {
+        "name": "Domestic (any municipal office with extended competence, Prague districts 1-22, or Ministry of the Interior for short deadlines)",
+        "application_channel": "domestic",
+        "source_url": "https://portal.gov.cz/sluzby-vs/vydani-cestovniho-pasu-S315"
+      },
+      {
+        "name": "Overseas (designated Czech embassies and consulates; not honorary offices)",
+        "application_channel": "consular",
+        "source_url": "https://mzv.gov.cz/jnp/cz/cestujeme/jak_resit_situace_v_zahranici/vystaveni_cestovniho_pasu_pripsani.html"
+      }
+    ],
+    "age_bands": [
+      {
+        "label": "Under 15",
+        "min_age": 0,
+        "max_age": 14,
+        "age_basis_source": "https://portal.gov.cz/sluzby-vs/vydani-cestovniho-pasu-S315"
+      },
+      {
+        "label": "15 and over (consent of legal representative needed for ages 15 to 17)",
+        "min_age": 15,
+        "max_age": null,
+        "age_basis_source": "https://portal.gov.cz/sluzby-vs/vydani-cestovniho-pasu-S315"
+      }
+    ],
+    "services": {
+      "first_passport": {
+        "availability_status": "available",
+        "eligibility": [
+          {
+            "rule": "Czech citizens may apply in person at any municipal office with extended competence (no need to apply at the place of permanent residence), at a Prague district office (1-22), at the Ministry of the Interior for short deadlines, or at a designated Czech embassy/consulate abroad (120 days). Personal attendance is needed because the face image is taken, plus fingerprints from age 12.",
+            "source_url": "https://portal.gov.cz/sluzby-vs/vydani-cestovniho-pasu-S315",
+            "last_reviewed": "2026-12-03"
+          },
+          {
+            "rule": "Under 15: a legal representative applies and shows own ID; the child need not attend abroad per the MZV page. Minors 15 and over: written consent of a legal representative with notarised signature (not needed if signed in front of the office).",
+            "source_url": "https://portal.gov.cz/sluzby-vs/vydani-cestovniho-pasu-S315",
+            "last_reviewed": "2026-12-03"
+          },
+          {
+            "rule": "Validity: 5 years for citizens under 15, 10 years for those over 15; validity cannot be extended. Deadlines: 30 days standard; 24 hours or 5 working days for short deadlines (not at embassies); 120 days at embassies.",
+            "source_url": "https://mv.gov.cz/zakladni-informace-k-cestovnim-pasum",
+            "last_reviewed": "2026-12-03"
+          }
+        ],
+        "steps": [
+          {
+            "step": "Bring the required documents to the office; no paper form is filled in. Choose the collection office and give a phone number or email for notification.",
+            "source_url": "https://portal.gov.cz/sluzby-vs/vydani-cestovniho-pasu-S315"
+          },
+          {
+            "step": "The clerk checks documents against the population register, takes the face image (and fingerprints if over 12), prints the application and you sign it.",
+            "source_url": "https://portal.gov.cz/sluzby-vs/vydani-cestovniho-pasu-S315"
+          },
+          {
+            "step": "Pay the administrative fee (at application, and a second part at collection for some short-deadline options).",
+            "source_url": "https://portal.gov.cz/sluzby-vs/vydani-cestovniho-pasu-S315"
+          },
+          {
+            "step": "Collect the passport in person (legal representative for under 15) from the chosen office; passports cannot be sent by post.",
+            "source_url": "https://mv.gov.cz/zakladni-informace-k-cestovnim-pasum"
+          }
+        ],
+        "documents": [
+          {
+            "document_name": "Documents proving the data to be entered in the passport (typically ID card)",
+            "requiredness": "required",
+            "conditions": "If no ID card, a birth certificate or marriage certificate may be used.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://portal.gov.cz/sluzby-vs/vydani-cestovniho-pasu-S315",
+            "last_reviewed": "2026-12-03"
+          },
+          {
+            "document_name": "Proof of Czech citizenship",
+            "requiredness": "conditional",
+            "conditions": "First passport when the applicant has no permanent residence in the Czech Republic; a citizenship certificate may also be requested if there are doubts. Abroad: valid Czech passport/ID or a citizenship certificate issued after 1 January 2014 (Embassy Dublin page).",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://mv.gov.cz/zakladni-informace-k-cestovnim-pasum",
+            "last_reviewed": "2026-12-03"
+          },
+          {
+            "document_name": "Written consent of legal representative with notarised signature",
+            "requiredness": "conditional",
+            "conditions": "Applicants aged 15 to 17. Not needed if the representative signs in front of the office.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original",
+            "translation_or_legalisation": "Notarised signature",
+            "source_url": "https://portal.gov.cz/sluzby-vs/vydani-cestovniho-pasu-S315",
+            "last_reviewed": "2026-12-03"
+          },
+          {
+            "document_name": "Child's birth certificate, ID card or existing passport, plus the legal representative's ID",
+            "requiredness": "conditional",
+            "conditions": "Applicants under 15.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://portal.gov.cz/sluzby-vs/vydani-cestovniho-pasu-S315",
+            "last_reviewed": "2026-12-03"
+          },
+          {
+            "document_name": "Court decision or other proof of authority",
+            "requiredness": "conditional",
+            "conditions": "Where a guardian, foster parent or other representative applies.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://portal.gov.cz/sluzby-vs/vydani-cestovniho-pasu-S315",
+            "last_reviewed": "2026-12-03"
+          },
+          {
+            "document_name": "Form E.1 (consent to photocopies and contact details)",
+            "requiredness": "conditional",
+            "conditions": "Stated on the Embassy Dublin page for applications made at an embassy.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://mzv.gov.cz/dublin/cz/viza_a_konzularni_informace/konzularni_sluzby/cestovni_a_obcansky_prukaz/informace_o_vydani_cestovnich_pasu.html",
+            "last_reviewed": "2026-12-03"
+          },
+          {
+            "document_name": "Proof of birth number and of name/surname",
+            "requiredness": "conditional",
+            "conditions": "Embassy Dublin page lists these as required evidence for applications abroad (e.g. ID, birth or marriage certificate).",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://mzv.gov.cz/dublin/cz/viza_a_konzularni_informace/konzularni_sluzby/cestovni_a_obcansky_prukaz/informace_o_vydani_cestovnich_pasu.html",
+            "last_reviewed": "2026-12-03"
+          }
+        ],
+        "photo_rules": {
+          "captured_live": true,
+          "details": "No photo needs to be brought; the face image is taken at the office or consulate during application (free at the consulate per the Dublin embassy page). Fingerprints are taken from age 12."
+        },
+        "fees": {
+          "currency": "CZK",
+          "fee_records": [
+            {
+              "currency": "CZK",
+              "amount": 600,
+              "base_amount": 600,
+              "emergency_surcharge": 0,
+              "total_payable": 600,
+              "applicant_category": "adult_standard_30_days",
+              "application_channel": "domestic_municipal_office",
+              "validity_period": "10_years",
+              "discount_eligibility": "None stated.",
+              "applicable_conditions": "Citizens over 15; standard 30-day processing; paid at application. Read only through a summarising fetch.",
+              "official_source_url": "https://portal.gov.cz/sluzby-vs/vydani-cestovniho-pasu-S315",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-03",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "CZK",
+              "amount": 100,
+              "base_amount": 100,
+              "emergency_surcharge": 0,
+              "total_payable": 100,
+              "applicant_category": "minor_under_15_standard_30_days",
+              "application_channel": "domestic_municipal_office",
+              "validity_period": "5_years",
+              "discount_eligibility": "Reduced fee for under 15.",
+              "applicable_conditions": "Citizens under 15; standard 30-day processing. Read only through a summarising fetch.",
+              "official_source_url": "https://portal.gov.cz/sluzby-vs/vydani-cestovniho-pasu-S315",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-03",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "CZK",
+              "amount": 100,
+              "base_amount": 100,
+              "emergency_surcharge": 0,
+              "total_payable": 100,
+              "applicant_category": "collection_at_different_office_standard",
+              "application_channel": "domestic_municipal_office",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "None stated.",
+              "applicable_conditions": "Extra fee when a standard passport is collected at an office other than where applied; paid before collection. Applies on top of the standard fee. Read only through a summarising fetch.",
+              "official_source_url": "https://portal.gov.cz/sluzby-vs/vydani-cestovniho-pasu-S315",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-03",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "CZK",
+              "amount": 3000,
+              "base_amount": 3000,
+              "emergency_surcharge": 0,
+              "total_payable": 3000,
+              "applicant_category": "adult_5_working_days",
+              "application_channel": "domestic_ministry_or_same_municipal_office",
+              "validity_period": "10_years",
+              "discount_eligibility": "None stated.",
+              "applicable_conditions": "5-working-day service: 3,000 total whether applied and collected at the Ministry of Interior or at the same municipal office; applied at a municipal office and collected at the Ministry is 2,000 at application plus 1,000 at collection. The portal page said its list had some duplicated entries; the MZV table gives the same figures. Read only through a summarising fetch.",
+              "official_source_url": "https://portal.gov.cz/sluzby-vs/vydani-cestovniho-pasu-S315",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-03",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "CZK",
+              "amount": 1000,
+              "base_amount": 1000,
+              "emergency_surcharge": 0,
+              "total_payable": 1000,
+              "applicant_category": "minor_under_15_5_working_days",
+              "application_channel": "domestic_ministry_or_same_municipal_office",
+              "validity_period": "5_years",
+              "discount_eligibility": "None stated.",
+              "applicable_conditions": "Under 15, 5-working-day service: 1,000; applied at a municipal office and collected at the Ministry is 500 plus 500. Read only through a summarising fetch.",
+              "official_source_url": "https://portal.gov.cz/sluzby-vs/vydani-cestovniho-pasu-S315",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-03",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "CZK",
+              "amount": 6000,
+              "base_amount": 6000,
+              "emergency_surcharge": 0,
+              "total_payable": 6000,
+              "applicant_category": "adult_24_hours",
+              "application_channel": "domestic_ministry",
+              "validity_period": "10_years",
+              "discount_eligibility": "None stated.",
+              "applicable_conditions": "24-hour service applied and collected at the Ministry of Interior: 6,000; applied at a municipal office and collected at the Ministry is 4,000 plus 2,000. Read only through a summarising fetch.",
+              "official_source_url": "https://portal.gov.cz/sluzby-vs/vydani-cestovniho-pasu-S315",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-03",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "CZK",
+              "amount": 2000,
+              "base_amount": 2000,
+              "emergency_surcharge": 0,
+              "total_payable": 2000,
+              "applicant_category": "minor_under_15_24_hours",
+              "application_channel": "domestic_ministry",
+              "validity_period": "5_years",
+              "discount_eligibility": "None stated.",
+              "applicable_conditions": "Under 15, 24-hour service at the Ministry: 2,000; applied at a municipal office and collected at the Ministry is 1,500 plus 500. Read only through a summarising fetch.",
+              "official_source_url": "https://portal.gov.cz/sluzby-vs/vydani-cestovniho-pasu-S315",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-03",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "CZK",
+              "amount": 2400,
+              "base_amount": 2400,
+              "emergency_surcharge": 0,
+              "total_payable": 2400,
+              "applicant_category": "adult_abroad_consulate_120_days",
+              "application_channel": "consular",
+              "validity_period": "10_years",
+              "discount_eligibility": "None stated.",
+              "applicable_conditions": "Application at a designated Czech embassy/consulate, processing 120 days; paid in local or freely convertible currency converted at the Czech National Bank rate, CZK accepted on request. Read only through a summarising fetch.",
+              "official_source_url": "https://mzv.gov.cz/jnp/cz/cestujeme/jak_resit_situace_v_zahranici/vystaveni_cestovniho_pasu_pripsani.html",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-03",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "CZK",
+              "amount": 400,
+              "base_amount": 400,
+              "emergency_surcharge": 0,
+              "total_payable": 400,
+              "applicant_category": "minor_under_15_abroad_consulate_120_days",
+              "application_channel": "consular",
+              "validity_period": "5_years",
+              "discount_eligibility": "Reduced fee for under 15.",
+              "applicable_conditions": "Under 15, application at a designated Czech embassy/consulate. Read only through a summarising fetch.",
+              "official_source_url": "https://mzv.gov.cz/jnp/cz/cestujeme/jak_resit_situace_v_zahranici/vystaveni_cestovniho_pasu_pripsani.html",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-03",
+              "verification_status": "unverified"
+            }
+          ]
+        },
+        "processing_times": {
+          "domestic_standard": "Within 30 days (about 14 days in practice per the portal page).",
+          "domestic_expedited": "Within 24 hours of a working day, or within 5 working days (about 4 working days in practice).",
+          "consular_overseas": "120 days when applied at an embassy; expedited deadlines not available abroad."
+        },
+        "sources": [
+          {
+            "url": "https://portal.gov.cz/sluzby-vs/vydani-cestovniho-pasu-S315",
+            "publisher": "Czech government portal (Ministry of the Interior service)",
+            "page_title": "Vydani cestovniho pasu",
+            "checked_at": "2026-12-03",
+            "claims": [
+              "eligibility",
+              "documents",
+              "fees",
+              "steps",
+              "processing_times"
+            ]
+          },
+          {
+            "url": "https://mv.gov.cz/zakladni-informace-k-cestovnim-pasum",
+            "publisher": "Ministry of the Interior",
+            "page_title": "Zakladni informace k cestovnim pasum",
+            "checked_at": "2026-12-03",
+            "claims": [
+              "eligibility",
+              "documents",
+              "fees",
+              "processing_times"
+            ]
+          },
+          {
+            "url": "https://mzv.gov.cz/file/5782611/Tabulka_k_cestovnim_pasum_vcetne_poplatku.pdf",
+            "publisher": "Ministry of Foreign Affairs",
+            "page_title": "Table of passports including fees",
+            "checked_at": "2026-12-03",
+            "claims": [
+              "fees"
+            ]
+          },
+          {
+            "url": "https://mzv.gov.cz/jnp/cz/cestujeme/jak_resit_situace_v_zahranici/vystaveni_cestovniho_pasu_pripsani.html",
+            "publisher": "Ministry of Foreign Affairs (embassy page)",
+            "page_title": "Vystaveni cestovniho pasu",
+            "checked_at": "2026-12-03",
+            "claims": [
+              "eligibility",
+              "fees",
+              "processing_times"
+            ]
+          },
+          {
+            "url": "https://mzv.gov.cz/dublin/cz/viza_a_konzularni_informace/konzularni_sluzby/cestovni_a_obcansky_prukaz/informace_o_vydani_cestovnich_pasu.html",
+            "publisher": "Czech Embassy Dublin (MZV)",
+            "page_title": "Informace o vydani cestovnich pasu",
+            "checked_at": "2026-12-03",
+            "claims": [
+              "documents"
+            ]
+          }
+        ]
+      },
+      "renewal_reissue": {
+        "availability_status": "available",
+        "eligibility": [
+          {
+            "rule": "A passport's validity cannot be extended; a new passport is applied for through the same process. The pages read describe no separate renewal procedure.",
+            "source_url": "https://mv.gov.cz/zakladni-informace-k-cestovnim-pasum",
+            "last_reviewed": "2026-12-03"
+          },
+          {
+            "rule": "If you already hold a valid passport and need another, you must state the reason for the new one.",
+            "source_url": "https://portal.gov.cz/sluzby-vs/vydani-cestovniho-pasu-S315",
+            "last_reviewed": "2026-12-03"
+          },
+          {
+            "rule": "The existing travel document is handed in when the new passport is collected (Embassy Dublin page). If the surname changes through marriage the current passport expires 3 months after the change.",
+            "source_url": "https://mzv.gov.cz/dublin/cz/viza_a_konzularni_informace/konzularni_sluzby/cestovni_a_obcansky_prukaz/informace_o_vydani_cestovnich_pasu.html",
+            "last_reviewed": "2026-12-03"
+          },
+          {
+            "rule": "Reporting loss or theft ends validity; a passport also ends early if damaged or if the holder's appearance has changed substantially. The full replacement procedure after loss was not described on the pages read. Abroad, an emergency travel document (800 CZK adult, 400 under 15) may be issued after loss or theft.",
+            "source_url": "https://mv.gov.cz/zakladni-informace-k-cestovnim-pasum",
+            "last_reviewed": "2026-12-03"
+          }
+        ],
+        "steps": [
+          {
+            "step": "Apply in person at a municipal office with extended competence, the Ministry of the Interior (short deadlines), or a designated embassy, with the same documents as for a first passport.",
+            "source_url": "https://portal.gov.cz/sluzby-vs/vydani-cestovniho-pasu-S315"
+          },
+          {
+            "step": "Hand in the previous travel document when collecting the new passport.",
+            "source_url": "https://mzv.gov.cz/dublin/cz/viza_a_konzularni_informace/konzularni_sluzby/cestovni_a_obcansky_prukaz/informace_o_vydani_cestovnich_pasu.html"
+          }
+        ],
+        "documents": [
+          {
+            "document_name": "Documents proving the data to be entered (typically ID card)",
+            "requiredness": "required",
+            "conditions": "Same as for a first passport.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://portal.gov.cz/sluzby-vs/vydani-cestovniho-pasu-S315",
+            "last_reviewed": "2026-12-03"
+          },
+          {
+            "document_name": "Previous passport",
+            "requiredness": "conditional",
+            "conditions": "Surrendered at collection of the new passport (Embassy Dublin page); not on the domestic pages read.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://mzv.gov.cz/dublin/cz/viza_a_konzularni_informace/konzularni_sluzby/cestovni_a_obcansky_prukaz/informace_o_vydani_cestovnich_pasu.html",
+            "last_reviewed": "2026-12-03"
+          },
+          {
+            "document_name": "Justification for a further passport",
+            "requiredness": "conditional",
+            "conditions": "Only if the applicant already holds a valid passport.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://portal.gov.cz/sluzby-vs/vydani-cestovniho-pasu-S315",
+            "last_reviewed": "2026-12-03"
+          },
+          {
+            "document_name": "Consent/representative documents for minors",
+            "requiredness": "conditional",
+            "conditions": "As for a first passport.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://portal.gov.cz/sluzby-vs/vydani-cestovniho-pasu-S315",
+            "last_reviewed": "2026-12-03"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://portal.gov.cz/sluzby-vs/vydani-cestovniho-pasu-S315",
+            "publisher": "Czech government portal",
+            "page_title": "Vydani cestovniho pasu",
+            "checked_at": "2026-12-03",
+            "claims": [
+              "eligibility",
+              "documents"
+            ]
+          },
+          {
+            "url": "https://mv.gov.cz/zakladni-informace-k-cestovnim-pasum",
+            "publisher": "Ministry of the Interior",
+            "page_title": "Zakladni informace k cestovnim pasum",
+            "checked_at": "2026-12-03",
+            "claims": [
+              "eligibility"
+            ]
+          },
+          {
+            "url": "https://mzv.gov.cz/dublin/cz/viza_a_konzularni_informace/konzularni_sluzby/cestovni_a_obcansky_prukaz/informace_o_vydani_cestovnich_pasu.html",
+            "publisher": "Czech Embassy Dublin (MZV)",
+            "page_title": "Informace o vydani cestovnich pasu",
+            "checked_at": "2026-12-03",
+            "claims": [
+              "eligibility",
+              "documents"
+            ]
+          },
+          {
+            "url": "https://mzv.gov.cz/file/5782611/Tabulka_k_cestovnim_pasum_vcetne_poplatku.pdf",
+            "publisher": "Ministry of Foreign Affairs",
+            "page_title": "Table of passports including fees",
+            "checked_at": "2026-12-03",
+            "claims": [
+              "eligibility"
+            ]
+          }
+        ]
+      }
+    },
+    "sources": [
+      {
+        "url": "https://portal.gov.cz/sluzby-vs/vydani-cestovniho-pasu-S315",
+        "publisher": "Czech government portal",
+        "page_title": "Vydani cestovniho pasu",
+        "checked_at": "2026-12-03"
+      },
+      {
+        "url": "https://mv.gov.cz/zakladni-informace-k-cestovnim-pasum",
+        "publisher": "Ministry of the Interior",
+        "page_title": "Zakladni informace k cestovnim pasum",
+        "checked_at": "2026-12-03"
+      },
+      {
+        "url": "https://mzv.gov.cz/file/5782611/Tabulka_k_cestovnim_pasum_vcetne_poplatku.pdf",
+        "publisher": "Ministry of Foreign Affairs",
+        "page_title": "Table of passports including fees",
+        "checked_at": "2026-12-03"
+      },
+      {
+        "url": "https://mzv.gov.cz/jnp/cz/cestujeme/jak_resit_situace_v_zahranici/vystaveni_cestovniho_pasu_pripsani.html",
+        "publisher": "Ministry of Foreign Affairs",
+        "page_title": "Vystaveni cestovniho pasu",
+        "checked_at": "2026-12-03"
+      },
+      {
+        "url": "https://mzv.gov.cz/dublin/cz/viza_a_konzularni_informace/konzularni_sluzby/cestovni_a_obcansky_prukaz/informace_o_vydani_cestovnich_pasu.html",
+        "publisher": "Czech Embassy Dublin (MZV)",
+        "page_title": "Informace o vydani cestovnich pasu",
+        "checked_at": "2026-12-03"
+      }
+    ],
+    "trusted_domains": [
+      "gov.cz",
+      "portal.gov.cz",
+      "mv.gov.cz",
+      "mzv.gov.cz"
+    ],
+    "fee_review_notes": [
+      "All Czech fees were read only through a summarising tool, not as the raw pages, so every fee is marked unverified and needs a human check. Three official pages agree on the main figures: 600 CZK adult and 100 CZK under 15 for the 30-day passport; 3,000 / 1,000 for 5 working days; 6,000 / 2,000 for 24 hours; 2,400 / 400 at embassies abroad.",
+      "No effective date is stated on the pages read, so none is recorded. Some short-deadline fees are paid in two parts (application and collection); the totals are shown and the split is explained in each record.",
+      "The portal page warned that its 5-working-day fee list had duplicated entries, so those amounts should be confirmed against the original table. Fees abroad are paid in local currency at a Czech National Bank rate, so the local amount varies.",
+      "Not read: the dedicated Czech guide on lost or stolen passports, and the official fee law. The renewal service is based on statements that validity cannot be extended and the old passport is handed in; no separate renewal fee page was found."
+    ]
+  },
+  "BG": {
+    "country_code": "BG",
+    "country_name": "Bulgaria",
+    "authority_name": "Ministry of Interior (Bulgarian Identity Documents units) domestically; Ministry of Foreign Affairs diplomatic and consular missions abroad",
+    "official_portal_url": "https://www.mvr.bg/",
+    "rule_pack_status": "review_pending",
+    "last_reviewed": "2026-12-03",
+    "reviewed_by": "Automated research draft - pending human review",
+    "jurisdictions": [
+      {
+        "name": "Domestic (Ministry of Interior 'Bulgarian Identity Documents' units)",
+        "application_channel": "domestic",
+        "source_url": "https://iisda.government.bg/adm_services/services/service_provision/22596"
+      },
+      {
+        "name": "Overseas (Bulgarian embassies and consulates)",
+        "application_channel": "consular",
+        "source_url": "https://mfa.bg/en/services-travel/consular-services/consular-services-abroad/issuing-bid"
+      }
+    ],
+    "age_bands": [
+      {
+        "label": "Child (under 14)",
+        "min_age": 0,
+        "max_age": 13,
+        "age_basis_source": "https://www.mvr.bg/vratza/%D0%B0%D0%B4%D0%BC%D0%B8%D0%BD%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE-%D0%BE%D0%B1%D1%81%D0%BB%D1%83%D0%B6%D0%B2%D0%B0%D0%BD%D0%B5/%D0%B0%D0%B4%D0%BC%D0%B8%D0%BD%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%B8-%D1%83%D1%81%D0%BB%D1%83%D0%B3%D0%B8-%D0%B7%D0%B0-%D0%B3%D1%80%D0%B0%D0%B6%D0%B4%D0%B0%D0%BD%D0%B8/%D0%B1%D1%8A%D0%BB%D0%B3%D0%B0%D1%80%D1%81%D0%BA%D0%B8-%D0%B4%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B8-%D0%B7%D0%B0-%D1%81%D0%B0%D0%BC%D0%BE%D0%BB%D0%B8%D1%87%D0%BD%D0%BE%D1%81%D1%82/%D0%B8%D0%B7%D0%B4%D0%B0%D0%B2%D0%B0%D0%BD%D0%B5-%D0%BD%D0%B0-%D0%BF%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D1%82"
+      },
+      {
+        "label": "Applicant aged 14 to 17",
+        "min_age": 14,
+        "max_age": 17,
+        "age_basis_source": "https://www.mvr.bg/vratza/%D0%B0%D0%B4%D0%BC%D0%B8%D0%BD%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE-%D0%BE%D0%B1%D1%81%D0%BB%D1%83%D0%B6%D0%B2%D0%B0%D0%BD%D0%B5/%D0%B0%D0%B4%D0%BC%D0%B8%D0%BD%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%B8-%D1%83%D1%81%D0%BB%D1%83%D0%B3%D0%B8-%D0%B7%D0%B0-%D0%B3%D1%80%D0%B0%D0%B6%D0%B4%D0%B0%D0%BD%D0%B8/%D0%B1%D1%8A%D0%BB%D0%B3%D0%B0%D1%80%D1%81%D0%BA%D0%B8-%D0%B4%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B8-%D0%B7%D0%B0-%D1%81%D0%B0%D0%BC%D0%BE%D0%BB%D0%B8%D1%87%D0%BD%D0%BE%D1%81%D1%82/%D0%B8%D0%B7%D0%B4%D0%B0%D0%B2%D0%B0%D0%BD%D0%B5-%D0%BD%D0%B0-%D0%BF%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D1%82"
+      },
+      {
+        "label": "Adult (18 and over)",
+        "min_age": 18,
+        "max_age": null,
+        "age_basis_source": "https://mfa.bg/en/services-travel/consular-services/consular-services-abroad/issuing-bid"
+      }
+    ],
+    "services": {
+      "first_passport": {
+        "availability_status": "available",
+        "eligibility": [
+          {
+            "rule": "Bulgarian citizens. Passports are issued by Ministry of Interior offices at the holder's permanent address; citizens abroad apply at Bulgarian diplomatic or consular missions. Passport is issued with 5 years validity.",
+            "source_url": "https://iisda.government.bg/adm_services/services/service_provision/22596",
+            "last_reviewed": "2026-12-03"
+          },
+          {
+            "rule": "Minors: applicants under 14 are submitted by a parent or guardian; applicants aged 14 and over apply themselves with parent/guardian consent signature.",
+            "source_url": "https://www.mvr.bg/vratza/%D0%B0%D0%B4%D0%BC%D0%B8%D0%BD%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE-%D0%BE%D0%B1%D1%81%D0%BB%D1%83%D0%B6%D0%B2%D0%B0%D0%BD%D0%B5/%D0%B0%D0%B4%D0%BC%D0%B8%D0%BD%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%B8-%D1%83%D1%81%D0%BB%D1%83%D0%B3%D0%B8-%D0%B7%D0%B0-%D0%B3%D1%80%D0%B0%D0%B6%D0%B4%D0%B0%D0%BD%D0%B8/%D0%B1%D1%8A%D0%BB%D0%B3%D0%B0%D1%80%D1%81%D0%BA%D0%B8-%D0%B4%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B8-%D0%B7%D0%B0-%D1%81%D0%B0%D0%BC%D0%BE%D0%BB%D0%B8%D1%87%D0%BD%D0%BE%D1%81%D1%82/%D0%B8%D0%B7%D0%B4%D0%B0%D0%B2%D0%B0%D0%BD%D0%B5-%D0%BD%D0%B0-%D0%BF%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D1%82",
+            "last_reviewed": "2026-12-03"
+          },
+          {
+            "rule": "Online application is possible only for citizens aged 18+ with a permanent address in Bulgaria, who had a Bulgarian ID document issued after an in-person application within the last 59 months, with no change of name, UCN, gender, citizenship or significant lasting change in appearance, and not under guardianship; qualified electronic signature required.",
+            "source_url": "https://iisda.government.bg/adm_services/services/service_provision/22596",
+            "last_reviewed": "2026-12-03"
+          }
+        ],
+        "steps": [
+          {
+            "step": "Apply in person at the 'Bulgarian Identity Documents' unit of the Ministry of Interior directorate or district unit for your permanent address (in Sofia, the Sofia City Directorate). Citizens abroad apply at Bulgarian diplomatic or consular missions.",
+            "source_url": "https://iisda.government.bg/adm_services/services/service_provision/22596"
+          },
+          {
+            "step": "At the counter the system generates a pre-filled application; check the data, correct anything wrong and sign. Staff take the photograph and signature on site.",
+            "source_url": "https://iisda.government.bg/adm_services/services/service_provision/22596"
+          },
+          {
+            "step": "Staff check the application and documents for completeness; pay the state fee (card or cash at the counter, bank transfer or electronic payment).",
+            "source_url": "https://iisda.government.bg/adm_services/services/service_provision/22596"
+          },
+          {
+            "step": "Collect the passport at the same unit within the period covered by the fee: applicant, a person named in the application, or a proxy with a notarised power of attorney.",
+            "source_url": "https://iisda.government.bg/adm_services/services/service_provision/22596"
+          }
+        ],
+        "documents": [
+          {
+            "document_name": "Receipt for paid state fee",
+            "requiredness": "required",
+            "conditions": "Proof of payment of the state fee.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://iisda.government.bg/adm_services/services/service_provision/22596",
+            "last_reviewed": "2026-12-03"
+          },
+          {
+            "document_name": "Birth certificate",
+            "requiredness": "conditional",
+            "conditions": "Applicants under 18 (original and copy per the service register page); minors under 18 must submit one if they have no valid ID document.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original and copy",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://iisda.government.bg/adm_services/services/service_provision/22596",
+            "last_reviewed": "2026-12-03"
+          },
+          {
+            "document_name": "Official document confirming acquisition of Bulgarian citizenship (issued by the Ministry of Justice) and copy of a national ID or travel document",
+            "requiredness": "conditional",
+            "conditions": "Only for a first passport after acquiring Bulgarian citizenship.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://iisda.government.bg/adm_services/services/service_provision/22596",
+            "last_reviewed": "2026-12-03"
+          },
+          {
+            "document_name": "Valid certificate of permanent disability of 50% or more",
+            "requiredness": "conditional",
+            "conditions": "Only if claiming the disability fee category.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original and copy",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://iisda.government.bg/adm_services/services/service_provision/22596",
+            "last_reviewed": "2026-12-03"
+          },
+          {
+            "document_name": "Valid parental/guardian involvement or authorisation (notarised power of attorney, court decision or death certificate where one parent is absent)",
+            "requiredness": "conditional",
+            "conditions": "Applicants under 14 are submitted by a parent or guardian; applicants 14 and over apply themselves with a parent or guardian signing consent. If a parent is absent a notarised power of attorney or final court decision (or a death certificate in some cases) is needed; if parents disagree a final court decision is required.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.mvr.bg/vratza/%D0%B0%D0%B4%D0%BC%D0%B8%D0%BD%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE-%D0%BE%D0%B1%D1%81%D0%BB%D1%83%D0%B6%D0%B2%D0%B0%D0%BD%D0%B5/%D0%B0%D0%B4%D0%BC%D0%B8%D0%BD%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%B8-%D1%83%D1%81%D0%BB%D1%83%D0%B3%D0%B8-%D0%B7%D0%B0-%D0%B3%D1%80%D0%B0%D0%B6%D0%B4%D0%B0%D0%BD%D0%B8/%D0%B1%D1%8A%D0%BB%D0%B3%D0%B0%D1%80%D1%81%D0%BA%D0%B8-%D0%B4%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B8-%D0%B7%D0%B0-%D1%81%D0%B0%D0%BC%D0%BE%D0%BB%D0%B8%D1%87%D0%BD%D0%BE%D1%81%D1%82/%D0%B8%D0%B7%D0%B4%D0%B0%D0%B2%D0%B0%D0%BD%D0%B5-%D0%BD%D0%B0-%D0%BF%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D1%82",
+            "last_reviewed": "2026-12-03"
+          }
+        ],
+        "photo_rules": {
+          "captured_live": true,
+          "details": "Staff photograph the applicant and capture the signature at submission. No photo specifications were given on the pages read."
+        },
+        "fees": {
+          "currency": "EUR",
+          "fee_records": [
+            {
+              "currency": "EUR",
+              "amount": 7,
+              "base_amount": 7,
+              "emergency_surcharge": 0,
+              "total_payable": 7,
+              "applicant_category": "first_passport_under_14_standard_30_days",
+              "application_channel": "domestic_mvr_bulgarian_identity_documents_unit",
+              "validity_period": "5_years",
+              "discount_eligibility": "First passport, applicant under 14.",
+              "applicable_conditions": "First passport, applicant under 14. Speed tier: standard. Amount seen only in a summary of the Ministry of Interior service page; not confirmed from the full table. Euro amounts. No effective date stated.",
+              "official_source_url": "https://iisda.government.bg/adm_services/services/service_provision/22596",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-03",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "EUR",
+              "amount": 14,
+              "base_amount": 14,
+              "emergency_surcharge": 0,
+              "total_payable": 14,
+              "applicant_category": "first_passport_under_14_fast_3_working_days",
+              "application_channel": "domestic_mvr_bulgarian_identity_documents_unit",
+              "validity_period": "5_years",
+              "discount_eligibility": "First passport, applicant under 14.",
+              "applicable_conditions": "First passport, applicant under 14. Speed tier: fast. Amount seen only in a summary of the Ministry of Interior service page; not confirmed from the full table. Euro amounts. No effective date stated.",
+              "official_source_url": "https://iisda.government.bg/adm_services/services/service_provision/22596",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-03",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "EUR",
+              "amount": 35,
+              "base_amount": 35,
+              "emergency_surcharge": 0,
+              "total_payable": 35,
+              "applicant_category": "first_passport_under_14_express_8_working_hours",
+              "application_channel": "domestic_mvr_bulgarian_identity_documents_unit",
+              "validity_period": "5_years",
+              "discount_eligibility": "First passport, applicant under 14.",
+              "applicable_conditions": "First passport, applicant under 14. Speed tier: express. Amount seen only in a summary of the Ministry of Interior service page; not confirmed from the full table. Euro amounts. No effective date stated.",
+              "official_source_url": "https://iisda.government.bg/adm_services/services/service_provision/22596",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-03",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "EUR",
+              "amount": 14,
+              "base_amount": 14,
+              "emergency_surcharge": 0,
+              "total_payable": 14,
+              "applicant_category": "subsequent_passport_under_14_standard_30_days",
+              "application_channel": "domestic_mvr_bulgarian_identity_documents_unit",
+              "validity_period": "5_years",
+              "discount_eligibility": "Subsequent (not first) passport, applicant under 14.",
+              "applicable_conditions": "Subsequent (not first) passport, applicant under 14. Speed tier: standard. Amount seen only in a summary of the Ministry of Interior service page; not confirmed from the full table. Euro amounts. No effective date stated.",
+              "official_source_url": "https://iisda.government.bg/adm_services/services/service_provision/22596",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-03",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "EUR",
+              "amount": 28,
+              "base_amount": 28,
+              "emergency_surcharge": 0,
+              "total_payable": 28,
+              "applicant_category": "subsequent_passport_under_14_fast_3_working_days",
+              "application_channel": "domestic_mvr_bulgarian_identity_documents_unit",
+              "validity_period": "5_years",
+              "discount_eligibility": "Subsequent (not first) passport, applicant under 14.",
+              "applicable_conditions": "Subsequent (not first) passport, applicant under 14. Speed tier: fast. Amount seen only in a summary of the Ministry of Interior service page; not confirmed from the full table. Euro amounts. No effective date stated.",
+              "official_source_url": "https://iisda.government.bg/adm_services/services/service_provision/22596",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-03",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "EUR",
+              "amount": 70,
+              "base_amount": 70,
+              "emergency_surcharge": 0,
+              "total_payable": 70,
+              "applicant_category": "subsequent_passport_under_14_express_8_working_hours",
+              "application_channel": "domestic_mvr_bulgarian_identity_documents_unit",
+              "validity_period": "5_years",
+              "discount_eligibility": "Subsequent (not first) passport, applicant under 14.",
+              "applicable_conditions": "Subsequent (not first) passport, applicant under 14. Speed tier: express. Amount seen only in a summary of the Ministry of Interior service page; not confirmed from the full table. Euro amounts. No effective date stated.",
+              "official_source_url": "https://iisda.government.bg/adm_services/services/service_provision/22596",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-03",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "EUR",
+              "amount": 27,
+              "base_amount": 27,
+              "emergency_surcharge": 0,
+              "total_payable": 27,
+              "applicant_category": "age_14_to_70_standard_30_days",
+              "application_channel": "domestic_mvr_bulgarian_identity_documents_unit",
+              "validity_period": "5_years",
+              "discount_eligibility": "Applicants aged 14 to 70.",
+              "applicable_conditions": "Applicants aged 14 to 70. Speed tier: standard. Amount seen only in a summary of the Ministry of Interior service page; not confirmed from the full table. Euro amounts. No effective date stated.",
+              "official_source_url": "https://iisda.government.bg/adm_services/services/service_provision/22596",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-03",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "EUR",
+              "amount": 54,
+              "base_amount": 54,
+              "emergency_surcharge": 0,
+              "total_payable": 54,
+              "applicant_category": "age_14_to_70_fast_3_working_days",
+              "application_channel": "domestic_mvr_bulgarian_identity_documents_unit",
+              "validity_period": "5_years",
+              "discount_eligibility": "Applicants aged 14 to 70.",
+              "applicable_conditions": "Applicants aged 14 to 70. Speed tier: fast. Amount seen only in a summary of the Ministry of Interior service page; not confirmed from the full table. Euro amounts. No effective date stated.",
+              "official_source_url": "https://iisda.government.bg/adm_services/services/service_provision/22596",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-03",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "EUR",
+              "amount": 135,
+              "base_amount": 135,
+              "emergency_surcharge": 0,
+              "total_payable": 135,
+              "applicant_category": "age_14_to_70_express_8_working_hours",
+              "application_channel": "domestic_mvr_bulgarian_identity_documents_unit",
+              "validity_period": "5_years",
+              "discount_eligibility": "Applicants aged 14 to 70.",
+              "applicable_conditions": "Applicants aged 14 to 70. Speed tier: express. Amount seen only in a summary of the Ministry of Interior service page; not confirmed from the full table. Euro amounts. No effective date stated.",
+              "official_source_url": "https://iisda.government.bg/adm_services/services/service_provision/22596",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-03",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "EUR",
+              "amount": 7,
+              "base_amount": 7,
+              "emergency_surcharge": 0,
+              "total_payable": 7,
+              "applicant_category": "over_70_standard_30_days",
+              "application_channel": "domestic_mvr_bulgarian_identity_documents_unit",
+              "validity_period": "5_years",
+              "discount_eligibility": "Applicants over 70.",
+              "applicable_conditions": "Applicants over 70. Speed tier: standard. Amount seen only in a summary of the Ministry of Interior service page; not confirmed from the full table. Euro amounts. No effective date stated.",
+              "official_source_url": "https://iisda.government.bg/adm_services/services/service_provision/22596",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-03",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "EUR",
+              "amount": 14,
+              "base_amount": 14,
+              "emergency_surcharge": 0,
+              "total_payable": 14,
+              "applicant_category": "over_70_fast_3_working_days",
+              "application_channel": "domestic_mvr_bulgarian_identity_documents_unit",
+              "validity_period": "5_years",
+              "discount_eligibility": "Applicants over 70.",
+              "applicable_conditions": "Applicants over 70. Speed tier: fast. Amount seen only in a summary of the Ministry of Interior service page; not confirmed from the full table. Euro amounts. No effective date stated.",
+              "official_source_url": "https://iisda.government.bg/adm_services/services/service_provision/22596",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-03",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "EUR",
+              "amount": 35,
+              "base_amount": 35,
+              "emergency_surcharge": 0,
+              "total_payable": 35,
+              "applicant_category": "over_70_express_8_working_hours",
+              "application_channel": "domestic_mvr_bulgarian_identity_documents_unit",
+              "validity_period": "5_years",
+              "discount_eligibility": "Applicants over 70.",
+              "applicable_conditions": "Applicants over 70. Speed tier: express. Amount seen only in a summary of the Ministry of Interior service page; not confirmed from the full table. Euro amounts. No effective date stated.",
+              "official_source_url": "https://iisda.government.bg/adm_services/services/service_provision/22596",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-03",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "EUR",
+              "amount": 2,
+              "base_amount": 2,
+              "emergency_surcharge": 0,
+              "total_payable": 2,
+              "applicant_category": "disability_50_percent_or_more_standard_30_days",
+              "application_channel": "domestic_mvr_bulgarian_identity_documents_unit",
+              "validity_period": "5_years",
+              "discount_eligibility": "Applicants with a disability of 50% or more.",
+              "applicable_conditions": "Applicants with a disability of 50% or more. Speed tier: standard. Amount seen only in a summary of the Ministry of Interior service page; not confirmed from the full table. Euro amounts. No effective date stated.",
+              "official_source_url": "https://iisda.government.bg/adm_services/services/service_provision/22596",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-03",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "EUR",
+              "amount": 4,
+              "base_amount": 4,
+              "emergency_surcharge": 0,
+              "total_payable": 4,
+              "applicant_category": "disability_50_percent_or_more_fast_3_working_days",
+              "application_channel": "domestic_mvr_bulgarian_identity_documents_unit",
+              "validity_period": "5_years",
+              "discount_eligibility": "Applicants with a disability of 50% or more.",
+              "applicable_conditions": "Applicants with a disability of 50% or more. Speed tier: fast. Amount seen only in a summary of the Ministry of Interior service page; not confirmed from the full table. Euro amounts. No effective date stated.",
+              "official_source_url": "https://iisda.government.bg/adm_services/services/service_provision/22596",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-03",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "EUR",
+              "amount": 10,
+              "base_amount": 10,
+              "emergency_surcharge": 0,
+              "total_payable": 10,
+              "applicant_category": "disability_50_percent_or_more_express_8_working_hours",
+              "application_channel": "domestic_mvr_bulgarian_identity_documents_unit",
+              "validity_period": "5_years",
+              "discount_eligibility": "Applicants with a disability of 50% or more.",
+              "applicable_conditions": "Applicants with a disability of 50% or more. Speed tier: express. Amount seen only in a summary of the Ministry of Interior service page; not confirmed from the full table. Euro amounts. No effective date stated.",
+              "official_source_url": "https://iisda.government.bg/adm_services/services/service_provision/22596",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-03",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "EUR",
+              "amount": 5,
+              "base_amount": 5,
+              "emergency_surcharge": 0,
+              "total_payable": 5,
+              "applicant_category": "temporary_inability_to_give_fingerprints_standard_30_days",
+              "application_channel": "domestic_mvr_bulgarian_identity_documents_unit",
+              "validity_period": "5_years",
+              "discount_eligibility": "Temporary inability to give fingerprints (up to 12 months).",
+              "applicable_conditions": "Temporary inability to give fingerprints (up to 12 months). Speed tier: standard. Amount seen only in a summary of the Ministry of Interior service page; not confirmed from the full table. Euro amounts. No effective date stated.",
+              "official_source_url": "https://iisda.government.bg/adm_services/services/service_provision/22596",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-03",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "EUR",
+              "amount": 10,
+              "base_amount": 10,
+              "emergency_surcharge": 0,
+              "total_payable": 10,
+              "applicant_category": "temporary_inability_to_give_fingerprints_fast_3_working_days",
+              "application_channel": "domestic_mvr_bulgarian_identity_documents_unit",
+              "validity_period": "5_years",
+              "discount_eligibility": "Temporary inability to give fingerprints (up to 12 months).",
+              "applicable_conditions": "Temporary inability to give fingerprints (up to 12 months). Speed tier: fast. Amount seen only in a summary of the Ministry of Interior service page; not confirmed from the full table. Euro amounts. No effective date stated.",
+              "official_source_url": "https://iisda.government.bg/adm_services/services/service_provision/22596",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-03",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "EUR",
+              "amount": 25,
+              "base_amount": 25,
+              "emergency_surcharge": 0,
+              "total_payable": 25,
+              "applicant_category": "temporary_inability_to_give_fingerprints_express_8_working_hours",
+              "application_channel": "domestic_mvr_bulgarian_identity_documents_unit",
+              "validity_period": "5_years",
+              "discount_eligibility": "Temporary inability to give fingerprints (up to 12 months).",
+              "applicable_conditions": "Temporary inability to give fingerprints (up to 12 months). Speed tier: express. Amount seen only in a summary of the Ministry of Interior service page; not confirmed from the full table. Euro amounts. No effective date stated.",
+              "official_source_url": "https://iisda.government.bg/adm_services/services/service_provision/22596",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-03",
+              "verification_status": "unverified"
+            }
+          ]
+        },
+        "processing_times": {
+          "domestic_standard": "Up to 30 calendar days",
+          "domestic_fast": "Up to 3 working days",
+          "domestic_express": "Up to 8 working hours",
+          "abroad": "Up to 90 days (ordinary) or 60 days (accelerated), per the Ministry of Foreign Affairs page"
+        },
+        "sources": [
+          {
+            "url": "https://iisda.government.bg/adm_services/services/service_provision/22596",
+            "publisher": "Ministry of Interior of Bulgaria (service register, Council of Ministers portal)",
+            "page_title": "Issuance of a Bulgarian passport for Bulgarian citizens (service 1074)",
+            "checked_at": "2026-12-03",
+            "claims": [
+              "eligibility",
+              "documents",
+              "steps",
+              "fees",
+              "processing_times"
+            ]
+          },
+          {
+            "url": "https://www.mvr.bg/vratza/%D0%B0%D0%B4%D0%BC%D0%B8%D0%BD%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE-%D0%BE%D0%B1%D1%81%D0%BB%D1%83%D0%B6%D0%B2%D0%B0%D0%BD%D0%B5/%D0%B0%D0%B4%D0%BC%D0%B8%D0%BD%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%B8-%D1%83%D1%81%D0%BB%D1%83%D0%B3%D0%B8-%D0%B7%D0%B0-%D0%B3%D1%80%D0%B0%D0%B6%D0%B4%D0%B0%D0%BD%D0%B8/%D0%B1%D1%8A%D0%BB%D0%B3%D0%B0%D1%80%D1%81%D0%BA%D0%B8-%D0%B4%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B8-%D0%B7%D0%B0-%D1%81%D0%B0%D0%BC%D0%BE%D0%BB%D0%B8%D1%87%D0%BD%D0%BE%D1%81%D1%82/%D0%B8%D0%B7%D0%B4%D0%B0%D0%B2%D0%B0%D0%BD%D0%B5-%D0%BD%D0%B0-%D0%BF%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D1%82",
+            "publisher": "Ministry of Interior of Bulgaria (Vratsa district directorate page)",
+            "page_title": "Issuing a passport",
+            "checked_at": "2026-12-03",
+            "claims": [
+              "eligibility",
+              "documents",
+              "steps",
+              "processing_times",
+              "validity"
+            ]
+          },
+          {
+            "url": "https://mfa.bg/en/services-travel/consular-services/consular-services-abroad/issuing-bid",
+            "publisher": "Ministry of Foreign Affairs of Bulgaria",
+            "page_title": "Issuing Bulgarian Identity Documents and Temporary Travel Documents",
+            "checked_at": "2026-12-03",
+            "claims": [
+              "eligibility",
+              "steps",
+              "processing_times",
+              "documents"
+            ]
+          }
+        ]
+      },
+      "renewal_reissue": {
+        "availability_status": "available",
+        "eligibility": [
+          {
+            "rule": "Replacement or renewal passport for Bulgarian citizens; the previous passport is returned for destruction when the new one is received. Only one valid regular passport per citizen.",
+            "source_url": "https://mfa.bg/en/services-travel/consular-services/consular-services-abroad/issuing-bid",
+            "last_reviewed": "2026-12-03"
+          },
+          {
+            "rule": "Proxy application by notarised power of attorney accepted only if there is no change in name, UCN, gender or citizenship, no significant lasting change in appearance, biometrics were taken within 59 months, or the law otherwise allows it.",
+            "source_url": "https://www.mvr.bg/vratza/%D0%B0%D0%B4%D0%BC%D0%B8%D0%BD%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE-%D0%BE%D0%B1%D1%81%D0%BB%D1%83%D0%B6%D0%B2%D0%B0%D0%BD%D0%B5/%D0%B0%D0%B4%D0%BC%D0%B8%D0%BD%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%B8-%D1%83%D1%81%D0%BB%D1%83%D0%B3%D0%B8-%D0%B7%D0%B0-%D0%B3%D1%80%D0%B0%D0%B6%D0%B4%D0%B0%D0%BD%D0%B8/%D0%B1%D1%8A%D0%BB%D0%B3%D0%B0%D1%80%D1%81%D0%BA%D0%B8-%D0%B4%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B8-%D0%B7%D0%B0-%D1%81%D0%B0%D0%BC%D0%BE%D0%BB%D0%B8%D1%87%D0%BD%D0%BE%D1%81%D1%82/%D0%B8%D0%B7%D0%B4%D0%B0%D0%B2%D0%B0%D0%BD%D0%B5-%D0%BD%D0%B0-%D0%BF%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D1%82",
+            "last_reviewed": "2026-12-03"
+          }
+        ],
+        "steps": [
+          {
+            "step": "Apply as for a first passport (counter at the Bulgarian Identity Documents unit, or online if eligible); a new passport can be requested before the current one expires.",
+            "source_url": "https://www.mvr.bg/vratza/%D0%B0%D0%B4%D0%BC%D0%B8%D0%BD%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE-%D0%BE%D0%B1%D1%81%D0%BB%D1%83%D0%B6%D0%B2%D0%B0%D0%BD%D0%B5/%D0%B0%D0%B4%D0%BC%D0%B8%D0%BD%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%B8-%D1%83%D1%81%D0%BB%D1%83%D0%B3%D0%B8-%D0%B7%D0%B0-%D0%B3%D1%80%D0%B0%D0%B6%D0%B4%D0%B0%D0%BD%D0%B8/%D0%B1%D1%8A%D0%BB%D0%B3%D0%B0%D1%80%D1%81%D0%BA%D0%B8-%D0%B4%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B8-%D0%B7%D0%B0-%D1%81%D0%B0%D0%BC%D0%BE%D0%BB%D0%B8%D1%87%D0%BD%D0%BE%D1%81%D1%82/%D0%B8%D0%B7%D0%B4%D0%B0%D0%B2%D0%B0%D0%BD%D0%B5-%D0%BD%D0%B0-%D0%BF%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D1%82"
+          },
+          {
+            "step": "Pay the state fee, then collect the new passport and hand in the previous passport for destruction.",
+            "source_url": "https://iisda.government.bg/adm_services/services/service_provision/22596"
+          },
+          {
+            "step": "Abroad: submit in person at the consular section; the previous passport is handed back/surrendered, and expired passports must be returned within three months unless the holder declares need to keep it for visas and border stamps. Only one valid regular passport may be held.",
+            "source_url": "https://mfa.bg/en/services-travel/consular-services/consular-services-abroad/issuing-bid"
+          }
+        ],
+        "documents": [
+          {
+            "document_name": "Previous passport",
+            "requiredness": "conditional",
+            "conditions": "Returned for destruction when the new passport is received.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original (surrendered on collection)",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://iisda.government.bg/adm_services/services/service_provision/22596",
+            "last_reviewed": "2026-12-03"
+          },
+          {
+            "document_name": "Receipt for paid state fee",
+            "requiredness": "required",
+            "conditions": "Proof of payment of the state fee.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://iisda.government.bg/adm_services/services/service_provision/22596",
+            "last_reviewed": "2026-12-03"
+          },
+          {
+            "document_name": "Declaration under Art. 17(1) of the Regulations plus any official certifying document",
+            "requiredness": "conditional",
+            "conditions": "Only if the previous document was lost, stolen, damaged or destroyed and no declaration was filed before; supporting official document needed if one exists and cannot be obtained by the authorities directly. Abroad, a police document certifying the loss is required for a passport and loss must be reported to the consular service within 3 days.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://iisda.government.bg/adm_services/services/service_provision/22596",
+            "last_reviewed": "2026-12-03"
+          },
+          {
+            "document_name": "Official documents for significant and lasting change of appearance",
+            "requiredness": "conditional",
+            "conditions": "Only where appearance has changed significantly and lastingly.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.mvr.bg/vratza/%D0%B0%D0%B4%D0%BC%D0%B8%D0%BD%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE-%D0%BE%D0%B1%D1%81%D0%BB%D1%83%D0%B6%D0%B2%D0%B0%D0%BD%D0%B5/%D0%B0%D0%B4%D0%BC%D0%B8%D0%BD%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%B8-%D1%83%D1%81%D0%BB%D1%83%D0%B3%D0%B8-%D0%B7%D0%B0-%D0%B3%D1%80%D0%B0%D0%B6%D0%B4%D0%B0%D0%BD%D0%B8/%D0%B1%D1%8A%D0%BB%D0%B3%D0%B0%D1%80%D1%81%D0%BA%D0%B8-%D0%B4%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B8-%D0%B7%D0%B0-%D1%81%D0%B0%D0%BC%D0%BE%D0%BB%D0%B8%D1%87%D0%BD%D0%BE%D1%81%D1%82/%D0%B8%D0%B7%D0%B4%D0%B0%D0%B2%D0%B0%D0%BD%D0%B5-%D0%BD%D0%B0-%D0%BF%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D1%82",
+            "last_reviewed": "2026-12-03"
+          },
+          {
+            "document_name": "Valid certificate of permanent disability of 50% or more",
+            "requiredness": "conditional",
+            "conditions": "Only if claiming the disability fee category.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original and copy",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://iisda.government.bg/adm_services/services/service_provision/22596",
+            "last_reviewed": "2026-12-03"
+          }
+        ],
+        "fees": {
+          "currency": "EUR",
+          "fee_records": [
+            {
+              "currency": "EUR",
+              "amount": 14,
+              "base_amount": 14,
+              "emergency_surcharge": 0,
+              "total_payable": 14,
+              "applicant_category": "subsequent_passport_under_14_standard_30_days",
+              "application_channel": "domestic_mvr_bulgarian_identity_documents_unit",
+              "validity_period": "5_years",
+              "discount_eligibility": "Subsequent (not first) passport, applicant under 14.",
+              "applicable_conditions": "Subsequent (not first) passport, applicant under 14. Speed tier: standard. Amount seen only in a summary of the Ministry of Interior service page; not confirmed from the full table. Euro amounts. No effective date stated.",
+              "official_source_url": "https://iisda.government.bg/adm_services/services/service_provision/22596",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-03",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "EUR",
+              "amount": 28,
+              "base_amount": 28,
+              "emergency_surcharge": 0,
+              "total_payable": 28,
+              "applicant_category": "subsequent_passport_under_14_fast_3_working_days",
+              "application_channel": "domestic_mvr_bulgarian_identity_documents_unit",
+              "validity_period": "5_years",
+              "discount_eligibility": "Subsequent (not first) passport, applicant under 14.",
+              "applicable_conditions": "Subsequent (not first) passport, applicant under 14. Speed tier: fast. Amount seen only in a summary of the Ministry of Interior service page; not confirmed from the full table. Euro amounts. No effective date stated.",
+              "official_source_url": "https://iisda.government.bg/adm_services/services/service_provision/22596",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-03",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "EUR",
+              "amount": 70,
+              "base_amount": 70,
+              "emergency_surcharge": 0,
+              "total_payable": 70,
+              "applicant_category": "subsequent_passport_under_14_express_8_working_hours",
+              "application_channel": "domestic_mvr_bulgarian_identity_documents_unit",
+              "validity_period": "5_years",
+              "discount_eligibility": "Subsequent (not first) passport, applicant under 14.",
+              "applicable_conditions": "Subsequent (not first) passport, applicant under 14. Speed tier: express. Amount seen only in a summary of the Ministry of Interior service page; not confirmed from the full table. Euro amounts. No effective date stated.",
+              "official_source_url": "https://iisda.government.bg/adm_services/services/service_provision/22596",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-03",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "EUR",
+              "amount": 27,
+              "base_amount": 27,
+              "emergency_surcharge": 0,
+              "total_payable": 27,
+              "applicant_category": "age_14_to_70_standard_30_days",
+              "application_channel": "domestic_mvr_bulgarian_identity_documents_unit",
+              "validity_period": "5_years",
+              "discount_eligibility": "Applicants aged 14 to 70.",
+              "applicable_conditions": "Applicants aged 14 to 70. Speed tier: standard. Amount seen only in a summary of the Ministry of Interior service page; not confirmed from the full table. Euro amounts. No effective date stated.",
+              "official_source_url": "https://iisda.government.bg/adm_services/services/service_provision/22596",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-03",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "EUR",
+              "amount": 54,
+              "base_amount": 54,
+              "emergency_surcharge": 0,
+              "total_payable": 54,
+              "applicant_category": "age_14_to_70_fast_3_working_days",
+              "application_channel": "domestic_mvr_bulgarian_identity_documents_unit",
+              "validity_period": "5_years",
+              "discount_eligibility": "Applicants aged 14 to 70.",
+              "applicable_conditions": "Applicants aged 14 to 70. Speed tier: fast. Amount seen only in a summary of the Ministry of Interior service page; not confirmed from the full table. Euro amounts. No effective date stated.",
+              "official_source_url": "https://iisda.government.bg/adm_services/services/service_provision/22596",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-03",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "EUR",
+              "amount": 135,
+              "base_amount": 135,
+              "emergency_surcharge": 0,
+              "total_payable": 135,
+              "applicant_category": "age_14_to_70_express_8_working_hours",
+              "application_channel": "domestic_mvr_bulgarian_identity_documents_unit",
+              "validity_period": "5_years",
+              "discount_eligibility": "Applicants aged 14 to 70.",
+              "applicable_conditions": "Applicants aged 14 to 70. Speed tier: express. Amount seen only in a summary of the Ministry of Interior service page; not confirmed from the full table. Euro amounts. No effective date stated.",
+              "official_source_url": "https://iisda.government.bg/adm_services/services/service_provision/22596",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-03",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "EUR",
+              "amount": 7,
+              "base_amount": 7,
+              "emergency_surcharge": 0,
+              "total_payable": 7,
+              "applicant_category": "over_70_standard_30_days",
+              "application_channel": "domestic_mvr_bulgarian_identity_documents_unit",
+              "validity_period": "5_years",
+              "discount_eligibility": "Applicants over 70.",
+              "applicable_conditions": "Applicants over 70. Speed tier: standard. Amount seen only in a summary of the Ministry of Interior service page; not confirmed from the full table. Euro amounts. No effective date stated.",
+              "official_source_url": "https://iisda.government.bg/adm_services/services/service_provision/22596",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-03",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "EUR",
+              "amount": 14,
+              "base_amount": 14,
+              "emergency_surcharge": 0,
+              "total_payable": 14,
+              "applicant_category": "over_70_fast_3_working_days",
+              "application_channel": "domestic_mvr_bulgarian_identity_documents_unit",
+              "validity_period": "5_years",
+              "discount_eligibility": "Applicants over 70.",
+              "applicable_conditions": "Applicants over 70. Speed tier: fast. Amount seen only in a summary of the Ministry of Interior service page; not confirmed from the full table. Euro amounts. No effective date stated.",
+              "official_source_url": "https://iisda.government.bg/adm_services/services/service_provision/22596",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-03",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "EUR",
+              "amount": 35,
+              "base_amount": 35,
+              "emergency_surcharge": 0,
+              "total_payable": 35,
+              "applicant_category": "over_70_express_8_working_hours",
+              "application_channel": "domestic_mvr_bulgarian_identity_documents_unit",
+              "validity_period": "5_years",
+              "discount_eligibility": "Applicants over 70.",
+              "applicable_conditions": "Applicants over 70. Speed tier: express. Amount seen only in a summary of the Ministry of Interior service page; not confirmed from the full table. Euro amounts. No effective date stated.",
+              "official_source_url": "https://iisda.government.bg/adm_services/services/service_provision/22596",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-03",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "EUR",
+              "amount": 2,
+              "base_amount": 2,
+              "emergency_surcharge": 0,
+              "total_payable": 2,
+              "applicant_category": "disability_50_percent_or_more_standard_30_days",
+              "application_channel": "domestic_mvr_bulgarian_identity_documents_unit",
+              "validity_period": "5_years",
+              "discount_eligibility": "Applicants with a disability of 50% or more.",
+              "applicable_conditions": "Applicants with a disability of 50% or more. Speed tier: standard. Amount seen only in a summary of the Ministry of Interior service page; not confirmed from the full table. Euro amounts. No effective date stated.",
+              "official_source_url": "https://iisda.government.bg/adm_services/services/service_provision/22596",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-03",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "EUR",
+              "amount": 4,
+              "base_amount": 4,
+              "emergency_surcharge": 0,
+              "total_payable": 4,
+              "applicant_category": "disability_50_percent_or_more_fast_3_working_days",
+              "application_channel": "domestic_mvr_bulgarian_identity_documents_unit",
+              "validity_period": "5_years",
+              "discount_eligibility": "Applicants with a disability of 50% or more.",
+              "applicable_conditions": "Applicants with a disability of 50% or more. Speed tier: fast. Amount seen only in a summary of the Ministry of Interior service page; not confirmed from the full table. Euro amounts. No effective date stated.",
+              "official_source_url": "https://iisda.government.bg/adm_services/services/service_provision/22596",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-03",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "EUR",
+              "amount": 10,
+              "base_amount": 10,
+              "emergency_surcharge": 0,
+              "total_payable": 10,
+              "applicant_category": "disability_50_percent_or_more_express_8_working_hours",
+              "application_channel": "domestic_mvr_bulgarian_identity_documents_unit",
+              "validity_period": "5_years",
+              "discount_eligibility": "Applicants with a disability of 50% or more.",
+              "applicable_conditions": "Applicants with a disability of 50% or more. Speed tier: express. Amount seen only in a summary of the Ministry of Interior service page; not confirmed from the full table. Euro amounts. No effective date stated.",
+              "official_source_url": "https://iisda.government.bg/adm_services/services/service_provision/22596",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-03",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "EUR",
+              "amount": 5,
+              "base_amount": 5,
+              "emergency_surcharge": 0,
+              "total_payable": 5,
+              "applicant_category": "temporary_inability_to_give_fingerprints_standard_30_days",
+              "application_channel": "domestic_mvr_bulgarian_identity_documents_unit",
+              "validity_period": "5_years",
+              "discount_eligibility": "Temporary inability to give fingerprints (up to 12 months).",
+              "applicable_conditions": "Temporary inability to give fingerprints (up to 12 months). Speed tier: standard. Amount seen only in a summary of the Ministry of Interior service page; not confirmed from the full table. Euro amounts. No effective date stated.",
+              "official_source_url": "https://iisda.government.bg/adm_services/services/service_provision/22596",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-03",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "EUR",
+              "amount": 10,
+              "base_amount": 10,
+              "emergency_surcharge": 0,
+              "total_payable": 10,
+              "applicant_category": "temporary_inability_to_give_fingerprints_fast_3_working_days",
+              "application_channel": "domestic_mvr_bulgarian_identity_documents_unit",
+              "validity_period": "5_years",
+              "discount_eligibility": "Temporary inability to give fingerprints (up to 12 months).",
+              "applicable_conditions": "Temporary inability to give fingerprints (up to 12 months). Speed tier: fast. Amount seen only in a summary of the Ministry of Interior service page; not confirmed from the full table. Euro amounts. No effective date stated.",
+              "official_source_url": "https://iisda.government.bg/adm_services/services/service_provision/22596",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-03",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "EUR",
+              "amount": 25,
+              "base_amount": 25,
+              "emergency_surcharge": 0,
+              "total_payable": 25,
+              "applicant_category": "temporary_inability_to_give_fingerprints_express_8_working_hours",
+              "application_channel": "domestic_mvr_bulgarian_identity_documents_unit",
+              "validity_period": "5_years",
+              "discount_eligibility": "Temporary inability to give fingerprints (up to 12 months).",
+              "applicable_conditions": "Temporary inability to give fingerprints (up to 12 months). Speed tier: express. Amount seen only in a summary of the Ministry of Interior service page; not confirmed from the full table. Euro amounts. No effective date stated.",
+              "official_source_url": "https://iisda.government.bg/adm_services/services/service_provision/22596",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-03",
+              "verification_status": "unverified"
+            }
+          ]
+        },
+        "processing_times": {
+          "domestic_standard": "Up to 30 calendar days",
+          "domestic_fast": "Up to 3 working days",
+          "domestic_express": "Up to 8 working hours",
+          "abroad": "Up to 90 days (ordinary) or 60 days (accelerated)"
+        },
+        "sources": [
+          {
+            "url": "https://iisda.government.bg/adm_services/services/service_provision/22596",
+            "publisher": "Ministry of Interior of Bulgaria (service register, Council of Ministers portal)",
+            "page_title": "Issuance of a Bulgarian passport for Bulgarian citizens (service 1074)",
+            "checked_at": "2026-12-03",
+            "claims": [
+              "eligibility",
+              "documents",
+              "steps",
+              "fees",
+              "processing_times"
+            ]
+          },
+          {
+            "url": "https://www.mvr.bg/vratza/%D0%B0%D0%B4%D0%BC%D0%B8%D0%BD%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE-%D0%BE%D0%B1%D1%81%D0%BB%D1%83%D0%B6%D0%B2%D0%B0%D0%BD%D0%B5/%D0%B0%D0%B4%D0%BC%D0%B8%D0%BD%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%B8-%D1%83%D1%81%D0%BB%D1%83%D0%B3%D0%B8-%D0%B7%D0%B0-%D0%B3%D1%80%D0%B0%D0%B6%D0%B4%D0%B0%D0%BD%D0%B8/%D0%B1%D1%8A%D0%BB%D0%B3%D0%B0%D1%80%D1%81%D0%BA%D0%B8-%D0%B4%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B8-%D0%B7%D0%B0-%D1%81%D0%B0%D0%BC%D0%BE%D0%BB%D0%B8%D1%87%D0%BD%D0%BE%D1%81%D1%82/%D0%B8%D0%B7%D0%B4%D0%B0%D0%B2%D0%B0%D0%BD%D0%B5-%D0%BD%D0%B0-%D0%BF%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D1%82",
+            "publisher": "Ministry of Interior of Bulgaria (Vratsa district directorate page)",
+            "page_title": "Issuing a passport",
+            "checked_at": "2026-12-03",
+            "claims": [
+              "eligibility",
+              "documents",
+              "steps",
+              "processing_times",
+              "validity"
+            ]
+          },
+          {
+            "url": "https://mfa.bg/en/services-travel/consular-services/consular-services-abroad/issuing-bid",
+            "publisher": "Ministry of Foreign Affairs of Bulgaria",
+            "page_title": "Issuing Bulgarian Identity Documents and Temporary Travel Documents",
+            "checked_at": "2026-12-03",
+            "claims": [
+              "eligibility",
+              "steps",
+              "processing_times",
+              "documents"
+            ]
+          }
+        ]
+      }
+    },
+    "sources": [
+      {
+        "url": "https://iisda.government.bg/adm_services/services/service_provision/22596",
+        "publisher": "Ministry of Interior of Bulgaria (service register, Council of Ministers portal)",
+        "page_title": "Issuance of a Bulgarian passport for Bulgarian citizens (service 1074)",
+        "checked_at": "2026-12-03"
+      },
+      {
+        "url": "https://www.mvr.bg/vratza/%D0%B0%D0%B4%D0%BC%D0%B8%D0%BD%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE-%D0%BE%D0%B1%D1%81%D0%BB%D1%83%D0%B6%D0%B2%D0%B0%D0%BD%D0%B5/%D0%B0%D0%B4%D0%BC%D0%B8%D0%BD%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%B8-%D1%83%D1%81%D0%BB%D1%83%D0%B3%D0%B8-%D0%B7%D0%B0-%D0%B3%D1%80%D0%B0%D0%B6%D0%B4%D0%B0%D0%BD%D0%B8/%D0%B1%D1%8A%D0%BB%D0%B3%D0%B0%D1%80%D1%81%D0%BA%D0%B8-%D0%B4%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B8-%D0%B7%D0%B0-%D1%81%D0%B0%D0%BC%D0%BE%D0%BB%D0%B8%D1%87%D0%BD%D0%BE%D1%81%D1%82/%D0%B8%D0%B7%D0%B4%D0%B0%D0%B2%D0%B0%D0%BD%D0%B5-%D0%BD%D0%B0-%D0%BF%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D1%82",
+        "publisher": "Ministry of Interior of Bulgaria (Vratsa district directorate page)",
+        "page_title": "Issuing a passport",
+        "checked_at": "2026-12-03"
+      },
+      {
+        "url": "https://mfa.bg/en/services-travel/consular-services/consular-services-abroad/issuing-bid",
+        "publisher": "Ministry of Foreign Affairs of Bulgaria",
+        "page_title": "Issuing Bulgarian Identity Documents and Temporary Travel Documents",
+        "checked_at": "2026-12-03"
+      }
+    ],
+    "trusted_domains": [
+      "mvr.bg",
+      "mfa.bg",
+      "government.bg",
+      "egov.bg"
+    ],
+    "fee_review_notes": [
+      "The fee table (EUR, 5-year passport; standard, fast and express by age and disability category) was seen only in a summary of the Ministry of Interior service page, not read in full, so every fee is marked unverified. The page states a headline fee of EUR 27 for ages 14 to 70. No effective date is stated. The Ministry fee page on eu-hr.mvr.bg could not be opened (blocked to automated access).",
+      "The fee for a passport applied for abroad was not found: the Foreign Affairs pages read do not list passport fees, and the temporary passport fees on a related page (EUR 50 / 75 / 100) were not used because they are for a different document. Consular fees need a human check.",
+      "Renewal and replacement fees reuse the same table (the first-passport under-14 rows are excluded from renewal). Whether a replacement for a lost passport carries any extra charge is not stated on the pages read.",
+      "Photo requirements were not found; the pages only say staff take the photo at the counter. Ages: under 14 is submitted by a parent or guardian, 14 and over applies personally with consent; the Foreign Affairs page treats under 18 as minors needing both parents."
+    ]
+  },
+  "HR": {
+    "country_code": "HR",
+    "country_name": "Croatia",
+    "authority_name": "Ministry of the Interior (police administrations and stations) domestically; Croatian diplomatic missions and consular offices abroad",
+    "official_portal_url": "https://gov.hr/en/issuing-a-passport-at-a-police-department-or-station/1890",
+    "rule_pack_status": "review_pending",
+    "last_reviewed": "2026-12-03",
+    "reviewed_by": "Automated research draft - pending human review",
+    "jurisdictions": [
+      {
+        "name": "Domestic (any police administration or station, or online via e-Građani)",
+        "application_channel": "domestic",
+        "source_url": "https://www.gov.hr/en/issuing-a-passport-at-a-police-department-or-station/1890"
+      },
+      {
+        "name": "Overseas (Croatian diplomatic missions and consular offices)",
+        "application_channel": "consular",
+        "source_url": "https://www.gov.hr/hr/izdavanje-putovnice-u-inozemstvu/1894"
+      }
+    ],
+    "age_bands": [
+      {
+        "label": "Child under 12 (need not attend)",
+        "min_age": 0,
+        "max_age": 11,
+        "age_basis_source": "https://www.gov.hr/hr/izdavanje-putovnice-u-inozemstvu/1894"
+      },
+      {
+        "label": "Minor 12 to 17 (must attend to sign and give fingerprints)",
+        "min_age": 12,
+        "max_age": 17,
+        "age_basis_source": "https://www.gov.hr/en/issuing-a-passport-at-a-police-department-or-station/1890"
+      },
+      {
+        "label": "Adult (18 and over, as modelled)",
+        "min_age": 18,
+        "max_age": null,
+        "age_basis_source": "https://www.gov.hr/en/issuing-a-passport-at-a-police-department-or-station/1890"
+      }
+    ],
+    "services": {
+      "first_passport": {
+        "availability_status": "available",
+        "eligibility": [
+          {
+            "rule": "Any Croatian citizen may apply at any police administration or station regardless of place of residence, in person or via e-Građani; citizens living abroad may apply at a Croatian diplomatic mission or consular office.",
+            "source_url": "https://www.gov.hr/en/issuing-a-passport-at-a-police-department-or-station/1890",
+            "last_reviewed": "2026-12-03"
+          },
+          {
+            "rule": "Minors and persons lacking legal capacity: a parent or legal representative submits the application. Children aged 12 or over must attend to sign and give fingerprints; under 12 need not be present (abroad page). A person aged 16 or over who married with court permission may apply alone.",
+            "source_url": "https://www.gov.hr/en/issuing-a-passport-at-a-police-department-or-station/1890",
+            "last_reviewed": "2026-12-03"
+          },
+          {
+            "rule": "Online (e-Građani) applications are accepted only for adults already issued a passport before (and for a child who already has a passport), with a recent eOsobna iskaznica, regular procedure only. A first-time applicant therefore applies at a police station or consulate.",
+            "source_url": "https://www.gov.hr/hr/izdavanje-putovnice-putem-portala-e-gradjani/1892",
+            "last_reviewed": "2026-12-03"
+          }
+        ],
+        "steps": [
+          {
+            "step": "Choose the regular or emergency procedure.",
+            "source_url": "https://www.gov.hr/en/issuing-a-passport-at-a-police-department-or-station/1890"
+          },
+          {
+            "step": "Pay the fee to the State Budget (post office, FINA, commercial bank, internet banking, or card when submitting) and bring the required documents.",
+            "source_url": "https://www.gov.hr/en/issuing-a-passport-at-a-police-department-or-station/1890"
+          },
+          {
+            "step": "Apply in person at a police administration or station; fingerprints (index fingers) and a photograph are taken and the application is signed.",
+            "source_url": "https://www.gov.hr/en/issuing-a-passport-at-a-police-department-or-station/1890"
+          },
+          {
+            "step": "Collect the passport at the police department or station, or receive it at your address if you chose delivery under the regular procedure.",
+            "source_url": "https://www.gov.hr/en/issuing-a-passport-at-a-police-department-or-station/1890"
+          },
+          {
+            "step": "Abroad: apply in person at a Croatian mission or consulate on the prescribed form; two-finger fingerprints are scanned and the application is signed by hand.",
+            "source_url": "https://www.gov.hr/hr/izdavanje-putovnice-u-inozemstvu/1894"
+          }
+        ],
+        "documents": [
+          {
+            "document_name": "Identity card or other document verifying identity",
+            "requiredness": "required",
+            "conditions": "As listed on the gov.hr page.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.gov.hr/en/issuing-a-passport-at-a-police-department-or-station/1890",
+            "last_reviewed": "2026-12-03"
+          },
+          {
+            "document_name": "Proof of payment to the State Budget",
+            "requiredness": "required",
+            "conditions": "Fee paid before applying.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.gov.hr/en/issuing-a-passport-at-a-police-department-or-station/1890",
+            "last_reviewed": "2026-12-03"
+          },
+          {
+            "document_name": "Photograph 35 x 45 mm for a biometric passport",
+            "requiredness": "required",
+            "conditions": "No headwear unless worn for medical or religious reasons and cheeks, chin and forehead stay uncovered; blind applicants may wear dark glasses. Tell the photographer it is for a biometric passport.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Printed photograph",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.gov.hr/en/issuing-a-passport-at-a-police-department-or-station/1890",
+            "last_reviewed": "2026-12-03"
+          },
+          {
+            "document_name": "Birth registry extract or birth certificate",
+            "requiredness": "conditional",
+            "conditions": "Only for a minor's first passport where the child has no identity card and is not registered in the Croatian Registry of Births.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.gov.hr/en/issuing-a-passport-at-a-police-department-or-station/1890",
+            "last_reviewed": "2026-12-03"
+          }
+        ],
+        "photo_rules": {
+          "captured_live": false,
+          "details": "Applicant brings a 35 x 45 mm photo for a biometric passport at a police station; no headwear except medical/religious reasons (face from chin to forehead uncovered); dark glasses allowed for blind persons. Online e-Građani renewals use the photo already held in the Ministry database."
+        },
+        "fees": {
+          "currency": "EUR",
+          "fee_records": [
+            {
+              "currency": "EUR",
+              "amount": 42.47,
+              "base_amount": 42.47,
+              "emergency_surcharge": 0,
+              "total_payable": 42.47,
+              "applicant_category": "biometric_passport_regular",
+              "application_channel": "domestic_police_regular",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "Regular procedure.",
+              "applicable_conditions": "Any Croatian citizen applying at a police administration or station, in person. Seen only through summaries of the gov.hr page (English and Croatian versions agree); not confirmed from a full read. State Budget fee. Validity of the passport and effective date are not stated on the page.",
+              "official_source_url": "https://www.gov.hr/en/issuing-a-passport-at-a-police-department-or-station/1890",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-03",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "EUR",
+              "amount": 46.45,
+              "base_amount": 46.45,
+              "emergency_surcharge": 0,
+              "total_payable": 46.45,
+              "applicant_category": "biometric_passport_regular_home_delivery",
+              "application_channel": "domestic_police_regular_delivered",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "Regular procedure with delivery to the applicant's address.",
+              "applicable_conditions": "Delivery to residence or stay address. Seen only through summaries of the gov.hr page (English and Croatian versions agree); not confirmed from a full read. State Budget fee. Validity of the passport and effective date are not stated on the page.",
+              "official_source_url": "https://www.gov.hr/en/issuing-a-passport-at-a-police-department-or-station/1890",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-03",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "EUR",
+              "amount": 54.42,
+              "base_amount": 54.42,
+              "emergency_surcharge": 0,
+              "total_payable": 54.42,
+              "applicant_category": "biometric_passport_emergency_zagreb",
+              "application_channel": "domestic_police_emergency_zagreb",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "Emergency procedure at Zagreb Police Department.",
+              "applicable_conditions": "Issued within 48 hours, collected at the same department. Seen only through summaries of the gov.hr page (English and Croatian versions agree); not confirmed from a full read. State Budget fee. Validity of the passport and effective date are not stated on the page.",
+              "official_source_url": "https://www.gov.hr/en/issuing-a-passport-at-a-police-department-or-station/1890",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-03",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "EUR",
+              "amount": 61.72,
+              "base_amount": 61.72,
+              "emergency_surcharge": 0,
+              "total_payable": 61.72,
+              "applicant_category": "biometric_passport_emergency_other",
+              "application_channel": "domestic_police_emergency_other",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "Emergency procedure at any other police department or station.",
+              "applicable_conditions": "Issued within three working days. Emergency procedure cannot be requested at police stations within the Zagreb Police Department area (Croatian page). Seen only through summaries of the gov.hr page (English and Croatian versions agree); not confirmed from a full read. State Budget fee. Validity of the passport and effective date are not stated on the page.",
+              "official_source_url": "https://www.gov.hr/en/issuing-a-passport-at-a-police-department-or-station/1890",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-03",
+              "verification_status": "unverified"
+            }
+          ]
+        },
+        "processing_times": {
+          "domestic_regular": "No timeframe stated on the page.",
+          "emergency_zagreb": "Within 48 hours",
+          "emergency_other": "Within three working days"
+        },
+        "sources": [
+          {
+            "url": "https://www.gov.hr/en/issuing-a-passport-at-a-police-department-or-station/1890",
+            "publisher": "Government of Croatia (gov.hr) for Ministry of the Interior",
+            "page_title": "Issuing a Passport at a Police Department or Station",
+            "checked_at": "2026-12-03",
+            "claims": [
+              "eligibility",
+              "documents",
+              "steps",
+              "fees",
+              "photo_rules",
+              "processing_times"
+            ]
+          },
+          {
+            "url": "https://www.gov.hr/hr/izdavanje-putovnice-u-policijskoj-upravi-ili-postaji/1890",
+            "publisher": "Government of Croatia (gov.hr)",
+            "page_title": "Izdavanje putovnice u policijskoj upravi ili postaji",
+            "checked_at": "2026-12-03",
+            "claims": [
+              "documents",
+              "fees",
+              "eligibility",
+              "renewal"
+            ]
+          },
+          {
+            "url": "https://www.gov.hr/hr/izdavanje-putovnice-putem-portala-e-gradjani/1892",
+            "publisher": "Government of Croatia (gov.hr)",
+            "page_title": "Izdavanje putovnice putem portala e-Građani",
+            "checked_at": "2026-12-03",
+            "claims": [
+              "eligibility",
+              "steps",
+              "fees"
+            ]
+          },
+          {
+            "url": "https://www.gov.hr/hr/izdavanje-putovnice-u-inozemstvu/1894",
+            "publisher": "Government of Croatia (gov.hr)",
+            "page_title": "Izdavanje putovnice u inozemstvu",
+            "checked_at": "2026-12-03",
+            "claims": [
+              "eligibility",
+              "steps"
+            ]
+          }
+        ]
+      },
+      "renewal_reissue": {
+        "availability_status": "available",
+        "eligibility": [
+          {
+            "rule": "A new passport replaces the old one, which is cancelled and returned to the holder. The passport must not be used if personal data (name, gender, date or place of birth) changed, if damaged or worn, if the photo no longer matches, or if it no longer serves its purpose.",
+            "source_url": "https://www.gov.hr/en/issuing-a-passport-at-a-police-department-or-station/1890",
+            "last_reviewed": "2026-12-03"
+          },
+          {
+            "rule": "Online renewal via e-Građani: adult citizens already issued a passport, holding an eOsobna iskaznica issued within the last year with identification and signing certificates; regular procedure only; no photo needed. Parents or guardians may apply for a child who already has a passport if the child's ID card was issued within the last year (with fingerprints and handwritten signature taken for children 12 or over).",
+            "source_url": "https://www.gov.hr/hr/izdavanje-putovnice-putem-portala-e-gradjani/1892",
+            "last_reviewed": "2026-12-03"
+          },
+          {
+            "rule": "Lost or stolen passport: report immediately to any police station, or to the nearest Croatian mission or consulate if abroad.",
+            "source_url": "https://www.gov.hr/en/issuing-a-passport-at-a-police-department-or-station/1890",
+            "last_reviewed": "2026-12-03"
+          }
+        ],
+        "steps": [
+          {
+            "step": "At a police station: follow the same steps as for a first passport and bring the old passport, which is cancelled and returned.",
+            "source_url": "https://www.gov.hr/hr/izdavanje-putovnice-u-policijskoj-upravi-ili-postaji/1890"
+          },
+          {
+            "step": "Online: submit the request on e-Građani, sign with a qualified electronic signature via eID, pay through e-Pristojbe; collect at a police station or receive by delivery to a Croatian residence.",
+            "source_url": "https://www.gov.hr/hr/izdavanje-putovnice-putem-portala-e-gradjani/1892"
+          }
+        ],
+        "documents": [
+          {
+            "document_name": "Previous travel document (old passport)",
+            "requiredness": "required",
+            "conditions": "Cancelled and returned to the holder.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.gov.hr/en/issuing-a-passport-at-a-police-department-or-station/1890",
+            "last_reviewed": "2026-12-03"
+          },
+          {
+            "document_name": "Identity card or other document verifying identity",
+            "requiredness": "required",
+            "conditions": "As listed on the gov.hr page.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.gov.hr/en/issuing-a-passport-at-a-police-department-or-station/1890",
+            "last_reviewed": "2026-12-03"
+          },
+          {
+            "document_name": "Proof of payment to the State Budget",
+            "requiredness": "required",
+            "conditions": "Fee paid before applying.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.gov.hr/en/issuing-a-passport-at-a-police-department-or-station/1890",
+            "last_reviewed": "2026-12-03"
+          },
+          {
+            "document_name": "Photograph 35 x 45 mm for a biometric passport",
+            "requiredness": "conditional",
+            "conditions": "Needed at a police station; not needed for the online e-Građani route.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Printed photograph",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.gov.hr/en/issuing-a-passport-at-a-police-department-or-station/1890",
+            "last_reviewed": "2026-12-03"
+          }
+        ],
+        "fees": {
+          "currency": "EUR",
+          "fee_records": [
+            {
+              "currency": "EUR",
+              "amount": 42.47,
+              "base_amount": 42.47,
+              "emergency_surcharge": 0,
+              "total_payable": 42.47,
+              "applicant_category": "biometric_passport_regular",
+              "application_channel": "domestic_police_regular",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "Regular procedure.",
+              "applicable_conditions": "Any Croatian citizen applying at a police administration or station, in person. Seen only through summaries of the gov.hr page (English and Croatian versions agree); not confirmed from a full read. State Budget fee. Validity of the passport and effective date are not stated on the page.",
+              "official_source_url": "https://www.gov.hr/en/issuing-a-passport-at-a-police-department-or-station/1890",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-03",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "EUR",
+              "amount": 46.45,
+              "base_amount": 46.45,
+              "emergency_surcharge": 0,
+              "total_payable": 46.45,
+              "applicant_category": "biometric_passport_regular_home_delivery",
+              "application_channel": "domestic_police_regular_delivered",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "Regular procedure with delivery to the applicant's address.",
+              "applicable_conditions": "Delivery to residence or stay address. Seen only through summaries of the gov.hr page (English and Croatian versions agree); not confirmed from a full read. State Budget fee. Validity of the passport and effective date are not stated on the page.",
+              "official_source_url": "https://www.gov.hr/en/issuing-a-passport-at-a-police-department-or-station/1890",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-03",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "EUR",
+              "amount": 54.42,
+              "base_amount": 54.42,
+              "emergency_surcharge": 0,
+              "total_payable": 54.42,
+              "applicant_category": "biometric_passport_emergency_zagreb",
+              "application_channel": "domestic_police_emergency_zagreb",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "Emergency procedure at Zagreb Police Department.",
+              "applicable_conditions": "Issued within 48 hours, collected at the same department. Seen only through summaries of the gov.hr page (English and Croatian versions agree); not confirmed from a full read. State Budget fee. Validity of the passport and effective date are not stated on the page.",
+              "official_source_url": "https://www.gov.hr/en/issuing-a-passport-at-a-police-department-or-station/1890",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-03",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "EUR",
+              "amount": 61.72,
+              "base_amount": 61.72,
+              "emergency_surcharge": 0,
+              "total_payable": 61.72,
+              "applicant_category": "biometric_passport_emergency_other",
+              "application_channel": "domestic_police_emergency_other",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "Emergency procedure at any other police department or station.",
+              "applicable_conditions": "Issued within three working days. Emergency procedure cannot be requested at police stations within the Zagreb Police Department area (Croatian page). Seen only through summaries of the gov.hr page (English and Croatian versions agree); not confirmed from a full read. State Budget fee. Validity of the passport and effective date are not stated on the page.",
+              "official_source_url": "https://www.gov.hr/en/issuing-a-passport-at-a-police-department-or-station/1890",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-03",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "EUR",
+              "amount": 42.47,
+              "base_amount": 42.47,
+              "emergency_surcharge": 0,
+              "total_payable": 42.47,
+              "applicant_category": "biometric_passport_egradjani_regular",
+              "application_channel": "online_egradjani_regular",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "Online application via e-Građani, regular procedure only.",
+              "applicable_conditions": "Adults previously issued a passport, with an eOsobna iskaznica issued within the last year. Seen only through summaries of the gov.hr page (English and Croatian versions agree); not confirmed from a full read. State Budget fee. Validity of the passport and effective date are not stated on the page.",
+              "official_source_url": "https://www.gov.hr/hr/izdavanje-putovnice-putem-portala-e-gradjani/1892",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-03",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "EUR",
+              "amount": 46.45,
+              "base_amount": 46.45,
+              "emergency_surcharge": 0,
+              "total_payable": 46.45,
+              "applicant_category": "biometric_passport_egradjani_regular_home_delivery",
+              "application_channel": "online_egradjani_regular_delivered",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "Online, regular procedure, delivered to residence or stay address.",
+              "applicable_conditions": "Same e-Građani eligibility. Seen only through summaries of the gov.hr page (English and Croatian versions agree); not confirmed from a full read. State Budget fee. Validity of the passport and effective date are not stated on the page.",
+              "official_source_url": "https://www.gov.hr/hr/izdavanje-putovnice-putem-portala-e-gradjani/1892",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-03",
+              "verification_status": "unverified"
+            }
+          ]
+        },
+        "processing_times": {
+          "domestic_regular": "No timeframe stated on the page.",
+          "emergency_zagreb": "Within 48 hours",
+          "emergency_other": "Within three working days"
+        },
+        "sources": [
+          {
+            "url": "https://www.gov.hr/en/issuing-a-passport-at-a-police-department-or-station/1890",
+            "publisher": "Government of Croatia (gov.hr) for Ministry of the Interior",
+            "page_title": "Issuing a Passport at a Police Department or Station",
+            "checked_at": "2026-12-03",
+            "claims": [
+              "eligibility",
+              "documents",
+              "steps",
+              "fees",
+              "photo_rules",
+              "processing_times"
+            ]
+          },
+          {
+            "url": "https://www.gov.hr/hr/izdavanje-putovnice-u-policijskoj-upravi-ili-postaji/1890",
+            "publisher": "Government of Croatia (gov.hr)",
+            "page_title": "Izdavanje putovnice u policijskoj upravi ili postaji",
+            "checked_at": "2026-12-03",
+            "claims": [
+              "documents",
+              "fees",
+              "eligibility",
+              "renewal"
+            ]
+          },
+          {
+            "url": "https://www.gov.hr/hr/izdavanje-putovnice-putem-portala-e-gradjani/1892",
+            "publisher": "Government of Croatia (gov.hr)",
+            "page_title": "Izdavanje putovnice putem portala e-Građani",
+            "checked_at": "2026-12-03",
+            "claims": [
+              "eligibility",
+              "steps",
+              "fees"
+            ]
+          },
+          {
+            "url": "https://www.gov.hr/hr/izdavanje-putovnice-u-inozemstvu/1894",
+            "publisher": "Government of Croatia (gov.hr)",
+            "page_title": "Izdavanje putovnice u inozemstvu",
+            "checked_at": "2026-12-03",
+            "claims": [
+              "eligibility",
+              "steps"
+            ]
+          }
+        ]
+      }
+    },
+    "sources": [
+      {
+        "url": "https://www.gov.hr/en/issuing-a-passport-at-a-police-department-or-station/1890",
+        "publisher": "Government of Croatia (gov.hr) for Ministry of the Interior",
+        "page_title": "Issuing a Passport at a Police Department or Station",
+        "checked_at": "2026-12-03"
+      },
+      {
+        "url": "https://www.gov.hr/hr/izdavanje-putovnice-u-policijskoj-upravi-ili-postaji/1890",
+        "publisher": "Government of Croatia (gov.hr)",
+        "page_title": "Izdavanje putovnice u policijskoj upravi ili postaji",
+        "checked_at": "2026-12-03"
+      },
+      {
+        "url": "https://www.gov.hr/hr/izdavanje-putovnice-putem-portala-e-gradjani/1892",
+        "publisher": "Government of Croatia (gov.hr)",
+        "page_title": "Izdavanje putovnice putem portala e-Građani",
+        "checked_at": "2026-12-03"
+      },
+      {
+        "url": "https://www.gov.hr/hr/izdavanje-putovnice-u-inozemstvu/1894",
+        "publisher": "Government of Croatia (gov.hr)",
+        "page_title": "Izdavanje putovnice u inozemstvu",
+        "checked_at": "2026-12-03"
+      }
+    ],
+    "trusted_domains": [
+      "gov.hr",
+      "mup.gov.hr",
+      "mvep.gov.hr",
+      "eputovnica.mup.hr"
+    ],
+    "fee_review_notes": [
+      "All Croatian fees (EUR 42.47, 46.45, 54.42 and 61.72 for regular, regular with delivery, and emergency at Zagreb or elsewhere) were seen only through summaries of the gov.hr pages, although the English and Croatian versions and the e-Građani page agree. They are marked unverified until a full read. No effective date is stated.",
+      "The passport validity period (including any shorter validity for children) is not stated on any page read, so validity is recorded as not stated. Fees for children or other categories were not found; whether the same fees apply to minors is unconfirmed.",
+      "Consular fees abroad were not found: the gov.hr abroad page only refers to the state tariff of administrative fees without amounts, and an embassy page that was read showed fees for one country only (Ireland), so it was not used.",
+      "The 'abroad' page says a child under 12 need not attend, while the police page says children over 12 must attend; the exact age boundary (12 or 12 and over) is unclear. Adult age of 18 is modelled for convenience; the pages say only that a parent or legal representative applies for a minor."
+    ]
+  },
+  "HU": {
+    "country_code": "HU",
+    "country_name": "Hungary",
+    "authority_name": "Hungarian government offices (kormányablak) under the Ministry of Interior (domestic) and Hungarian embassies/consulates under the Ministry of Foreign Affairs (abroad)",
+    "official_portal_url": "https://kormanyhivatalok.hu/",
+    "rule_pack_status": "review_pending",
+    "last_reviewed": "2026-12-03",
+    "reviewed_by": "Automated research draft - pending human review",
+    "jurisdictions": [
+      {
+        "name": "Domestic (kormányablak government offices in Hungary)",
+        "application_channel": "domestic",
+        "source_url": "https://kormanyhivatalok.hu/kormanyhivatalok/vas/megye/hirek/hir/minden-amit-az-utlevel-igenyleserol-tudni-erdemes"
+      },
+      {
+        "name": "Overseas (Hungarian embassies and consulates)",
+        "application_channel": "consular",
+        "source_url": "https://washington.mfa.gov.hu/en/passport-application"
+      }
+    ],
+    "age_bands": [
+      {
+        "label": "Child under 6",
+        "min_age": 0,
+        "max_age": 5,
+        "age_basis_source": "https://kormanyhivatalok.hu/kormanyhivatalok/vas/megye/hirek/hir/minden-amit-az-utlevel-igenyleserol-tudni-erdemes"
+      },
+      {
+        "label": "Child 6 to 11",
+        "min_age": 6,
+        "max_age": 11,
+        "age_basis_source": "https://kormanyhivatalok.hu/kormanyhivatalok/vas/megye/hirek/hir/minden-amit-az-utlevel-igenyleserol-tudni-erdemes"
+      },
+      {
+        "label": "Minor 12 to 17",
+        "min_age": 12,
+        "max_age": 17,
+        "age_basis_source": "https://kormanyhivatalok.hu/kormanyhivatalok/vas/megye/hirek/hir/minden-amit-az-utlevel-igenyleserol-tudni-erdemes"
+      },
+      {
+        "label": "Adult (18 and over)",
+        "min_age": 18,
+        "max_age": null,
+        "age_basis_source": "https://london.mfa.gov.hu/en/utlevel-igenylese-nagykoruaknak"
+      }
+    ],
+    "services": {
+      "first_passport": {
+        "availability_status": "available",
+        "eligibility": [
+          {
+            "rule": "A brand-new passport cannot be applied for online; the application is started in person, where the photo, fingerprints and signature are taken.",
+            "source_url": "https://kormanyhivatalok.hu/kormanyhivatalok/vas/megye/hirek/hir/minden-amit-az-utlevel-igenyleserol-tudni-erdemes",
+            "last_reviewed": "2026-12-03"
+          },
+          {
+            "rule": "Consular: Hungarian citizens apply in person at a mission or an extramural consular day. At London, adults must be aged 18 or over, born in Hungary or with their birth registered in Hungary; honorary consuls cannot take adult applications because fingerprints are needed. Without proof of Hungarian citizenship, a citizenship verification comes first (London 6-12 months, Washington 8-10 months or longer).",
+            "source_url": "https://washington.mfa.gov.hu/en/passport-application",
+            "last_reviewed": "2026-12-03"
+          },
+          {
+            "rule": "Minors: the legal representative applies; as a general rule both parents apply in person at consulates (Washington page), or one parent with the other's written consent. A child under 12 need not attend the consulate.",
+            "source_url": "https://washington.mfa.gov.hu/en/passport-application",
+            "last_reviewed": "2026-12-03"
+          },
+          {
+            "rule": "Validity (domestic): 10 years for 18 and over, 5 years for ages 6 to 18, 3 years under 6, 1 year if fingerprints cannot be taken. Consular (London): adults 18-65 get 5 years by default or 10 years on request; over 65 get 10 years.",
+            "source_url": "https://london.mfa.gov.hu/en/utlevel-igenylese-nagykoruaknak",
+            "last_reviewed": "2026-12-03"
+          }
+        ],
+        "steps": [
+          {
+            "step": "Book an appointment: domestic via the Central Appointment Booking System (idopontfoglalo.kh.gov.hu, usually with KAÜ login; walk-in with a queue number is possible but may mean longer waits). Abroad via konzinfoidopont.mfa.gov.hu.",
+            "source_url": "https://kormanyhivatalok.hu/kormanyhivatalok/vas/megye/hirek/hir/minden-amit-az-utlevel-igenyleserol-tudni-erdemes"
+          },
+          {
+            "step": "Attend in person with your documents. Photo, fingerprints and signature are taken on site; the consular administrator completes the form from your documents and you sign it.",
+            "source_url": "https://london.mfa.gov.hu/en/utlevel-igenylese-nagykoruaknak"
+          },
+          {
+            "step": "Pay the fee and, domestically, choose a processing speed. At consulates payment is by debit card (Washington also lists credit cards).",
+            "source_url": "https://london.mfa.gov.hu/en/utlevel-igenylese-nagykoruaknak"
+          },
+          {
+            "step": "Collect the passport or have it posted. Consular passports are issued in Hungary; London lists usual readiness of 20-40 days after submission and Washington an average of 5-6 weeks.",
+            "source_url": "https://london.mfa.gov.hu/en/utlevel-igenylese-nagykoruaknak"
+          }
+        ],
+        "documents": [
+          {
+            "document_name": "Proof of identity (valid ID card, passport or card-format driving licence)",
+            "requiredness": "required",
+            "conditions": "Domestic: valid ID card, passport or card driving licence; a Hungarian-authority document expired up to one year ago also qualifies. Consular (London): valid passport or one expired no more than one year; if none, a valid ID card; if neither, original Hungarian birth certificate; if none of those, a valid Hungarian or foreign driving licence or valid foreign passport (provisional licences not accepted).",
+            "accepted_alternatives": [
+              "Hungarian ID card",
+              "Passport",
+              "Card-format driving licence",
+              "Original Hungarian birth certificate (consular, if no other ID)"
+            ],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://london.mfa.gov.hu/en/utlevel-igenylese-nagykoruaknak",
+            "last_reviewed": "2026-12-03"
+          },
+          {
+            "document_name": "Address card (lakcímigazolvány)",
+            "requiredness": "required",
+            "conditions": "Named as required both on the domestic government office article and by the consular pages.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://kormanyhivatalok.hu/kormanyhivatalok/vas/megye/hirek/hir/minden-amit-az-utlevel-igenyleserol-tudni-erdemes",
+            "last_reviewed": "2026-12-03"
+          },
+          {
+            "document_name": "Hungarian birth certificate",
+            "requiredness": "conditional",
+            "conditions": "Always required for minors (Washington consular page); at consulates it is also needed when the applicant has no passport or ID card. Must be Hungarian-issued.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://washington.mfa.gov.hu/en/passport-application",
+            "last_reviewed": "2026-12-03"
+          },
+          {
+            "document_name": "Document proving a name change (name change, birth or marriage certificate)",
+            "requiredness": "conditional",
+            "conditions": "Only if the new passport is to carry a different name; Hungarian-issued document. A pending name-related procedure blocks issuance until completed.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://london.mfa.gov.hu/en/utlevel-igenylese-nagykoruaknak",
+            "last_reviewed": "2026-12-03"
+          },
+          {
+            "document_name": "Naturalisation certificate",
+            "requiredness": "conditional",
+            "conditions": "Only if citizenship was obtained through simplified naturalisation (London consular page).",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://london.mfa.gov.hu/en/utlevel-igenylese-nagykoruaknak",
+            "last_reviewed": "2026-12-03"
+          },
+          {
+            "document_name": "Proof of doctoral title",
+            "requiredness": "conditional",
+            "conditions": "Only if the applicant wants the title shown and it is not already in the Hungarian personal data and address register.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Legalised copies or naturalisation certificate if the title was obtained abroad",
+            "source_url": "https://london.mfa.gov.hu/en/utlevel-igenylese-nagykoruaknak",
+            "last_reviewed": "2026-12-03"
+          },
+          {
+            "document_name": "Written consent of the second parent",
+            "requiredness": "conditional",
+            "conditions": "Minors: the legal representative applies; if only one parent applies, the other parent must give written consent. At consulates the signature must be authenticated (notary, Hungarian consul/honorary consul, Hungarian passport authority or guardianship office); a foreign notary's signature needs an apostille. If only one parent has custody, a court decree or death certificate is presented.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original",
+            "translation_or_legalisation": "Signature authentication required (consular)",
+            "source_url": "https://washington.mfa.gov.hu/en/passport-application",
+            "last_reviewed": "2026-12-03"
+          },
+          {
+            "document_name": "Guardianship court order and guardian's ID",
+            "requiredness": "conditional",
+            "conditions": "Only when a guardian applies for a person under guardianship (London consular page). Hungarian court orders must be final.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://london.mfa.gov.hu/en/utlevel-igenylese-nagykoruaknak",
+            "last_reviewed": "2026-12-03"
+          }
+        ],
+        "photo_rules": {
+          "captured_live": true,
+          "details": "Photo, fingerprints and signature are taken electronically on site at the government office or consulate. No photo specifications are stated on the pages read. Washington consular page: for a child under 12 who does not attend, bring a passport photo of the child with a white background."
+        },
+        "fees": {
+          "currency": "HUF",
+          "fee_records": [
+            {
+              "currency": "HUF",
+              "amount": 17000,
+              "base_amount": 17000,
+              "emergency_surcharge": 0,
+              "total_payable": 17000,
+              "applicant_category": "adult_18_plus_10yr",
+              "application_channel": "domestic_kormanyablak",
+              "validity_period": "10_years",
+              "discount_eligibility": "Standard adult fee.",
+              "applicable_conditions": "Standard processing (up to 20 days). Postal delivery is an extra HUF 2,000 per the Vas county government office news article; fee read only through a summarising fetch.",
+              "official_source_url": "https://kormanyhivatalok.hu/kormanyhivatalok/vas/megye/hirek/hir/minden-amit-az-utlevel-igenyleserol-tudni-erdemes",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-03",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "HUF",
+              "amount": 12500,
+              "base_amount": 12500,
+              "emergency_surcharge": 0,
+              "total_payable": 12500,
+              "applicant_category": "minor_12_to_17_5yr",
+              "application_channel": "domestic_kormanyablak",
+              "validity_period": "5_years",
+              "discount_eligibility": "Standard fee.",
+              "applicable_conditions": "Standard processing. Age band labelled '12-18' on the page.",
+              "official_source_url": "https://kormanyhivatalok.hu/kormanyhivatalok/vas/megye/hirek/hir/minden-amit-az-utlevel-igenyleserol-tudni-erdemes",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-03",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "HUF",
+              "amount": 8500,
+              "base_amount": 8500,
+              "emergency_surcharge": 0,
+              "total_payable": 8500,
+              "applicant_category": "child_6_to_11_5yr",
+              "application_channel": "domestic_kormanyablak",
+              "validity_period": "5_years",
+              "discount_eligibility": "Standard fee.",
+              "applicable_conditions": "Standard processing. Age band labelled '6-12' on the page.",
+              "official_source_url": "https://kormanyhivatalok.hu/kormanyhivatalok/vas/megye/hirek/hir/minden-amit-az-utlevel-igenyleserol-tudni-erdemes",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-03",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "HUF",
+              "amount": 8500,
+              "base_amount": 8500,
+              "emergency_surcharge": 0,
+              "total_payable": 8500,
+              "applicant_category": "child_under_6_3yr",
+              "application_channel": "domestic_kormanyablak",
+              "validity_period": "3_years",
+              "discount_eligibility": "Standard fee.",
+              "applicable_conditions": "Standard processing.",
+              "official_source_url": "https://kormanyhivatalok.hu/kormanyhivatalok/vas/megye/hirek/hir/minden-amit-az-utlevel-igenyleserol-tudni-erdemes",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-03",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "HUF",
+              "amount": 3000,
+              "base_amount": 3000,
+              "emergency_surcharge": 0,
+              "total_payable": 3000,
+              "applicant_category": "no_fingerprints_1yr",
+              "application_channel": "domestic_kormanyablak",
+              "validity_period": "1_year",
+              "discount_eligibility": "None stated.",
+              "applicable_conditions": "For applicants who cannot be fingerprinted; standard processing.",
+              "official_source_url": "https://kormanyhivatalok.hu/kormanyhivatalok/vas/megye/hirek/hir/minden-amit-az-utlevel-igenyleserol-tudni-erdemes",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-03",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "HUF",
+              "amount": 36000,
+              "base_amount": 17000,
+              "emergency_surcharge": 19000,
+              "total_payable": 36000,
+              "applicant_category": "adult_18_plus_10yr_priority_5_days",
+              "application_channel": "domestic_kormanyablak",
+              "validity_period": "10_years",
+              "discount_eligibility": "None stated.",
+              "applicable_conditions": "Adult standard fee plus a HUF 19,000 priority surcharge (issue within 5 days). Page says surcharges are added to the base fee; whether they apply identically to every age group is not stated.",
+              "official_source_url": "https://kormanyhivatalok.hu/kormanyhivatalok/vas/megye/hirek/hir/minden-amit-az-utlevel-igenyleserol-tudni-erdemes",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-03",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "HUF",
+              "amount": 46000,
+              "base_amount": 17000,
+              "emergency_surcharge": 29000,
+              "total_payable": 46000,
+              "applicant_category": "adult_18_plus_10yr_urgent_3_days",
+              "application_channel": "domestic_kormanyablak",
+              "validity_period": "10_years",
+              "discount_eligibility": "None stated.",
+              "applicable_conditions": "Adult standard fee plus a HUF 29,000 urgent surcharge (issue within 3 days).",
+              "official_source_url": "https://kormanyhivatalok.hu/kormanyhivatalok/vas/megye/hirek/hir/minden-amit-az-utlevel-igenyleserol-tudni-erdemes",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-03",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "HUF",
+              "amount": 56000,
+              "base_amount": 17000,
+              "emergency_surcharge": 39000,
+              "total_payable": 56000,
+              "applicant_category": "adult_18_plus_10yr_immediate_24h",
+              "application_channel": "domestic_kormanyablak",
+              "validity_period": "10_years",
+              "discount_eligibility": "None stated.",
+              "applicable_conditions": "Adult standard fee plus a HUF 39,000 immediate surcharge (collect within 24 hours).",
+              "official_source_url": "https://kormanyhivatalok.hu/kormanyhivatalok/vas/megye/hirek/hir/minden-amit-az-utlevel-igenyleserol-tudni-erdemes",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-03",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "EUR",
+              "amount": 83,
+              "base_amount": 83,
+              "emergency_surcharge": 0,
+              "total_payable": 83,
+              "applicant_category": "adult_over_18",
+              "application_channel": "consular_hungarian_mission_abroad",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "None listed.",
+              "applicable_conditions": "Hungarian missions abroad, 'most frequent consular fees' list headed 'Valid as of 1 August 2025'. Passport validity is not stated in the list. London page says adults get 5 years by default or 10 years on request; this differs from the domestic 10-year adult passport.",
+              "official_source_url": "https://manchester.mfa.gov.hu/asset/view/197563/Consular%20fees-2025-08-01.pdf",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-03",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "EUR",
+              "amount": 72,
+              "base_amount": 72,
+              "emergency_surcharge": 0,
+              "total_payable": 72,
+              "applicant_category": "minor_12_to_18_one_or_two_children",
+              "application_channel": "consular_hungarian_mission_abroad",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "Parents raising one or two children.",
+              "applicable_conditions": "Hungarian missions abroad.",
+              "official_source_url": "https://manchester.mfa.gov.hu/asset/view/197563/Consular%20fees-2025-08-01.pdf",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-03",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "EUR",
+              "amount": 62,
+              "base_amount": 62,
+              "emergency_surcharge": 0,
+              "total_payable": 62,
+              "applicant_category": "minor_12_to_18_three_or_more_children",
+              "application_channel": "consular_hungarian_mission_abroad",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "Parents raising three or more children.",
+              "applicable_conditions": "Hungarian missions abroad.",
+              "official_source_url": "https://manchester.mfa.gov.hu/asset/view/197563/Consular%20fees-2025-08-01.pdf",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-03",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "EUR",
+              "amount": 62,
+              "base_amount": 62,
+              "emergency_surcharge": 0,
+              "total_payable": 62,
+              "applicant_category": "child_under_12_one_or_two_children",
+              "application_channel": "consular_hungarian_mission_abroad",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "Parents raising one or two children.",
+              "applicable_conditions": "Hungarian missions abroad.",
+              "official_source_url": "https://manchester.mfa.gov.hu/asset/view/197563/Consular%20fees-2025-08-01.pdf",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-03",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "EUR",
+              "amount": 48,
+              "base_amount": 48,
+              "emergency_surcharge": 0,
+              "total_payable": 48,
+              "applicant_category": "child_under_12_three_or_more_children",
+              "application_channel": "consular_hungarian_mission_abroad",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "Parents raising three or more children.",
+              "applicable_conditions": "Hungarian missions abroad.",
+              "official_source_url": "https://manchester.mfa.gov.hu/asset/view/197563/Consular%20fees-2025-08-01.pdf",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-03",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "EUR",
+              "amount": 73,
+              "base_amount": 73,
+              "emergency_surcharge": 0,
+              "total_payable": 73,
+              "applicant_category": "temporary_passport",
+              "application_channel": "consular_hungarian_mission_abroad",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "None listed.",
+              "applicable_conditions": "Temporary passport for urgent travel back to Hungary. Applies to lost/damaged-passport cases only as far as the list shows; applicability not detailed.",
+              "official_source_url": "https://manchester.mfa.gov.hu/asset/view/197563/Consular%20fees-2025-08-01.pdf",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-03",
+              "verification_status": "unverified"
+            }
+          ],
+          "fee_review_notes": [
+            "Fees shown as not confirmed: the research summary for this country was interrupted, so amounts need one more check against the official page."
+          ]
+        },
+        "processing_times": {
+          "domestic_standard": "Up to 20 days from the day after receipt of the application (Vas county government office article).",
+          "domestic_expedited": "Priority 5 days, urgent 3 days, immediate within 24 hours (Vas county government office article).",
+          "consular": "London: usually 20-40 days; Washington: 5-6 weeks on average. Citizenship verification adds many months. Expedited processing is available only for applications submitted in Hungary (Washington)."
+        },
+        "sources": [
+          {
+            "url": "https://kormanyhivatalok.hu/kormanyhivatalok/vas/megye/hirek/hir/minden-amit-az-utlevel-igenyleserol-tudni-erdemes",
+            "publisher": "Vas County Government Office (kormanyhivatalok.hu)",
+            "page_title": "Minden, amit az útlevél igényléséről tudni érdemes",
+            "checked_at": "2026-12-03",
+            "claims": [
+              "documents",
+              "fees",
+              "steps",
+              "photo_rules",
+              "eligibility"
+            ]
+          },
+          {
+            "url": "https://london.mfa.gov.hu/en/utlevel-igenylese-nagykoruaknak",
+            "publisher": "Embassy/Consulate of Hungary, London",
+            "page_title": "Passport for adults (over 18)",
+            "checked_at": "2026-12-03",
+            "claims": [
+              "documents",
+              "steps",
+              "eligibility",
+              "photo_rules"
+            ]
+          },
+          {
+            "url": "https://washington.mfa.gov.hu/en/passport-application",
+            "publisher": "Embassy of Hungary, Washington",
+            "page_title": "Passport Application",
+            "checked_at": "2026-12-03",
+            "claims": [
+              "documents",
+              "steps",
+              "eligibility",
+              "processing"
+            ]
+          },
+          {
+            "url": "https://manchester.mfa.gov.hu/asset/view/197563/Consular%20fees-2025-08-01.pdf",
+            "publisher": "Consulate General of Hungary, Manchester",
+            "page_title": "The most frequent consular fees (EUR)",
+            "checked_at": "2026-12-03",
+            "claims": [
+              "fees"
+            ]
+          }
+        ]
+      },
+      "renewal_reissue": {
+        "availability_status": "available",
+        "eligibility": [
+          {
+            "rule": "Renewal requires the previous passport to be presented; the domestic article lists the previous still-valid passport for renewals. The consular London page accepts a passport expired up to one year.",
+            "source_url": "https://kormanyhivatalok.hu/kormanyhivatalok/vas/megye/hirek/hir/minden-amit-az-utlevel-igenyleserol-tudni-erdemes",
+            "last_reviewed": "2026-12-03"
+          },
+          {
+            "rule": "Lost, stolen or damaged passport: a declaration or report is required; domestic forms for lost/stolen reporting, temporary passport and second passport are available on mo.hu per the Vas county article. Consular: a report to the consul; damaged or stolen passports carry an increased fee (Washington), and consenting to fingerprint storage in the Hungarian database allows online replacement.",
+            "source_url": "https://washington.mfa.gov.hu/en/passport-application",
+            "last_reviewed": "2026-12-03"
+          },
+          {
+            "rule": "Passport renewal is not stated to be possible online on the pages read; the article says only that a brand-new passport cannot be applied for online.",
+            "source_url": "https://kormanyhivatalok.hu/kormanyhivatalok/vas/megye/hirek/hir/minden-amit-az-utlevel-igenyleserol-tudni-erdemes",
+            "last_reviewed": "2026-12-03"
+          }
+        ],
+        "steps": [
+          {
+            "step": "Book an appointment (domestic: idopontfoglalo.kh.gov.hu; consular: konzinfoidopont.mfa.gov.hu). London lists separate appointment types for passport application (15 minutes) and lost/stolen/damaged passport plus replacement (20 minutes).",
+            "source_url": "https://london.mfa.gov.hu/en/utlevel-igenylese-nagykoruaknak"
+          },
+          {
+            "step": "Attend with the previous passport (or a loss report) and the identity and address documents, then pay the fee.",
+            "source_url": "https://kormanyhivatalok.hu/kormanyhivatalok/vas/megye/hirek/hir/minden-amit-az-utlevel-igenyleserol-tudni-erdemes"
+          }
+        ],
+        "documents": [
+          {
+            "document_name": "Previous passport",
+            "requiredness": "conditional",
+            "conditions": "Valid previous passport must be presented for renewal; the London page accepts a passport expired up to one year. If it cannot be shown, an official report on its whereabouts (stolen, lost or destroyed) is needed.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://washington.mfa.gov.hu/en/passport-application",
+            "last_reviewed": "2026-12-03"
+          },
+          {
+            "document_name": "Report or declaration on lost, stolen or damaged passport",
+            "requiredness": "conditional",
+            "conditions": "Lost, stolen or damaged previous passport only; at consulates the report is made to the consul.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://washington.mfa.gov.hu/en/passport-application",
+            "last_reviewed": "2026-12-03"
+          },
+          {
+            "document_name": "Standard identity and address documents (see first passport)",
+            "requiredness": "required",
+            "conditions": "Same identity document and address card as for a new application.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://kormanyhivatalok.hu/kormanyhivatalok/vas/megye/hirek/hir/minden-amit-az-utlevel-igenyleserol-tudni-erdemes",
+            "last_reviewed": "2026-12-03"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://kormanyhivatalok.hu/kormanyhivatalok/vas/megye/hirek/hir/minden-amit-az-utlevel-igenyleserol-tudni-erdemes",
+            "publisher": "Vas County Government Office (kormanyhivatalok.hu)",
+            "page_title": "Minden, amit az útlevél igényléséről tudni érdemes",
+            "checked_at": "2026-12-03",
+            "claims": [
+              "documents",
+              "eligibility",
+              "steps"
+            ]
+          },
+          {
+            "url": "https://london.mfa.gov.hu/en/utlevel-igenylese-nagykoruaknak",
+            "publisher": "Embassy/Consulate of Hungary, London",
+            "page_title": "Passport for adults (over 18)",
+            "checked_at": "2026-12-03",
+            "claims": [
+              "documents",
+              "steps"
+            ]
+          },
+          {
+            "url": "https://washington.mfa.gov.hu/en/passport-application",
+            "publisher": "Embassy of Hungary, Washington",
+            "page_title": "Passport Application",
+            "checked_at": "2026-12-03",
+            "claims": [
+              "documents",
+              "eligibility"
+            ]
+          }
+        ]
+      }
+    },
+    "sources": [
+      {
+        "url": "https://kormanyhivatalok.hu/kormanyhivatalok/vas/megye/hirek/hir/minden-amit-az-utlevel-igenyleserol-tudni-erdemes",
+        "publisher": "Vas County Government Office (kormanyhivatalok.hu)",
+        "page_title": "Minden, amit az útlevél igényléséről tudni érdemes",
+        "checked_at": "2026-12-03"
+      },
+      {
+        "url": "https://london.mfa.gov.hu/en/utlevel-igenylese-nagykoruaknak",
+        "publisher": "Embassy/Consulate of Hungary, London",
+        "page_title": "Passport for adults (over 18)",
+        "checked_at": "2026-12-03"
+      },
+      {
+        "url": "https://washington.mfa.gov.hu/en/passport-application",
+        "publisher": "Embassy of Hungary, Washington",
+        "page_title": "Passport Application",
+        "checked_at": "2026-12-03"
+      },
+      {
+        "url": "https://manchester.mfa.gov.hu/asset/view/197563/Consular%20fees-2025-08-01.pdf",
+        "publisher": "Consulate General of Hungary, Manchester",
+        "page_title": "The most frequent consular fees (EUR)",
+        "checked_at": "2026-12-03"
+      }
+    ],
+    "trusted_domains": [
+      "kormanyhivatalok.hu",
+      "mfa.gov.hu",
+      "kh.gov.hu"
+    ],
+    "fee_review_notes": [
+      "All fee amounts were read only through a summarising tool, not by viewing the original tables, so every fee is marked unverified. The domestic figures (in forints) come from a county government office news article that calls them the 2026 fees; it gives no effective date. The consular figures (in euros) come from a Manchester consulate list headed 'valid as of 1 August 2025'. A person should check them on the live pages before they are shown to users.",
+      "The domestic and consular systems differ: domestic adult passports are 10 years, while the London consulate says adults aged 18-65 get 5 years by default (10 years on request). The consular fee list does not state passport validity, so validity is marked as not stated for those fees.",
+      "Not found on the pages read: the national passport page on the Ministry of Interior or magyarorszag.hu (not opened), photo size specifications, a fee for lost-passport replacement at domestic offices, and whether the expedited surcharges apply to minors. The consular fee for a damaged or stolen passport is described only as 'increased' with no amount. The pack is kept as review pending."
+    ]
+  },
+  "RO": {
+    "country_code": "RO",
+    "country_name": "Romania",
+    "authority_name": "Directorate General for Passports (DGP), Ministry of Internal Affairs, through community passport services (domestic); Romanian diplomatic missions and consulates (abroad)",
+    "official_portal_url": "https://pasapoarte.mai.gov.ro/",
+    "rule_pack_status": "review_pending",
+    "last_reviewed": "2026-12-03",
+    "reviewed_by": "Automated research draft - pending human review",
+    "jurisdictions": [
+      {
+        "name": "Domestic (community passport services in Romania)",
+        "application_channel": "domestic",
+        "source_url": "https://hub.mai.gov.ro/index.php/serviciu/view?id=84"
+      },
+      {
+        "name": "Overseas (Romanian diplomatic missions and consulates)",
+        "application_channel": "consular",
+        "source_url": "https://hub.mai.gov.ro/index.php/serviciu/view?id=84"
+      }
+    ],
+    "age_bands": [
+      {
+        "label": "Minor under 14 (parent or representative applies)",
+        "min_age": 0,
+        "max_age": 13,
+        "age_basis_source": "https://pasapoarte.mai.gov.ro/documente-necesare-pentru-pasaport-simplu-electronic/"
+      },
+      {
+        "label": "Minor 14 to 17 (submits personally)",
+        "min_age": 14,
+        "max_age": 17,
+        "age_basis_source": "https://pasapoarte.mai.gov.ro/documente-necesare-pentru-pasaport-simplu-electronic/"
+      },
+      {
+        "label": "Adult (18 and over)",
+        "min_age": 18,
+        "max_age": null,
+        "age_basis_source": "https://pasapoarte.mai.gov.ro/valabilitatea-pasaportului/"
+      }
+    ],
+    "services": {
+      "first_passport": {
+        "availability_status": "available",
+        "eligibility": [
+          {
+            "rule": "Issued on request to Romanian citizens who meet the conditions of Law 248/2005 and are not subject to a suspension of the right to travel abroad. A court-ordered ban on leaving Romania means issuance is refused.",
+            "source_url": "https://pasapoarte.mai.gov.ro/documente-necesare-pentru-pasaport-simplu-electronic/",
+            "last_reviewed": "2026-12-03"
+          },
+          {
+            "rule": "Applications can be filed at any community passport service in Romania regardless of residence; abroad at Romanian missions or consulates. There is no minimum age.",
+            "source_url": "https://hub.mai.gov.ro/index.php/serviciu/view?id=84",
+            "last_reviewed": "2026-12-03"
+          },
+          {
+            "rule": "Minors: must be present at submission. Minors 14 and over submit personally; for under 14 the parent or representative applies. If parents disagree or one cannot consent, issuance requires a court decision.",
+            "source_url": "https://pasapoarte.mai.gov.ro/documente-necesare-pentru-pasaport-simplu-electronic/",
+            "last_reviewed": "2026-12-03"
+          },
+          {
+            "rule": "Validity: temporary passport 12 months; electronic passport 3 years under 12, 5 years ages 12 to 18, 10 years over 18.",
+            "source_url": "https://pasapoarte.mai.gov.ro/valabilitatea-pasaportului/",
+            "last_reviewed": "2026-12-03"
+          }
+        ],
+        "steps": [
+          {
+            "step": "Book an appointment online through the ePasapoarte portal (hub.mai.gov.ro/epasapoarte), up to 3 months ahead; not by phone or email.",
+            "source_url": "https://hub.mai.gov.ro/index.php/serviciu/view?id=84"
+          },
+          {
+            "step": "Pay the fee (CEC Bank counters, CEC Selfpay stations, or online via Ghiseul.ro).",
+            "source_url": "https://pasapoarte.mai.gov.ro/tarife-2/"
+          },
+          {
+            "step": "Attend with documents; an officer checks them, takes the facial image and (electronic passport) fingerprints, and you review and sign the printed application.",
+            "source_url": "https://hub.mai.gov.ro/index.php/serviciu/view?id=84"
+          },
+          {
+            "step": "Collect the passport in person with original ID, by notarised power of attorney, or by courier to an address in Romania.",
+            "source_url": "https://hub.mai.gov.ro/index.php/serviciu/view?id=84"
+          }
+        ],
+        "documents": [
+          {
+            "document_name": "Valid identity card, provisional identity card or identity booklet",
+            "requiredness": "required",
+            "conditions": "Adults with domicile in Romania, and minors aged 14 and over. A provisional identity card must be accompanied by the original birth certificate.",
+            "accepted_alternatives": [
+              "Provisional identity card (with original birth certificate)",
+              "Identity booklet"
+            ],
+            "original_or_copy": "Original",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://pasapoarte.mai.gov.ro/documente-necesare-pentru-pasaport-simplu-electronic/",
+            "last_reviewed": "2026-12-03"
+          },
+          {
+            "document_name": "Proof of payment of the passport fee",
+            "requiredness": "required",
+            "conditions": "Original receipt, or a paper or electronic payment record showing transaction number, surname, first name, CNP and amount paid.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original",
+            "translation_or_legalisation": "Not applicable",
+            "source_url": "https://pasapoarte.mai.gov.ro/documente-necesare-pentru-pasaport-simplu-electronic/",
+            "last_reviewed": "2026-12-03"
+          },
+          {
+            "document_name": "Original birth certificate",
+            "requiredness": "conditional",
+            "conditions": "Required for minors (under 14 and 14 and over) and with a provisional identity card.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://pasapoarte.mai.gov.ro/documente-necesare-pentru-pasaport-simplu-electronic/",
+            "last_reviewed": "2026-12-03"
+          },
+          {
+            "document_name": "Valid original ID of the parent, legal representative or authorised person",
+            "requiredness": "conditional",
+            "conditions": "Minors under 14.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://pasapoarte.mai.gov.ro/documente-necesare-pentru-pasaport-simplu-electronic/",
+            "last_reviewed": "2026-12-03"
+          },
+          {
+            "document_name": "Consent declaration of one or both parents or the legal representative",
+            "requiredness": "conditional",
+            "conditions": "Minors 14 and over: original or certified duplicate, notarised, issued on or after 1 January 2013; not required for a legally married minor. For minors under 14 the declaration can be made in front of the receiving official if the parent attends with valid ID.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original or certified duplicate",
+            "translation_or_legalisation": "Notarised in Romania; abroad by Romanian missions or before foreign authorities with apostille/legalisation as listed; foreign documents need a legalised translation",
+            "source_url": "https://pasapoarte.mai.gov.ro/documente-necesare-pentru-pasaport-simplu-electronic/",
+            "last_reviewed": "2026-12-03"
+          },
+          {
+            "document_name": "Court ruling, presidential ordinance, death certificate or representative-designation act",
+            "requiredness": "conditional",
+            "conditions": "Only when one parent applies without the other's consent: final court ruling on custody or sole parental authority, ordinance, substituting ruling, death certificate of the other parent, or designation act.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Foreign documents need a legalised translation",
+            "source_url": "https://pasapoarte.mai.gov.ro/documente-necesare-pentru-pasaport-simplu-electronic/",
+            "last_reviewed": "2026-12-03"
+          },
+          {
+            "document_name": "Special power of attorney from an eligible person",
+            "requiredness": "conditional",
+            "conditions": "Only when an authorised person applies for a minor under 14. Each consent or power of attorney can be used for one passport for one minor.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Notarised; see consent declaration rules",
+            "source_url": "https://pasapoarte.mai.gov.ro/documente-necesare-pentru-pasaport-simplu-electronic/",
+            "last_reviewed": "2026-12-03"
+          },
+          {
+            "document_name": "Marriage certificate",
+            "requiredness": "conditional",
+            "conditions": "Only for a legally married minor aged 14 or over.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://pasapoarte.mai.gov.ro/documente-necesare-pentru-pasaport-simplu-electronic/",
+            "last_reviewed": "2026-12-03"
+          }
+        ],
+        "photo_rules": {
+          "captured_live": true,
+          "details": "The facial image is captured at submission. Fingerprints are also taken; children under 12 and people medically unable to give fingerprints are exempt. No photo specifications are stated on the pages read."
+        },
+        "fees": {
+          "currency": "RON",
+          "fee_records": [
+            {
+              "currency": "RON",
+              "amount": 265,
+              "base_amount": 265,
+              "emergency_surcharge": 0,
+              "total_payable": 265,
+              "applicant_category": "adult_over_18_10yr",
+              "application_channel": "domestic_community_passport_service",
+              "validity_period": "10_years",
+              "discount_eligibility": "None stated.",
+              "applicable_conditions": "Single fee of 265 lei, VAT included, for simple electronic or simple temporary passports filed at community passport services in Romania. Validity by age is on the separate validity page. Payments made before 1 August 2025 remain valid. Read only through a summarising fetch.",
+              "official_source_url": "https://pasapoarte.mai.gov.ro/tarife-2/",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-03",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "RON",
+              "amount": 265,
+              "base_amount": 265,
+              "emergency_surcharge": 0,
+              "total_payable": 265,
+              "applicant_category": "minor_12_to_17_5yr",
+              "application_channel": "domestic_community_passport_service",
+              "validity_period": "5_years",
+              "discount_eligibility": "None stated.",
+              "applicable_conditions": "Same single fee of 265 lei regardless of age per the fee page; validity 12-18 years is 5 years per the validity page.",
+              "official_source_url": "https://pasapoarte.mai.gov.ro/tarife-2/",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-03",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "RON",
+              "amount": 265,
+              "base_amount": 265,
+              "emergency_surcharge": 0,
+              "total_payable": 265,
+              "applicant_category": "child_under_12_3yr",
+              "application_channel": "domestic_community_passport_service",
+              "validity_period": "3_years",
+              "discount_eligibility": "None stated.",
+              "applicable_conditions": "Same single fee of 265 lei regardless of age per the fee page; the 2021 clarification page listed a lower fee for under-12s that is not shown on the current page, so a human should confirm.",
+              "official_source_url": "https://pasapoarte.mai.gov.ro/tarife-2/",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-03",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "RON",
+              "amount": 265,
+              "base_amount": 265,
+              "emergency_surcharge": 0,
+              "total_payable": 265,
+              "applicant_category": "simple_temporary_passport",
+              "application_channel": "domestic_community_passport_service",
+              "validity_period": "12_months",
+              "discount_eligibility": "None stated.",
+              "applicable_conditions": "Simple temporary passport, issued only in urgent cases (for example a minor needing to travel without time to get the other parent's consent); 265 lei per the fee page and the Ministry service page.",
+              "official_source_url": "https://pasapoarte.mai.gov.ro/tarife-2/",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-03",
+              "verification_status": "unverified"
+            }
+          ],
+          "fee_review_notes": [
+            "Fees shown as not confirmed: the research summary for this country was interrupted, so amounts need one more check against the official page."
+          ]
+        },
+        "processing_times": {
+          "domestic_standard": "Electronic passport about 2.5 working days on average, up to 5 working days for pickup at a Romanian service; pickup abroad up to 45 working days (EU) or 60 (non-EU) (Ministry service page, updated 03.04.2026).",
+          "temporary_passport": "About 1 working day on average, up to 3 working days; only in specific urgent cases."
+        },
+        "sources": [
+          {
+            "url": "https://pasapoarte.mai.gov.ro/documente-necesare-pentru-pasaport-simplu-electronic/",
+            "publisher": "Directorate General for Passports, Ministry of Internal Affairs",
+            "page_title": "Documents required for simple electronic passport",
+            "checked_at": "2026-12-03",
+            "claims": [
+              "documents",
+              "eligibility",
+              "steps",
+              "photo_rules"
+            ]
+          },
+          {
+            "url": "https://pasapoarte.mai.gov.ro/tarife-2/",
+            "publisher": "Directorate General for Passports, Ministry of Internal Affairs",
+            "page_title": "Fees",
+            "checked_at": "2026-12-03",
+            "claims": [
+              "fees"
+            ]
+          },
+          {
+            "url": "https://sm.prefectura.mai.gov.ro/modificarea-taxei-de-pasaport-in-vigoare-de-la-1-august-2025/",
+            "publisher": "Prefecture institution (Ministry of Internal Affairs network)",
+            "page_title": "Passport fee change in force from 1 August 2025",
+            "checked_at": "2026-12-03",
+            "claims": [
+              "fees"
+            ]
+          },
+          {
+            "url": "https://pasapoarte.mai.gov.ro/valabilitatea-pasaportului/",
+            "publisher": "Directorate General for Passports, Ministry of Internal Affairs",
+            "page_title": "Passport validity",
+            "checked_at": "2026-12-03",
+            "claims": [
+              "validity"
+            ]
+          },
+          {
+            "url": "https://hub.mai.gov.ro/index.php/serviciu/view?id=84",
+            "publisher": "Ministry of Internal Affairs service portal",
+            "page_title": "Issuance of simple electronic / simple temporary passports",
+            "checked_at": "2026-12-03",
+            "claims": [
+              "steps",
+              "processing",
+              "eligibility"
+            ]
+          }
+        ]
+      },
+      "renewal_reissue": {
+        "availability_status": "available",
+        "eligibility": [
+          {
+            "rule": "Renewal uses the same application route; the documents page lists only the previous passport (if one exists) as the renewal-related requirement.",
+            "source_url": "https://pasapoarte.mai.gov.ro/documente-necesare-pentru-pasaport-simplu-electronic/",
+            "last_reviewed": "2026-12-03"
+          },
+          {
+            "rule": "Lost, stolen or destroyed passport procedure is not covered on the pages read, so it is not documented here.",
+            "source_url": "https://pasapoarte.mai.gov.ro/documente-necesare-pentru-pasaport-simplu-electronic/",
+            "last_reviewed": "2026-12-03"
+          }
+        ],
+        "steps": [
+          {
+            "step": "Follow the same booking, payment and in-person submission steps as for a first passport, presenting the previous passport.",
+            "source_url": "https://hub.mai.gov.ro/index.php/serviciu/view?id=84"
+          }
+        ],
+        "documents": [
+          {
+            "document_name": "Previous passport",
+            "requiredness": "conditional",
+            "conditions": "Required if the applicant has one; this is the only renewal-specific requirement stated on the documents page.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://pasapoarte.mai.gov.ro/documente-necesare-pentru-pasaport-simplu-electronic/",
+            "last_reviewed": "2026-12-03"
+          },
+          {
+            "document_name": "Standard first-passport documents (identity document, proof of payment, and minor documents where applicable)",
+            "requiredness": "required",
+            "conditions": "Same as for a first passport.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://pasapoarte.mai.gov.ro/documente-necesare-pentru-pasaport-simplu-electronic/",
+            "last_reviewed": "2026-12-03"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://pasapoarte.mai.gov.ro/documente-necesare-pentru-pasaport-simplu-electronic/",
+            "publisher": "Directorate General for Passports, Ministry of Internal Affairs",
+            "page_title": "Documents required for simple electronic passport",
+            "checked_at": "2026-12-03",
+            "claims": [
+              "documents",
+              "eligibility"
+            ]
+          },
+          {
+            "url": "https://hub.mai.gov.ro/index.php/serviciu/view?id=84",
+            "publisher": "Ministry of Internal Affairs service portal",
+            "page_title": "Issuance of simple electronic / simple temporary passports",
+            "checked_at": "2026-12-03",
+            "claims": [
+              "steps"
+            ]
+          }
+        ]
+      }
+    },
+    "sources": [
+      {
+        "url": "https://pasapoarte.mai.gov.ro/documente-necesare-pentru-pasaport-simplu-electronic/",
+        "publisher": "Directorate General for Passports, Ministry of Internal Affairs",
+        "page_title": "Documents required for simple electronic passport",
+        "checked_at": "2026-12-03"
+      },
+      {
+        "url": "https://pasapoarte.mai.gov.ro/tarife-2/",
+        "publisher": "Directorate General for Passports, Ministry of Internal Affairs",
+        "page_title": "Fees",
+        "checked_at": "2026-12-03"
+      },
+      {
+        "url": "https://sm.prefectura.mai.gov.ro/modificarea-taxei-de-pasaport-in-vigoare-de-la-1-august-2025/",
+        "publisher": "Prefecture institution (Ministry of Internal Affairs network)",
+        "page_title": "Passport fee change in force from 1 August 2025",
+        "checked_at": "2026-12-03"
+      },
+      {
+        "url": "https://pasapoarte.mai.gov.ro/valabilitatea-pasaportului/",
+        "publisher": "Directorate General for Passports, Ministry of Internal Affairs",
+        "page_title": "Passport validity",
+        "checked_at": "2026-12-03"
+      },
+      {
+        "url": "https://hub.mai.gov.ro/index.php/serviciu/view?id=84",
+        "publisher": "Ministry of Internal Affairs service portal",
+        "page_title": "Issuance of simple electronic / simple temporary passports",
+        "checked_at": "2026-12-03"
+      }
+    ],
+    "trusted_domains": [
+      "pasapoarte.mai.gov.ro",
+      "mai.gov.ro",
+      "hub.mai.gov.ro",
+      "mae.ro",
+      "prefectura.mai.gov.ro"
+    ],
+    "fee_review_notes": [
+      "The fee of 265 lei (VAT included) appears on the Directorate General for Passports fee page and on a prefecture notice, which says it applies from 1 August 2025. Both were read only through a summarising tool, not by viewing the original page, so the fee is marked unverified and no effective date is recorded. A person should confirm it on the live page.",
+      "An older 2021 Ministry page listed different fees (258 lei for age 12 and over, 234 lei under 12); the current pages show a single amount with no age split, so the age-based records all carry the same figure and need a human check.",
+      "Fees for applications through Romanian embassies and consulates are not given; the page says they follow Law 198/2008 on consular services and gives no amounts, so no consular fee is included.",
+      "Not found on the pages read: photo size specifications, the lost or stolen passport procedure, and a separate renewal procedure. The pack is kept as review pending."
     ]
   }
 };
