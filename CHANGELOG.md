@@ -182,3 +182,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## 2026-12-05
 - Added review_pending packs for Chile, Ecuador, Kuwait, Bahrain, Algeria (68 total). All fees unverified; official sites were blocked, so some rules come from consular pages. Tunisia not added (no official source readable). Beta notice updated to 68.
 - Added Bhutan (69 packs). Jordan (renewal only), Myanmar (one embassy page), Morocco, Qatar, Peru skipped: official sources unreadable.
+
+## 2026-12-05 (languages)
+- Added localized guide pages /hi, /es, /ar for language-matched countries (IN; ES MX AR CO CL EC; EG SA AE KW BH OM DZ LB): 56 pages. Labels, headings, fee warnings and FAQ translated (machine draft, native review recommended); official document/step text stays English and each page says so. hreflang alternates added on English and localized pages; sitemap includes them. Skip-link CSS fixed for RTL.

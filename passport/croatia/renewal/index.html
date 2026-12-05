@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -7,6 +7,7 @@
   <meta name="description" content="Croatia passport renewal: documents you need, official fees, steps and photo rules, with links to the government portal. Reviewed 2026-12-03.">
   <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
   <link rel="canonical" href="https://passport.myoss.in/passport/croatia/renewal/">
+  
   <link rel="icon" type="image/svg+xml" href="../../../assets/icon.svg">
   <link rel="manifest" href="../../../manifest.webmanifest">
   <meta name="theme-color" content="#082d25">
@@ -332,8 +333,8 @@
     .st-none { background:#f1f5f9; color:#475569; }
     .az { display:flex; flex-wrap:wrap; gap:6px; margin: 4px 0 14px; }
     .az a { padding:4px 9px; border-radius:6px; background:#f1f5f9; color:var(--forest-dark); text-decoration:none; font-weight:700; font-size:.85rem; }
-    .skip-link { position:absolute; left:-999px; top:0; background:#fff; color:#000; padding:8px 12px; z-index:99; }
-    .skip-link:focus { left:8px; top:8px; }
+    .skip-link { position:absolute; left:8px; top:0; transform:translateY(-300%); background:#fff; color:#000; padding:8px 12px; z-index:99; }
+    .skip-link:focus { transform:none; top:8px; }
     .header-actions { display:flex; flex-wrap:wrap; gap:8px; }
     @media (max-width: 720px) {
       .topbar { display: none; }
@@ -360,6 +361,9 @@
       .dir-table td { border:0; padding: 2px 0; }
     }
     @media (max-width: 720px) { .guide-cards { grid-template-columns: 1fr 1fr !important; gap: 8px; } .guide-cards .service-nav-card { padding: 12px !important; } .guide-cards .service-nav-card p { display: none; } .guide-cards .badge-pill { display: none; } }
+    [dir=rtl] .spec-table th, [dir=rtl] .spec-table td, [dir=rtl] .dir-table th, [dir=rtl] .dir-table td { text-align: right; }
+    [dir=rtl] .content-card ol, [dir=rtl] .content-card ul { padding-left: 0 !important; padding-right: 20px; }
+    .lang-note { font-size: .85rem; color: #475569; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; padding: 10px 14px; margin: 0 0 16px; }
     @media print { .topbar, .header, .footer, .toc, .dir-search { display:none !important; } .content-card { box-shadow:none; border:0; } }
   </style>
 </head>

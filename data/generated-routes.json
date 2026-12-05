@@ -1213,5 +1213,285 @@
     "loc": "/passport/bhutan/renewal/",
     "priority": "0.7",
     "changefreq": "monthly"
+  },
+  {
+    "loc": "/hi/passport/india/",
+    "priority": "0.6",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/hi/passport/india/fresh/",
+    "priority": "0.5",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/hi/passport/india/renewal/",
+    "priority": "0.5",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/hi/passport/india/lost-stolen/",
+    "priority": "0.5",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/hi/passport/india/name-correction/",
+    "priority": "0.5",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/es/passport/spain/",
+    "priority": "0.6",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/es/passport/spain/fresh/",
+    "priority": "0.5",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/es/passport/spain/renewal/",
+    "priority": "0.5",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/es/passport/spain/minor/",
+    "priority": "0.5",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/es/passport/spain/lost-stolen/",
+    "priority": "0.5",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/es/passport/mexico/",
+    "priority": "0.6",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/es/passport/mexico/fresh/",
+    "priority": "0.5",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/es/passport/mexico/renewal/",
+    "priority": "0.5",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/es/passport/mexico/minor/",
+    "priority": "0.5",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/es/passport/mexico/lost-stolen/",
+    "priority": "0.5",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/es/passport/mexico/emergency/",
+    "priority": "0.5",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/es/passport/argentina/",
+    "priority": "0.6",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/es/passport/argentina/fresh/",
+    "priority": "0.5",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/es/passport/argentina/renewal/",
+    "priority": "0.5",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/es/passport/colombia/",
+    "priority": "0.6",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/es/passport/colombia/fresh/",
+    "priority": "0.5",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/es/passport/colombia/renewal/",
+    "priority": "0.5",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/es/passport/chile/",
+    "priority": "0.6",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/es/passport/chile/fresh/",
+    "priority": "0.5",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/es/passport/chile/renewal/",
+    "priority": "0.5",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/es/passport/chile/lost_stolen_damaged/",
+    "priority": "0.5",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/es/passport/ecuador/",
+    "priority": "0.6",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/es/passport/ecuador/fresh/",
+    "priority": "0.5",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/es/passport/ecuador/renewal/",
+    "priority": "0.5",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/es/passport/ecuador/lost_stolen_damaged/",
+    "priority": "0.5",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/ar/passport/egypt/",
+    "priority": "0.6",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/ar/passport/egypt/fresh/",
+    "priority": "0.5",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/ar/passport/egypt/renewal/",
+    "priority": "0.5",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/ar/passport/saudi-arabia/",
+    "priority": "0.6",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/ar/passport/saudi-arabia/fresh/",
+    "priority": "0.5",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/ar/passport/saudi-arabia/renewal/",
+    "priority": "0.5",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/ar/passport/united-arab-emirates/",
+    "priority": "0.6",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/ar/passport/united-arab-emirates/fresh/",
+    "priority": "0.5",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/ar/passport/united-arab-emirates/renewal/",
+    "priority": "0.5",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/ar/passport/kuwait/",
+    "priority": "0.6",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/ar/passport/kuwait/fresh/",
+    "priority": "0.5",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/ar/passport/kuwait/renewal/",
+    "priority": "0.5",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/ar/passport/kuwait/lost_stolen_damaged/",
+    "priority": "0.5",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/ar/passport/bahrain/",
+    "priority": "0.6",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/ar/passport/bahrain/fresh/",
+    "priority": "0.5",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/ar/passport/bahrain/renewal/",
+    "priority": "0.5",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/ar/passport/bahrain/lost_stolen_damaged/",
+    "priority": "0.5",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/ar/passport/oman/",
+    "priority": "0.6",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/ar/passport/oman/fresh/",
+    "priority": "0.5",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/ar/passport/oman/renewal/",
+    "priority": "0.5",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/ar/passport/algeria/",
+    "priority": "0.6",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/ar/passport/algeria/fresh/",
+    "priority": "0.5",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/ar/passport/algeria/renewal/",
+    "priority": "0.5",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/ar/passport/lebanon/",
+    "priority": "0.6",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/ar/passport/lebanon/fresh/",
+    "priority": "0.5",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/ar/passport/lebanon/renewal/",
+    "priority": "0.5",
+    "changefreq": "monthly"
   }
 ]

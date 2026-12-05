@@ -17,6 +17,13 @@ const PASSPORT_DIR = path.join(ROOT_DIR, 'passport');
 const COUNTRY_RULES_PATH = path.join(ROOT_DIR, 'data', 'country-rules.json');
 const COUNTRIES_PATH = path.join(ROOT_DIR, 'countries.json');
 
+const { localesFor } = require('./locale-config');
+function altsFor(iso2, enPath) {
+  const ls = localesFor(iso2);
+  if (!ls.length) return [];
+  return [{ hreflang: 'en', href: siteConfig.canonicalUrl(enPath) }, { hreflang: 'x-default', href: siteConfig.canonicalUrl(enPath) }].concat(ls.map(l => ({ hreflang: l, href: siteConfig.canonicalUrl('/' + l + enPath) })));
+}
+
 const countryRules = JSON.parse(fs.readFileSync(COUNTRY_RULES_PATH, 'utf8'));
 const allCountries = JSON.parse(fs.readFileSync(COUNTRIES_PATH, 'utf8'));
 
@@ -210,14 +217,23 @@ function generatePageHtml(options) {
     breadcrumbs,
     contentHtml,
     jsonLdData,
-    depth = 3
+    depth = 3,
+    lang = 'en',
+    dir = 'ltr',
+    og = 'en',
+    alternates = [],
+    ui = null
   } = options;
+  const U = ui || {};
+  const navL = U.nav || ['Readiness Checker', 'Directory', 'Guides', 'Tools'];
+  const ftL = U.footer || ['Readiness Checker', 'Country Directory', 'Passport Guides', 'Tools', 'Avoid Passport Scams', 'About Us', 'Methodology', 'Privacy Policy', 'Terms of Service', '📢 Report Fee / Rule Update'];
+  const altLinks = alternates.map(a => `<link rel="alternate" hreflang="${a.hreflang}" href="${a.href}">`).join('\n  ');
 
   const relRoot = '../'.repeat(depth);
   const canonicalUrl = siteConfig.canonicalUrl(canonicalPath);
 
   return `<!DOCTYPE html>
-<html lang="en">
+<html lang="${lang}" dir="${dir}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -225,6 +241,7 @@ function generatePageHtml(options) {
   <meta name="description" content="${escapeHtml(metaDescription)}">
   <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
   <link rel="canonical" href="${canonicalUrl}">
+  ${altLinks}
   <link rel="icon" type="image/svg+xml" href="${relRoot}assets/icon.svg">
   <link rel="manifest" href="${relRoot}manifest.webmanifest">
   <meta name="theme-color" content="#082d25">
@@ -236,7 +253,7 @@ function generatePageHtml(options) {
   <meta property="og:title" content="${escapeHtml(title)}">
   <meta property="og:description" content="${escapeHtml(metaDescription)}">
   <meta property="og:site_name" content="PassportReady">
-  <meta property="og:locale" content="en">
+  <meta property="og:locale" content="${og}">
   <meta property="og:image" content="${siteConfig.siteUrl}/assets/preview.png">
 
   <!-- Twitter -->
@@ -466,8 +483,8 @@ function generatePageHtml(options) {
     .st-none { background:#f1f5f9; color:#475569; }
     .az { display:flex; flex-wrap:wrap; gap:6px; margin: 4px 0 14px; }
     .az a { padding:4px 9px; border-radius:6px; background:#f1f5f9; color:var(--forest-dark); text-decoration:none; font-weight:700; font-size:.85rem; }
-    .skip-link { position:absolute; left:-999px; top:0; background:#fff; color:#000; padding:8px 12px; z-index:99; }
-    .skip-link:focus { left:8px; top:8px; }
+    .skip-link { position:absolute; left:8px; top:0; transform:translateY(-300%); background:#fff; color:#000; padding:8px 12px; z-index:99; }
+    .skip-link:focus { transform:none; top:8px; }
     .header-actions { display:flex; flex-wrap:wrap; gap:8px; }
     @media (max-width: 720px) {
       .topbar { display: none; }
@@ -494,16 +511,19 @@ function generatePageHtml(options) {
       .dir-table td { border:0; padding: 2px 0; }
     }
     @media (max-width: 720px) { .guide-cards { grid-template-columns: 1fr 1fr !important; gap: 8px; } .guide-cards .service-nav-card { padding: 12px !important; } .guide-cards .service-nav-card p { display: none; } .guide-cards .badge-pill { display: none; } }
+    [dir=rtl] .spec-table th, [dir=rtl] .spec-table td, [dir=rtl] .dir-table th, [dir=rtl] .dir-table td { text-align: right; }
+    [dir=rtl] .content-card ol, [dir=rtl] .content-card ul { padding-left: 0 !important; padding-right: 20px; }
+    .lang-note { font-size: .85rem; color: #475569; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; padding: 10px 14px; margin: 0 0 16px; }
     @media print { .topbar, .header, .footer, .toc, .dir-search { display:none !important; } .content-card { box-shadow:none; border:0; } }
   </style>
 </head>
 <body>
-  <a class="skip-link" href="#main-content">Skip to content</a>
+  <a class="skip-link" href="#main-content">${U.skip || 'Skip to content'}</a>
   <!-- Topbar -->
   <div class="topbar">
     <div class="wrap">
-      <span>✦ Official Government Link Aggregator & Preparation Framework</span>
-      <span>🔒 100% Client-Side Privacy — Zero Data Retention</span>
+      <span>${U.topbar1 || '✦ Official Government Link Aggregator & Preparation Framework'}</span>
+      <span>${U.topbar2 || '🔒 100% Client-Side Privacy — Zero Data Retention'}</span>
     </div>
   </div>
 
@@ -512,13 +532,13 @@ function generatePageHtml(options) {
     <div class="wrap headergrid">
       <a class="brand" href="${relRoot}">
         <span class="brandmark">✦</span>
-        <span>PassportReady<small>Check before you apply</small></span>
+        <span>PassportReady<small>${U.tagline || 'Check before you apply'}</small></span>
       </a>
       <div class="header-actions">
-        <a class="btn btn-outline" href="${relRoot}#checker">Readiness Checker</a>
-        <a class="btn btn-outline" href="${relRoot}passport/">Directory</a>
-        <a class="btn btn-outline" href="${relRoot}#guides">Guides</a>
-        <a class="btn btn-outline" href="${relRoot}#tools">Tools</a>
+        <a class="btn btn-outline" href="${relRoot}#checker">${navL[0]}</a>
+        <a class="btn btn-outline" href="${relRoot}passport/">${navL[1]}</a>
+        <a class="btn btn-outline" href="${relRoot}#guides">${navL[2]}</a>
+        <a class="btn btn-outline" href="${relRoot}#tools">${navL[3]}</a>
       </div>
     </div>
   </header>
@@ -534,23 +554,23 @@ function generatePageHtml(options) {
       <div>
         <a class="brand" href="${relRoot}" style="color:#fff">
           <span class="brandmark">✦</span>
-          <span>PassportReady<small style="color:#92a89e">Check before you apply</small></span>
+          <span>PassportReady<small style="color:#92a89e">${U.tagline || 'Check before you apply'}</small></span>
         </a>
         <p>
-          PassportReady is an independent preparation guide and is not affiliated with any government or passport-issuing authority. We do not issue passports, schedule official appointments, or collect passport numbers. Always verify final requirements and fees on official government portals.
+          ${U.footerDisclaimer || 'PassportReady is an independent preparation guide and is not affiliated with any government or passport-issuing authority. We do not issue passports, schedule official appointments, or collect passport numbers. Always verify final requirements and fees on official government portals.'}
         </p>
       </div>
       <div class="footerlinks">
-        <a href="${relRoot}#checker">Readiness Checker</a>
-        <a href="${relRoot}passport/">Country Directory</a>
-        <a href="${relRoot}#guides">Passport Guides</a>
-        <a href="${relRoot}#tools">Tools</a>
-        <a href="${relRoot}passport/avoid-scams/">Avoid Passport Scams</a>
-        <a href="${relRoot}about/">About Us</a>
-        <a href="${relRoot}methodology/">Methodology</a>
-        <a href="${relRoot}privacy/">Privacy Policy</a>
-        <a href="${relRoot}terms/">Terms of Service</a>
-        <a href="${relRoot}report/">📢 Report Fee / Rule Update</a>
+        <a href="${relRoot}#checker">${ftL[0]}</a>
+        <a href="${relRoot}passport/">${ftL[1]}</a>
+        <a href="${relRoot}#guides">${ftL[2]}</a>
+        <a href="${relRoot}#tools">${ftL[3]}</a>
+        <a href="${relRoot}passport/avoid-scams/">${ftL[4]}</a>
+        <a href="${relRoot}about/">${ftL[5]}</a>
+        <a href="${relRoot}methodology/">${ftL[6]}</a>
+        <a href="${relRoot}privacy/">${ftL[7]}</a>
+        <a href="${relRoot}terms/">${ftL[8]}</a>
+        <a href="${relRoot}report/">${ftL[9]}</a>
       </div>
     </div>
   </footer>
@@ -1099,6 +1119,7 @@ function main() {
       breadcrumbs: countryBreadcrumbs,
       contentHtml: buildCountryIndexContent(cData, countrySlug),
       jsonLdData: countryJsonLd,
+      alternates: altsFor(iso2, `/passport/${countrySlug}/`),
       depth: 2
     });
 
@@ -1191,6 +1212,7 @@ function main() {
         breadcrumbs: serviceBreadcrumbs,
         contentHtml: buildServicePageContent(cData, serviceKey, sData, countrySlug, serviceSlug),
         jsonLdData: serviceJsonLd,
+        alternates: altsFor(iso2, `/passport/${countrySlug}/${serviceSlug}/`),
         depth: 3
       });
 
@@ -1200,6 +1222,7 @@ function main() {
     }
   }
 
+  require('./generate-localized-pages').run({ generatePageHtml, escapeHtml, fmtMoney, humanize, feeStats, countryRules, siteConfig, COUNTRY_SLUGS, SERVICE_METADATA, ROOT_DIR }, generatedUrls);
   console.log(`✓ Generated ${Object.keys(countryRules).length} country pages and ${totalServicePages} service pages!`);
   
   // Write generated manifest for testing & sitemap building
@@ -1216,6 +1239,7 @@ if (require.main === module) {
 }
 
 module.exports = {
+  generatePageHtml, escapeHtml, fmtMoney, humanize, feeStats, publicNoteText, countryRules, siteConfig,
   main,
   COUNTRY_SLUGS,
   SERVICE_METADATA
