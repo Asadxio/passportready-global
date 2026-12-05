@@ -181,3 +181,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## 2026-12-05
 - Added review_pending packs for Chile, Ecuador, Kuwait, Bahrain, Algeria (68 total). All fees unverified; official sites were blocked, so some rules come from consular pages. Tunisia not added (no official source readable). Beta notice updated to 68.
+- Added Bhutan (69 packs). Jordan (renewal only), Myanmar (one embassy page), Morocco, Qatar, Peru skipped: official sources unreadable.

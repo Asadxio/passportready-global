@@ -358,11 +358,13 @@ window.PASSPORT_COUNTRIES = [
     "official_name": "Kingdom of Bhutan",
     "authority_url": "https://www.mfa.gov.bt/?p=8707",
     "authority_label": "Ministry of Foreign Affairs, Bhutan (Passport services)",
-    "portal_status": "official_portal_linked_rules_not_fully_audited",
+    "portal_status": "partially_verified",
     "last_source_reviewed": "2026-11-28",
     "notes": "ISO 3166-1 entry; this code list can include territories and special areas that may not issue their own sovereign passports.",
     "search_terms": [],
-    "link_checked": false
+    "link_checked": false,
+    "fees_total": 5,
+    "fees_confirmed": 0
   },
   {
     "name": "Bolivia",
@@ -1643,7 +1645,9 @@ window.PASSPORT_COUNTRIES = [
     "last_source_reviewed": "2026-11-28",
     "notes": "ISO 3166-1 entry; this code list can include territories and special areas that may not issue their own sovereign passports.",
     "search_terms": [],
-    "link_checked": false
+    "link_checked": false,
+    "fees_total": 8,
+    "fees_confirmed": 0
   },
   {
     "name": "Kazakhstan",

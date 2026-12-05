@@ -119,6 +119,7 @@ const COUNTRY_SLUGS = {
   KW: 'kuwait',
   BH: 'bahrain',
   DZ: 'algeria',
+  BT: 'bhutan',
   NG: 'nigeria',
   IT: 'italy',
   IE: 'ireland',

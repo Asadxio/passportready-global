@@ -31595,5 +31595,394 @@
       "Consular rules and fees are mission-specific (USD figures and extra documents such as US legal presence proof and blood-type card apply to the Washington mission only). Other posts differ; the Pontoise form page gives a different photo size (35x45 mm).",
       "Not used as sources: press reports (algerie360, tsa-algerie) about the June 2026 online renewal for the Paris consulate; no official page read confirming eligibility, fees or documents."
     ]
+  },
+  "BT": {
+    "country_code": "BT",
+    "country_name": "Bhutan",
+    "authority_name": "Passport Office, Ministry of Foreign Affairs and External Trade (online via G2C, citizenservices.gov.bt); Royal Bhutanese missions abroad",
+    "official_portal_url": "https://www.citizenservices.gov.bt",
+    "rule_pack_status": "review_pending",
+    "last_reviewed": "2026-12-05",
+    "reviewed_by": "Automated research draft - pending human review",
+    "jurisdictions": [
+      {
+        "name": "Domestic (G2C online; Passport Office, Changangkha, for emergencies / inability to use online)",
+        "application_channel": "domestic",
+        "source_url": "https://www.mfa.gov.bt/?p=8707"
+      },
+      {
+        "name": "Overseas (Royal Bhutanese missions / Consulate General New York, issuance by Passport Division Thimphu)",
+        "application_channel": "consular",
+        "source_url": "https://mfa.gov.bt/cgbny/?p=947"
+      }
+    ],
+    "age_bands": [
+      {
+        "label": "Minor (under 18)",
+        "min_age": 0,
+        "max_age": 17,
+        "age_basis_source": "https://www.mfa.gov.bt/?p=8707"
+      },
+      {
+        "label": "Adult (18 and over, as modelled)",
+        "min_age": 18,
+        "max_age": null,
+        "age_basis_source": "https://www.mfa.gov.bt/?p=8707"
+      }
+    ],
+    "services": {
+      "first_passport": {
+        "availability_status": "available",
+        "eligibility": [
+          {
+            "rule": "All Bhutanese citizens are eligible to apply for a passport. No other eligibility criteria stated on the page read.",
+            "source_url": "https://www.mfa.gov.bt/?p=8707",
+            "last_reviewed": "2026-12-05"
+          },
+          {
+            "rule": "Online application through G2C is the default; in-person/offline at the Passport Office only in an emergency or when the applicant cannot use the online system.",
+            "source_url": "https://www.mfa.gov.bt/?p=8707",
+            "last_reviewed": "2026-12-05"
+          },
+          {
+            "rule": "Minors: children aged 10 and above may sign their own form; for under 10 a parent or legal guardian signs. If only one parent has sole custody, that parent applies with legal proof of custody.",
+            "source_url": "https://www.mfa.gov.bt/faqs/",
+            "last_reviewed": "2026-12-05"
+          }
+        ],
+        "steps": [
+          {
+            "step": "Apply online via G2C (citizenservices.gov.bt) with signature (Application Signature form), photograph and a valid online Security Clearance Certificate where required.",
+            "source_url": "https://www.mfa.gov.bt/?p=8707"
+          },
+          {
+            "step": "Pay the fee and wait for the SMS from G2C that the passport is ready for collection.",
+            "source_url": "https://www.mfa.gov.bt/?p=8707"
+          }
+        ],
+        "documents": [
+          {
+            "document_name": "Online application via G2C / completed application form",
+            "requiredness": "required",
+            "conditions": "Online default; paper form for in-person applications.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.mfa.gov.bt/?p=8707",
+            "last_reviewed": "2026-12-05"
+          },
+          {
+            "document_name": "Valid online Security Clearance Certificate",
+            "requiredness": "required",
+            "conditions": "Stated for ordinary passport in-person applications and on the Consulate General page; online-flow requirement not separately confirmed.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://mfa.gov.bt/cgbny/?p=947",
+            "last_reviewed": "2026-12-05"
+          },
+          {
+            "document_name": "Copy of valid citizenship identity card or identity document issued by the Ministry of Home and Cultural Affairs",
+            "requiredness": "required",
+            "conditions": "Stated on the Consulate General page; adult checklist not given in the FAQ.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Copy",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://mfa.gov.bt/cgbny/?p=947",
+            "last_reviewed": "2026-12-05"
+          },
+          {
+            "document_name": "Passport photograph (45 mm x 35 mm, colour, white background, in national dress)",
+            "requiredness": "required",
+            "conditions": "Face 70-80% of photo; taken within 6 months; children below 3 exempt from national dress; glued not stapled.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Printed photo or upload (not stated)",
+            "translation_or_legalisation": "Not applicable",
+            "source_url": "https://www.mfa.gov.bt/?p=8707",
+            "last_reviewed": "2026-12-05"
+          },
+          {
+            "document_name": "Parent's or legal guardian's citizenship ID or identity documents",
+            "requiredness": "conditional",
+            "conditions": "Minors under 18.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Copy",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.mfa.gov.bt/faqs/",
+            "last_reviewed": "2026-12-05"
+          },
+          {
+            "document_name": "Legal proof of custody",
+            "requiredness": "conditional",
+            "conditions": "Where only one parent has sole custody.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.mfa.gov.bt/faqs/",
+            "last_reviewed": "2026-12-05"
+          }
+        ],
+        "photo_rules": {
+          "captured_live": false,
+          "details": "Applicant-supplied: 45 mm x 35 mm, colour, national dress (children below 3 exempt), white background no border, face 70-80%, eyes open, forehead and ears visible, no flash reflection/tinted lenses/thick frames, taken within six months."
+        },
+        "fees": {
+          "currency": "BTN",
+          "fee_records": [
+            {
+              "currency": "BTN",
+              "amount": null,
+              "base_amount": null,
+              "emergency_surcharge": null,
+              "total_payable": null,
+              "applicant_category": "adult_new_ordinary",
+              "application_channel": "domestic_online_g2c",
+              "validity_period": "10_years",
+              "discount_eligibility": "Not confirmed.",
+              "applicable_conditions": "Page states 'Nu. 1,000' for new ordinary adult; currency not named on page; read via summarised fetch only so not verified. Validity (10 years) per FAQ, summarised fetch.",
+              "official_source_url": "https://www.mfa.gov.bt/?p=8707",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-05",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "BTN",
+              "amount": null,
+              "base_amount": null,
+              "emergency_surcharge": null,
+              "total_payable": null,
+              "applicant_category": "minor_new_ordinary",
+              "application_channel": "domestic_online_g2c",
+              "validity_period": "5_years",
+              "discount_eligibility": "Not confirmed.",
+              "applicable_conditions": "Page states 'Nu. 800' for children below 18; summarised fetch only. Validity (5 years) per FAQ, summarised fetch.",
+              "official_source_url": "https://www.mfa.gov.bt/?p=8707",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-05",
+              "verification_status": "unverified"
+            }
+          ]
+        },
+        "processing_times": {
+          "domestic_standard": "FAQ states issue within 3 days after all required documents are submitted online and fee paid (summarised fetch; not verified).",
+          "emergency": "Emergency passport same day per FAQ (summarised fetch; not verified)."
+        },
+        "sources": [
+          {
+            "url": "https://www.mfa.gov.bt/?p=8707",
+            "publisher": "Ministry of Foreign Affairs and External Trade, Bhutan (Passport Office / Mission and Consular Services)",
+            "page_title": "Passport services and related FAQs",
+            "checked_at": "2026-12-05",
+            "claims": [
+              "documents",
+              "photo_rules",
+              "fees",
+              "eligibility",
+              "steps"
+            ]
+          },
+          {
+            "url": "https://www.mfa.gov.bt/faqs/",
+            "publisher": "Ministry of Foreign Affairs and External Trade, Bhutan (Passport Office / Mission and Consular Services)",
+            "page_title": "Passport FAQs",
+            "checked_at": "2026-12-05",
+            "claims": [
+              "eligibility",
+              "processing_times",
+              "fees"
+            ]
+          },
+          {
+            "url": "https://mfa.gov.bt/cgbny/?p=947",
+            "publisher": "Ministry of Foreign Affairs and External Trade, Bhutan (Passport Office / Mission and Consular Services)",
+            "page_title": "Application for Passport/Travel Document (Consulate General NY)",
+            "checked_at": "2026-12-05",
+            "claims": [
+              "documents",
+              "photo_rules"
+            ]
+          }
+        ]
+      },
+      "renewal_reissue": {
+        "availability_status": "available",
+        "eligibility": [
+          {
+            "rule": "Replacement of expired or exhausted-page passport and of lost/damaged passport is listed with fees; document checklist for renewal not stated on the page.",
+            "source_url": "https://www.mfa.gov.bt/?p=8707",
+            "last_reviewed": "2026-12-05"
+          },
+          {
+            "rule": "Lost/stolen in Bhutan: police report with the new application. Abroad: report to local police and contact the Ministry or nearest Royal Bhutanese mission; passport cancelled; police report must accompany replacement application.",
+            "source_url": "https://www.mfa.gov.bt/faqs/",
+            "last_reviewed": "2026-12-05"
+          },
+          {
+            "rule": "Emergency passport (1 month validity) may be issued abroad to return to Bhutan and must be surrendered on arrival.",
+            "source_url": "https://www.mfa.gov.bt/faqs/",
+            "last_reviewed": "2026-12-05"
+          }
+        ],
+        "steps": [
+          {
+            "step": "Apply via G2C (or as directed by the mission abroad); for lost/stolen include the police report.",
+            "source_url": "https://www.mfa.gov.bt/faqs/"
+          }
+        ],
+        "documents": [
+          {
+            "document_name": "Police report",
+            "requiredness": "conditional",
+            "conditions": "Lost or stolen passport.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.mfa.gov.bt/faqs/",
+            "last_reviewed": "2026-12-05"
+          },
+          {
+            "document_name": "Damaged passport",
+            "requiredness": "conditional",
+            "conditions": "Damaged passport must be submitted.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.mfa.gov.bt/faqs/",
+            "last_reviewed": "2026-12-05"
+          },
+          {
+            "document_name": "Standard first-passport documents",
+            "requiredness": "conditional",
+            "conditions": "Renewal checklist not stated; assumed same as first passport is NOT confirmed.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.mfa.gov.bt/?p=8707",
+            "last_reviewed": "2026-12-05"
+          }
+        ],
+        "fees": {
+          "currency": "BTN",
+          "fee_records": [
+            {
+              "currency": "BTN",
+              "amount": null,
+              "base_amount": null,
+              "emergency_surcharge": null,
+              "total_payable": null,
+              "applicant_category": "replacement_expired_or_exhausted_pages",
+              "application_channel": "domestic_online_g2c",
+              "validity_period": "not_stated",
+              "discount_eligibility": "Not confirmed.",
+              "applicable_conditions": "Page states 'Nu. 1,000'; summarised fetch only.",
+              "official_source_url": "https://www.mfa.gov.bt/?p=8707",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-05",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "BTN",
+              "amount": null,
+              "base_amount": null,
+              "emergency_surcharge": null,
+              "total_payable": null,
+              "applicant_category": "replacement_lost_or_damaged",
+              "application_channel": "domestic_online_g2c",
+              "validity_period": "not_stated",
+              "discount_eligibility": "Not confirmed.",
+              "applicable_conditions": "Page states 'Nu. 5,000'; FAQ describes a Nu 5,000 fine plus new-issuance fee for lost passport; the two are not reconciled; summarised fetch only.",
+              "official_source_url": "https://www.mfa.gov.bt/?p=8707",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-05",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "USD",
+              "amount": null,
+              "base_amount": null,
+              "emergency_surcharge": null,
+              "total_payable": null,
+              "applicant_category": "emergency_passport_abroad",
+              "application_channel": "consular",
+              "validity_period": "1_month",
+              "discount_eligibility": "Not confirmed.",
+              "applicable_conditions": "Consulate General page states USD 20 (lost/stolen/damaged and newborn); summarised fetch only.",
+              "official_source_url": "https://mfa.gov.bt/cgbny/?p=947",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-05",
+              "verification_status": "unverified"
+            }
+          ]
+        },
+        "sources": [
+          {
+            "url": "https://www.mfa.gov.bt/?p=8707",
+            "publisher": "Ministry of Foreign Affairs and External Trade, Bhutan (Passport Office / Mission and Consular Services)",
+            "page_title": "Passport services and related FAQs",
+            "checked_at": "2026-12-05",
+            "claims": [
+              "fees",
+              "eligibility"
+            ]
+          },
+          {
+            "url": "https://www.mfa.gov.bt/faqs/",
+            "publisher": "Ministry of Foreign Affairs and External Trade, Bhutan (Passport Office / Mission and Consular Services)",
+            "page_title": "Passport FAQs",
+            "checked_at": "2026-12-05",
+            "claims": [
+              "eligibility",
+              "steps"
+            ]
+          },
+          {
+            "url": "https://mfa.gov.bt/cgbny/?p=947",
+            "publisher": "Ministry of Foreign Affairs and External Trade, Bhutan (Passport Office / Mission and Consular Services)",
+            "page_title": "Application for Passport/Travel Document (Consulate General NY)",
+            "checked_at": "2026-12-05",
+            "claims": [
+              "fees",
+              "documents"
+            ]
+          }
+        ]
+      }
+    },
+    "sources": [
+      {
+        "url": "https://www.mfa.gov.bt/?p=8707",
+        "publisher": "Ministry of Foreign Affairs and External Trade, Bhutan (Passport Office / Mission and Consular Services)",
+        "page_title": "Passport services and related FAQs",
+        "checked_at": "2026-12-05"
+      },
+      {
+        "url": "https://www.mfa.gov.bt/faqs/",
+        "publisher": "Ministry of Foreign Affairs and External Trade, Bhutan (Passport Office / Mission and Consular Services)",
+        "page_title": "Passport FAQs",
+        "checked_at": "2026-12-05"
+      },
+      {
+        "url": "https://mfa.gov.bt/cgbny/?p=947",
+        "publisher": "Ministry of Foreign Affairs and External Trade, Bhutan (Passport Office / Mission and Consular Services)",
+        "page_title": "Application for Passport/Travel Document",
+        "checked_at": "2026-12-05"
+      }
+    ],
+    "trusted_domains": [
+      "mfa.gov.bt",
+      "gov.bt",
+      "citizenservices.gov.bt",
+      "doi.gov.bt"
+    ],
+    "fee_review_notes": [
+      "All fees read via summarised fetch of mfa.gov.bt pages; none verified; amount fields null. Stated figures (in conditions text): adult Nu 1,000; minor Nu 800; replacement expired Nu 1,000; lost/damaged Nu 5,000; emergency USD 20.",
+      "G2C portal and Department of Immigration pages not directly readable (proxy blocked); no effective dates stated.",
+      "Renewal checklist, adult document list and validity not confirmed from the page itself; FAQ validity (10y adult, 5y minor) is from a summarised read."
+    ]
   }
 }

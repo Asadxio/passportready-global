@@ -1198,5 +1198,20 @@
     "loc": "/passport/algeria/renewal/",
     "priority": "0.7",
     "changefreq": "monthly"
+  },
+  {
+    "loc": "/passport/bhutan/",
+    "priority": "0.8",
+    "changefreq": "weekly"
+  },
+  {
+    "loc": "/passport/bhutan/fresh/",
+    "priority": "0.7",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/passport/bhutan/renewal/",
+    "priority": "0.7",
+    "changefreq": "monthly"
   }
 ]
