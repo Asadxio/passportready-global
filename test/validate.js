@@ -716,7 +716,7 @@ runTest('index.html applies cache-busting query strings (?v=...) to all local sc
   // Stylesheet check
   const styleMatch = html.match(/<link\s+rel="stylesheet"\s+href="([^"]+)"/);
   assert(styleMatch, 'Stylesheet link must exist');
-  assert(/(20261020_01|20261124_01|20261126_01|20261128_01|20261202_01)/.test(styleMatch[1]), `Stylesheet href must contain valid cache-buster (got ${styleMatch[1]})`);
+  assert(/(20261020_01|20261124_01|20261126_01|20261128_01|20261202_01|20261206_01)/.test(styleMatch[1]), `Stylesheet href must contain valid cache-buster (got ${styleMatch[1]})`);
   
   // Scripts check
   const scriptTags = html.match(/<script\s+src="([^"]+)"/g) || [];
@@ -724,7 +724,7 @@ runTest('index.html applies cache-busting query strings (?v=...) to all local sc
   scriptTags.forEach(tag => {
     const srcMatch = tag.match(/src="([^"]+)"/);
     if (srcMatch && !srcMatch[1].startsWith('http')) {
-      assert(/(20261020_01|20261124_01|20261126_01|20261128_01|20261202_01)/.test(srcMatch[1]), `Local script ${srcMatch[1]} must contain valid cache-busting query string`);
+      assert(/(20261020_01|20261124_01|20261126_01|20261128_01|20261202_01|20261206_01)/.test(srcMatch[1]), `Local script ${srcMatch[1]} must contain valid cache-busting query string`);
     }
   });
 });
@@ -5443,7 +5443,7 @@ runTest('Phase 1 Audit: Legal Pages, Field Leakage Isolation, Score Integrity, D
   assert(!indexHtml.includes('under 16 / 18'), 'index.html must not use ambiguous "under 16 / 18" age label');
 
   // 1.3 Readiness score integrity & hero preview watermark
-  assert(indexHtml.includes('demo-watermark-banner'), 'Hero preview card must include prominent demo watermark banner');
+  assert(!/85% Ready/.test(indexHtml.split('<!-- Features')[0]), 'Hero must not show a fake readiness score');
   assert(indexHtml.includes('id="resDocCheckedMetric"'), 'Results card must include Documents Checked metric');
 
   // Rules engine unconfirmed proof reduction test

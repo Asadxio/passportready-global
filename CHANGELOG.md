@@ -188,3 +188,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - English guide pages for localized countries now show a visible language switch (Hindi / Español / العربية).
 - Added Slovakia, Slovenia, Uruguay, Estonia (73 packs; all fees unverified, EE renewal is an honest stub). Lithuania and Costa Rica skipped: official sources unreadable. Beta notice now 73.
 - Added French (FR BE SN CM), Portuguese (BR PT) and German (DE AT) localized guide pages: 26 more pages (82 localized total). Machine-drafted; native review recommended.
+
+## 2026-12-06 (first view)
+- Homepage first view reworked: outcome-focused headline, country search as the main action, popular-country chips, "what you get" card replaces the fake 85% demo score, shorter beta notice (no stale count), compact mobile header/banner, nav no longer overflows at 1000-1280px. Cache-buster 20261206_01.
