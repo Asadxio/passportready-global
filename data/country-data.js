@@ -39,11 +39,13 @@ window.PASSPORT_COUNTRIES = [
     "official_name": "People's Democratic Republic of Algeria",
     "authority_url": "https://interieur.gov.dz/accueil_fr/passeport-biometrique/",
     "authority_label": "Ministère de l'Intérieur, des Collectivités locales et de l'Aménagement du territoire",
-    "portal_status": "official_portal_linked_rules_not_fully_audited",
+    "portal_status": "partially_verified",
     "last_source_reviewed": "2026-11-28",
     "notes": "ISO 3166-1 entry; this code list can include territories and special areas that may not issue their own sovereign passports.",
     "search_terms": [],
-    "link_checked": false
+    "link_checked": false,
+    "fees_total": 7,
+    "fees_confirmed": 0
   },
   {
     "name": "American Samoa",
@@ -239,11 +241,13 @@ window.PASSPORT_COUNTRIES = [
     "official_name": "Kingdom of Bahrain",
     "authority_url": "https://bahrain.bh/wps/portal/en/BNP/HereInBahrain/NationalIdentificationAndVisas",
     "authority_label": "Nationality, Passports and Residence Affairs (NPRA)",
-    "portal_status": "official_portal_linked_rules_not_fully_audited",
+    "portal_status": "partially_verified",
     "last_source_reviewed": "2026-11-28",
     "notes": "ISO 3166-1 entry; this code list can include territories and special areas that may not issue their own sovereign passports.",
     "search_terms": [],
-    "link_checked": false
+    "link_checked": false,
+    "fees_total": 11,
+    "fees_confirmed": 0
   },
   {
     "name": "Bangladesh",
@@ -642,11 +646,13 @@ window.PASSPORT_COUNTRIES = [
     "official_name": "Republic of Chile",
     "authority_url": "https://www.chileatiende.gob.cl/fichas/3445-pasaporte",
     "authority_label": "Servicio de Registro Civil e Identificación",
-    "portal_status": "official_portal_linked_rules_not_fully_audited",
+    "portal_status": "partially_verified",
     "last_source_reviewed": "2026-11-28",
     "notes": "ISO 3166-1 entry; this code list can include territories and special areas that may not issue their own sovereign passports.",
     "search_terms": [],
-    "link_checked": false
+    "link_checked": false,
+    "fees_total": 5,
+    "fees_confirmed": 0
   },
   {
     "name": "China",
@@ -924,11 +930,13 @@ window.PASSPORT_COUNTRIES = [
     "official_name": "Republic of Ecuador",
     "authority_url": "https://www.gob.ec/dgrcic/tramites/emision-pasaporte-ordinario-primera-vez-renovacion-mayores-18-anos",
     "authority_label": "Dirección General de Registro Civil, Identificación y Cedulación (DIGERCIC)",
-    "portal_status": "official_portal_linked_rules_not_fully_audited",
+    "portal_status": "partially_verified",
     "last_source_reviewed": "2026-11-28",
     "notes": "ISO 3166-1 entry; this code list can include territories and special areas that may not issue their own sovereign passports.",
     "search_terms": [],
-    "link_checked": false
+    "link_checked": false,
+    "fees_total": 4,
+    "fees_confirmed": 0
   },
   {
     "name": "Egypt",
@@ -1688,11 +1696,13 @@ window.PASSPORT_COUNTRIES = [
     "official_name": "State of Kuwait",
     "authority_url": "https://www.e.gov.kw/sites/kgoenglish/Pages/Services/MOI/ApplyforPassport.aspx",
     "authority_label": "Ministry of Interior (Kuwait)",
-    "portal_status": "official_portal_linked_rules_not_fully_audited",
+    "portal_status": "partially_verified",
     "last_source_reviewed": "2026-11-28",
     "notes": "ISO 3166-1 entry; this code list can include territories and special areas that may not issue their own sovereign passports.",
     "search_terms": [],
-    "link_checked": false
+    "link_checked": false,
+    "fees_total": 7,
+    "fees_confirmed": 0
   },
   {
     "name": "Kyrgyzstan",

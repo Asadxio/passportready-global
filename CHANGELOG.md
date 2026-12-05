@@ -178,3 +178,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Honest wording on static pages (no "verified" claim where fees are unconfirmed). New data/guide-slugs.js is generated with the pages. Cache version 20261202_01.
 - 2026-12-02 (2): added /passport/avoid-scams/ (how to spot fake passport sites, FAQ schema), linked from homepage footer, directory and all generated page footers; included in sitemap. Measured payload: gzip total ~350 KB for all JS/data, so no lazy-loading change needed.
 - 2026-12-04: added review_pending packs for Switzerland, Czechia, Bulgaria, Croatia, Hungary, Romania. All their fees are shown as "Not confirmed" (fee pages were only readable through summaries). 63 guides total.
+
+## 2026-12-05
+- Added review_pending packs for Chile, Ecuador, Kuwait, Bahrain, Algeria (68 total). All fees unverified; official sites were blocked, so some rules come from consular pages. Tunisia not added (no official source readable). Beta notice updated to 68.

@@ -28755,5 +28755,2845 @@
       "Fees for applications through Romanian embassies and consulates are not given; the page says they follow Law 198/2008 on consular services and gives no amounts, so no consular fee is included.",
       "Not found on the pages read: photo size specifications, the lost or stolen passport procedure, and a separate renewal procedure. The pack is kept as review pending."
     ]
+  },
+  "CL": {
+    "country_code": "CL",
+    "country_name": "Chile",
+    "authority_name": "Servicio de Registro Civil e Identificacion (domestic) and Chilean consulates, Ministerio de Relaciones Exteriores (abroad)",
+    "official_portal_url": "https://www.chileatiende.gob.cl/fichas/3445-pasaporte",
+    "rule_pack_status": "review_pending",
+    "last_reviewed": "2026-12-04",
+    "reviewed_by": "Automated research draft - pending human review",
+    "jurisdictions": [
+      {
+        "name": "Domestic (Registro Civil offices in Chile)",
+        "application_channel": "domestic",
+        "source_url": "https://www.chileatiende.gob.cl/fichas/3445/1/pdf"
+      },
+      {
+        "name": "Overseas (Chilean consulates)",
+        "application_channel": "consular",
+        "source_url": "https://www.chile.gob.cl/madrid/otorgamiento-de-documentos-de-identidad"
+      }
+    ],
+    "age_bands": [
+      {
+        "label": "Minor (under 18)",
+        "min_age": 0,
+        "max_age": 17,
+        "age_basis_source": "https://www.chile.gob.cl/madrid/otorgamiento-de-documentos-de-identidad"
+      },
+      {
+        "label": "Adult (18 and over, as modelled)",
+        "min_age": 18,
+        "max_age": null,
+        "age_basis_source": "https://www.chile.gob.cl/madrid/otorgamiento-de-documentos-de-identidad"
+      }
+    ],
+    "services": {
+      "first_passport": {
+        "availability_status": "available",
+        "eligibility": [
+          {
+            "rule": "Passport is issued by the Servicio de Registro Civil e Identificacion (SRCel) to Chilean persons. A valid cedula de identidad in good condition is required; if you have no cedula, give your RUN and request cedula and passport together.",
+            "source_url": "https://www.chileatiende.gob.cl/fichas/3445/1/pdf",
+            "last_reviewed": "2026-12-04"
+          },
+          {
+            "rule": "Passport validity is 10 years. Some countries require at least six months validity at travel.",
+            "source_url": "https://www.chileatiende.gob.cl/fichas/3445/1/pdf",
+            "last_reviewed": "2026-12-04"
+          },
+          {
+            "rule": "Travel to Argentina, Bolivia, Brasil, Colombia, Ecuador, Paraguay, Peru or Uruguay is possible with a valid cedula in good condition (per ChileAtiende).",
+            "source_url": "https://www.chileatiende.gob.cl/fichas/3445/1/pdf",
+            "last_reviewed": "2026-12-04"
+          },
+          {
+            "rule": "Consular channel, minors under 18: both parents attend, or a recent apostilled notarial authorisation from the absent parent, or a recent Chilean custody ruling or Chilean birth certificate showing parental authority (Madrid page). Foreign custody rulings are not accepted unless recognised in Chile via exequatur. Pickup of a minor's document by the Chilean-national parent (Vancouver page).",
+            "source_url": "https://www.chile.gob.cl/madrid/otorgamiento-de-documentos-de-identidad",
+            "last_reviewed": "2026-12-04"
+          },
+          {
+            "rule": "Minors: ChileAtiende says specific requirements exist for collecting a minor's passport but the page read does not detail them. Not confirmed for the domestic channel.",
+            "source_url": "https://www.chileatiende.gob.cl/fichas/3445/1/pdf",
+            "last_reviewed": "2026-12-04"
+          }
+        ],
+        "steps": [
+          {
+            "step": "Domestic: book an appointment on the Registro Civil website (requires ClaveUnica; request it if you do not have one). Each family member needs a separate appointment.",
+            "source_url": "https://www.chileatiende.gob.cl/fichas/3445/1/pdf"
+          },
+          {
+            "step": "Domestic: attend the Registro Civil office where you booked to obtain or renew the document. Phone 600 370 2000.",
+            "source_url": "https://www.chileatiende.gob.cl/fichas/3445/1/pdf"
+          },
+          {
+            "step": "Consular: book an appointment with your consulate (e.g. Madrid online scheduling; bring proof of address). Madrid page: documents are issued in Chile and collected about 8 to 12 weeks after the appointment; Vancouver page: about 3 weeks.",
+            "source_url": "https://www.chile.gob.cl/madrid/otorgamiento-de-documentos-de-identidad"
+          },
+          {
+            "step": "Consular: collect in person with receipt and ID; check the document is activated. Vancouver: collect within six months or the document is destroyed and fees paid again.",
+            "source_url": "https://www.chile.gob.cl/chile/blog/vancouver/vancouver/requisitos-para-solicitar-pasaporte-y-cedula-de-identidad"
+          }
+        ],
+        "documents": [
+          {
+            "document_name": "Valid Chilean cedula de identidad in good condition",
+            "requiredness": "required",
+            "conditions": "If none, request cedula and passport together by giving your RUN (domestic). Madrid page: an expired ID card must be renewed before the passport.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.chileatiende.gob.cl/fichas/3445/1/pdf",
+            "last_reviewed": "2026-12-04"
+          },
+          {
+            "document_name": "Proof of address (empadronamiento or utility bill in your name)",
+            "requiredness": "conditional",
+            "conditions": "Consular channel, Madrid consulate only as read.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.chile.gob.cl/madrid/otorgamiento-de-documentos-de-identidad",
+            "last_reviewed": "2026-12-04"
+          },
+          {
+            "document_name": "Parental authorisation / custody documents for minors",
+            "requiredness": "conditional",
+            "conditions": "Consular channel, minors under 18; see eligibility. Notarised authorisations from a parent in Chile must be legalised by Relaciones Exteriores and Justicia (Vancouver); Madrid asks for an apostilled recent notarial authorisation.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original (scans and faxes not accepted per Vancouver page)",
+            "translation_or_legalisation": "Apostille or legalisation required as described",
+            "source_url": "https://www.chile.gob.cl/madrid/otorgamiento-de-documentos-de-identidad",
+            "last_reviewed": "2026-12-04"
+          },
+          {
+            "document_name": "Photo",
+            "requiredness": "unknown",
+            "conditions": "Madrid page says no photo is needed; Vancouver page says the document photo is taken at the consulate and one extra photo is brought for the file. Domestic photo rules not stated on the page read.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.chile.gob.cl/chile/blog/vancouver/vancouver/requisitos-para-solicitar-pasaporte-y-cedula-de-identidad",
+            "last_reviewed": "2026-12-04"
+          }
+        ],
+        "photo_rules": {
+          "captured_live": true,
+          "details": "Consular pages read say the photo is taken at the consulate (Madrid: no photo needed; Vancouver: one photo for the consulate file). Domestic photo rules not read."
+        },
+        "fees": {
+          "currency": "CLP",
+          "fee_records": [
+            {
+              "currency": "CLP",
+              "amount": 69660,
+              "base_amount": 69660,
+              "emergency_surcharge": null,
+              "total_payable": 69660,
+              "applicant_category": "adult_standard_48_pages",
+              "application_channel": "domestic_registro_civil",
+              "validity_period": "10_years",
+              "discount_eligibility": "Not stated on page read.",
+              "applicable_conditions": "Figure '48 paginas: $69.660' as given by a summarising fetch of the ChileAtiende PDF; not read directly. Minor-specific fees not stated.",
+              "official_source_url": "https://www.chileatiende.gob.cl/fichas/3445/1/pdf",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-04",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "EUR",
+              "amount": 91,
+              "base_amount": 91,
+              "emergency_surcharge": null,
+              "total_payable": 91,
+              "applicant_category": "adult_32_pages",
+              "application_channel": "consular_madrid",
+              "validity_period": "not_stated",
+              "discount_eligibility": "Not stated on page read.",
+              "applicable_conditions": "Approximate; varies with exchange rate; paid by bank card at the consulate. Summarised fetch only. The 64-page booklet is EUR 92 per the same page.",
+              "official_source_url": "https://www.chile.gob.cl/madrid/otorgamiento-de-documentos-de-identidad",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-04",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "USD",
+              "amount": 113,
+              "base_amount": 113,
+              "emergency_surcharge": null,
+              "total_payable": 113,
+              "applicant_category": "adult_standard",
+              "application_channel": "consular_vancouver",
+              "validity_period": "not_stated",
+              "discount_eligibility": "Not stated on page read.",
+              "applicable_conditions": "Passport US$113 (cedula US$12). Summarised fetch only; page shows no date.",
+              "official_source_url": "https://www.chile.gob.cl/chile/blog/vancouver/vancouver/requisitos-para-solicitar-pasaporte-y-cedula-de-identidad",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-04",
+              "verification_status": "unverified"
+            }
+          ]
+        },
+        "processing_times": {
+          "domestic_standard": "Not stated on page read.",
+          "consular_madrid": "About 8 to 12 weeks after appointment (documents issued in Chile).",
+          "consular_vancouver": "About 3 weeks."
+        },
+        "sources": [
+          {
+            "url": "https://www.chileatiende.gob.cl/fichas/3445/1/pdf",
+            "publisher": "ChileAtiende / Servicio de Registro Civil e Identificacion",
+            "page_title": "Pasaporte (ChileAtiende ficha 3445, updated 13 Jan 2025)",
+            "checked_at": "2026-12-04",
+            "claims": [
+              "eligibility",
+              "steps",
+              "fees",
+              "lost_stolen"
+            ]
+          },
+          {
+            "url": "https://www.chile.gob.cl/madrid/otorgamiento-de-documentos-de-identidad",
+            "publisher": "Chile en el Exterior, Consulado General de Chile en Madrid",
+            "page_title": "Otorgamiento de documentos de identidad",
+            "checked_at": "2026-12-04",
+            "claims": [
+              "consular",
+              "fees",
+              "minors",
+              "lost_stolen"
+            ]
+          },
+          {
+            "url": "https://www.chile.gob.cl/chile/blog/vancouver/vancouver/requisitos-para-solicitar-pasaporte-y-cedula-de-identidad",
+            "publisher": "Chile en el Exterior, Consulado de Chile en Vancouver",
+            "page_title": "Requisitos para solicitar pasaporte y cedula de identidad",
+            "checked_at": "2026-12-04",
+            "claims": [
+              "consular",
+              "fees",
+              "minors",
+              "lost_stolen"
+            ]
+          }
+        ]
+      },
+      "renewal_reissue": {
+        "availability_status": "available",
+        "eligibility": [
+          {
+            "rule": "Renewal follows the same domestic process as first issuance (appointment, ClaveUnica, in-person at the Registro Civil). A valid cedula is required. Renewal-specific eligibility (e.g. how early before expiry) is not stated on the pages read.",
+            "source_url": "https://www.chileatiende.gob.cl/fichas/3445/1/pdf",
+            "last_reviewed": "2026-12-04"
+          },
+          {
+            "rule": "Consular channel: if the ID card has expired it must be renewed before the passport (Madrid).",
+            "source_url": "https://www.chile.gob.cl/madrid/otorgamiento-de-documentos-de-identidad",
+            "last_reviewed": "2026-12-04"
+          }
+        ],
+        "steps": [
+          {
+            "step": "Book an appointment and attend as for a first passport; for consulates follow the consulate's appointment process.",
+            "source_url": "https://www.chileatiende.gob.cl/fichas/3445/1/pdf"
+          }
+        ],
+        "documents": [
+          {
+            "document_name": "Valid Chilean cedula de identidad",
+            "requiredness": "required",
+            "conditions": "As for first passport.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.chileatiende.gob.cl/fichas/3445/1/pdf",
+            "last_reviewed": "2026-12-04"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.chileatiende.gob.cl/fichas/3445/1/pdf",
+            "publisher": "ChileAtiende / Servicio de Registro Civil e Identificacion",
+            "page_title": "Pasaporte (ChileAtiende ficha 3445, updated 13 Jan 2025)",
+            "checked_at": "2026-12-04",
+            "claims": [
+              "eligibility",
+              "steps",
+              "fees",
+              "lost_stolen"
+            ]
+          },
+          {
+            "url": "https://www.chile.gob.cl/madrid/otorgamiento-de-documentos-de-identidad",
+            "publisher": "Chile en el Exterior, Consulado General de Chile en Madrid",
+            "page_title": "Otorgamiento de documentos de identidad",
+            "checked_at": "2026-12-04",
+            "claims": [
+              "consular",
+              "fees",
+              "minors",
+              "lost_stolen"
+            ]
+          }
+        ]
+      },
+      "lost_stolen_damaged": {
+        "availability_status": "available",
+        "eligibility": [
+          {
+            "rule": "Lost or stolen passport (in Chile): must be blocked in person at any Registro Civil office; the block is permanent and free. For persons abroad the page refers to a separate procedure not described.",
+            "source_url": "https://www.chileatiende.gob.cl/fichas/3445/1/pdf",
+            "last_reviewed": "2026-12-04"
+          },
+          {
+            "rule": "Abroad: lost or stolen passport and cedula require a copy of the police report (or police letter) and proof of identity (old Chilean cedula or passport, or birth certificate); wait for the consulate to offer an appointment (Vancouver).",
+            "source_url": "https://www.chile.gob.cl/chile/blog/vancouver/vancouver/requisitos-para-solicitar-pasaporte-y-cedula-de-identidad",
+            "last_reviewed": "2026-12-04"
+          },
+          {
+            "rule": "Madrid consulate: for return travel to Chile after loss or theft, a salvoconducto (travel document valid only for returning to Chile) is issued walk-in Mon-Fri 9:00-14:00 within 10 days before the trip; bring police report and a colour passport-style photo; about EUR 10.",
+            "source_url": "https://www.chile.gob.cl/madrid/otorgamiento-de-documentos-de-identidad",
+            "last_reviewed": "2026-12-04"
+          },
+          {
+            "rule": "Damaged passport: not mentioned on the pages read.",
+            "source_url": "https://www.chileatiende.gob.cl/fichas/3445/1/pdf",
+            "last_reviewed": "2026-12-04"
+          }
+        ],
+        "steps": [
+          {
+            "step": "In Chile: block the lost or stolen passport in person at any Registro Civil office.",
+            "source_url": "https://www.chileatiende.gob.cl/fichas/3445/1/pdf"
+          },
+          {
+            "step": "Abroad: provide the police report and ID proof to the consulate and await an appointment; or request the return-only travel document where offered.",
+            "source_url": "https://www.chile.gob.cl/chile/blog/vancouver/vancouver/requisitos-para-solicitar-pasaporte-y-cedula-de-identidad"
+          }
+        ],
+        "documents": [
+          {
+            "document_name": "Police report or police letter",
+            "requiredness": "conditional",
+            "conditions": "Lost or stolen abroad (consular).",
+            "accepted_alternatives": [],
+            "original_or_copy": "Copy",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.chile.gob.cl/chile/blog/vancouver/vancouver/requisitos-para-solicitar-pasaporte-y-cedula-de-identidad",
+            "last_reviewed": "2026-12-04"
+          },
+          {
+            "document_name": "Proof of identity (old Chilean cedula or passport, or birth certificate)",
+            "requiredness": "conditional",
+            "conditions": "Lost or stolen abroad (Vancouver).",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.chile.gob.cl/chile/blog/vancouver/vancouver/requisitos-para-solicitar-pasaporte-y-cedula-de-identidad",
+            "last_reviewed": "2026-12-04"
+          },
+          {
+            "document_name": "Colour passport-style photo",
+            "requiredness": "conditional",
+            "conditions": "Madrid salvoconducto only.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.chile.gob.cl/madrid/otorgamiento-de-documentos-de-identidad",
+            "last_reviewed": "2026-12-04"
+          }
+        ],
+        "fees": {
+          "currency": "CLP",
+          "fee_records": [
+            {
+              "currency": "CLP",
+              "amount": 0,
+              "base_amount": 0,
+              "emergency_surcharge": null,
+              "total_payable": 0,
+              "applicant_category": "passport_block_lost_stolen",
+              "application_channel": "domestic_registro_civil",
+              "validity_period": "not_applicable",
+              "discount_eligibility": "Not stated on page read.",
+              "applicable_conditions": "ChileAtiende says the permanent block of a lost or stolen passport has no cost (summarised fetch).",
+              "official_source_url": "https://www.chileatiende.gob.cl/fichas/3445/1/pdf",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-04",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "EUR",
+              "amount": 10,
+              "base_amount": 10,
+              "emergency_surcharge": null,
+              "total_payable": 10,
+              "applicant_category": "return_travel_document_salvoconducto",
+              "application_channel": "consular_madrid",
+              "validity_period": "return_to_chile_only",
+              "discount_eligibility": "Not stated on page read.",
+              "applicable_conditions": "Approximate ('about EUR 10'); summarised fetch.",
+              "official_source_url": "https://www.chile.gob.cl/madrid/otorgamiento-de-documentos-de-identidad",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-04",
+              "verification_status": "unverified"
+            }
+          ]
+        },
+        "sources": [
+          {
+            "url": "https://www.chileatiende.gob.cl/fichas/3445/1/pdf",
+            "publisher": "ChileAtiende / Servicio de Registro Civil e Identificacion",
+            "page_title": "Pasaporte (ChileAtiende ficha 3445, updated 13 Jan 2025)",
+            "checked_at": "2026-12-04",
+            "claims": [
+              "eligibility",
+              "steps",
+              "fees",
+              "lost_stolen"
+            ]
+          },
+          {
+            "url": "https://www.chile.gob.cl/madrid/otorgamiento-de-documentos-de-identidad",
+            "publisher": "Chile en el Exterior, Consulado General de Chile en Madrid",
+            "page_title": "Otorgamiento de documentos de identidad",
+            "checked_at": "2026-12-04",
+            "claims": [
+              "consular",
+              "fees",
+              "minors",
+              "lost_stolen"
+            ]
+          },
+          {
+            "url": "https://www.chile.gob.cl/chile/blog/vancouver/vancouver/requisitos-para-solicitar-pasaporte-y-cedula-de-identidad",
+            "publisher": "Chile en el Exterior, Consulado de Chile en Vancouver",
+            "page_title": "Requisitos para solicitar pasaporte y cedula de identidad",
+            "checked_at": "2026-12-04",
+            "claims": [
+              "consular",
+              "fees",
+              "minors",
+              "lost_stolen"
+            ]
+          }
+        ]
+      }
+    },
+    "sources": [
+      {
+        "url": "https://www.chileatiende.gob.cl/fichas/3445/1/pdf",
+        "publisher": "ChileAtiende / Servicio de Registro Civil e Identificacion",
+        "page_title": "Pasaporte (ChileAtiende ficha 3445, updated 13 Jan 2025)",
+        "checked_at": "2026-12-04",
+        "claims": [
+          "eligibility",
+          "steps",
+          "fees",
+          "lost_stolen"
+        ]
+      },
+      {
+        "url": "https://www.chile.gob.cl/madrid/otorgamiento-de-documentos-de-identidad",
+        "publisher": "Chile en el Exterior, Consulado General de Chile en Madrid",
+        "page_title": "Otorgamiento de documentos de identidad",
+        "checked_at": "2026-12-04",
+        "claims": [
+          "consular",
+          "fees",
+          "minors",
+          "lost_stolen"
+        ]
+      },
+      {
+        "url": "https://www.chile.gob.cl/chile/blog/vancouver/vancouver/requisitos-para-solicitar-pasaporte-y-cedula-de-identidad",
+        "publisher": "Chile en el Exterior, Consulado de Chile en Vancouver",
+        "page_title": "Requisitos para solicitar pasaporte y cedula de identidad",
+        "checked_at": "2026-12-04",
+        "claims": [
+          "consular",
+          "fees",
+          "minors",
+          "lost_stolen"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How long is a Chilean passport valid?",
+        "answer": "10 years per ChileAtiende (updated 13 Jan 2025).",
+        "source_url": "https://www.chileatiende.gob.cl/fichas/3445/1/pdf"
+      },
+      {
+        "question": "Do I need a cedula to get a passport?",
+        "answer": "Yes, a valid one in good condition; if you have none, request cedula and passport together.",
+        "source_url": "https://www.chileatiende.gob.cl/fichas/3445/1/pdf"
+      },
+      {
+        "question": "How do I report a lost or stolen passport in Chile?",
+        "answer": "Block it in person at any Registro Civil office; the block is permanent and free.",
+        "source_url": "https://www.chileatiende.gob.cl/fichas/3445/1/pdf"
+      },
+      {
+        "question": "How long does a consular passport take?",
+        "answer": "Madrid page: about 8 to 12 weeks; Vancouver page: about 3 weeks. Varies by consulate.",
+        "source_url": "https://www.chile.gob.cl/madrid/otorgamiento-de-documentos-de-identidad"
+      }
+    ],
+    "trusted_domains": [
+      "registrocivil.cl",
+      "chileatiende.gob.cl",
+      "chile.gob.cl",
+      "minrel.gob.cl"
+    ],
+    "fee_review_notes": [
+      "All CL fees came from summarising fetches (ChileAtiende PDF, Madrid and Vancouver consulate pages), not read directly; all marked unverified with verification_date and effective_date null.",
+      "registrocivil.cl and the main ChileAtiende ficha pages (3445, 2431) could not be fetched in this session; consular pages were used. Consular fees are consulate-specific and approximate; other consulates not read.",
+      "Not found: minor requirements for domestic channel, domestic processing time, damaged-passport rules, renewal timing, domestic fee for minors, any ID-less alternatives. FAQ and age bands (under 18) partly inferred from the consular Madrid page."
+    ]
+  },
+  "EC": {
+    "country_code": "EC",
+    "country_name": "Ecuador",
+    "authority_name": "Direccion General de Registro Civil, Identificacion y Cedulacion (domestic) and Ministerio de Relaciones Exteriores y Movilidad Humana consulates (abroad)",
+    "official_portal_url": "https://www.registrocivil.gob.ec/",
+    "rule_pack_status": "review_pending",
+    "last_reviewed": "2026-12-04",
+    "reviewed_by": "Automated research draft - pending human review",
+    "jurisdictions": [
+      {
+        "name": "Domestic (Registro Civil agencies in Ecuador)",
+        "application_channel": "domestic",
+        "source_url": "https://www.gob.ec/dgrcic/tramites/emision-pasaporte-ordinario-primera-vez-renovacion-mayores-18-anos"
+      },
+      {
+        "name": "Overseas (Ecuadorian consulates, MREMH)",
+        "application_channel": "consular",
+        "source_url": "https://www.gob.ec/mremh/tramites/emision-pasaporte-ordinario-primera-vez-renovacion-exterior"
+      }
+    ],
+    "age_bands": [
+      {
+        "label": "Minor (under 18)",
+        "min_age": 0,
+        "max_age": 17,
+        "age_basis_source": "https://www.gob.ec/dgrcic/tramites/emision-pasaporte-ordinario-primera-vez-renovacion-menores-18-anos"
+      },
+      {
+        "label": "Adult (18 and over)",
+        "min_age": 18,
+        "max_age": null,
+        "age_basis_source": "https://www.gob.ec/dgrcic/tramites/emision-pasaporte-ordinario-primera-vez-renovacion-mayores-18-anos"
+      }
+    ],
+    "services": {
+      "first_passport": {
+        "availability_status": "available",
+        "eligibility": [
+          {
+            "rule": "Adults (18+): in-person application at a Registro Civil agency with proof of payment and valid physical or digital cedula; passport validity 10 years.",
+            "source_url": "https://www.gob.ec/dgrcic/tramites/emision-pasaporte-ordinario-primera-vez-renovacion-mayores-18-anos",
+            "last_reviewed": "2026-12-04"
+          },
+          {
+            "rule": "Minors under 18: parent(s) must attend. If they cannot, a special power of attorney (apostilled/legalised and translated if from abroad; older than one year also needs a certification of non-revocation) or a court ruling authorising the passport is required.",
+            "source_url": "https://www.gob.ec/dgrcic/tramites/emision-pasaporte-ordinario-primera-vez-renovacion-menores-18-anos",
+            "last_reviewed": "2026-12-04"
+          },
+          {
+            "rule": "Surcharge may apply to a third passport issued within one year (Art. 109, Reglamento a la Ley Organica de Movilidad Humana); amount not stated on pages read.",
+            "source_url": "https://www.gob.ec/dgrcic/tramites/emision-pasaporte-ordinario-primera-vez-renovacion-menores-18-anos",
+            "last_reviewed": "2026-12-04"
+          },
+          {
+            "rule": "Consular channel: first issuance for adults needs the cedula (plus previous passport if any); minors need identity and nationality document and presence of both parents or a special power of attorney from the absent parent; appointments via the Cancilleria appointment system.",
+            "source_url": "https://www.gob.ec/mremh/tramites/emision-pasaporte-ordinario-primera-vez-renovacion-exterior",
+            "last_reviewed": "2026-12-04"
+          }
+        ],
+        "steps": [
+          {
+            "step": "Pay the fee online (Agencia Virtual), at a correspondent bank, or at the bank inside a Registro Civil agency.",
+            "source_url": "https://www.gob.ec/dgrcic/tramites/emision-pasaporte-ordinario-primera-vez-renovacion-mayores-18-anos"
+          },
+          {
+            "step": "Attend a Registro Civil agency in person with the original payment proof (and parents for a minor); data, fingerprints, photo and signature are captured on site.",
+            "source_url": "https://www.gob.ec/dgrcic/tramites/emision-pasaporte-ordinario-primera-vez-renovacion-mayores-18-anos"
+          },
+          {
+            "step": "Collect the passport and check the printed data. Collection within 90 calendar days of data capture.",
+            "source_url": "https://www.gob.ec/dgrcic/tramites/emision-pasaporte-ordinario-primera-vez-renovacion-mayores-18-anos"
+          },
+          {
+            "step": "Overseas: contact the nearest Ecuadorian consulate, present documents, pay the fee; the consulate states the delivery time.",
+            "source_url": "https://www.gob.ec/mremh/tramites/emision-pasaporte-ordinario-primera-vez-renovacion-exterior"
+          }
+        ],
+        "documents": [
+          {
+            "document_name": "Original proof of payment",
+            "requiredness": "required",
+            "conditions": "Regardless of payment method.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.gob.ec/dgrcic/tramites/emision-pasaporte-ordinario-primera-vez-renovacion-mayores-18-anos",
+            "last_reviewed": "2026-12-04"
+          },
+          {
+            "document_name": "Valid cedula de identidad (physical or digital, legible)",
+            "requiredness": "required",
+            "conditions": "Adults and minors (domestic).",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.gob.ec/dgrcic/tramites/emision-pasaporte-ordinario-primera-vez-renovacion-mayores-18-anos",
+            "last_reviewed": "2026-12-04"
+          },
+          {
+            "document_name": "Parent(s) present, or special power of attorney / court ruling",
+            "requiredness": "conditional",
+            "conditions": "Minors under 18 when parents cannot attend. Foreign powers apostilled or legalised and translated.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Apostille/legalisation and Spanish translation where applicable",
+            "source_url": "https://www.gob.ec/dgrcic/tramites/emision-pasaporte-ordinario-primera-vez-renovacion-menores-18-anos",
+            "last_reviewed": "2026-12-04"
+          },
+          {
+            "document_name": "Disability card (CONADIS validation)",
+            "requiredness": "conditional",
+            "conditions": "For fee exemption at 30% or greater disability.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.gob.ec/dgrcic/tramites/emision-pasaporte-ordinario-primera-vez-renovacion-mayores-18-anos",
+            "last_reviewed": "2026-12-04"
+          }
+        ],
+        "photo_rules": {
+          "captured_live": true,
+          "details": "Photo, fingerprints and signature are captured at the Registro Civil agency (domestic page). Consular photo rules not stated on the page read."
+        },
+        "fees": {
+          "currency": "USD",
+          "fee_records": [
+            {
+              "currency": "USD",
+              "amount": 90,
+              "base_amount": 90,
+              "emergency_surcharge": null,
+              "total_payable": 90,
+              "applicant_category": "adult_18_plus",
+              "application_channel": "domestic_registro_civil",
+              "validity_period": "10_years",
+              "discount_eligibility": "Free for 30%+ disability (CONADIS); 50% rate for senior citizens (per summarised fetch).",
+              "applicable_conditions": "USD 90.00 electronic passport, no IVA, per a summarising fetch of the gob.ec page; not read directly.",
+              "official_source_url": "https://www.gob.ec/dgrcic/tramites/emision-pasaporte-ordinario-primera-vez-renovacion-mayores-18-anos",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-04",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "USD",
+              "amount": null,
+              "base_amount": null,
+              "emergency_surcharge": null,
+              "total_payable": null,
+              "applicant_category": "minor_under_18",
+              "application_channel": "domestic_registro_civil",
+              "validity_period": "10_years",
+              "discount_eligibility": "Not stated on page read.",
+              "applicable_conditions": "The minors page read did not state the amount. Disability 30%+ exempt.",
+              "official_source_url": "https://www.gob.ec/dgrcic/tramites/emision-pasaporte-ordinario-primera-vez-renovacion-menores-18-anos",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-04",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "USD",
+              "amount": 90,
+              "base_amount": 90,
+              "emergency_surcharge": null,
+              "total_payable": 90,
+              "applicant_category": "ordinary_consular",
+              "application_channel": "consular_overseas",
+              "validity_period": "10_years",
+              "discount_eligibility": "50% discount for third age and 100% for disability of 30%+ (per summarised fetch).",
+              "applicable_conditions": "USD 90.00, no IVA, per summarising fetch of the gob.ec MREMH page; not read directly.",
+              "official_source_url": "https://www.gob.ec/mremh/tramites/emision-pasaporte-ordinario-primera-vez-renovacion-exterior",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-04",
+              "verification_status": "unverified"
+            }
+          ]
+        },
+        "processing_times": {
+          "domestic_standard": "Same day at Matriz Quito, Gobierno Zonal Guayaquil and San Blas Cuenca; 24 to 72 hours at other agencies; 12 to 15 days in Galapagos (per summarised fetch).",
+          "consular_overseas": "Not fixed on the page; the consulate informs at the time of application."
+        },
+        "sources": [
+          {
+            "url": "https://www.gob.ec/dgrcic/tramites/emision-pasaporte-ordinario-primera-vez-renovacion-mayores-18-anos",
+            "publisher": "Direccion General de Registro Civil, Identificacion y Cedulacion (via gob.ec)",
+            "page_title": "Emision de pasaporte ordinario, mayores de 18 anos (updated 2025-12-31)",
+            "checked_at": "2026-12-04",
+            "claims": [
+              "eligibility",
+              "steps",
+              "fees",
+              "documents"
+            ]
+          },
+          {
+            "url": "https://www.gob.ec/dgrcic/tramites/emision-pasaporte-ordinario-primera-vez-renovacion-menores-18-anos",
+            "publisher": "Direccion General de Registro Civil, Identificacion y Cedulacion (via gob.ec)",
+            "page_title": "Emision de pasaporte ordinario, menores de 18 anos (updated 2025-12-31)",
+            "checked_at": "2026-12-04",
+            "claims": [
+              "eligibility",
+              "steps",
+              "documents"
+            ]
+          },
+          {
+            "url": "https://www.gob.ec/mremh/tramites/emision-pasaporte-ordinario-primera-vez-renovacion-exterior",
+            "publisher": "Ministerio de Relaciones Exteriores y Movilidad Humana (via gob.ec)",
+            "page_title": "Emision de pasaporte ordinario en el exterior (updated 2025-06-17)",
+            "checked_at": "2026-12-04",
+            "claims": [
+              "consular",
+              "fees",
+              "documents"
+            ]
+          },
+          {
+            "url": "https://www.gob.ec/mremh/tramites/emision-pasaporte-emergencia",
+            "publisher": "Ministerio de Relaciones Exteriores y Movilidad Humana (via gob.ec)",
+            "page_title": "Emision de pasaporte de emergencia (updated 2024-05-16)",
+            "checked_at": "2026-12-04",
+            "claims": [
+              "emergency"
+            ]
+          }
+        ]
+      },
+      "renewal_reissue": {
+        "availability_status": "available",
+        "eligibility": [
+          {
+            "rule": "Renewal: bring the previous passport if still valid, valid cedula, and proof of payment. Domestic channel is in person only.",
+            "source_url": "https://www.gob.ec/dgrcic/tramites/emision-pasaporte-ordinario-primera-vez-renovacion-mayores-18-anos",
+            "last_reviewed": "2026-12-04"
+          },
+          {
+            "rule": "Consular renewal: document validating identity and nationality, current ordinary passport if applicable, and loss report if applicable.",
+            "source_url": "https://www.gob.ec/mremh/tramites/emision-pasaporte-ordinario-primera-vez-renovacion-exterior",
+            "last_reviewed": "2026-12-04"
+          }
+        ],
+        "steps": [
+          {
+            "step": "Pay, then attend the agency (or consulate) in person with the previous passport and cedula.",
+            "source_url": "https://www.gob.ec/dgrcic/tramites/emision-pasaporte-ordinario-primera-vez-renovacion-mayores-18-anos"
+          }
+        ],
+        "documents": [
+          {
+            "document_name": "Previous passport (if still valid)",
+            "requiredness": "conditional",
+            "conditions": "Renewals.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.gob.ec/dgrcic/tramites/emision-pasaporte-ordinario-primera-vez-renovacion-mayores-18-anos",
+            "last_reviewed": "2026-12-04"
+          },
+          {
+            "document_name": "Valid cedula de identidad",
+            "requiredness": "required",
+            "conditions": "Domestic.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.gob.ec/dgrcic/tramites/emision-pasaporte-ordinario-primera-vez-renovacion-mayores-18-anos",
+            "last_reviewed": "2026-12-04"
+          },
+          {
+            "document_name": "Original proof of payment",
+            "requiredness": "required",
+            "conditions": "",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.gob.ec/dgrcic/tramites/emision-pasaporte-ordinario-primera-vez-renovacion-mayores-18-anos",
+            "last_reviewed": "2026-12-04"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.gob.ec/dgrcic/tramites/emision-pasaporte-ordinario-primera-vez-renovacion-mayores-18-anos",
+            "publisher": "Direccion General de Registro Civil, Identificacion y Cedulacion (via gob.ec)",
+            "page_title": "Emision de pasaporte ordinario, mayores de 18 anos (updated 2025-12-31)",
+            "checked_at": "2026-12-04",
+            "claims": [
+              "eligibility",
+              "steps",
+              "fees",
+              "documents"
+            ]
+          },
+          {
+            "url": "https://www.gob.ec/dgrcic/tramites/emision-pasaporte-ordinario-primera-vez-renovacion-menores-18-anos",
+            "publisher": "Direccion General de Registro Civil, Identificacion y Cedulacion (via gob.ec)",
+            "page_title": "Emision de pasaporte ordinario, menores de 18 anos (updated 2025-12-31)",
+            "checked_at": "2026-12-04",
+            "claims": [
+              "eligibility",
+              "steps",
+              "documents"
+            ]
+          },
+          {
+            "url": "https://www.gob.ec/mremh/tramites/emision-pasaporte-ordinario-primera-vez-renovacion-exterior",
+            "publisher": "Ministerio de Relaciones Exteriores y Movilidad Humana (via gob.ec)",
+            "page_title": "Emision de pasaporte ordinario en el exterior (updated 2025-06-17)",
+            "checked_at": "2026-12-04",
+            "claims": [
+              "consular",
+              "fees",
+              "documents"
+            ]
+          },
+          {
+            "url": "https://www.gob.ec/mremh/tramites/emision-pasaporte-emergencia",
+            "publisher": "Ministerio de Relaciones Exteriores y Movilidad Humana (via gob.ec)",
+            "page_title": "Emision de pasaporte de emergencia (updated 2024-05-16)",
+            "checked_at": "2026-12-04",
+            "claims": [
+              "emergency"
+            ]
+          }
+        ]
+      },
+      "lost_stolen_damaged": {
+        "availability_status": "available",
+        "eligibility": [
+          {
+            "rule": "Renewal after loss or theft: bring the lost-document form (constancia del formulario de documento extraviado) and, per the adult page, the police report.",
+            "source_url": "https://www.gob.ec/dgrcic/tramites/emision-pasaporte-ordinario-primera-vez-renovacion-mayores-18-anos",
+            "last_reviewed": "2026-12-04"
+          },
+          {
+            "rule": "Emergency passport (MREMH) for Ecuadorians abroad: application to the consul, applicant present, report or sworn statement of the lost document; valid 3 months; free per the page read.",
+            "source_url": "https://www.gob.ec/mremh/tramites/emision-pasaporte-emergencia",
+            "last_reviewed": "2026-12-04"
+          },
+          {
+            "rule": "Damaged passport: not described on the pages read.",
+            "source_url": "https://www.gob.ec/dgrcic/tramites/emision-pasaporte-ordinario-primera-vez-renovacion-mayores-18-anos",
+            "last_reviewed": "2026-12-04"
+          }
+        ],
+        "steps": [
+          {
+            "step": "Report the loss and complete the lost-document form; attend the agency with police report and payment proof.",
+            "source_url": "https://www.gob.ec/dgrcic/tramites/emision-pasaporte-ordinario-primera-vez-renovacion-mayores-18-anos"
+          },
+          {
+            "step": "Abroad: apply to the Ecuadorian consul for an emergency passport (appointment via the Cancilleria system).",
+            "source_url": "https://www.gob.ec/mremh/tramites/emision-pasaporte-emergencia"
+          }
+        ],
+        "documents": [
+          {
+            "document_name": "Lost-document form (constancia fisica o digital)",
+            "requiredness": "required",
+            "conditions": "Renewal after loss or theft.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.gob.ec/dgrcic/tramites/emision-pasaporte-ordinario-primera-vez-renovacion-mayores-18-anos",
+            "last_reviewed": "2026-12-04"
+          },
+          {
+            "document_name": "Police report",
+            "requiredness": "conditional",
+            "conditions": "Lost or stolen passport (adult page).",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.gob.ec/dgrcic/tramites/emision-pasaporte-ordinario-primera-vez-renovacion-mayores-18-anos",
+            "last_reviewed": "2026-12-04"
+          },
+          {
+            "document_name": "Report or sworn statement of lost document",
+            "requiredness": "conditional",
+            "conditions": "Emergency passport abroad.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.gob.ec/mremh/tramites/emision-pasaporte-emergencia",
+            "last_reviewed": "2026-12-04"
+          }
+        ],
+        "fees": {
+          "currency": "USD",
+          "fee_records": [
+            {
+              "currency": "USD",
+              "amount": 0,
+              "base_amount": 0,
+              "emergency_surcharge": null,
+              "total_payable": 0,
+              "applicant_category": "emergency_passport_abroad",
+              "application_channel": "consular_overseas",
+              "validity_period": "3_months",
+              "discount_eligibility": "Not stated on page read.",
+              "applicable_conditions": "Page says free (Acuerdo Ministerial 0000026 art. 7.5), per summarising fetch.",
+              "official_source_url": "https://www.gob.ec/mremh/tramites/emision-pasaporte-emergencia",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-04",
+              "verification_status": "unverified"
+            }
+          ]
+        },
+        "sources": [
+          {
+            "url": "https://www.gob.ec/dgrcic/tramites/emision-pasaporte-ordinario-primera-vez-renovacion-mayores-18-anos",
+            "publisher": "Direccion General de Registro Civil, Identificacion y Cedulacion (via gob.ec)",
+            "page_title": "Emision de pasaporte ordinario, mayores de 18 anos (updated 2025-12-31)",
+            "checked_at": "2026-12-04",
+            "claims": [
+              "eligibility",
+              "steps",
+              "fees",
+              "documents"
+            ]
+          },
+          {
+            "url": "https://www.gob.ec/dgrcic/tramites/emision-pasaporte-ordinario-primera-vez-renovacion-menores-18-anos",
+            "publisher": "Direccion General de Registro Civil, Identificacion y Cedulacion (via gob.ec)",
+            "page_title": "Emision de pasaporte ordinario, menores de 18 anos (updated 2025-12-31)",
+            "checked_at": "2026-12-04",
+            "claims": [
+              "eligibility",
+              "steps",
+              "documents"
+            ]
+          },
+          {
+            "url": "https://www.gob.ec/mremh/tramites/emision-pasaporte-ordinario-primera-vez-renovacion-exterior",
+            "publisher": "Ministerio de Relaciones Exteriores y Movilidad Humana (via gob.ec)",
+            "page_title": "Emision de pasaporte ordinario en el exterior (updated 2025-06-17)",
+            "checked_at": "2026-12-04",
+            "claims": [
+              "consular",
+              "fees",
+              "documents"
+            ]
+          },
+          {
+            "url": "https://www.gob.ec/mremh/tramites/emision-pasaporte-emergencia",
+            "publisher": "Ministerio de Relaciones Exteriores y Movilidad Humana (via gob.ec)",
+            "page_title": "Emision de pasaporte de emergencia (updated 2024-05-16)",
+            "checked_at": "2026-12-04",
+            "claims": [
+              "emergency"
+            ]
+          }
+        ]
+      }
+    },
+    "sources": [
+      {
+        "url": "https://www.gob.ec/dgrcic/tramites/emision-pasaporte-ordinario-primera-vez-renovacion-mayores-18-anos",
+        "publisher": "Direccion General de Registro Civil, Identificacion y Cedulacion (via gob.ec)",
+        "page_title": "Emision de pasaporte ordinario, mayores de 18 anos (updated 2025-12-31)",
+        "checked_at": "2026-12-04",
+        "claims": [
+          "eligibility",
+          "steps",
+          "fees",
+          "documents"
+        ]
+      },
+      {
+        "url": "https://www.gob.ec/dgrcic/tramites/emision-pasaporte-ordinario-primera-vez-renovacion-menores-18-anos",
+        "publisher": "Direccion General de Registro Civil, Identificacion y Cedulacion (via gob.ec)",
+        "page_title": "Emision de pasaporte ordinario, menores de 18 anos (updated 2025-12-31)",
+        "checked_at": "2026-12-04",
+        "claims": [
+          "eligibility",
+          "steps",
+          "documents"
+        ]
+      },
+      {
+        "url": "https://www.gob.ec/mremh/tramites/emision-pasaporte-ordinario-primera-vez-renovacion-exterior",
+        "publisher": "Ministerio de Relaciones Exteriores y Movilidad Humana (via gob.ec)",
+        "page_title": "Emision de pasaporte ordinario en el exterior (updated 2025-06-17)",
+        "checked_at": "2026-12-04",
+        "claims": [
+          "consular",
+          "fees",
+          "documents"
+        ]
+      },
+      {
+        "url": "https://www.gob.ec/mremh/tramites/emision-pasaporte-emergencia",
+        "publisher": "Ministerio de Relaciones Exteriores y Movilidad Humana (via gob.ec)",
+        "page_title": "Emision de pasaporte de emergencia (updated 2024-05-16)",
+        "checked_at": "2026-12-04",
+        "claims": [
+          "emergency"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How long is an ordinary Ecuadorian passport valid?",
+        "answer": "10 years per the gob.ec pages (domestic and consular).",
+        "source_url": "https://www.gob.ec/dgrcic/tramites/emision-pasaporte-ordinario-primera-vez-renovacion-mayores-18-anos"
+      },
+      {
+        "question": "How long do I have to collect it?",
+        "answer": "Up to 90 calendar days after data capture.",
+        "source_url": "https://www.gob.ec/dgrcic/tramites/emision-pasaporte-ordinario-primera-vez-renovacion-mayores-18-anos"
+      },
+      {
+        "question": "Do both parents have to attend for a minor?",
+        "answer": "Parents must attend; otherwise a special power of attorney or court ruling is needed (consular page asks for both parents or a power from the absent one).",
+        "source_url": "https://www.gob.ec/dgrcic/tramites/emision-pasaporte-ordinario-primera-vez-renovacion-menores-18-anos"
+      },
+      {
+        "question": "Who is exempt from the fee?",
+        "answer": "People with 30% or greater disability (CONADIS validation); a 50% rate for senior citizens per the adult and consular pages.",
+        "source_url": "https://www.gob.ec/dgrcic/tramites/emision-pasaporte-ordinario-primera-vez-renovacion-mayores-18-anos"
+      }
+    ],
+    "trusted_domains": [
+      "registrocivil.gob.ec",
+      "gob.ec",
+      "cancilleria.gob.ec"
+    ],
+    "fee_review_notes": [
+      "All EC fees came from summarising fetches of gob.ec pages (the government services portal hosting DGRCIC and MREMH procedures); registrocivil.gob.ec itself could not be fetched. All marked unverified, verification_date and effective_date null.",
+      "Minor domestic fee not stated on the minors page; left null. Consular fee shown may differ by mission; other fees (surcharge for third issuance, adult domestic age-specific) not read.",
+      "Not found: damaged passport rules, minimum photo specification, consular processing times, expedited service."
+    ]
+  },
+  "KW": {
+    "country_code": "KW",
+    "country_name": "Kuwait",
+    "authority_name": "Ministry of Interior, General Department of Nationality and Travel Documents (domestic); Ministry of Foreign Affairs embassies/consulates (overseas, not researched)",
+    "official_portal_url": "https://www.moi.gov.kw",
+    "rule_pack_status": "review_pending",
+    "last_reviewed": "2026-12-04",
+    "reviewed_by": "Automated research draft - pending human review",
+    "jurisdictions": [
+      {
+        "name": "Domestic (General Department of Nationality and Travel Documents / Citizens Service Centers)",
+        "application_channel": "domestic",
+        "source_url": "https://e.gov.kw/sites/kgoEnglish/Pages/Services/MOI/PassportRenewalRequestsIndividualsAboveAge21.aspx"
+      },
+      {
+        "name": "Overseas (Kuwaiti embassies and consulates, MOFA) - not verified",
+        "application_channel": "consular",
+        "source_url": "https://www.moi.gov.kw"
+      }
+    ],
+    "age_bands": [
+      {
+        "label": "Minor (under 21)",
+        "min_age": 0,
+        "max_age": 20,
+        "age_basis_source": "https://e.gov.kw/sites/kgoEnglish/Pages/Services/MOI/PassportRenewalRequestsIndividualsAboveAge21.aspx"
+      },
+      {
+        "label": "Adult (21 and over)",
+        "min_age": 21,
+        "max_age": null,
+        "age_basis_source": "https://e.gov.kw/sites/kgoEnglish/Pages/Services/MOI/PassportRenewalRequestsIndividualsAboveAge21.aspx"
+      }
+    ],
+    "services": {
+      "first_passport": {
+        "availability_status": "available",
+        "eligibility": [
+          {
+            "rule": "Kuwaiti citizens. First-time issuance page is framed for minors: the legal representative and the child must both attend in person with Civil IDs.",
+            "source_url": "https://e.gov.kw/sites/kgoEnglish/Pages/Services/MOI/IssuancePassportFirstTime.aspx",
+            "last_reviewed": "2026-12-04"
+          },
+          {
+            "rule": "Age-related rules on the e.gov.kw pages: under 10 need not sign; under 12 need not give fingerprints; children under 3 must have mouth open in photo; children 7 or older must provide latest educational certificate.",
+            "source_url": "https://e.gov.kw/sites/kgoEnglish/Pages/Services/MOI/ApplyforPassport.aspx",
+            "last_reviewed": "2026-12-04"
+          },
+          {
+            "rule": "Court-based cases (custody, authorisation of official documents, order on petition) need the court document plus Enforcement Department certificates; approved by the Technical Office Department.",
+            "source_url": "https://e.gov.kw/sites/kgoEnglish/Pages/Services/MOI/IssuancePassportFirstTime.aspx",
+            "last_reviewed": "2026-12-04"
+          }
+        ],
+        "steps": [
+          {
+            "step": "Get the application form from the Citizens Service Center matching the governorate of the Civil ID address (Capital: Shamiya; Hawalli: West Mishref; Farwaniya: Ishbiliya; Mubarak Al-Kabeer: Al Adan Block 7; Jahra: Saad Al-Abdullah; Ahmadi: Fahd Al-Ahmed).",
+            "source_url": "https://e.gov.kw/sites/kgoEnglish/Pages/Services/MOI/ApplyforPassport.aspx"
+          },
+          {
+            "step": "Visit in the morning (8-10 am priority for seniors and persons with disabilities); sign and give fingerprints to confirm identity before receiving the form.",
+            "source_url": "https://e.gov.kw/sites/kgoEnglish/Pages/Services/MOI/ApplyforPassport.aspx"
+          },
+          {
+            "step": "Submit documents to the General Department of Nationality and Travel Documents for approval by the Technical Office Department.",
+            "source_url": "https://e.gov.kw/sites/kgoEnglish/Pages/Services/MOI/IssuancePassportFirstTime.aspx"
+          }
+        ],
+        "documents": [
+          {
+            "document_name": "Recent photo 4x5 cm, blue background",
+            "requiredness": "required",
+            "conditions": "Must meet approved photo specifications, taken within 6 months.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Print",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://e.gov.kw/sites/kgoEnglish/Pages/Services/MOI/ApplyforPassport.aspx",
+            "last_reviewed": "2026-12-04"
+          },
+          {
+            "document_name": "Child's original Civil ID and a copy",
+            "requiredness": "required",
+            "conditions": "",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original and copy",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://e.gov.kw/sites/kgoEnglish/Pages/Services/MOI/IssuancePassportFirstTime.aspx",
+            "last_reviewed": "2026-12-04"
+          },
+          {
+            "document_name": "Copy of child's birth certificate",
+            "requiredness": "required",
+            "conditions": "",
+            "accepted_alternatives": [],
+            "original_or_copy": "Copy",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://e.gov.kw/sites/kgoEnglish/Pages/Services/MOI/IssuancePassportFirstTime.aspx",
+            "last_reviewed": "2026-12-04"
+          },
+          {
+            "document_name": "Latest academic/educational certificate",
+            "requiredness": "conditional",
+            "conditions": "Child aged 7 or older.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Copy",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://e.gov.kw/sites/kgoEnglish/Pages/Services/MOI/IssuancePassportFirstTime.aspx",
+            "last_reviewed": "2026-12-04"
+          },
+          {
+            "document_name": "Legal representative's original Civil ID and copy",
+            "requiredness": "required",
+            "conditions": "Representative attends in person.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original and copy",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://e.gov.kw/sites/kgoEnglish/Pages/Services/MOI/IssuancePassportFirstTime.aspx",
+            "last_reviewed": "2026-12-04"
+          },
+          {
+            "document_name": "Court judgment / custody judgment / order on petition with Enforcement Department certificates",
+            "requiredness": "conditional",
+            "conditions": "Only for court-based cases.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://e.gov.kw/sites/kgoEnglish/Pages/Services/MOI/IssuancePassportFirstTime.aspx",
+            "last_reviewed": "2026-12-04"
+          }
+        ],
+        "photo_rules": {
+          "captured_live": false,
+          "details": "Applicant-supplied 4x5 cm photo, blue background, high quality, taken within 6 months, facing camera with neutral expression; children under 3 mouth open; plain single-colour head covering allowed if full face visible. Per e.gov.kw pages (summarised read)."
+        },
+        "fees": {
+          "currency": "KWD",
+          "fee_records": [
+            {
+              "currency": "KWD",
+              "amount": 0,
+              "base_amount": 0,
+              "emergency_surcharge": 0,
+              "total_payable": 0,
+              "applicant_category": "minor_first_issue",
+              "application_channel": "domestic_service_center",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "None stated.",
+              "applicable_conditions": "Page shows fixed fee 0 KD and variable fee 0 KD for first-time issuance; validity not stated. Read only via a summarising fetch tool, not directly; unverified.",
+              "official_source_url": "https://e.gov.kw/sites/kgoEnglish/Pages/Services/MOI/IssuancePassportFirstTime.aspx",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-04",
+              "verification_status": "unverified"
+            }
+          ]
+        },
+        "processing_times": {
+          "domestic_standard": "Not stated on the pages read."
+        },
+        "sources": [
+          {
+            "url": "https://e.gov.kw/sites/kgoEnglish/Pages/Services/MOI/IssuancePassportFirstTime.aspx",
+            "publisher": "Kuwait Government Online (e.gov.kw), Ministry of Interior service page",
+            "page_title": "First-Time Passport Issuance Service",
+            "checked_at": "2026-12-04",
+            "claims": [
+              "eligibility",
+              "documents",
+              "fees",
+              "steps"
+            ]
+          },
+          {
+            "url": "https://e.gov.kw/sites/kgoEnglish/Pages/Services/MOI/ApplyforPassport.aspx",
+            "publisher": "Kuwait Government Online (e.gov.kw), Ministry of Interior service page",
+            "page_title": "Issuing a Passport for the First Time",
+            "checked_at": "2026-12-04",
+            "claims": [
+              "documents",
+              "photo_rules",
+              "age_rules",
+              "steps"
+            ]
+          }
+        ]
+      },
+      "renewal_reissue": {
+        "availability_status": "available",
+        "eligibility": [
+          {
+            "rule": "Adult renewal page covers Kuwaiti citizens over 21; applicant attends in person at the General Department of Nationality and Travel Documents or any Citizens Service Center.",
+            "source_url": "https://e.gov.kw/sites/kgoEnglish/Pages/Services/MOI/PassportRenewalRequestsIndividualsAboveAge21.aspx",
+            "last_reviewed": "2026-12-04"
+          },
+          {
+            "rule": "Fee exemption for persons with disabilities and citizens aged 65+ per Circular No. 159 of 2017.",
+            "source_url": "https://e.gov.kw/sites/kgoEnglish/Pages/Services/MOI/PassportRenewalRequestsIndividualsAboveAge21.aspx",
+            "last_reviewed": "2026-12-04"
+          },
+          {
+            "rule": "Minor renewal: legal representative and minor attend in person at the General Department; court judgments/powers of attorney need Technical Office approval.",
+            "source_url": "https://e.gov.kw/sites/kgoEnglish/Pages/Services/MOI/PassportRenewalRequestsMinors.aspx",
+            "last_reviewed": "2026-12-04"
+          },
+          {
+            "rule": "A 10-year option is stated for applicants aged 30 or older; 5-year option otherwise (amounts conflict, see fee notes).",
+            "source_url": "https://e.gov.kw/sites/kgoEnglish/Pages/Services/MOI/PassportRenewalRequestsIndividualsAboveAge21.aspx",
+            "last_reviewed": "2026-12-04"
+          },
+          {
+            "rule": "Sahel app: a press report states citizens can renew passports via Sahel, but no official page read confirms this; the e.gov.kw renewal pages describe in-person channels only.",
+            "source_url": "https://e.gov.kw/sites/kgoEnglish/Pages/Services/MOI/ApplyforRenewPassportAge21.aspx",
+            "last_reviewed": "2026-12-04"
+          }
+        ],
+        "steps": [
+          {
+            "step": "Get the form from the Citizens Service Center for your Civil ID governorate, sign and give fingerprints.",
+            "source_url": "https://e.gov.kw/sites/kgoEnglish/Pages/Services/MOI/ApplyforRenewPassportAge21.aspx"
+          },
+          {
+            "step": "Submit the documents at the General Department of Nationality and Travel Documents or a Citizens Service Center.",
+            "source_url": "https://e.gov.kw/sites/kgoEnglish/Pages/Services/MOI/PassportRenewalRequestsIndividualsAboveAge21.aspx"
+          }
+        ],
+        "documents": [
+          {
+            "document_name": "Recent photo 4x5 cm, blue background",
+            "requiredness": "required",
+            "conditions": "",
+            "accepted_alternatives": [],
+            "original_or_copy": "Print",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://e.gov.kw/sites/kgoEnglish/Pages/Services/MOI/PassportRenewalRequestsIndividualsAboveAge21.aspx",
+            "last_reviewed": "2026-12-04"
+          },
+          {
+            "document_name": "Original Civil ID and a copy",
+            "requiredness": "required",
+            "conditions": "Adults.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original and copy",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://e.gov.kw/sites/kgoEnglish/Pages/Services/MOI/PassportRenewalRequestsIndividualsAboveAge21.aspx",
+            "last_reviewed": "2026-12-04"
+          },
+          {
+            "document_name": "Passport being renewed",
+            "requiredness": "required",
+            "conditions": "",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://e.gov.kw/sites/kgoEnglish/Pages/Services/MOI/PassportRenewalRequestsIndividualsAboveAge21.aspx",
+            "last_reviewed": "2026-12-04"
+          },
+          {
+            "document_name": "Legal representative's Civil ID (original and copy)",
+            "requiredness": "conditional",
+            "conditions": "Minor renewal.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original and copy",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://e.gov.kw/sites/kgoEnglish/Pages/Services/MOI/PassportRenewalRequestsMinors.aspx",
+            "last_reviewed": "2026-12-04"
+          },
+          {
+            "document_name": "Court judgment or power of attorney approved by Technical Office",
+            "requiredness": "conditional",
+            "conditions": "Minor renewal relying on court judgment or POA.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://e.gov.kw/sites/kgoEnglish/Pages/Services/MOI/PassportRenewalRequestsMinors.aspx",
+            "last_reviewed": "2026-12-04"
+          }
+        ],
+        "photo_rules": {
+          "captured_live": false,
+          "details": "Applicant-supplied 4x5 cm photo, blue background, high quality, taken within 6 months, facing camera with neutral expression; children under 3 mouth open; plain single-colour head covering allowed if full face visible. Per e.gov.kw pages (summarised read)."
+        },
+        "fees": {
+          "currency": "KWD",
+          "fee_records": [
+            {
+              "currency": "KWD",
+              "amount": null,
+              "base_amount": null,
+              "emergency_surcharge": null,
+              "total_payable": null,
+              "applicant_category": "adult_21_plus_5yr",
+              "application_channel": "domestic_service_center",
+              "validity_period": "5_years",
+              "discount_eligibility": "None stated.",
+              "applicable_conditions": "Official page reads conflict (KD 3 fixed vs variable/fixed 6 KD). Amount left null. Read only via a summarising fetch tool, not directly; unverified.",
+              "official_source_url": "https://e.gov.kw/sites/kgoEnglish/Pages/Services/MOI/PassportRenewalRequestsIndividualsAboveAge21.aspx",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-04",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "KWD",
+              "amount": null,
+              "base_amount": null,
+              "emergency_surcharge": null,
+              "total_payable": null,
+              "applicant_category": "adult_30_plus_10yr",
+              "application_channel": "domestic_service_center",
+              "validity_period": "10_years",
+              "discount_eligibility": "None stated.",
+              "applicable_conditions": "One read gave KD 6 for 10 years (age 30+); another omitted it. Amount left null. Read only via a summarising fetch tool, not directly; unverified.",
+              "official_source_url": "https://e.gov.kw/sites/kgoEnglish/Pages/Services/MOI/PassportRenewalRequestsIndividualsAboveAge21.aspx",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-04",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "KWD",
+              "amount": 0,
+              "base_amount": 0,
+              "emergency_surcharge": 0,
+              "total_payable": 0,
+              "applicant_category": "exempt_disability_or_65_plus",
+              "application_channel": "domestic_service_center",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "Exempt: disability or age 65+.",
+              "applicable_conditions": "Exempt per Circular No. 159 of 2017. Read only via a summarising fetch tool, not directly; unverified.",
+              "official_source_url": "https://e.gov.kw/sites/kgoEnglish/Pages/Services/MOI/PassportRenewalRequestsIndividualsAboveAge21.aspx",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-04",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "KWD",
+              "amount": 0,
+              "base_amount": 0,
+              "emergency_surcharge": 0,
+              "total_payable": 0,
+              "applicant_category": "minor_renewal",
+              "application_channel": "domestic_general_department",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "None stated.",
+              "applicable_conditions": "Minor renewal page shows 0 KD fixed and variable. Read only via a summarising fetch tool, not directly; unverified.",
+              "official_source_url": "https://e.gov.kw/sites/kgoEnglish/Pages/Services/MOI/PassportRenewalRequestsMinors.aspx",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-04",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "KWD",
+              "amount": null,
+              "base_amount": null,
+              "emergency_surcharge": null,
+              "total_payable": null,
+              "applicant_category": "reported_2026_fee_change",
+              "application_channel": "domestic",
+              "validity_period": "not_stated",
+              "discount_eligibility": "None stated.",
+              "applicable_conditions": "Press report (not official) of KD 100 under Ministerial Decision 1769/2026; not read from an official source; effective date unknown. Read only via a summarising fetch tool, not directly; unverified.",
+              "official_source_url": "https://gulfnews.com/world/gulf/kuwait/kuwait-raises-passport-fee-to-kd100-under-new-interior-ministry-decision-1.500706491",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-04",
+              "verification_status": "unverified"
+            }
+          ]
+        },
+        "processing_times": {
+          "domestic_standard": "Not stated on the pages read."
+        },
+        "sources": [
+          {
+            "url": "https://e.gov.kw/sites/kgoEnglish/Pages/Services/MOI/PassportRenewalRequestsIndividualsAboveAge21.aspx",
+            "publisher": "Kuwait Government Online (e.gov.kw), Ministry of Interior service page",
+            "page_title": "Applications for Renewal of Passports for Persons Above 21",
+            "checked_at": "2026-12-04",
+            "claims": [
+              "eligibility",
+              "documents",
+              "fees"
+            ]
+          },
+          {
+            "url": "https://e.gov.kw/sites/kgoEnglish/Pages/Services/MOI/ApplyforRenewPassportAge21.aspx",
+            "publisher": "Kuwait Government Online (e.gov.kw), Ministry of Interior service page",
+            "page_title": "Passport Renewal 21+",
+            "checked_at": "2026-12-04",
+            "claims": [
+              "documents",
+              "steps",
+              "photo_rules"
+            ]
+          },
+          {
+            "url": "https://e.gov.kw/sites/kgoEnglish/Pages/Services/MOI/PassportRenewalRequestsMinors.aspx",
+            "publisher": "Kuwait Government Online (e.gov.kw), Ministry of Interior service page",
+            "page_title": "Applications for Renewal of Passports for Minors",
+            "checked_at": "2026-12-04",
+            "claims": [
+              "eligibility",
+              "documents",
+              "fees"
+            ]
+          }
+        ]
+      },
+      "lost_stolen_damaged": {
+        "availability_status": "available",
+        "eligibility": [
+          {
+            "rule": "Passport holder must attend in person at the General Department of Nationality and Travel Documents for investigation into cause and place of loss.",
+            "source_url": "https://e.gov.kw/sites/kgoEnglish/Pages/Services/MOI/RequestsReplacementLostPassport.aspx",
+            "last_reviewed": "2026-12-04"
+          },
+          {
+            "rule": "The loss must be announced in the official gazette Kuwait Al-Youm.",
+            "source_url": "https://e.gov.kw/sites/kgoEnglish/Pages/Services/MOI/RequestsReplacementLostPassport.aspx",
+            "last_reviewed": "2026-12-04"
+          },
+          {
+            "rule": "Replacement is issued only after a period set by ministerial resolution, stated as five months.",
+            "source_url": "https://e.gov.kw/sites/kgoEnglish/Pages/Services/MOI/RequestsReplacementLostPassport.aspx",
+            "last_reviewed": "2026-12-04"
+          },
+          {
+            "rule": "Stolen and damaged passports: no separate official page was read; treated as unknown.",
+            "source_url": "https://e.gov.kw/sites/kgoEnglish/Pages/Services/MOI/PassportLostAllowance.aspx",
+            "last_reviewed": "2026-12-04"
+          }
+        ],
+        "steps": [
+          {
+            "step": "Get and sign the application form at the Citizens Service Center for your Civil ID governorate; give fingerprints.",
+            "source_url": "https://e.gov.kw/sites/kgoEnglish/Pages/Services/MOI/PassportLostAllowance.aspx"
+          },
+          {
+            "step": "Announce the loss in Kuwait Al-Youm.",
+            "source_url": "https://e.gov.kw/sites/kgoEnglish/Pages/Services/MOI/RequestsReplacementLostPassport.aspx"
+          },
+          {
+            "step": "Submit the documents to the General Department and wait for the legal period before issue.",
+            "source_url": "https://e.gov.kw/sites/kgoEnglish/Pages/Services/MOI/PassportLostAllowance.aspx"
+          }
+        ],
+        "documents": [
+          {
+            "document_name": "Signed letter from applicant reporting the loss",
+            "requiredness": "required",
+            "conditions": "",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://e.gov.kw/sites/kgoEnglish/Pages/Services/MOI/RequestsReplacementLostPassport.aspx",
+            "last_reviewed": "2026-12-04"
+          },
+          {
+            "document_name": "Proof of announcement in Kuwait Al-Youm",
+            "requiredness": "required",
+            "conditions": "",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://e.gov.kw/sites/kgoEnglish/Pages/Services/MOI/PassportLostAllowance.aspx",
+            "last_reviewed": "2026-12-04"
+          }
+        ],
+        "photo_rules": {
+          "captured_live": false,
+          "details": "Applicant-supplied 4x5 cm photo, blue background, high quality, taken within 6 months, facing camera with neutral expression; children under 3 mouth open; plain single-colour head covering allowed if full face visible. Per e.gov.kw pages (summarised read)."
+        },
+        "fees": {
+          "currency": "KWD",
+          "fee_records": [
+            {
+              "currency": "KWD",
+              "amount": null,
+              "base_amount": null,
+              "emergency_surcharge": null,
+              "total_payable": null,
+              "applicant_category": "lost_passport_replacement",
+              "application_channel": "domestic_general_department",
+              "validity_period": "5_or_10_years",
+              "discount_eligibility": "None stated.",
+              "applicable_conditions": "One read gave 0 KD total, another KD 3 (5-year) / KD 6 (10-year). Conflicting; amount left null. Read only via a summarising fetch tool, not directly; unverified.",
+              "official_source_url": "https://e.gov.kw/sites/kgoEnglish/Pages/Services/MOI/RequestsReplacementLostPassport.aspx",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-04",
+              "verification_status": "unverified"
+            }
+          ]
+        },
+        "processing_times": {
+          "domestic_standard": "Replacement issued after a 5-month legal period per ministerial act (page read)."
+        },
+        "sources": [
+          {
+            "url": "https://e.gov.kw/sites/kgoEnglish/Pages/Services/MOI/RequestsReplacementLostPassport.aspx",
+            "publisher": "Kuwait Government Online (e.gov.kw), Ministry of Interior service page",
+            "page_title": "Applications for Replacement of Lost Passports",
+            "checked_at": "2026-12-04",
+            "claims": [
+              "eligibility",
+              "documents",
+              "fees",
+              "processing"
+            ]
+          },
+          {
+            "url": "https://e.gov.kw/sites/kgoEnglish/Pages/Services/MOI/PassportLostAllowance.aspx",
+            "publisher": "Kuwait Government Online (e.gov.kw), Ministry of Interior service page",
+            "page_title": "Passport lost allowance / replacement",
+            "checked_at": "2026-12-04",
+            "claims": [
+              "steps",
+              "age_rules"
+            ]
+          }
+        ]
+      }
+    },
+    "sources": [
+      {
+        "url": "https://e.gov.kw/sites/kgoEnglish/Pages/Services/MOI/IssuancePassportFirstTime.aspx",
+        "publisher": "Kuwait Government Online (e.gov.kw), Ministry of Interior service page",
+        "page_title": "First-Time Passport Issuance",
+        "checked_at": "2026-12-04",
+        "claims": []
+      },
+      {
+        "url": "https://e.gov.kw/sites/kgoEnglish/Pages/Services/MOI/ApplyforPassport.aspx",
+        "publisher": "Kuwait Government Online (e.gov.kw), Ministry of Interior service page",
+        "page_title": "Issuing a Passport for the First Time",
+        "checked_at": "2026-12-04",
+        "claims": []
+      },
+      {
+        "url": "https://e.gov.kw/sites/kgoEnglish/Pages/Services/MOI/PassportRenewalRequestsIndividualsAboveAge21.aspx",
+        "publisher": "Kuwait Government Online (e.gov.kw), Ministry of Interior service page",
+        "page_title": "Renewal 21+",
+        "checked_at": "2026-12-04",
+        "claims": []
+      },
+      {
+        "url": "https://e.gov.kw/sites/kgoEnglish/Pages/Services/MOI/ApplyforRenewPassportAge21.aspx",
+        "publisher": "Kuwait Government Online (e.gov.kw), Ministry of Interior service page",
+        "page_title": "Renewal 21+ (alt)",
+        "checked_at": "2026-12-04",
+        "claims": []
+      },
+      {
+        "url": "https://e.gov.kw/sites/kgoEnglish/Pages/Services/MOI/PassportRenewalRequestsMinors.aspx",
+        "publisher": "Kuwait Government Online (e.gov.kw), Ministry of Interior service page",
+        "page_title": "Renewal minors",
+        "checked_at": "2026-12-04",
+        "claims": []
+      },
+      {
+        "url": "https://e.gov.kw/sites/kgoEnglish/Pages/Services/MOI/RequestsReplacementLostPassport.aspx",
+        "publisher": "Kuwait Government Online (e.gov.kw), Ministry of Interior service page",
+        "page_title": "Replacement of lost passports",
+        "checked_at": "2026-12-04",
+        "claims": []
+      },
+      {
+        "url": "https://e.gov.kw/sites/kgoEnglish/Pages/Services/MOI/PassportLostAllowance.aspx",
+        "publisher": "Kuwait Government Online (e.gov.kw), Ministry of Interior service page",
+        "page_title": "Lost passport allowance",
+        "checked_at": "2026-12-04",
+        "claims": []
+      }
+    ],
+    "trusted_domains": [
+      "moi.gov.kw",
+      "e.gov.kw",
+      "mofa.gov.kw",
+      "sahel.gov.kw"
+    ],
+    "faq": [
+      {
+        "question": "Can I renew a Kuwaiti passport through the Sahel app?",
+        "answer": "Unconfirmed. Official e.gov.kw pages read describe in-person submission only; a press report mentions Sahel. Check Sahel directly.",
+        "source_url": "https://e.gov.kw/sites/kgoEnglish/Pages/Services/MOI/ApplyforRenewPassportAge21.aspx"
+      },
+      {
+        "question": "How long to replace a lost passport?",
+        "answer": "The e.gov.kw page states replacement is issued after a five-month period set by ministerial resolution.",
+        "source_url": "https://e.gov.kw/sites/kgoEnglish/Pages/Services/MOI/RequestsReplacementLostPassport.aspx"
+      },
+      {
+        "question": "Do children need to attend?",
+        "answer": "Yes, the child and legal representative both attend for first issue and minor renewal per e.gov.kw pages.",
+        "source_url": "https://e.gov.kw/sites/kgoEnglish/Pages/Services/MOI/IssuancePassportFirstTime.aspx"
+      }
+    ],
+    "fee_review_notes": [
+      "Fee conflict on official pages and unconfirmed press report: e.gov.kw pages summarise renewal fees as KD 3 (5-year) / KD 6 (10-year, age 30+) but different pages/reads gave inconsistent breakdowns (fixed vs variable). A Gulf News article (not an official source) reports Ministerial Decision No. 1769 of 2026 (5 Oct 2026) raising passport issue/renewal fee to KD 100 effective on Official Gazette publication; publication date and official text were NOT read. Renewal and lost-passport fee amounts are therefore left null.",
+      "moi.gov.kw and mofa.gov.kw were not fetchable (blocked); data comes from e.gov.kw (Kuwait Government Online) pages read through a summarising fetch, so every fee is unverified and verification_date/effective_date are null.",
+      "Not covered: overseas/consular process and fees, stolen/damaged specifics, express service, processing times other than the lost-passport 5-month period."
+    ]
+  },
+  "BH": {
+    "country_code": "BH",
+    "country_name": "Bahrain",
+    "authority_name": "Ministry of Interior, Nationality, Passports and Residence Affairs (NPRA) (domestic); Ministry of Foreign Affairs embassies/consulates (overseas)",
+    "official_portal_url": "https://www.bahrain.bh",
+    "rule_pack_status": "review_pending",
+    "last_reviewed": "2026-12-04",
+    "reviewed_by": "Automated research draft - pending human review",
+    "jurisdictions": [
+      {
+        "name": "Domestic (NPRA service centers, Isa Town branch, bahrain.bh eGovernment)",
+        "application_channel": "domestic",
+        "source_url": "https://www.bahrain.bh/wps/portal/en/BNP/ServicesCatalogue/GSX-UI-PServiceDetails?psID=1864"
+      },
+      {
+        "name": "Overseas (Bahraini embassies/consulates via MOFA, or NPRA online with delivery)",
+        "application_channel": "consular",
+        "source_url": "https://www.bahrain.bh/wps/portal/en/BNP/ServicesCatalogue/GSX-UI-PServiceDetails?psID=2289"
+      }
+    ],
+    "age_bands": [
+      {
+        "label": "Child (under 14, signature rule threshold)",
+        "min_age": 0,
+        "max_age": 13,
+        "age_basis_source": "https://www.bahrain.bh/wps/portal/en/BNP/ServicesCatalogue/GSX-UI-PServiceDetails?psID=1864"
+      },
+      {
+        "label": "Person 14 and over",
+        "min_age": 14,
+        "max_age": null,
+        "age_basis_source": "https://www.bahrain.bh/wps/portal/en/BNP/ServicesCatalogue/GSX-UI-PServiceDetails?psID=1864"
+      }
+    ],
+    "services": {
+      "first_passport": {
+        "availability_status": "available",
+        "eligibility": [
+          {
+            "rule": "Ordinary passport issuance is for children of a Bahraini father only; newborns and persons of limited capacity apply through the father or an authorised person.",
+            "source_url": "https://www.bahrain.bh/wps/portal/en/BNP/ServicesCatalogue/GSX-UI-PServiceDetails?psID=1867",
+            "last_reviewed": "2026-12-04"
+          },
+          {
+            "rule": "Legal basis stated: Law No. 11 of 1975 and Ministerial Resolution No. 15 of 1976.",
+            "source_url": "https://www.bahrain.bh/wps/portal/en/BNP/ServicesCatalogue/GSX-UI-PServiceDetails?psID=1867",
+            "last_reviewed": "2026-12-04"
+          },
+          {
+            "rule": "Judicial-decision issuance: application no earlier than 45 days after the ruling, collection at Isa Town branch.",
+            "source_url": "https://www.bahrain.bh/wps/portal/en/BNP/ServicesCatalogue/GSX-UI-PServiceDetails?psID=1888",
+            "last_reviewed": "2026-12-04"
+          }
+        ],
+        "steps": [
+          {
+            "step": "Online: apply with the father's eKey on bahrain.bh, attach documents and choose delivery; receive receipt number by SMS; pay after administrative audit; collect with the father present at the chosen service center.",
+            "source_url": "https://www.bahrain.bh/wps/portal/en/BNP/ServicesCatalogue/GSX-UI-PServiceDetails?psID=1867"
+          },
+          {
+            "step": "In person: book an appointment through the Mwaeid app, visit an NPRA service center, complete form, submit documents and pay.",
+            "source_url": "https://www.bahrain.bh/wps/portal/en/BNP/ServicesCatalogue/GSX-UI-PServiceDetails?psID=1867"
+          }
+        ],
+        "documents": [
+          {
+            "document_name": "Application form",
+            "requiredness": "required",
+            "conditions": "In-person route.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.bahrain.bh/wps/portal/en/BNP/ServicesCatalogue/GSX-UI-PServiceDetails?psID=1867",
+            "last_reviewed": "2026-12-04"
+          },
+          {
+            "document_name": "Photo 6x4 cm white background",
+            "requiredness": "required",
+            "conditions": "JPG/JPEG for online route.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.bahrain.bh/wps/portal/en/BNP/ServicesCatalogue/GSX-UI-PServiceDetails?psID=1867",
+            "last_reviewed": "2026-12-04"
+          },
+          {
+            "document_name": "Birth certificate",
+            "requiredness": "required",
+            "conditions": "Original and copy in person; copy online.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original and copy (in person); copy (online)",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.bahrain.bh/wps/portal/en/BNP/ServicesCatalogue/GSX-UI-PServiceDetails?psID=1867",
+            "last_reviewed": "2026-12-04"
+          },
+          {
+            "document_name": "Both parents' passports",
+            "requiredness": "required",
+            "conditions": "Original and copy in person; copy online.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original and copy (in person); copy (online)",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.bahrain.bh/wps/portal/en/BNP/ServicesCatalogue/GSX-UI-PServiceDetails?psID=1867",
+            "last_reviewed": "2026-12-04"
+          },
+          {
+            "document_name": "Marriage certificate",
+            "requiredness": "required",
+            "conditions": "Original and copy in person; copy online.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original and copy (in person); copy (online)",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.bahrain.bh/wps/portal/en/BNP/ServicesCatalogue/GSX-UI-PServiceDetails?psID=1867",
+            "last_reviewed": "2026-12-04"
+          },
+          {
+            "document_name": "Death certificate of father or mother",
+            "requiredness": "conditional",
+            "conditions": "If applicable.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.bahrain.bh/wps/portal/en/BNP/ServicesCatalogue/GSX-UI-PServiceDetails?psID=1867",
+            "last_reviewed": "2026-12-04"
+          },
+          {
+            "document_name": "Execution letter, Sharia judicial ruling, courts certificate of no appeal",
+            "requiredness": "conditional",
+            "conditions": "Judicial-decision route only.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.bahrain.bh/wps/portal/en/BNP/ServicesCatalogue/GSX-UI-PServiceDetails?psID=1888",
+            "last_reviewed": "2026-12-04"
+          }
+        ],
+        "photo_rules": {
+          "captured_live": false,
+          "details": "Applicant-supplied recent photo with white background, 6x4 cm per issue/renewal pages (damaged-passport page says 4x6 cm); online uploads as separate JPG/JPEG, judicial-decision page says under 1MB."
+        },
+        "fees": {
+          "currency": "BHD",
+          "fee_records": [
+            {
+              "currency": "BHD",
+              "amount": 12,
+              "base_amount": 12,
+              "emergency_surcharge": 0,
+              "total_payable": 12,
+              "applicant_category": "first_issue_standard",
+              "application_channel": "online_and_nPRA_service_center",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "None stated.",
+              "applicable_conditions": "First issuance of regular ePassport. Read only via a summarising fetch tool, not directly; unverified.",
+              "official_source_url": "https://www.bahrain.bh/wps/portal/en/BNP/ServicesCatalogue/GSX-UI-PServiceDetails?psID=1867",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-04",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "BHD",
+              "amount": 6,
+              "base_amount": 6,
+              "emergency_surcharge": 0,
+              "total_payable": 6,
+              "applicant_category": "first_issue_over_60",
+              "application_channel": "online_and_nPRA_service_center",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "Age over 60 reduced fee.",
+              "applicable_conditions": "Reduced fee for age over 60 listed on page. Read only via a summarising fetch tool, not directly; unverified.",
+              "official_source_url": "https://www.bahrain.bh/wps/portal/en/BNP/ServicesCatalogue/GSX-UI-PServiceDetails?psID=1867",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-04",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "BHD",
+              "amount": 10,
+              "base_amount": 10,
+              "emergency_surcharge": 0,
+              "total_payable": 10,
+              "applicant_category": "judicial_decision_issue",
+              "application_channel": "isa_town_branch",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "None stated.",
+              "applicable_conditions": "Normal passport via judicial decisions. Read only via a summarising fetch tool, not directly; unverified.",
+              "official_source_url": "https://www.bahrain.bh/wps/portal/en/BNP/ServicesCatalogue/GSX-UI-PServiceDetails?psID=1888",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-04",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "BHD",
+              "amount": 3.95,
+              "base_amount": 3.95,
+              "emergency_surcharge": 0,
+              "total_payable": 3.95,
+              "applicant_category": "optional_delivery_within_bahrain",
+              "application_channel": "online",
+              "validity_period": "n/a",
+              "discount_eligibility": "None stated.",
+              "applicable_conditions": "Optional delivery within 1 day after payment (listed on renewal and first-issue pages). Read only via a summarising fetch tool, not directly; unverified.",
+              "official_source_url": "https://www.bahrain.bh/wps/portal/en/BNP/ServicesCatalogue/GSX-UI-PServiceDetails?psID=1867",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-04",
+              "verification_status": "unverified"
+            }
+          ]
+        },
+        "processing_times": {
+          "domestic_standard": "14 working days (first issuance page); judicial-decision route 10 working days."
+        },
+        "sources": [
+          {
+            "url": "https://www.bahrain.bh/wps/portal/en/BNP/ServicesCatalogue/GSX-UI-PServiceDetails?psID=1867",
+            "publisher": "Bahrain National Portal (bahrain.bh), service entry for Ministry of Interior NPRA",
+            "page_title": "Issuance of Passport (Ordinary)",
+            "checked_at": "2026-12-04",
+            "claims": [
+              "eligibility",
+              "documents",
+              "fees",
+              "steps",
+              "processing"
+            ]
+          },
+          {
+            "url": "https://www.bahrain.bh/wps/portal/en/BNP/ServicesCatalogue/GSX-UI-PServiceDetails?psID=1888",
+            "publisher": "Bahrain National Portal (bahrain.bh), service entry for Ministry of Interior NPRA",
+            "page_title": "Implementation of judicial decisions for issuing passports",
+            "checked_at": "2026-12-04",
+            "claims": [
+              "eligibility",
+              "documents",
+              "fees"
+            ]
+          }
+        ]
+      },
+      "renewal_reissue": {
+        "availability_status": "available",
+        "eligibility": [
+          {
+            "rule": "Ordinary passport replacement (renewal) for Bahraini citizens; renewal available for passports with less than one year of validity; passport must not be lost or damaged.",
+            "source_url": "https://www.bahrain.bh/wps/portal/en/BNP/ServicesCatalogue/GSX-UI-PServiceDetails?psID=1864",
+            "last_reviewed": "2026-12-04"
+          },
+          {
+            "rule": "Holders aged 14 and older must provide an authorised signature (in person); application by holder or authorised person.",
+            "source_url": "https://www.bahrain.bh/wps/portal/en/BNP/ServicesCatalogue/GSX-UI-PServiceDetails?psID=1864",
+            "last_reviewed": "2026-12-04"
+          },
+          {
+            "rule": "Applicants over 60 pay reduced fees.",
+            "source_url": "https://www.bahrain.bh/wps/portal/en/BNP/ServicesCatalogue/GSX-UI-PServiceDetails?psID=1864",
+            "last_reviewed": "2026-12-04"
+          },
+          {
+            "rule": "Citizens abroad with an expired passport can apply via bahrain.bh with delivery company; applicant must be outside Bahrain.",
+            "source_url": "https://www.bahrain.bh/wps/portal/en/BNP/ServicesCatalogue/GSX-UI-PServiceDetails?psID=1877",
+            "last_reviewed": "2026-12-04"
+          },
+          {
+            "rule": "Citizens abroad may also apply through embassy/consulate (MOFA) or NPRA website with DHL collection; Decree No. 4 of 1971 cited.",
+            "source_url": "https://www.bahrain.bh/wps/portal/en/BNP/ServicesCatalogue/GSX-UI-PServiceDetails?psID=2289",
+            "last_reviewed": "2026-12-04"
+          }
+        ],
+        "steps": [
+          {
+            "step": "Online: log in to bahrain.bh with eKey, enter data, upload photo and passport copy, choose delivery, pay by debit/credit card; approval receipt by email; SMS when ready, collect from same service center.",
+            "source_url": "https://www.bahrain.bh/wps/portal/en/BNP/ServicesCatalogue/GSX-UI-PServiceDetails?psID=1864"
+          },
+          {
+            "step": "Abroad via MOFA: submit documents at nearest embassy/consulate and pay; MOFA forwards to NPRA.",
+            "source_url": "https://www.bahrain.bh/wps/portal/en/BNP/ServicesCatalogue/GSX-UI-PServiceDetails?psID=2289"
+          }
+        ],
+        "documents": [
+          {
+            "document_name": "Application form",
+            "requiredness": "required",
+            "conditions": "In person.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.bahrain.bh/wps/portal/en/BNP/ServicesCatalogue/GSX-UI-PServiceDetails?psID=1864",
+            "last_reviewed": "2026-12-04"
+          },
+          {
+            "document_name": "Photo 6x4 cm white background",
+            "requiredness": "required",
+            "conditions": "Online: JPG/JPEG, uploaded separately.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.bahrain.bh/wps/portal/en/BNP/ServicesCatalogue/GSX-UI-PServiceDetails?psID=1864",
+            "last_reviewed": "2026-12-04"
+          },
+          {
+            "document_name": "Original/previous passport",
+            "requiredness": "required",
+            "conditions": "In person: original; online: clear copy.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original in person; copy online",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.bahrain.bh/wps/portal/en/BNP/ServicesCatalogue/GSX-UI-PServiceDetails?psID=1864",
+            "last_reviewed": "2026-12-04"
+          },
+          {
+            "document_name": "Authorised signature",
+            "requiredness": "conditional",
+            "conditions": "Holders aged 14+ (in person).",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.bahrain.bh/wps/portal/en/BNP/ServicesCatalogue/GSX-UI-PServiceDetails?psID=1864",
+            "last_reviewed": "2026-12-04"
+          },
+          {
+            "document_name": "Documents explaining reasons for residing abroad",
+            "requiredness": "conditional",
+            "conditions": "Citizens abroad via delivery company.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.bahrain.bh/wps/portal/en/BNP/ServicesCatalogue/GSX-UI-PServiceDetails?psID=1877",
+            "last_reviewed": "2026-12-04"
+          },
+          {
+            "document_name": "Request letter and replacement form",
+            "requiredness": "conditional",
+            "conditions": "MOFA overseas route.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.bahrain.bh/wps/portal/en/BNP/ServicesCatalogue/GSX-UI-PServiceDetails?psID=2289",
+            "last_reviewed": "2026-12-04"
+          }
+        ],
+        "photo_rules": {
+          "captured_live": false,
+          "details": "Applicant-supplied recent photo with white background, 6x4 cm per issue/renewal pages (damaged-passport page says 4x6 cm); online uploads as separate JPG/JPEG, judicial-decision page says under 1MB."
+        },
+        "fees": {
+          "currency": "BHD",
+          "fee_records": [
+            {
+              "currency": "BHD",
+              "amount": 15,
+              "base_amount": 15,
+              "emergency_surcharge": 0,
+              "total_payable": 15,
+              "applicant_category": "renewal_standard",
+              "application_channel": "online_and_service_center",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "None stated.",
+              "applicable_conditions": "ePassport renewal. Read only via a summarising fetch tool, not directly; unverified.",
+              "official_source_url": "https://www.bahrain.bh/wps/portal/en/BNP/ServicesCatalogue/GSX-UI-PServiceDetails?psID=1864",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-04",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "BHD",
+              "amount": 7.5,
+              "base_amount": 7.5,
+              "emergency_surcharge": 0,
+              "total_payable": 7.5,
+              "applicant_category": "renewal_over_60",
+              "application_channel": "online_and_service_center",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "Age over 60 reduced fee.",
+              "applicable_conditions": "Reduced fee. Read only via a summarising fetch tool, not directly; unverified.",
+              "official_source_url": "https://www.bahrain.bh/wps/portal/en/BNP/ServicesCatalogue/GSX-UI-PServiceDetails?psID=1864",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-04",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "BHD",
+              "amount": 10,
+              "base_amount": 10,
+              "emergency_surcharge": 0,
+              "total_payable": 10,
+              "applicant_category": "citizen_abroad_mofa_standard",
+              "application_channel": "consular_mofa",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "None stated.",
+              "applicable_conditions": "MOFA replacement for expired passport abroad. Read only via a summarising fetch tool, not directly; unverified.",
+              "official_source_url": "https://www.bahrain.bh/wps/portal/en/BNP/ServicesCatalogue/GSX-UI-PServiceDetails?psID=2289",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-04",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "BHD",
+              "amount": 5,
+              "base_amount": 5,
+              "emergency_surcharge": 0,
+              "total_payable": 5,
+              "applicant_category": "citizen_abroad_mofa_over_60",
+              "application_channel": "consular_mofa",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "Age over 60 reduced fee.",
+              "applicable_conditions": "Over 60. Read only via a summarising fetch tool, not directly; unverified.",
+              "official_source_url": "https://www.bahrain.bh/wps/portal/en/BNP/ServicesCatalogue/GSX-UI-PServiceDetails?psID=2289",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-04",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "BHD",
+              "amount": 15,
+              "base_amount": 15,
+              "emergency_surcharge": 0,
+              "total_payable": 15,
+              "applicant_category": "citizen_abroad_delivery_company",
+              "application_channel": "online_delivery_company",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "None stated.",
+              "applicable_conditions": "bahrain.bh delivery-company page lists renewal 15 BHD (7.5 over 60); conflicts with MOFA page 10 BD. Read only via a summarising fetch tool, not directly; unverified.",
+              "official_source_url": "https://www.bahrain.bh/wps/portal/en/BNP/ServicesCatalogue/GSX-UI-PServiceDetails?psID=1877",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-04",
+              "verification_status": "unverified"
+            }
+          ]
+        },
+        "processing_times": {
+          "domestic_standard": "4 working days (renewal page).",
+          "consular": "Delivery-company route 10 working days; MOFA page lists 45 and 10 working days without saying which applies to which route."
+        },
+        "sources": [
+          {
+            "url": "https://www.bahrain.bh/wps/portal/en/BNP/ServicesCatalogue/GSX-UI-PServiceDetails?psID=1864",
+            "publisher": "Bahrain National Portal (bahrain.bh), service entry for Ministry of Interior NPRA",
+            "page_title": "Passport Replacement (ordinary)",
+            "checked_at": "2026-12-04",
+            "claims": [
+              "eligibility",
+              "documents",
+              "fees",
+              "steps"
+            ]
+          },
+          {
+            "url": "https://www.bahrain.bh/wps/portal/en/BNP/ServicesCatalogue/GSX-UI-PServiceDetails?psID=1877",
+            "publisher": "Bahrain National Portal (bahrain.bh), service entry for Ministry of Interior NPRA",
+            "page_title": "Replacement of passport for citizen abroad through delivery company",
+            "checked_at": "2026-12-04",
+            "claims": [
+              "eligibility",
+              "documents",
+              "fees"
+            ]
+          },
+          {
+            "url": "https://www.bahrain.bh/wps/portal/en/BNP/ServicesCatalogue/GSX-UI-PServiceDetails?psID=2289",
+            "publisher": "Bahrain National Portal (bahrain.bh), service entry for Ministry of Interior NPRA",
+            "page_title": "Passport Replacement (MOFA)",
+            "checked_at": "2026-12-04",
+            "claims": [
+              "eligibility",
+              "documents",
+              "fees",
+              "processing"
+            ]
+          }
+        ]
+      },
+      "lost_stolen_damaged": {
+        "availability_status": "available",
+        "eligibility": [
+          {
+            "rule": "Lost/damaged passport replacement for Bahraini citizens only.",
+            "source_url": "https://www.bahrain.bh/wps/portal/en/BNP/ServicesCatalogue/GSX-UI-PServiceDetails?psID=1866",
+            "last_reviewed": "2026-12-04"
+          },
+          {
+            "rule": "Payment due within 30 days of approval or the application is cancelled.",
+            "source_url": "https://www.bahrain.bh/wps/portal/en/BNP/ServicesCatalogue/GSX-UI-PServiceDetails?psID=1866",
+            "last_reviewed": "2026-12-04"
+          },
+          {
+            "rule": "Fire-damaged passports need a Civil Defense report.",
+            "source_url": "https://www.bahrain.bh/wps/portal/en/BNP/ServicesCatalogue/GSX-UI-PServiceDetails?psID=1866",
+            "last_reviewed": "2026-12-04"
+          },
+          {
+            "rule": "Stolen passports are not separately addressed on the page read.",
+            "source_url": "https://www.bahrain.bh/wps/portal/en/BNP/ServicesCatalogue/GSX-UI-PServiceDetails?psID=1866",
+            "last_reviewed": "2026-12-04"
+          }
+        ],
+        "steps": [
+          {
+            "step": "Lost: apply through NPRA website, attach documents; on approval receive payment link by text/email, pay, then SMS when ready.",
+            "source_url": "https://www.bahrain.bh/wps/portal/en/BNP/ServicesCatalogue/GSX-UI-PServiceDetails?psID=1866"
+          },
+          {
+            "step": "Damaged: log in to bahrain.bh with eKey, select department and service, submit documents, pay via link.",
+            "source_url": "https://www.bahrain.bh/wps/portal/en/BNP/ServicesCatalogue/GSX-UI-PServiceDetails?psID=1866"
+          }
+        ],
+        "documents": [
+          {
+            "document_name": "Application form and supporting documents",
+            "requiredness": "required",
+            "conditions": "Lost passport; items not itemised on page.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.bahrain.bh/wps/portal/en/BNP/ServicesCatalogue/GSX-UI-PServiceDetails?psID=1866",
+            "last_reviewed": "2026-12-04"
+          },
+          {
+            "document_name": "Damaged passport",
+            "requiredness": "conditional",
+            "conditions": "Damaged case.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.bahrain.bh/wps/portal/en/BNP/ServicesCatalogue/GSX-UI-PServiceDetails?psID=1866",
+            "last_reviewed": "2026-12-04"
+          },
+          {
+            "document_name": "Photo 4x6 cm white background",
+            "requiredness": "conditional",
+            "conditions": "Damaged case, JPG/JPEG.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.bahrain.bh/wps/portal/en/BNP/ServicesCatalogue/GSX-UI-PServiceDetails?psID=1866",
+            "last_reviewed": "2026-12-04"
+          },
+          {
+            "document_name": "Civil Defense report",
+            "requiredness": "conditional",
+            "conditions": "Fire damage only.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.bahrain.bh/wps/portal/en/BNP/ServicesCatalogue/GSX-UI-PServiceDetails?psID=1866",
+            "last_reviewed": "2026-12-04"
+          }
+        ],
+        "photo_rules": {
+          "captured_live": false,
+          "details": "Applicant-supplied recent photo with white background, 6x4 cm per issue/renewal pages (damaged-passport page says 4x6 cm); online uploads as separate JPG/JPEG, judicial-decision page says under 1MB."
+        },
+        "fees": {
+          "currency": "BHD",
+          "fee_records": [
+            {
+              "currency": "BHD",
+              "amount": 50,
+              "base_amount": 50,
+              "emergency_surcharge": 0,
+              "total_payable": 50,
+              "applicant_category": "lost_passport",
+              "application_channel": "online_npra_or_isa_town",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "None stated.",
+              "applicable_conditions": "Lost passport. Read only via a summarising fetch tool, not directly; unverified.",
+              "official_source_url": "https://www.bahrain.bh/wps/portal/en/BNP/ServicesCatalogue/GSX-UI-PServiceDetails?psID=1866",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-04",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "BHD",
+              "amount": 15,
+              "base_amount": 15,
+              "emergency_surcharge": 0,
+              "total_payable": 15,
+              "applicant_category": "damaged_passport",
+              "application_channel": "online_or_isa_town",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "None stated.",
+              "applicable_conditions": "Damaged passport. Read only via a summarising fetch tool, not directly; unverified.",
+              "official_source_url": "https://www.bahrain.bh/wps/portal/en/BNP/ServicesCatalogue/GSX-UI-PServiceDetails?psID=1866",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-04",
+              "verification_status": "unverified"
+            }
+          ]
+        },
+        "processing_times": {
+          "domestic_standard": "7 working days (page read)."
+        },
+        "sources": [
+          {
+            "url": "https://www.bahrain.bh/wps/portal/en/BNP/ServicesCatalogue/GSX-UI-PServiceDetails?psID=1866",
+            "publisher": "Bahrain National Portal (bahrain.bh), service entry for Ministry of Interior NPRA",
+            "page_title": "Lost / Damaged Passport",
+            "checked_at": "2026-12-04",
+            "claims": [
+              "eligibility",
+              "documents",
+              "fees",
+              "steps",
+              "processing"
+            ]
+          }
+        ]
+      }
+    },
+    "sources": [
+      {
+        "url": "https://www.bahrain.bh/wps/portal/en/BNP/ServicesCatalogue/GSX-UI-PServiceDetails?psID=1864",
+        "publisher": "Bahrain National Portal (bahrain.bh), service entry for Ministry of Interior NPRA",
+        "page_title": "Passport Replacement (ordinary)",
+        "checked_at": "2026-12-04",
+        "claims": []
+      },
+      {
+        "url": "https://www.bahrain.bh/wps/portal/en/BNP/ServicesCatalogue/GSX-UI-PServiceDetails?psID=1867",
+        "publisher": "Bahrain National Portal (bahrain.bh), service entry for Ministry of Interior NPRA",
+        "page_title": "Issuance of Passport (Ordinary)",
+        "checked_at": "2026-12-04",
+        "claims": []
+      },
+      {
+        "url": "https://www.bahrain.bh/wps/portal/en/BNP/ServicesCatalogue/GSX-UI-PServiceDetails?psID=1877",
+        "publisher": "Bahrain National Portal (bahrain.bh), service entry for Ministry of Interior NPRA",
+        "page_title": "Replacement for citizen abroad via delivery",
+        "checked_at": "2026-12-04",
+        "claims": []
+      },
+      {
+        "url": "https://www.bahrain.bh/wps/portal/en/BNP/ServicesCatalogue/GSX-UI-PServiceDetails?psID=1866",
+        "publisher": "Bahrain National Portal (bahrain.bh), service entry for Ministry of Interior NPRA",
+        "page_title": "Lost / Damaged Passport",
+        "checked_at": "2026-12-04",
+        "claims": []
+      },
+      {
+        "url": "https://www.bahrain.bh/wps/portal/en/BNP/ServicesCatalogue/GSX-UI-PServiceDetails?psID=1888",
+        "publisher": "Bahrain National Portal (bahrain.bh), service entry for Ministry of Interior NPRA",
+        "page_title": "Judicial decisions passport issuance",
+        "checked_at": "2026-12-04",
+        "claims": []
+      },
+      {
+        "url": "https://www.bahrain.bh/wps/portal/en/BNP/ServicesCatalogue/GSX-UI-PServiceDetails?psID=2289",
+        "publisher": "Bahrain National Portal (bahrain.bh), service entry for Ministry of Interior NPRA",
+        "page_title": "Passport Replacement (MOFA)",
+        "checked_at": "2026-12-04",
+        "claims": []
+      }
+    ],
+    "trusted_domains": [
+      "bahrain.bh",
+      "npra.gov.bh",
+      "moi.gov.bh",
+      "mofa.gov.bh"
+    ],
+    "faq": [
+      {
+        "question": "Who gets the reduced fee?",
+        "answer": "Pages read list reduced fees for applicants over 60 (e.g. 7.5 BHD renewal).",
+        "source_url": "https://www.bahrain.bh/wps/portal/en/BNP/ServicesCatalogue/GSX-UI-PServiceDetails?psID=1864"
+      },
+      {
+        "question": "How do I book an in-person appointment?",
+        "answer": "The issuance page names the Mwaeid app for appointment booking.",
+        "source_url": "https://www.bahrain.bh/wps/portal/en/BNP/ServicesCatalogue/GSX-UI-PServiceDetails?psID=1867"
+      },
+      {
+        "question": "How long is a Bahraini passport valid?",
+        "answer": "Not stated on any page read.",
+        "source_url": "https://www.bahrain.bh/wps/portal/en/BNP/ServicesCatalogue/GSX-UI-PServiceDetails?psID=1864"
+      }
+    ],
+    "fee_review_notes": [
+      "npra.gov.bh and moi.gov.bh were not directly fetchable; data comes from bahrain.bh national portal service pages via a summarising fetch, so all fees are unverified and dates null.",
+      "Conflicts: bahrain.bh delivery-company page lists 15 BHD renewal for citizens abroad vs MOFA page 10 BD; photo size 6x4 vs 4x6 cm; MOFA processing time lists 45 and 10 working days unexplained.",
+      "Not covered: validity period, foreign residents' passports (not applicable), emergency/urgent fees, minors' age bands beyond 14-signature rule, NPRA site pages."
+    ]
+  },
+  "DZ": {
+    "country_code": "DZ",
+    "country_name": "Algeria",
+    "authority_name": "Ministry of Interior, Local Authorities and Territorial Planning (domestic biometric passport, passeport.interieur.gov.dz) and Ministry of Foreign Affairs and National Community Abroad (consular posts abroad, mfa.gov.dz)",
+    "official_portal_url": "https://passeport.interieur.gov.dz/",
+    "rule_pack_status": "review_pending",
+    "last_reviewed": "2026-12-05",
+    "reviewed_by": "Automated research draft - pending human review",
+    "jurisdictions": [
+      {
+        "name": "Domestic (Algeria; Ministry of Interior biometric passport procedure - official page not readable in this session)",
+        "application_channel": "domestic",
+        "source_url": "https://passeport.interieur.gov.dz/fr/Informations_Fr/Proc%C3%A9dures"
+      },
+      {
+        "name": "Overseas (Algerian consular posts, Ministry of Foreign Affairs; requirements are post-specific, Washington mission page read)",
+        "application_channel": "consular",
+        "source_url": "https://embwashington.mfa.gov.dz/consular-services/biometric-passport"
+      }
+    ],
+    "age_bands": [
+      {
+        "label": "Minor (under 19, per Washington mission page)",
+        "min_age": 0,
+        "max_age": 18,
+        "age_basis_source": "https://embwashington.mfa.gov.dz/consular-services/biometric-passport"
+      },
+      {
+        "label": "Adult (19 and over, per Washington mission page)",
+        "min_age": 19,
+        "max_age": null,
+        "age_basis_source": "https://embwashington.mfa.gov.dz/consular-services/biometric-passport"
+      }
+    ],
+    "services": {
+      "first_passport": {
+        "availability_status": "available",
+        "eligibility": [
+          {
+            "rule": "Consular channel (Washington mission page): personal presence is required for biometric passport submission and pickup; children exempt from fingerprint scanning at submission need not attend pickup. Minors hold their own individual passport and can no longer be added to a parent's passport.",
+            "source_url": "https://embwashington.mfa.gov.dz/consular-services/biometric-passport",
+            "last_reviewed": "2026-12-05"
+          },
+          {
+            "rule": "Validity (Washington mission page): 10 years for adults, 5 years for minors under 19.",
+            "source_url": "https://embwashington.mfa.gov.dz/consular-services/biometric-passport",
+            "last_reviewed": "2026-12-05"
+          },
+          {
+            "rule": "The application form allows selecting first application or renewal; renewal requires the previous biometric passport number.",
+            "source_url": "https://cpontoise.mfa.gov.dz/media/cpontoise/files/pdf/Formulaire-de-demande-du-passeport-biom%C3%A9trique_2.pdf",
+            "last_reviewed": "2026-12-05"
+          },
+          {
+            "rule": "Domestic requirements (documents, fees, offices) from the Ministry of Interior were NOT read: passeport.interieur.gov.dz, interieur.gov.dz and monographie.interieur.gov.dz were unreachable from the research environment.",
+            "source_url": "https://passeport.interieur.gov.dz/fr/Informations_Fr/Proc%C3%A9dures",
+            "last_reviewed": "2026-12-05"
+          }
+        ],
+        "steps": [
+          {
+            "step": "Complete the biometric passport application form (names in Arabic and French; other fields in one language).",
+            "source_url": "https://cpontoise.mfa.gov.dz/media/cpontoise/files/pdf/Formulaire-de-demande-du-passeport-biom%C3%A9trique_2.pdf"
+          },
+          {
+            "step": "Consular channel (Washington): submit documents in person; the consular section calls with a biometric enrolment appointment (photo and fingerprints).",
+            "source_url": "https://embwashington.mfa.gov.dz/consular-services/biometric-passport"
+          },
+          {
+            "step": "Consular channel (Washington): a minimum of 6 weeks between enrolment and receipt is stated; collect in person or receive by prepaid postal return.",
+            "source_url": "https://embwashington.mfa.gov.dz/consular-services/biometric-passport"
+          }
+        ],
+        "documents": [
+          {
+            "document_name": "Completed biometric passport application form",
+            "requiredness": "required",
+            "conditions": "Form asks personal, parental and (if applicable) spouse details; names in Arabic and French; minors with a non-parent guardian complete the legal guardian annex. Signed by applicant or legal guardian.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://cpontoise.mfa.gov.dz/media/cpontoise/files/pdf/Formulaire-de-demande-du-passeport-biom%C3%A9trique_2.pdf",
+            "last_reviewed": "2026-12-05"
+          },
+          {
+            "document_name": "Valid consular registration card",
+            "requiredness": "required",
+            "conditions": "Washington mission only (as summarised).",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original and copy",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://embwashington.mfa.gov.dz/consular-services/biometric-passport",
+            "last_reviewed": "2026-12-05"
+          },
+          {
+            "document_name": "Expired passport, or passport expiring in less than 6 months",
+            "requiredness": "conditional",
+            "conditions": "Renewal cases (as summarised for Washington mission).",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://embwashington.mfa.gov.dz/consular-services/biometric-passport",
+            "last_reviewed": "2026-12-05"
+          },
+          {
+            "document_name": "Birth certificate S12",
+            "requiredness": "required",
+            "conditions": "As summarised for Washington mission.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original and copy",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://embwashington.mfa.gov.dz/consular-services/biometric-passport",
+            "last_reviewed": "2026-12-05"
+          },
+          {
+            "document_name": "Proof of legal presence in the US",
+            "requiredness": "required",
+            "conditions": "Washington mission only; local requirement of the host country.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://embwashington.mfa.gov.dz/consular-services/biometric-passport",
+            "last_reviewed": "2026-12-05"
+          },
+          {
+            "document_name": "Proof of employment or school registration",
+            "requiredness": "required",
+            "conditions": "Washington mission only.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://embwashington.mfa.gov.dz/consular-services/biometric-passport",
+            "last_reviewed": "2026-12-05"
+          },
+          {
+            "document_name": "Proof of address in the consular district",
+            "requiredness": "required",
+            "conditions": "Washington mission only.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://embwashington.mfa.gov.dz/consular-services/biometric-passport",
+            "last_reviewed": "2026-12-05"
+          },
+          {
+            "document_name": "Two biometric photos",
+            "requiredness": "required",
+            "conditions": "Washington page: 2x2 inch, white plain background, no frame, face 32-36 mm, not older than 6 months. Consular form page says 35x45 mm, white background, eye zone 32-36 mm. Specifications differ by source/mission.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original prints",
+            "translation_or_legalisation": "Not applicable",
+            "source_url": "https://embwashington.mfa.gov.dz/consular-services/biometric-passport",
+            "last_reviewed": "2026-12-05"
+          },
+          {
+            "document_name": "Blood type card or completed blood type form",
+            "requiredness": "required",
+            "conditions": "Washington mission only.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://embwashington.mfa.gov.dz/consular-services/biometric-passport",
+            "last_reviewed": "2026-12-05"
+          },
+          {
+            "document_name": "Written parental authorisation signed by father or legal guardian",
+            "requiredness": "conditional",
+            "conditions": "Minors under 19 (as summarised for Washington mission).",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://embwashington.mfa.gov.dz/consular-services/biometric-passport",
+            "last_reviewed": "2026-12-05"
+          }
+        ],
+        "photo_rules": {
+          "captured_live": false,
+          "details": "Applicant-supplied photo. Washington page: 2x2 in, white plain background, no frame, face 32-36 mm or 75% of picture, centred, max 6 months old; non-conforming photos rejected. Consular form page: 35x45 mm, white background, eye zone 32-36 mm. Domestic photo rules not read."
+        },
+        "fees": {
+          "currency": "USD",
+          "fee_records": [
+            {
+              "currency": "USD",
+              "amount": 75,
+              "base_amount": 75,
+              "emergency_surcharge": 0,
+              "total_payable": 75,
+              "applicant_category": "adult_28_page",
+              "application_channel": "consular_washington_only",
+              "validity_period": "10_years",
+              "discount_eligibility": "Standard adult.",
+              "applicable_conditions": "Adults 19+, 28-page passport. Payable by US Post Office money order to the Embassy. Mission-specific; read via a summarising fetch, so unverified. Domestic DZD fees not read.",
+              "official_source_url": "https://embwashington.mfa.gov.dz/consular-services/biometric-passport",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-05",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "USD",
+              "amount": 112.5,
+              "base_amount": 112.5,
+              "emergency_surcharge": 0,
+              "total_payable": 112.5,
+              "applicant_category": "adult_48_page",
+              "application_channel": "consular_washington_only",
+              "validity_period": "10_years",
+              "discount_eligibility": "Standard adult.",
+              "applicable_conditions": "Adults 19+, 48-page passport. Mission-specific; summarised fetch; unverified.",
+              "official_source_url": "https://embwashington.mfa.gov.dz/consular-services/biometric-passport",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-05",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "USD",
+              "amount": 37.5,
+              "base_amount": 37.5,
+              "emergency_surcharge": 0,
+              "total_payable": 37.5,
+              "applicant_category": "minor_or_student_28_page",
+              "application_channel": "consular_washington_only",
+              "validity_period": "5_years_minors",
+              "discount_eligibility": "Reduced for minors and students.",
+              "applicable_conditions": "28-page passport. Mission-specific; summarised fetch; unverified.",
+              "official_source_url": "https://embwashington.mfa.gov.dz/consular-services/biometric-passport",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-05",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "USD",
+              "amount": 56.25,
+              "base_amount": 56.25,
+              "emergency_surcharge": 0,
+              "total_payable": 56.25,
+              "applicant_category": "minor_or_student_48_page",
+              "application_channel": "consular_washington_only",
+              "validity_period": "5_years_minors",
+              "discount_eligibility": "Reduced for minors and students.",
+              "applicable_conditions": "48-page passport. Mission-specific; summarised fetch; unverified.",
+              "official_source_url": "https://embwashington.mfa.gov.dz/consular-services/biometric-passport",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-05",
+              "verification_status": "unverified"
+            }
+          ]
+        },
+        "processing_times": {
+          "domestic_standard": "Not read (Ministry of Interior pages unreachable).",
+          "consular_washington": "Minimum 6 weeks between biometric enrolment and passport receipt (summarised fetch; unverified)."
+        },
+        "sources": [
+          {
+            "url": "https://embwashington.mfa.gov.dz/consular-services/biometric-passport",
+            "publisher": "Embassy of Algeria in Washington (Ministry of Foreign Affairs)",
+            "page_title": "Biometric passport",
+            "checked_at": "2026-12-05",
+            "claims": [
+              "documents",
+              "fees",
+              "photo_rules",
+              "eligibility",
+              "steps"
+            ]
+          },
+          {
+            "url": "https://cpontoise.mfa.gov.dz/media/cpontoise/files/pdf/Formulaire-de-demande-du-passeport-biom%C3%A9trique_2.pdf",
+            "publisher": "Consulate General of Algeria in Pontoise (Ministry of Foreign Affairs)",
+            "page_title": "Biometric passport application form",
+            "checked_at": "2026-12-05",
+            "claims": [
+              "photo_rules",
+              "steps",
+              "eligibility"
+            ]
+          }
+        ]
+      },
+      "renewal_reissue": {
+        "availability_status": "available",
+        "eligibility": [
+          {
+            "rule": "Renewal (Washington mission page): general document list applies to all applicants, including the expired passport or one expiring in less than 6 months.",
+            "source_url": "https://embwashington.mfa.gov.dz/consular-services/biometric-passport",
+            "last_reviewed": "2026-12-05"
+          },
+          {
+            "rule": "Lost, stolen or damaged passport (Washington mission): signed and notarised declaration explaining the circumstances plus an additional penalty fee of USD 125, by US post office money order only. Mission-specific; summarised fetch; unverified.",
+            "source_url": "https://embwashington.mfa.gov.dz/consular-services/biometric-passport",
+            "last_reviewed": "2026-12-05"
+          },
+          {
+            "rule": "Emergency passport: for Algerian nationals living abroad, registered with a consular post, temporarily in Algeria, whose passport is lost, stolen or no longer valid. Minors/persons without capacity apply through a legal guardian or curator, or with a formal authorisation certified by a public official.",
+            "source_url": "https://mfa.gov.dz/services-for-algerians/delivery-of-an-emergency-passport",
+            "last_reviewed": "2026-12-05"
+          },
+          {
+            "rule": "Online renewal for the diaspora was reported by media (June 2026) as limited initially to the Paris consulate general; NOT confirmed on an official page read, so not relied on.",
+            "source_url": "https://mfa.gov.dz/services-for-algerians/biometric-documents",
+            "last_reviewed": "2026-12-05"
+          }
+        ],
+        "steps": [
+          {
+            "step": "Emergency passport: present the documents listed with proof of stamp fee payment; the page gives no numbered procedure.",
+            "source_url": "https://mfa.gov.dz/services-for-algerians/delivery-of-an-emergency-passport"
+          },
+          {
+            "step": "Renewal at a consular post: follow the post's biometric passport procedure (Washington page read).",
+            "source_url": "https://embwashington.mfa.gov.dz/consular-services/biometric-passport"
+          }
+        ],
+        "documents": [
+          {
+            "document_name": "Emergency passport application form",
+            "requiredness": "conditional",
+            "conditions": "Emergency passport only.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://mfa.gov.dz/services-for-algerians/delivery-of-an-emergency-passport",
+            "last_reviewed": "2026-12-05"
+          },
+          {
+            "document_name": "Expired passport and declaration of loss, theft or damage from competent authorities",
+            "requiredness": "conditional",
+            "conditions": "Emergency passport only.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://mfa.gov.dz/services-for-algerians/delivery-of-an-emergency-passport",
+            "last_reviewed": "2026-12-05"
+          },
+          {
+            "document_name": "Two photos with white background",
+            "requiredness": "conditional",
+            "conditions": "Emergency passport only.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://mfa.gov.dz/services-for-algerians/delivery-of-an-emergency-passport",
+            "last_reviewed": "2026-12-05"
+          },
+          {
+            "document_name": "Proof of stamp fee payment from the tax office",
+            "requiredness": "conditional",
+            "conditions": "Emergency passport only.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://mfa.gov.dz/services-for-algerians/delivery-of-an-emergency-passport",
+            "last_reviewed": "2026-12-05"
+          },
+          {
+            "document_name": "Copy of foreign resident permit",
+            "requiredness": "conditional",
+            "conditions": "Emergency passport only.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Copy",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://mfa.gov.dz/services-for-algerians/delivery-of-an-emergency-passport",
+            "last_reviewed": "2026-12-05"
+          },
+          {
+            "document_name": "Signed, notarised declaration of loss/theft/damage",
+            "requiredness": "conditional",
+            "conditions": "Lost/stolen/damaged biometric passport at Washington mission only.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original",
+            "translation_or_legalisation": "Notarised",
+            "source_url": "https://embwashington.mfa.gov.dz/consular-services/biometric-passport",
+            "last_reviewed": "2026-12-05"
+          }
+        ],
+        "fees": {
+          "currency": "DZD",
+          "fee_records": [
+            {
+              "currency": "DZD",
+              "amount": 6000,
+              "base_amount": 6000,
+              "emergency_surcharge": 0,
+              "total_payable": 6000,
+              "applicant_category": "emergency_passport_adult",
+              "application_channel": "consular_emergency_passport",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "Standard adult.",
+              "applicable_conditions": "Stamp fee paid at the tax office (Algeria). Read via summarising fetch; unverified.",
+              "official_source_url": "https://mfa.gov.dz/services-for-algerians/delivery-of-an-emergency-passport",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-05",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "DZD",
+              "amount": 3000,
+              "base_amount": 3000,
+              "emergency_surcharge": 0,
+              "total_payable": 3000,
+              "applicant_category": "emergency_passport_minor",
+              "application_channel": "consular_emergency_passport",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "Reduced for minors.",
+              "applicable_conditions": "Stamp fee paid at the tax office (Algeria). Summarised fetch; unverified.",
+              "official_source_url": "https://mfa.gov.dz/services-for-algerians/delivery-of-an-emergency-passport",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-05",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "USD",
+              "amount": 125,
+              "base_amount": 125,
+              "emergency_surcharge": 0,
+              "total_payable": 125,
+              "applicant_category": "lost_stolen_damaged_penalty",
+              "application_channel": "consular_washington_only",
+              "validity_period": "not_stated",
+              "discount_eligibility": "None stated.",
+              "applicable_conditions": "Additional penalty fee on top of standard fee, Washington mission only. Summarised fetch; unverified.",
+              "official_source_url": "https://embwashington.mfa.gov.dz/consular-services/biometric-passport",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-05",
+              "verification_status": "unverified"
+            }
+          ]
+        },
+        "sources": [
+          {
+            "url": "https://mfa.gov.dz/services-for-algerians/delivery-of-an-emergency-passport",
+            "publisher": "Ministry of Foreign Affairs and National Community Abroad",
+            "page_title": "Delivery of an Emergency Passport",
+            "checked_at": "2026-12-05",
+            "claims": [
+              "eligibility",
+              "documents",
+              "fees"
+            ]
+          },
+          {
+            "url": "https://embwashington.mfa.gov.dz/consular-services/biometric-passport",
+            "publisher": "Embassy of Algeria in Washington (Ministry of Foreign Affairs)",
+            "page_title": "Biometric passport",
+            "checked_at": "2026-12-05",
+            "claims": [
+              "documents",
+              "fees",
+              "eligibility"
+            ]
+          }
+        ]
+      }
+    },
+    "sources": [
+      {
+        "url": "https://embwashington.mfa.gov.dz/consular-services/biometric-passport",
+        "publisher": "Embassy of Algeria in Washington (Ministry of Foreign Affairs)",
+        "page_title": "Biometric passport",
+        "checked_at": "2026-12-05",
+        "claims": []
+      },
+      {
+        "url": "https://cpontoise.mfa.gov.dz/media/cpontoise/files/pdf/Formulaire-de-demande-du-passeport-biom%C3%A9trique_2.pdf",
+        "publisher": "Consulate General of Algeria in Pontoise (Ministry of Foreign Affairs)",
+        "page_title": "Biometric passport application form",
+        "checked_at": "2026-12-05",
+        "claims": []
+      },
+      {
+        "url": "https://mfa.gov.dz/services-for-algerians/delivery-of-an-emergency-passport",
+        "publisher": "Ministry of Foreign Affairs and National Community Abroad",
+        "page_title": "Delivery of an Emergency Passport",
+        "checked_at": "2026-12-05",
+        "claims": []
+      },
+      {
+        "url": "https://mfa.gov.dz/services-for-algerians/biometric-documents",
+        "publisher": "Ministry of Foreign Affairs and National Community Abroad",
+        "page_title": "Biometric documents (navigation page only, no content)",
+        "checked_at": "2026-12-05",
+        "claims": []
+      }
+    ],
+    "trusted_domains": [
+      "interieur.gov.dz",
+      "passeport.interieur.gov.dz",
+      "mai.gov.dz",
+      "mfa.gov.dz"
+    ],
+    "fee_review_notes": [
+      "All fee amounts were read through a summarising fetch tool, so every record is marked unverified with effective_date and verification_date null. None were read directly from the page text.",
+      "The official Ministry of Interior pages (passeport.interieur.gov.dz, interieur.gov.dz, monographie.interieur.gov.dz) could not be fetched (proxy block / robots.txt unreachable). Domestic documents, DZD fees, validity, age rules and processing times are therefore NOT covered and need human verification.",
+      "Consular rules and fees are mission-specific (USD figures and extra documents such as US legal presence proof and blood-type card apply to the Washington mission only). Other posts differ; the Pontoise form page gives a different photo size (35x45 mm).",
+      "Not used as sources: press reports (algerie360, tsa-algerie) about the June 2026 online renewal for the Paris consulate; no official page read confirming eligibility, fees or documents."
+    ]
   }
 }
