@@ -1568,5 +1568,135 @@
     "loc": "/ar/passport/lebanon/renewal/",
     "priority": "0.5",
     "changefreq": "monthly"
+  },
+  {
+    "loc": "/fr/passport/france/",
+    "priority": "0.6",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/fr/passport/france/fresh/",
+    "priority": "0.5",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/fr/passport/france/renewal/",
+    "priority": "0.5",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/fr/passport/belgium/",
+    "priority": "0.6",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/fr/passport/belgium/fresh/",
+    "priority": "0.5",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/fr/passport/belgium/renewal/",
+    "priority": "0.5",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/fr/passport/senegal/",
+    "priority": "0.6",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/fr/passport/senegal/fresh/",
+    "priority": "0.5",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/fr/passport/senegal/renewal/",
+    "priority": "0.5",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/fr/passport/cameroon/",
+    "priority": "0.6",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/fr/passport/cameroon/fresh/",
+    "priority": "0.5",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/fr/passport/cameroon/renewal/",
+    "priority": "0.5",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/pt/passport/brazil/",
+    "priority": "0.6",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/pt/passport/brazil/fresh/",
+    "priority": "0.5",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/pt/passport/brazil/renewal/",
+    "priority": "0.5",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/pt/passport/brazil/minor/",
+    "priority": "0.5",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/pt/passport/portugal/",
+    "priority": "0.6",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/pt/passport/portugal/fresh/",
+    "priority": "0.5",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/pt/passport/portugal/renewal/",
+    "priority": "0.5",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/de/passport/germany/",
+    "priority": "0.6",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/de/passport/germany/fresh/",
+    "priority": "0.5",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/de/passport/germany/renewal/",
+    "priority": "0.5",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/de/passport/germany/minor/",
+    "priority": "0.5",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/de/passport/austria/",
+    "priority": "0.6",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/de/passport/austria/fresh/",
+    "priority": "0.5",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/de/passport/austria/renewal/",
+    "priority": "0.5",
+    "changefreq": "monthly"
   }
 ]

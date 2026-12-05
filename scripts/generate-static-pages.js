@@ -24,7 +24,7 @@ function altsFor(iso2, enPath) {
   return [{ hreflang: 'en', href: siteConfig.canonicalUrl(enPath) }, { hreflang: 'x-default', href: siteConfig.canonicalUrl(enPath) }].concat(ls.map(l => ({ hreflang: l, href: siteConfig.canonicalUrl('/' + l + enPath) })));
 }
 
-const LANG_NAMES = { hi: 'हिन्दी', es: 'Español', ar: 'العربية' };
+const LANG_NAMES = { hi: 'हिन्दी', es: 'Español', ar: 'العربية', fr: 'Français', pt: 'Português', de: 'Deutsch' };
 function langSwitch(countryData, enPath) {
   const ls = localesFor(countryData.country_code);
   if (!ls.length) return '';
