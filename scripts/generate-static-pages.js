@@ -24,6 +24,13 @@ function altsFor(iso2, enPath) {
   return [{ hreflang: 'en', href: siteConfig.canonicalUrl(enPath) }, { hreflang: 'x-default', href: siteConfig.canonicalUrl(enPath) }].concat(ls.map(l => ({ hreflang: l, href: siteConfig.canonicalUrl('/' + l + enPath) })));
 }
 
+const LANG_NAMES = { hi: 'हिन्दी', es: 'Español', ar: 'العربية' };
+function langSwitch(countryData, enPath) {
+  const ls = localesFor(countryData.country_code);
+  if (!ls.length) return '';
+  return '<p class="lang-note">🌐 ' + ls.map(l => '<a href="' + '../'.repeat(enPath.split('/').filter(Boolean).length) + l + enPath + '" hreflang="' + l + '" lang="' + l + '">' + LANG_NAMES[l] + '</a>').join(' · ') + '</p>';
+}
+
 const countryRules = JSON.parse(fs.readFileSync(COUNTRY_RULES_PATH, 'utf8'));
 const allCountries = JSON.parse(fs.readFileSync(COUNTRIES_PATH, 'utf8'));
 
@@ -815,6 +822,7 @@ function buildServicePageContent(countryData, serviceKey, serviceData, countrySl
     <h1>${escapeHtml(countryData.country_name)}: ${escapeHtml(meta.actionNoun)} Checklist &amp; Fees</h1>
     <p class="lead">${escapeHtml(meta.description || `Complete step-by-step preparation guide, document checklist, and verified fee schedule for ${countryData.country_name}.`)}</p>
 
+    ${langSwitch(countryData, '/passport/' + countrySlug + '/' + serviceSlug + '/')}
     <div class="authority-box">
       <div class="authority-info">
         <h4>Official Government Issuing Authority</h4>
@@ -861,6 +869,7 @@ function buildCountryIndexContent(countryData, countrySlug) {
     <h1>${escapeHtml(countryData.country_name)} Passport Guide &amp; Checklists</h1>
     <p class="lead">Prepare for your ${escapeHtml(countryData.country_name)} passport application or renewal with document checklists, official fee schedules, and links to the government portal.</p>
 
+    ${langSwitch(countryData, '/passport/' + countrySlug + '/')}
     <div class="authority-box">
       <div class="authority-info">
         <h4>Designated Government Passport Authority</h4>
