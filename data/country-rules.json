@@ -31984,5 +31984,1508 @@
       "G2C portal and Department of Immigration pages not directly readable (proxy blocked); no effective dates stated.",
       "Renewal checklist, adult document list and validity not confirmed from the page itself; FAQ validity (10y adult, 5y minor) is from a summarised read."
     ]
+  },
+  "SK": {
+    "country_code": "SK",
+    "country_name": "Slovakia",
+    "authority_name": "Police Force of the Slovak Republic (district Police directorates, document departments) under the Ministry of Interior; Slovak diplomatic missions abroad",
+    "official_portal_url": "https://www.slovensko.sk/",
+    "rule_pack_status": "review_pending",
+    "last_reviewed": "2026-12-06",
+    "reviewed_by": "Automated research draft - pending human review",
+    "jurisdictions": [
+      {
+        "name": "Domestic (district Police Force directorates, Slovakia)",
+        "application_channel": "domestic",
+        "source_url": "https://www.slovensko.sk/sk/zivotne-situacie/zivotna-situacia/_ziadost-o-vydanie-cestovneho-p"
+      },
+      {
+        "name": "Overseas (Slovak diplomatic missions)",
+        "application_channel": "consular",
+        "source_url": "https://www.slovensko.sk/sk/zivotne-situacie/zivotna-situacia/_ziadost-o-vydanie-cestovneho-p"
+      }
+    ],
+    "age_bands": [
+      {
+        "label": "Child under 15 (application filed by legal representative)",
+        "min_age": 0,
+        "max_age": 14,
+        "age_basis_source": "https://www.slovensko.sk/sk/zivotne-situacie/zivotna-situacia/_ziadost-o-vydanie-cestovneho-p"
+      },
+      {
+        "label": "Minor 15-17 (applies in person with written guardian consent)",
+        "min_age": 15,
+        "max_age": 17,
+        "age_basis_source": "https://www.slovensko.sk/sk/zivotne-situacie/zivotna-situacia/_ziadost-o-vydanie-cestovneho-p"
+      },
+      {
+        "label": "Adult (18 and over, as modelled)",
+        "min_age": 18,
+        "max_age": null,
+        "age_basis_source": "https://www.slovensko.sk/sk/zivotne-situacie/zivotna-situacia/_ziadost-o-vydanie-cestovneho-p"
+      }
+    ],
+    "services": {
+      "first_passport": {
+        "availability_status": "available",
+        "eligibility": [
+          {
+            "rule": "The applicant must be present in person when the application is submitted. For a citizen under 15 the application is filed by a legal representative (parent) or other listed guardian/caregiver. A citizen under 18 must attach the written consent of the legal representative, unless the representative signs in front of the issuing office.",
+            "source_url": "https://www.slovensko.sk/sk/zivotne-situacie/zivotna-situacia/_ziadost-o-vydanie-cestovneho-p",
+            "last_reviewed": "2026-12-06"
+          },
+          {
+            "rule": "Apply at the district Police Force directorate for the applicant's permanent or temporary residence (temporary residence need not be officially registered) or place of stay; citizens abroad apply at a Slovak diplomatic mission.",
+            "source_url": "https://www.slovensko.sk/sk/zivotne-situacie/zivotna-situacia/_ziadost-o-vydanie-cestovneho-p",
+            "last_reviewed": "2026-12-06"
+          }
+        ],
+        "steps": [
+          {
+            "step": "Prepare an identity/citizenship document set (see documents) and pay the administrative fee.",
+            "source_url": "https://www.slovensko.sk/sk/zivotne-situacie/zivotna-situacia/_ziadost-o-vydanie-cestovneho-p"
+          },
+          {
+            "step": "Attend the district Police Force directorate (or Slovak mission abroad) in person; staff capture the face image, signature and fingerprints (fingerprints from age 12).",
+            "source_url": "https://www.slovensko.sk/sk/zivotne-situacie/zivotna-situacia/_ziadost-o-vydanie-cestovneho-p"
+          },
+          {
+            "step": "Wait for the SMS or e-mail notification (chosen channel) that the passport is ready.",
+            "source_url": "https://www.slovensko.sk/sk/zivotne-situacie/zivotna-situacia/_ziadost-o-vydanie-cestovneho-p"
+          }
+        ],
+        "documents": [
+          {
+            "document_name": "Slovak identity card (občiansky preukaz)",
+            "requiredness": "required",
+            "conditions": "Required if the applicant holds one.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.slovensko.sk/sk/zivotne-situacie/zivotna-situacia/_ziadost-o-vydanie-cestovneho-p",
+            "last_reviewed": "2026-12-06"
+          },
+          {
+            "document_name": "Birth certificate and proof of Slovak citizenship",
+            "requiredness": "conditional",
+            "conditions": "Needed if the applicant has no identity card; the citizenship certificate/confirmation must not be older than six months. A valid Slovak passport can also prove citizenship.",
+            "accepted_alternatives": [
+              "Valid Slovak passport (as proof of citizenship)"
+            ],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.slovensko.sk/sk/zivotne-situacie/zivotna-situacia/_ziadost-o-vydanie-cestovneho-p",
+            "last_reviewed": "2026-12-06"
+          },
+          {
+            "document_name": "Civil registry document for civil events (e.g. marriage, birth)",
+            "requiredness": "conditional",
+            "conditions": "If a civil status event occurred; a Special Registry Office document if the event took place abroad.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.slovensko.sk/sk/zivotne-situacie/zivotna-situacia/_ziadost-o-vydanie-cestovneho-p",
+            "last_reviewed": "2026-12-06"
+          },
+          {
+            "document_name": "Previously issued Slovak passport",
+            "requiredness": "conditional",
+            "conditions": "If the applicant previously held one.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.slovensko.sk/sk/zivotne-situacie/zivotna-situacia/_ziadost-o-vydanie-cestovneho-p",
+            "last_reviewed": "2026-12-06"
+          },
+          {
+            "document_name": "Written consent of legal representative",
+            "requiredness": "conditional",
+            "conditions": "Citizens under 18, unless the representative signs before the issuing office.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.slovensko.sk/sk/zivotne-situacie/zivotna-situacia/_ziadost-o-vydanie-cestovneho-p",
+            "last_reviewed": "2026-12-06"
+          },
+          {
+            "document_name": "Proof of administrative fee payment",
+            "requiredness": "required",
+            "conditions": "Amount depends on age band and speed tier (see fee notes).",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.slovensko.sk/sk/zivotne-situacie/zivotna-situacia/_spravne-poplatky-za-cestovny-p/",
+            "last_reviewed": "2026-12-06"
+          }
+        ],
+        "photo_rules": {
+          "captured_live": true,
+          "details": "No photograph needs to be brought; the page states staff capture the face image and electronic signature at the appointment. Fingerprints are taken from age 12."
+        },
+        "fees": {
+          "currency": "EUR",
+          "fee_records": [
+            {
+              "currency": "EUR",
+              "amount": null,
+              "base_amount": null,
+              "emergency_surcharge": null,
+              "total_payable": null,
+              "applicant_category": "adult_over_16",
+              "application_channel": "domestic_police",
+              "validity_period": "not_stated_on_page",
+              "discount_eligibility": "Not stated",
+              "applicable_conditions": "Fee depends on age band and speed tier (up to 30 days / up to 10 days / up to 2 days). Amounts shown on slovensko.sk (valid from 01.04.2024) were read only through a summarising fetch, so they are not entered as verified.",
+              "official_source_url": "https://www.slovensko.sk/sk/zivotne-situacie/zivotna-situacia/_spravne-poplatky-za-cestovny-p/",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-06",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "EUR",
+              "amount": null,
+              "base_amount": null,
+              "emergency_surcharge": null,
+              "total_payable": null,
+              "applicant_category": "child_under_16",
+              "application_channel": "domestic_police",
+              "validity_period": "not_stated_on_page",
+              "discount_eligibility": "Not stated",
+              "applicable_conditions": "Age bands on the fee page: under 6, 6 to 16, over 16. Amounts shown on slovensko.sk (valid from 01.04.2024) were read only through a summarising fetch, so they are not entered as verified.",
+              "official_source_url": "https://www.slovensko.sk/sk/zivotne-situacie/zivotna-situacia/_spravne-poplatky-za-cestovny-p/",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-06",
+              "verification_status": "unverified"
+            }
+          ]
+        },
+        "processing_times": {
+          "domestic_standard": "Fee tiers on slovensko.sk are 'up to 30 days', 'up to 10 days' and 'up to 2 days'; no separate guarantee stated.",
+          "note": "Fee tiers read from slovensko.sk fee page."
+        },
+        "sources": [
+          {
+            "url": "https://www.slovensko.sk/sk/zivotne-situacie/zivotna-situacia/_ziadost-o-vydanie-cestovneho-p",
+            "publisher": "slovensko.sk (central public administration portal)",
+            "page_title": "Application for a travel passport",
+            "checked_at": "2026-12-06",
+            "claims": [
+              "eligibility",
+              "documents",
+              "photo",
+              "minors"
+            ]
+          },
+          {
+            "url": "https://www.slovensko.sk/sk/zivotne-situacie/zivotna-situacia/_spravne-poplatky-za-cestovny-p/",
+            "publisher": "slovensko.sk",
+            "page_title": "Administrative fees for travel passport",
+            "checked_at": "2026-12-06",
+            "claims": [
+              "fees"
+            ]
+          }
+        ]
+      },
+      "renewal_reissue": {
+        "availability_status": "available",
+        "eligibility": [
+          {
+            "rule": "The application must include the previously issued Slovak passport. A citizen may hold at most two passports; for a citizen over 16 the second passport is issued with 5-year validity. The page does not state how long before expiry to apply.",
+            "source_url": "https://www.slovensko.sk/sk/zivotne-situacie/zivotna-situacia/_cestovne-doklady-a-nahradne-ce",
+            "last_reviewed": "2026-12-06"
+          }
+        ],
+        "steps": [
+          {
+            "step": "Apply in person as for a first passport, presenting the previous passport.",
+            "source_url": "https://www.slovensko.sk/sk/zivotne-situacie/zivotna-situacia/_ziadost-o-vydanie-cestovneho-p"
+          }
+        ],
+        "documents": [
+          {
+            "document_name": "Previously issued Slovak passport",
+            "requiredness": "required",
+            "conditions": "Must accompany the application.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.slovensko.sk/sk/zivotne-situacie/zivotna-situacia/_cestovne-doklady-a-nahradne-ce",
+            "last_reviewed": "2026-12-06"
+          },
+          {
+            "document_name": "Slovak identity card",
+            "requiredness": "required",
+            "conditions": "If the applicant holds one; otherwise civil documents as for a first passport.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.slovensko.sk/sk/zivotne-situacie/zivotna-situacia/_ziadost-o-vydanie-cestovneho-p",
+            "last_reviewed": "2026-12-06"
+          }
+        ],
+        "photo_rules": {
+          "captured_live": true,
+          "details": "Face image captured at the office; no photo needs to be brought (slovensko.sk application page)."
+        },
+        "fees": {
+          "currency": "EUR",
+          "fee_records": [
+            {
+              "currency": "EUR",
+              "amount": null,
+              "base_amount": null,
+              "emergency_surcharge": null,
+              "total_payable": null,
+              "applicant_category": "adult_over_16",
+              "application_channel": "domestic_police",
+              "validity_period": "not_stated_on_page",
+              "discount_eligibility": "Not stated",
+              "applicable_conditions": "Same fee table as first passport. Amounts shown on slovensko.sk (valid from 01.04.2024) were read only through a summarising fetch, so they are not entered as verified.",
+              "official_source_url": "https://www.slovensko.sk/sk/zivotne-situacie/zivotna-situacia/_spravne-poplatky-za-cestovny-p/",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-06",
+              "verification_status": "unverified"
+            }
+          ]
+        },
+        "processing_times": {
+          "domestic_standard": "Tiers: up to 30 days / 10 working days / 2 working days (slovensko.sk)."
+        },
+        "sources": [
+          {
+            "url": "https://www.slovensko.sk/sk/zivotne-situacie/zivotna-situacia/_cestovne-doklady-a-nahradne-ce",
+            "publisher": "slovensko.sk",
+            "page_title": "Travel documents and replacement travel documents",
+            "checked_at": "2026-12-06",
+            "claims": [
+              "renewal",
+              "validity"
+            ]
+          }
+        ]
+      },
+      "lost_stolen_damaged": {
+        "availability_status": "available",
+        "eligibility": [
+          {
+            "rule": "Loss, theft or damage must be reported immediately to the document department that issued the passport, any other document department or any Police Force unit; abroad, to the Slovak diplomatic mission (and on return, to the issuing document department). Failure to report can bring a fine (page states up to 331 EUR). Replacement carries an increased administrative fee, which does not apply if the passport was taken by force and reported to the Police.",
+            "source_url": "https://www.slovensko.sk/sk/zivotne-situacie/zivotna-situacia/_strata-alebo-odcudzenie-cestovneho-pasu/",
+            "last_reviewed": "2026-12-06"
+          }
+        ],
+        "steps": [
+          {
+            "step": "Report the loss/theft/damage immediately to Police document department or Slovak mission abroad.",
+            "source_url": "https://www.slovensko.sk/sk/zivotne-situacie/zivotna-situacia/_strata-alebo-odcudzenie-cestovneho-pasu/"
+          },
+          {
+            "step": "Apply for a new passport attaching the loss/theft confirmation.",
+            "source_url": "https://www.slovensko.sk/sk/zivotne-situacie/zivotna-situacia/_strata-alebo-odcudzenie-cestovneho-pasu/"
+          }
+        ],
+        "documents": [
+          {
+            "document_name": "Confirmation of loss or theft issued by the authority where it was reported",
+            "requiredness": "required",
+            "conditions": "If not in Slovak or Czech, a certified translation into Slovak is required.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Certified Slovak translation if not in Slovak or Czech",
+            "source_url": "https://www.slovensko.sk/sk/zivotne-situacie/zivotna-situacia/_strata-alebo-odcudzenie-cestovneho-pasu/",
+            "last_reviewed": "2026-12-06"
+          }
+        ],
+        "photo_rules": {
+          "captured_live": true,
+          "details": "Not separately stated; face image is captured at the office for passport applications."
+        },
+        "fees": {
+          "currency": "EUR",
+          "fee_records": [
+            {
+              "currency": "EUR",
+              "amount": null,
+              "base_amount": null,
+              "emergency_surcharge": null,
+              "total_payable": null,
+              "applicant_category": "adult_over_16",
+              "application_channel": "domestic_police",
+              "validity_period": "not_stated_on_page",
+              "discount_eligibility": "Not stated",
+              "applicable_conditions": "Increased fee after loss/theft/damage (multiples for repeat events). Amounts shown on slovensko.sk (valid from 01.04.2024) were read only through a summarising fetch, so they are not entered as verified.",
+              "official_source_url": "https://www.slovensko.sk/sk/zivotne-situacie/zivotna-situacia/_strata-alebo-odcudzenie-cestovneho-pasu/",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-06",
+              "verification_status": "unverified"
+            }
+          ]
+        },
+        "processing_times": {},
+        "sources": [
+          {
+            "url": "https://www.slovensko.sk/sk/zivotne-situacie/zivotna-situacia/_strata-alebo-odcudzenie-cestovneho-pasu/",
+            "publisher": "slovensko.sk",
+            "page_title": "Loss or theft of a travel passport",
+            "checked_at": "2026-12-06",
+            "claims": [
+              "lost_stolen"
+            ]
+          }
+        ]
+      }
+    },
+    "sources": [
+      {
+        "url": "https://www.slovensko.sk/sk/zivotne-situacie/zivotna-situacia/_ziadost-o-vydanie-cestovneho-p",
+        "publisher": "slovensko.sk",
+        "page_title": "Application for a travel passport",
+        "checked_at": "2026-12-06",
+        "claims": [
+          "application"
+        ]
+      },
+      {
+        "url": "https://www.slovensko.sk/sk/zivotne-situacie/zivotna-situacia/_spravne-poplatky-za-cestovny-p/",
+        "publisher": "slovensko.sk",
+        "page_title": "Administrative fees",
+        "checked_at": "2026-12-06",
+        "claims": [
+          "fees"
+        ]
+      },
+      {
+        "url": "https://www.slovensko.sk/sk/zivotne-situacie/zivotna-situacia/_strata-alebo-odcudzenie-cestovneho-pasu/",
+        "publisher": "slovensko.sk",
+        "page_title": "Loss or theft",
+        "checked_at": "2026-12-06",
+        "claims": [
+          "lost_stolen"
+        ]
+      },
+      {
+        "url": "https://www.slovensko.sk/sk/zivotne-situacie/zivotna-situacia/_cestovne-doklady-a-nahradne-ce",
+        "publisher": "slovensko.sk",
+        "page_title": "Travel documents",
+        "checked_at": "2026-12-06",
+        "claims": [
+          "renewal"
+        ]
+      }
+    ],
+    "trusted_domains": [
+      "slovensko.sk",
+      "minv.sk",
+      "mzv.sk"
+    ],
+    "fee_review_notes": [
+      "Amounts shown on slovensko.sk (valid from 01.04.2024) were read only through a summarising fetch, so they are not entered as verified. Reviewer should read the live fee page. Validity differs between slovensko.sk pages (age tiers) and was not confirmed on the Ministry of Interior site, so validity is not modelled as verified. minv.sk was not opened."
+    ]
+  },
+  "SI": {
+    "country_code": "SI",
+    "country_name": "Slovenia",
+    "authority_name": "Administrative units (upravne enote) under the Ministry of Public Administration; Slovenian diplomatic missions and consulates abroad",
+    "official_portal_url": "https://e-uprava.gov.si/",
+    "rule_pack_status": "review_pending",
+    "last_reviewed": "2026-12-06",
+    "reviewed_by": "Automated research draft - pending human review",
+    "jurisdictions": [
+      {
+        "name": "Domestic (any administrative unit in Slovenia)",
+        "application_channel": "domestic",
+        "source_url": "https://e-uprava.gov.si/si/podrocja/osebni-dokumenti-potrdila-selitev/osebni-dokumenti/potni-list.html"
+      },
+      {
+        "name": "Overseas (diplomatic missions/consulates)",
+        "application_channel": "consular",
+        "source_url": "https://www.gov.si/novice/2026-03-30-novosti-pri-vlogah-za-izdajo-osebne-izkaznice-in-potnega-lista/"
+      }
+    ],
+    "age_bands": [
+      {
+        "label": "Child under 18 (applied for by legal representative)",
+        "min_age": 0,
+        "max_age": 17,
+        "age_basis_source": "https://e-uprava.gov.si/si/podrocja/osebni-dokumenti-potrdila-selitev/osebni-dokumenti/potni-list.html"
+      },
+      {
+        "label": "Adult (18 and over, as modelled)",
+        "min_age": 18,
+        "max_age": null,
+        "age_basis_source": "https://e-uprava.gov.si/si/podrocja/osebni-dokumenti-potrdila-selitev/osebni-dokumenti/potni-list.html"
+      }
+    ],
+    "services": {
+      "first_passport": {
+        "availability_status": "available",
+        "eligibility": [
+          {
+            "rule": "Any citizen may obtain a passport regardless of residence; children of any age may too. Application is in person only at an administrative unit; any administrative unit in Slovenia may be used.",
+            "source_url": "https://e-uprava.gov.si/si/podrocja/osebni-dokumenti-potrdila-selitev/osebni-dokumenti/potni-list.html",
+            "last_reviewed": "2026-12-06"
+          },
+          {
+            "rule": "For a child the legal representative applies. A child over 8 who can already sign must be present at submission. The official may request the other parent's consent if there is doubt that parents exercise parental rights jointly.",
+            "source_url": "https://e-uprava.gov.si/si/podrocja/osebni-dokumenti-potrdila-selitev/osebni-dokumenti/potni-list.html",
+            "last_reviewed": "2026-12-06"
+          },
+          {
+            "rule": "Priority production can be requested at application for an additional administrative fee (amount not confirmed).",
+            "source_url": "https://www.gov.si/teme/osebni-dokumenti/",
+            "last_reviewed": "2026-12-06"
+          }
+        ],
+        "steps": [
+          {
+            "step": "Obtain a digital photo reference number from a registered e-photographer (from 2 April 2026).",
+            "source_url": "https://www.gov.si/teme/osebni-dokumenti/"
+          },
+          {
+            "step": "Book an appointment (eSamonaročanje) and attend an administrative unit in person.",
+            "source_url": "https://e-uprava.gov.si/si/podrocja/osebni-dokumenti-potrdila-selitev/osebni-dokumenti/potni-list.html"
+          },
+          {
+            "step": "Passport is normally produced and sent to the post office within five working days.",
+            "source_url": "https://www.gov.si/teme/osebni-dokumenti/"
+          }
+        ],
+        "documents": [
+          {
+            "document_name": "Reference number of digital photograph from a registered e-photographer",
+            "requiredness": "required",
+            "conditions": "From 2 April 2026; an existing photo on file may be reused if it still shows the true likeness, normally not older than one year. Physical photo only exceptionally (e.g. illness, disability, abroad at mission, outside official premises).",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not applicable",
+            "source_url": "https://www.gov.si/teme/osebni-dokumenti/",
+            "last_reviewed": "2026-12-06"
+          },
+          {
+            "document_name": "Other supporting documents (identity document, civil status proofs)",
+            "requiredness": "unknown",
+            "conditions": "The official pages read do not list required documents.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://e-uprava.gov.si/si/podrocja/osebni-dokumenti-potrdila-selitev/osebni-dokumenti/potni-list.html",
+            "last_reviewed": "2026-12-06"
+          }
+        ],
+        "photo_rules": {
+          "captured_live": false,
+          "details": "Digital photo by a registered e-photographer, submitted via reference number; reusable if still accurate and normally under one year old. Physical prints only in exceptional cases."
+        },
+        "fees": {
+          "currency": "EUR",
+          "fee_records": [
+            {
+              "currency": "EUR",
+              "amount": null,
+              "base_amount": null,
+              "emergency_surcharge": null,
+              "total_payable": null,
+              "applicant_category": "adult_10yr",
+              "application_channel": "domestic_administrative_unit",
+              "validity_period": "10_years",
+              "discount_eligibility": "Not stated",
+              "applicable_conditions": "A gov.si news item lists a total including form of 58.87 EUR for 10 years (administrative fee part 14.10 EUR) from 1 June 2026. Fee figures were seen only via a summarising fetch (gov.si news, 29 May 2026), so none is entered as verified.",
+              "official_source_url": "https://www.gov.si/novice/2026-05-29-1-junij-2026-zacetek-izdaje-nove-generacije-potnih-listin/",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-06",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "EUR",
+              "amount": null,
+              "base_amount": null,
+              "emergency_surcharge": null,
+              "total_payable": null,
+              "applicant_category": "child_5yr_or_3yr",
+              "application_channel": "domestic_administrative_unit",
+              "validity_period": "5_years_or_3_years",
+              "discount_eligibility": "Not stated",
+              "applicable_conditions": "News item lists 5-year and 3-year totals; age-to-validity mapping on e-uprava: 10 years for 18+, 5 years for ages 3-18, 3 years under 3. Fee figures were seen only via a summarising fetch (gov.si news, 29 May 2026), so none is entered as verified.",
+              "official_source_url": "https://www.gov.si/novice/2026-05-29-1-junij-2026-zacetek-izdaje-nove-generacije-potnih-listin/",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-06",
+              "verification_status": "unverified"
+            }
+          ]
+        },
+        "processing_times": {
+          "domestic_standard": "Normally produced and handed to the post within five working days; priority production available for an extra fee."
+        },
+        "sources": [
+          {
+            "url": "https://e-uprava.gov.si/si/podrocja/osebni-dokumenti-potrdila-selitev/osebni-dokumenti/potni-list.html",
+            "publisher": "e-Uprava (Republic of Slovenia)",
+            "page_title": "Potni list",
+            "checked_at": "2026-12-06",
+            "claims": [
+              "eligibility",
+              "minors",
+              "validity"
+            ]
+          },
+          {
+            "url": "https://www.gov.si/teme/osebni-dokumenti/",
+            "publisher": "gov.si",
+            "page_title": "Osebni dokumenti",
+            "checked_at": "2026-12-06",
+            "claims": [
+              "photo",
+              "processing"
+            ]
+          },
+          {
+            "url": "https://www.gov.si/novice/2026-05-29-1-junij-2026-zacetek-izdaje-nove-generacije-potnih-listin/",
+            "publisher": "gov.si",
+            "page_title": "New generation passports",
+            "checked_at": "2026-12-06",
+            "claims": [
+              "fees",
+              "validity"
+            ]
+          }
+        ]
+      },
+      "renewal_reissue": {
+        "availability_status": "available",
+        "eligibility": [
+          {
+            "rule": "A passport can be replaced at any time, including before expiry. A passport must be surrendered for destruction within 30 days in certain cases, such as a name change or damage, or if the photo no longer shows the holder's likeness.",
+            "source_url": "https://e-uprava.gov.si/si/podrocja/osebni-dokumenti-potrdila-selitev/osebni-dokumenti/potni-list.html",
+            "last_reviewed": "2026-12-06"
+          }
+        ],
+        "steps": [
+          {
+            "step": "Apply in person at an administrative unit with a digital photo reference number.",
+            "source_url": "https://e-uprava.gov.si/si/podrocja/osebni-dokumenti-potrdila-selitev/osebni-dokumenti/potni-list.html"
+          }
+        ],
+        "documents": [
+          {
+            "document_name": "Reference number of digital photograph",
+            "requiredness": "required",
+            "conditions": "Same photo rules as first passport.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.gov.si/teme/osebni-dokumenti/",
+            "last_reviewed": "2026-12-06"
+          },
+          {
+            "document_name": "Existing passport",
+            "requiredness": "unknown",
+            "conditions": "Surrender rules apply in certain cases; the page read does not list documents for renewal.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://e-uprava.gov.si/si/podrocja/osebni-dokumenti-potrdila-selitev/osebni-dokumenti/potni-list.html",
+            "last_reviewed": "2026-12-06"
+          }
+        ],
+        "photo_rules": {
+          "captured_live": false,
+          "details": "Digital photo via registered e-photographer reference number."
+        },
+        "fees": {
+          "currency": "EUR",
+          "fee_records": [
+            {
+              "currency": "EUR",
+              "amount": null,
+              "base_amount": null,
+              "emergency_surcharge": null,
+              "total_payable": null,
+              "applicant_category": "adult_10yr",
+              "application_channel": "domestic_administrative_unit",
+              "validity_period": "10_years",
+              "discount_eligibility": "Not stated",
+              "applicable_conditions": "Same fee table as first passport. Fee figures were seen only via a summarising fetch (gov.si news, 29 May 2026), so none is entered as verified.",
+              "official_source_url": "https://www.gov.si/novice/2026-05-29-1-junij-2026-zacetek-izdaje-nove-generacije-potnih-listin/",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-06",
+              "verification_status": "unverified"
+            }
+          ]
+        },
+        "processing_times": {
+          "domestic_standard": "Normally five working days (gov.si)."
+        },
+        "sources": [
+          {
+            "url": "https://e-uprava.gov.si/si/podrocja/osebni-dokumenti-potrdila-selitev/osebni-dokumenti/potni-list.html",
+            "publisher": "e-Uprava",
+            "page_title": "Potni list",
+            "checked_at": "2026-12-06",
+            "claims": [
+              "renewal"
+            ]
+          }
+        ]
+      },
+      "lost_stolen_damaged": {
+        "availability_status": "available",
+        "eligibility": [
+          {
+            "rule": "A lost, stolen or missing passport must be reported at any administrative unit in Slovenia within eight days; a report to the police alone is not sufficient. Abroad it can be reported at a Slovenian diplomatic mission or consulate within 30 days of the loss. After a first loss/theft the administrative fee is doubled; for each further loss within five years it is four times the fee. Validity is 1 year if two or more passports were lost in the preceding five years.",
+            "source_url": "https://www.gov.si/teme/osebni-dokumenti/",
+            "last_reviewed": "2026-12-06"
+          }
+        ],
+        "steps": [
+          {
+            "step": "Report the loss at an administrative unit (or Slovenian mission abroad).",
+            "source_url": "https://www.gov.si/teme/osebni-dokumenti/"
+          },
+          {
+            "step": "Apply for a replacement in person.",
+            "source_url": "https://e-uprava.gov.si/si/podrocja/osebni-dokumenti-potrdila-selitev/osebni-dokumenti/potni-list.html"
+          }
+        ],
+        "documents": [
+          {
+            "document_name": "Loss/theft report (naznanitev pogrešitve)",
+            "requiredness": "required",
+            "conditions": "Online form exists on e-Uprava.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.gov.si/teme/osebni-dokumenti/",
+            "last_reviewed": "2026-12-06"
+          }
+        ],
+        "photo_rules": {
+          "captured_live": false,
+          "details": "Digital photo reference number as for first passport."
+        },
+        "fees": {
+          "currency": "EUR",
+          "fee_records": [
+            {
+              "currency": "EUR",
+              "amount": null,
+              "base_amount": null,
+              "emergency_surcharge": null,
+              "total_payable": null,
+              "applicant_category": "adult_10yr",
+              "application_channel": "domestic_administrative_unit",
+              "validity_period": "not_stated",
+              "discount_eligibility": "Not stated",
+              "applicable_conditions": "Multipliers only (2x, 4x); base amounts not confirmed. Fee figures were seen only via a summarising fetch (gov.si news, 29 May 2026), so none is entered as verified.",
+              "official_source_url": "https://e-uprava.gov.si/si/podrocja/osebni-dokumenti-potrdila-selitev/osebni-dokumenti/potni-list.html",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-06",
+              "verification_status": "unverified"
+            }
+          ]
+        },
+        "processing_times": {},
+        "sources": [
+          {
+            "url": "https://www.gov.si/teme/osebni-dokumenti/",
+            "publisher": "gov.si",
+            "page_title": "Osebni dokumenti",
+            "checked_at": "2026-12-06",
+            "claims": [
+              "lost_stolen"
+            ]
+          }
+        ]
+      }
+    },
+    "sources": [
+      {
+        "url": "https://e-uprava.gov.si/si/podrocja/osebni-dokumenti-potrdila-selitev/osebni-dokumenti/potni-list.html",
+        "publisher": "e-Uprava",
+        "page_title": "Potni list",
+        "checked_at": "2026-12-06",
+        "claims": [
+          "eligibility"
+        ]
+      },
+      {
+        "url": "https://www.gov.si/teme/osebni-dokumenti/",
+        "publisher": "gov.si",
+        "page_title": "Osebni dokumenti",
+        "checked_at": "2026-12-06",
+        "claims": [
+          "photo",
+          "lost_stolen"
+        ]
+      },
+      {
+        "url": "https://www.gov.si/novice/2026-03-30-novosti-pri-vlogah-za-izdajo-osebne-izkaznice-in-potnega-lista/",
+        "publisher": "gov.si",
+        "page_title": "Novosti pri vlogah",
+        "checked_at": "2026-12-06",
+        "claims": [
+          "photo"
+        ]
+      },
+      {
+        "url": "https://www.gov.si/novice/2026-05-29-1-junij-2026-zacetek-izdaje-nove-generacije-potnih-listin/",
+        "publisher": "gov.si",
+        "page_title": "New generation passports",
+        "checked_at": "2026-12-06",
+        "claims": [
+          "fees"
+        ]
+      }
+    ],
+    "trusted_domains": [
+      "gov.si",
+      "e-uprava.gov.si",
+      "upravneenote.gov.si"
+    ],
+    "fee_review_notes": [
+      "Fee figures were seen only via a summarising fetch (gov.si news, 29 May 2026), so none is entered as verified. The list of supporting documents for first issue/renewal was not found on any official page read; documents are marked unknown. Reviewer should check e-Uprava application form and upravneenote.gov.si."
+    ]
+  },
+  "UY": {
+    "country_code": "UY",
+    "country_name": "Uruguay",
+    "authority_name": "Ministerio del Interior, Dirección Nacional de Identificación Civil (DNIC)",
+    "official_portal_url": "https://www.gub.uy/tramites/solicitud-pasaporte-primera-vez-personas-ciudadanas-naturales-uruguayas-0",
+    "rule_pack_status": "review_pending",
+    "last_reviewed": "2026-12-06",
+    "reviewed_by": "Automated research draft - pending human review",
+    "jurisdictions": [
+      {
+        "name": "Domestic (DNIC offices in Uruguay)",
+        "application_channel": "domestic",
+        "source_url": "https://www.gub.uy/tramites/solicitud-pasaporte-primera-vez-personas-ciudadanas-naturales-uruguayas-0"
+      }
+    ],
+    "age_bands": [
+      {
+        "label": "Minor (under 18)",
+        "min_age": 0,
+        "max_age": 17,
+        "age_basis_source": "https://www.gub.uy/tramites/solicitud-pasaporte-primera-vez-personas-ciudadanas-naturales-uruguayas-0"
+      },
+      {
+        "label": "Adult (18 and over)",
+        "min_age": 18,
+        "max_age": null,
+        "age_basis_source": "https://www.gub.uy/tramites/solicitud-pasaporte-primera-vez-personas-ciudadanas-naturales-uruguayas-0"
+      }
+    ],
+    "services": {
+      "first_passport": {
+        "availability_status": "available",
+        "eligibility": [
+          {
+            "rule": "This page covers people born in Uruguayan territory (ciudadanía natural). People born abroad to Uruguayan parents, with a Uruguayan grandparent, or holding a Carta de Ciudadanía follow separate gub.uy procedures.",
+            "source_url": "https://www.gub.uy/tramites/solicitud-pasaporte-primera-vez-personas-ciudadanas-naturales-uruguayas-0",
+            "last_reviewed": "2026-12-06"
+          },
+          {
+            "rule": "The applicant must attend in person; the procedure can only be done by the holder.",
+            "source_url": "https://www.gub.uy/tramites/solicitud-pasaporte-primera-vez-personas-ciudadanas-naturales-uruguayas-0",
+            "last_reviewed": "2026-12-06"
+          }
+        ],
+        "steps": [
+          {
+            "step": "Book an appointment online via 'Iniciar trámite en línea' with a gub.uy account or electronic ID, choosing date, time and office and paying; or book in person or at Abitab, Correo Uruguayo or Redpagos.",
+            "source_url": "https://www.gub.uy/tramites/solicitud-pasaporte-primera-vez-personas-ciudadanas-naturales-uruguayas-0"
+          },
+          {
+            "step": "Attend in person with the required documents. In Montevideo the passport is collected the same day; outside Montevideo return later with your ID to collect it.",
+            "source_url": "https://www.gub.uy/tramites/solicitud-pasaporte-primera-vez-personas-ciudadanas-naturales-uruguayas-0"
+          }
+        ],
+        "documents": [
+          {
+            "document_name": "Valid, undamaged Documento Nacional de Identidad (cédula)",
+            "requiredness": "required",
+            "conditions": "All applicants.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.gub.uy/tramites/solicitud-pasaporte-primera-vez-personas-ciudadanas-naturales-uruguayas-0",
+            "last_reviewed": "2026-12-06"
+          },
+          {
+            "document_name": "Birth certificate (testimonio)",
+            "requiredness": "required",
+            "conditions": "Under 18 only; issued less than 30 days earlier.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.gub.uy/tramites/solicitud-pasaporte-primera-vez-personas-ciudadanas-naturales-uruguayas-0",
+            "last_reviewed": "2026-12-06"
+          },
+          {
+            "document_name": "Parents' appearance with valid IDs",
+            "requiredness": "required",
+            "conditions": "Under 18; not required if the minor is married (marriage certificate under 30 days old).",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.gub.uy/tramites/solicitud-pasaporte-primera-vez-personas-ciudadanas-naturales-uruguayas-0",
+            "last_reviewed": "2026-12-06"
+          },
+          {
+            "document_name": "Parental authorization (consular, court, or notarized power of attorney)",
+            "requiredness": "conditional",
+            "conditions": "Under 18 when a parent is abroad, absent, or refuses to appear; consular authorization is collected at the Foreign Ministry within 30 days; INAU authorization for children in state custody; guardianship court ruling for legal guardians.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.gub.uy/tramites/solicitud-pasaporte-primera-vez-personas-ciudadanas-naturales-uruguayas-0",
+            "last_reviewed": "2026-12-06"
+          },
+          {
+            "document_name": "Marriage certificate",
+            "requiredness": "conditional",
+            "conditions": "Under 18 if parents married after the child's birth; adults wanting a spouse's surname (issued under 30 days earlier).",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.gub.uy/tramites/solicitud-pasaporte-primera-vez-personas-ciudadanas-naturales-uruguayas-0",
+            "last_reviewed": "2026-12-06"
+          },
+          {
+            "document_name": "Death certificate of parent",
+            "requiredness": "conditional",
+            "conditions": "Under 18 when a parent has died; foreign certificates must be registered in the Registro Civil.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.gub.uy/tramites/solicitud-pasaporte-primera-vez-personas-ciudadanas-naturales-uruguayas-0",
+            "last_reviewed": "2026-12-06"
+          },
+          {
+            "document_name": "Registro Nacional de Actos Personales certificate (interdicciones)",
+            "requiredness": "conditional",
+            "conditions": "Adults whose incapacity is evident but not declared; issued under 48 hours earlier. Declared incapable adults attend with curator and court ruling under one year old.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.gub.uy/tramites/solicitud-pasaporte-primera-vez-personas-ciudadanas-naturales-uruguayas-0",
+            "last_reviewed": "2026-12-06"
+          },
+          {
+            "document_name": "Criminal record certificate",
+            "requiredness": "not_required",
+            "conditions": "Adults: requested automatically at booking; applicant need not obtain it.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.gub.uy/tramites/solicitud-pasaporte-primera-vez-personas-ciudadanas-naturales-uruguayas-0",
+            "last_reviewed": "2026-12-06"
+          }
+        ],
+        "photo_rules": {
+          "captured_live": null,
+          "details": "The official page does not state photo requirements."
+        },
+        "fees": {
+          "currency": "UYU",
+          "fee_records": [
+            {
+              "currency": "UYU",
+              "amount": null,
+              "base_amount": null,
+              "emergency_surcharge": null,
+              "total_payable": null,
+              "applicant_category": "adult_first_standard",
+              "application_channel": "domestic_dnic",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "None stated.",
+              "applicable_conditions": "Standard first-time passport; amount not confirmed from the full official page (summarised fetch only).",
+              "official_source_url": "https://www.gub.uy/tramites/solicitud-pasaporte-primera-vez-personas-ciudadanas-naturales-uruguayas-0",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-06",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "UYU",
+              "amount": null,
+              "base_amount": null,
+              "emergency_surcharge": null,
+              "total_payable": null,
+              "applicant_category": "adult_first_urgent",
+              "application_channel": "domestic_dnic",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "None stated.",
+              "applicable_conditions": "Urgent first-time passport; amount not confirmed (summarised fetch only).",
+              "official_source_url": "https://www.gub.uy/tramites/solicitud-pasaporte-primera-vez-personas-ciudadanas-naturales-uruguayas-0",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-06",
+              "verification_status": "unverified"
+            }
+          ]
+        },
+        "processing_times": {
+          "domestic_standard": "Montevideo: depends on demand. Interior: about 15 business days after the appointment.",
+          "urgent": "Montevideo: 2 to 5 business days; interior: about 5 business days; other channels 72 to 96 business hours (per summarised page, unverified)."
+        },
+        "sources": [
+          {
+            "url": "https://www.gub.uy/tramites/solicitud-pasaporte-primera-vez-personas-ciudadanas-naturales-uruguayas-0",
+            "publisher": "Ministerio del Interior, Dirección Nacional de Identificación Civil (DNIC)",
+            "page_title": "Solicitud de pasaporte - Primera vez",
+            "checked_at": "2026-12-06",
+            "claims": [
+              "documents",
+              "eligibility",
+              "steps",
+              "processing_times"
+            ]
+          }
+        ]
+      },
+      "renewal_reissue": {
+        "availability_status": "available",
+        "eligibility": [
+          {
+            "rule": "Renewal is possible up to 12 months before expiry; earlier renewal needs a letter of reasons to the Director Nacional (page read is for citizens born abroad to Uruguayan parents; the natural-citizen renewal page was not read separately).",
+            "source_url": "https://www.gub.uy/tramites/solicitud-pasaporte-renovacion-personas-ciudadanas-naturales-uruguayas",
+            "last_reviewed": "2026-12-06"
+          },
+          {
+            "rule": "Lost passport: present a police report from a Uruguayan police station in place of the old passport. The page does not cover damaged passports.",
+            "source_url": "https://www.gub.uy/tramites/solicitud-pasaporte-renovacion-personas-ciudadanas-naturales-uruguayas",
+            "last_reviewed": "2026-12-06"
+          }
+        ],
+        "steps": [
+          {
+            "step": "Start online or book at a DNIC office or payment network, upload or bring documents, pay, then attend in person; only the holder may complete the process.",
+            "source_url": "https://www.gub.uy/tramites/solicitud-pasaporte-renovacion-personas-ciudadanas-naturales-uruguayas"
+          }
+        ],
+        "documents": [
+          {
+            "document_name": "Previous passport",
+            "requiredness": "required",
+            "conditions": "Adults and minors; replaced by a police report if lost or stolen. A copy of the photo page is uploaded when applying online.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.gub.uy/tramites/solicitud-pasaporte-renovacion-personas-ciudadanas-naturales-uruguayas",
+            "last_reviewed": "2026-12-06"
+          },
+          {
+            "document_name": "Police report of loss or theft",
+            "requiredness": "conditional",
+            "conditions": "Lost or stolen passport, filed at a Uruguayan police station; reports filed abroad are valid only if issued by the Uruguayan consulate.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.gub.uy/tramites/solicitud-pasaporte-renovacion-personas-ciudadanas-naturales-uruguayas",
+            "last_reviewed": "2026-12-06"
+          },
+          {
+            "document_name": "Valid national ID card (cédula)",
+            "requiredness": "required",
+            "conditions": "Adults and minors.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.gub.uy/tramites/solicitud-pasaporte-renovacion-personas-ciudadanas-naturales-uruguayas",
+            "last_reviewed": "2026-12-06"
+          },
+          {
+            "document_name": "Birth certificate (testimonio)",
+            "requiredness": "conditional",
+            "conditions": "Minors; issued under 30 days earlier.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Original",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.gub.uy/tramites/solicitud-pasaporte-renovacion-personas-ciudadanas-naturales-uruguayas",
+            "last_reviewed": "2026-12-06"
+          },
+          {
+            "document_name": "Parents' appearance with valid IDs and parental authorization",
+            "requiredness": "conditional",
+            "conditions": "Minors; same exceptions as first passport (married minor, deceased parent, parent abroad, court or INAU authorization).",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.gub.uy/tramites/solicitud-pasaporte-renovacion-personas-ciudadanas-naturales-uruguayas",
+            "last_reviewed": "2026-12-06"
+          },
+          {
+            "document_name": "Criminal record certificate",
+            "requiredness": "not_required",
+            "conditions": "Requested automatically at booking.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.gub.uy/tramites/solicitud-pasaporte-renovacion-personas-ciudadanas-naturales-uruguayas",
+            "last_reviewed": "2026-12-06"
+          },
+          {
+            "document_name": "Registro Nacional de Actos Personales certificate",
+            "requiredness": "conditional",
+            "conditions": "Adults with evident but undeclared incapacity; under 48 hours old.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.gub.uy/tramites/solicitud-pasaporte-renovacion-personas-ciudadanas-naturales-uruguayas",
+            "last_reviewed": "2026-12-06"
+          }
+        ],
+        "fees": {
+          "currency": "UYU",
+          "fee_records": [
+            {
+              "currency": "UYU",
+              "amount": null,
+              "base_amount": null,
+              "emergency_surcharge": null,
+              "total_payable": null,
+              "applicant_category": "adult_renewal_standard",
+              "application_channel": "domestic_dnic",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "None stated.",
+              "applicable_conditions": "Standard renewal; amount unconfirmed (summarised fetch only).",
+              "official_source_url": "https://www.gub.uy/tramites/solicitud-pasaporte-renovacion-personas-ciudadanas-naturales-uruguayas",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-06",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "UYU",
+              "amount": null,
+              "base_amount": null,
+              "emergency_surcharge": null,
+              "total_payable": null,
+              "applicant_category": "adult_renewal_urgent",
+              "application_channel": "domestic_dnic",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "None stated.",
+              "applicable_conditions": "Urgent renewal; amount unconfirmed (summarised fetch only).",
+              "official_source_url": "https://www.gub.uy/tramites/solicitud-pasaporte-renovacion-personas-ciudadanas-naturales-uruguayas",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-06",
+              "verification_status": "unverified"
+            }
+          ]
+        },
+        "sources": [
+          {
+            "url": "https://www.gub.uy/tramites/solicitud-pasaporte-renovacion-personas-ciudadanas-naturales-uruguayas",
+            "publisher": "Ministerio del Interior, Dirección Nacional de Identificación Civil (DNIC)",
+            "page_title": "Solicitud de pasaporte - Renovación",
+            "checked_at": "2026-12-06",
+            "claims": [
+              "documents",
+              "eligibility",
+              "steps"
+            ]
+          }
+        ]
+      },
+      "lost_stolen_damaged": {
+        "availability_status": "available",
+        "eligibility": [
+          {
+            "rule": "Lost or stolen: police report (Uruguayan police station, or Uruguayan consulate if abroad) is presented instead of the old passport. Damaged passports are not addressed on the page read.",
+            "source_url": "https://www.gub.uy/tramites/solicitud-pasaporte-renovacion-personas-ciudadanas-naturales-uruguayas",
+            "last_reviewed": "2026-12-06"
+          }
+        ],
+        "steps": [
+          {
+            "step": "File a police report, then follow the renewal procedure.",
+            "source_url": "https://www.gub.uy/tramites/solicitud-pasaporte-renovacion-personas-ciudadanas-naturales-uruguayas"
+          }
+        ],
+        "documents": [
+          {
+            "document_name": "Police report of loss or theft",
+            "requiredness": "conditional",
+            "conditions": "Lost or stolen passport, filed at a Uruguayan police station; reports filed abroad are valid only if issued by the Uruguayan consulate.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.gub.uy/tramites/solicitud-pasaporte-renovacion-personas-ciudadanas-naturales-uruguayas",
+            "last_reviewed": "2026-12-06"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.gub.uy/tramites/solicitud-pasaporte-renovacion-personas-ciudadanas-naturales-uruguayas",
+            "publisher": "Ministerio del Interior, Dirección Nacional de Identificación Civil (DNIC)",
+            "page_title": "Solicitud de pasaporte - Renovación",
+            "checked_at": "2026-12-06",
+            "claims": [
+              "documents",
+              "eligibility"
+            ]
+          }
+        ]
+      }
+    },
+    "sources": [
+      {
+        "url": "https://www.gub.uy/tramites/solicitud-pasaporte-primera-vez-personas-ciudadanas-naturales-uruguayas-0",
+        "publisher": "Ministerio del Interior, Dirección Nacional de Identificación Civil (DNIC)",
+        "page_title": "Solicitud de pasaporte - Primera vez",
+        "checked_at": "2026-12-06",
+        "claims": []
+      },
+      {
+        "url": "https://www.gub.uy/tramites/solicitud-pasaporte-renovacion-personas-ciudadanas-naturales-uruguayas",
+        "publisher": "Ministerio del Interior, Dirección Nacional de Identificación Civil (DNIC)",
+        "page_title": "Solicitud de pasaporte - Renovación",
+        "checked_at": "2026-12-06",
+        "claims": []
+      }
+    ],
+    "trusted_domains": [
+      "gub.uy",
+      "minterior.gub.uy"
+    ],
+    "fee_review_notes": [
+      "Fees were read only via summarised fetch (page updated 01/07/2026), so all fee amounts are null and unverified. A human must read the amounts directly from the gub.uy pages.",
+      "Validity period of the passport is not stated on the pages read. Photo rules not stated. Renewal page read was the born-abroad variant; confirm natural-citizen renewal page."
+    ]
+  },
+  "EE": {
+    "country_code": "EE",
+    "country_name": "Estonia",
+    "authority_name": "Police and Border Guard Board (PPA / politsei.ee) in Estonia; Estonian foreign representations abroad",
+    "official_portal_url": "https://www.politsei.ee/en",
+    "rule_pack_status": "review_pending",
+    "last_reviewed": "2026-12-06",
+    "reviewed_by": "Automated research draft - pending human review",
+    "jurisdictions": [
+      {
+        "name": "Domestic (PPA service offices and self-service portal)",
+        "application_channel": "domestic",
+        "source_url": "https://www.politsei.ee/en/instructions/estonian-passport-for-an-adult/applying-for-a-passport-at-a-service-office"
+      },
+      {
+        "name": "Overseas (Estonian foreign representations)",
+        "application_channel": "consular",
+        "source_url": "https://www.politsei.ee/en/instructions/state-fee-amounts/estonian-citizen-s-passport"
+      }
+    ],
+    "age_bands": [
+      {
+        "label": "Minor (under 18, as modelled)",
+        "min_age": 0,
+        "max_age": 17,
+        "age_basis_source": "https://www.politsei.ee/en/instructions/state-fee-amounts/estonian-citizen-s-passport"
+      },
+      {
+        "label": "Adult (18 and over, as modelled)",
+        "min_age": 18,
+        "max_age": null,
+        "age_basis_source": "https://www.politsei.ee/en/instructions/state-fee-amounts/estonian-citizen-s-passport"
+      }
+    ],
+    "services": {
+      "first_passport": {
+        "availability_status": "available",
+        "eligibility": [
+          {
+            "rule": "First-time applicants must prove Estonian citizenship: an identity document, or an original document showing a parent or grandparent is an Estonian citizen plus a document proving the family relationship (e.g. birth certificate). A National Archive query can provide proof of citizenship.",
+            "source_url": "https://www.politsei.ee/en/instructions/estonian-passport-for-an-adult/applying-for-a-passport-at-a-service-office",
+            "last_reviewed": "2026-12-06"
+          },
+          {
+            "rule": "Apply at a PPA service office (time can be reserved online). A legal guardian may apply for a person in their care; bring proof of guardianship if not recorded in the Population Register.",
+            "source_url": "https://www.politsei.ee/en/instructions/estonian-passport-for-an-adult/applying-for-a-passport-at-a-service-office",
+            "last_reviewed": "2026-12-06"
+          },
+          {
+            "rule": "Another person may collect the passport only if authorisation is submitted with the application; the collector needs a valid Estonian ID document and the applicant's old passport.",
+            "source_url": "https://www.politsei.ee/en/instructions/estonian-passport-for-an-adult/applying-for-a-passport-at-a-service-office",
+            "last_reviewed": "2026-12-06"
+          }
+        ],
+        "steps": [
+          {
+            "step": "Prove citizenship and bring an identity document; reserve a time at a service office.",
+            "source_url": "https://www.politsei.ee/en/instructions/estonian-passport-for-an-adult/applying-for-a-passport-at-a-service-office"
+          },
+          {
+            "step": "Provide a digital photo (emailed, or free booth at any service office) and fingerprints (valid 6 years).",
+            "source_url": "https://www.politsei.ee/en/instructions/estonian-passport-for-an-adult/applying-for-a-passport-at-a-service-office"
+          },
+          {
+            "step": "Pay the state fee by card or at the customer terminal (American Express not accepted).",
+            "source_url": "https://www.politsei.ee/en/instructions/estonian-passport-for-an-adult/applying-for-a-passport-at-a-service-office"
+          },
+          {
+            "step": "Collect the passport; ordinary procedure up to 30 days, expedited up to 1 working day (collection in Tallinn only).",
+            "source_url": "https://www.politsei.ee/en/instructions/estonian-passport-for-an-adult/applying-for-a-passport-at-a-service-office"
+          }
+        ],
+        "documents": [
+          {
+            "document_name": "Identity document or proof of Estonian citizenship (parent/grandparent citizenship document with proof of relationship)",
+            "requiredness": "required",
+            "conditions": "First-time applicants.",
+            "accepted_alternatives": [
+              "Original document of parent or grandparent citizenship plus birth certificate"
+            ],
+            "original_or_copy": "Original (for parent/grandparent proof)",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.politsei.ee/en/instructions/estonian-passport-for-an-adult/applying-for-a-passport-at-a-service-office",
+            "last_reviewed": "2026-12-06"
+          },
+          {
+            "document_name": "Digital document photo",
+            "requiredness": "required",
+            "conditions": "Emailed digital photo or free booth at any service office; requirements on a separate page not read.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.politsei.ee/en/instructions/estonian-passport-for-an-adult/applying-for-a-passport-at-a-service-office",
+            "last_reviewed": "2026-12-06"
+          },
+          {
+            "document_name": "Fingerprints",
+            "requiredness": "required",
+            "conditions": "Taken at application; valid 6 years.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.politsei.ee/en/instructions/estonian-passport-for-an-adult/applying-for-a-passport-at-a-service-office",
+            "last_reviewed": "2026-12-06"
+          },
+          {
+            "document_name": "Document proving name/personal data change",
+            "requiredness": "conditional",
+            "conditions": "Only if name or data changed abroad.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Documents not in Estonian or English need a sworn translator or notarisation; apostille instead of legalisation for some countries.",
+            "source_url": "https://www.politsei.ee/en/instructions/estonian-passport-for-an-adult/applying-for-a-passport-at-a-service-office",
+            "last_reviewed": "2026-12-06"
+          },
+          {
+            "document_name": "Proof of guardianship",
+            "requiredness": "conditional",
+            "conditions": "Only when a guardian applies and it is not recorded in the Population Register.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.politsei.ee/en/instructions/estonian-passport-for-an-adult/applying-for-a-passport-at-a-service-office",
+            "last_reviewed": "2026-12-06"
+          }
+        ],
+        "photo_rules": {
+          "captured_live": false,
+          "details": "Digital photo emailed, or taken free in a booth at any service office; separate photo requirements page not read."
+        },
+        "fees": {
+          "currency": "EUR",
+          "fee_records": [
+            {
+              "currency": "EUR",
+              "amount": null,
+              "base_amount": null,
+              "emergency_surcharge": null,
+              "total_payable": null,
+              "applicant_category": "adult_18_plus",
+              "application_channel": "service_office",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "Reduced categories exist (retirement age, disability, under 18) per fee page.",
+              "applicable_conditions": "Fee page read only via summarised fetch; amount not recorded as verified.",
+              "official_source_url": "https://www.politsei.ee/en/instructions/state-fee-amounts/estonian-citizen-s-passport",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-06",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "EUR",
+              "amount": null,
+              "base_amount": null,
+              "emergency_surcharge": null,
+              "total_payable": null,
+              "applicant_category": "adult_18_plus",
+              "application_channel": "self_service_portal",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "Reduced categories exist (retirement age, disability, under 18) per fee page.",
+              "applicable_conditions": "Summarised fetch only.",
+              "official_source_url": "https://www.politsei.ee/en/instructions/state-fee-amounts/estonian-citizen-s-passport",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-06",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "EUR",
+              "amount": null,
+              "base_amount": null,
+              "emergency_surcharge": null,
+              "total_payable": null,
+              "applicant_category": "adult_18_plus",
+              "application_channel": "foreign_representation",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "Reduced categories exist (retirement age, disability, under 18) per fee page.",
+              "applicable_conditions": "Summarised fetch only.",
+              "official_source_url": "https://www.politsei.ee/en/instructions/state-fee-amounts/estonian-citizen-s-passport",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-06",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "EUR",
+              "amount": null,
+              "base_amount": null,
+              "emergency_surcharge": null,
+              "total_payable": null,
+              "applicant_category": "under_18",
+              "application_channel": "all_channels",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "Reduced categories exist (retirement age, disability, under 18) per fee page.",
+              "applicable_conditions": "Summarised fetch only.",
+              "official_source_url": "https://www.politsei.ee/en/instructions/state-fee-amounts/estonian-citizen-s-passport",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-06",
+              "verification_status": "unverified"
+            },
+            {
+              "currency": "EUR",
+              "amount": null,
+              "base_amount": null,
+              "emergency_surcharge": null,
+              "total_payable": null,
+              "applicant_category": "adult_expedited",
+              "application_channel": "service_office",
+              "validity_period": "not_stated_on_official_page",
+              "discount_eligibility": "Reduced categories exist (retirement age, disability, under 18) per fee page.",
+              "applicable_conditions": "Expedited (1 working day); collection only in Tallinn; not offered abroad. Summarised fetch only.",
+              "official_source_url": "https://www.politsei.ee/en/instructions/state-fee-amounts/estonian-citizen-s-passport",
+              "effective_date": null,
+              "verification_date": null,
+              "date_checked": "2026-12-06",
+              "verification_status": "unverified"
+            }
+          ]
+        },
+        "processing_times": {
+          "domestic_standard": "Up to 30 days after acceptance (summarised fetch).",
+          "expedited": "Up to 1 working day from next working day; collection in Tallinn only."
+        },
+        "sources": [
+          {
+            "url": "https://www.politsei.ee/en/instructions/estonian-passport-for-an-adult/applying-for-a-passport-at-a-service-office",
+            "publisher": "Police and Border Guard Board (PPA)",
+            "page_title": "Applying for a passport at a service office - Estonian passport for an adult",
+            "checked_at": "2026-12-06",
+            "claims": [
+              "documents",
+              "eligibility",
+              "photo_rules",
+              "processing_times"
+            ]
+          },
+          {
+            "url": "https://www.politsei.ee/en/instructions/state-fee-amounts/estonian-citizen-s-passport",
+            "publisher": "Police and Border Guard Board (PPA)",
+            "page_title": "Estonian citizen's passport - State fee amounts",
+            "checked_at": "2026-12-06",
+            "claims": [
+              "fees"
+            ]
+          }
+        ]
+      },
+      "renewal_reissue": {
+        "availability_status": "available",
+        "eligibility": [
+          {
+            "rule": "The service-office page read does not separately describe renewal or lost/stolen/damaged passports; a self-service portal route and foreign-representation route are listed on the fee page. Requirements for these cases are unconfirmed.",
+            "source_url": "https://www.politsei.ee/en/instructions/state-fee-amounts/estonian-citizen-s-passport",
+            "last_reviewed": "2026-12-06"
+          }
+        ],
+        "steps": [
+          {
+            "step": "Apply at a PPA service office, via the self-service portal, or at a foreign representation (per fee page channels); detailed renewal steps not confirmed.",
+            "source_url": "https://www.politsei.ee/en/instructions/state-fee-amounts/estonian-citizen-s-passport"
+          }
+        ],
+        "documents": [
+          {
+            "document_name": "Identity document / old passport",
+            "requiredness": "unknown",
+            "conditions": "Renewal and replacement requirements not confirmed on the page read.",
+            "accepted_alternatives": [],
+            "original_or_copy": "Not stated",
+            "translation_or_legalisation": "Not stated",
+            "source_url": "https://www.politsei.ee/en/instructions/estonian-passport-for-an-adult/applying-for-a-passport-at-a-service-office",
+            "last_reviewed": "2026-12-06"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.politsei.ee/en/instructions/estonian-passport-for-an-adult/applying-for-a-passport-at-a-service-office",
+            "publisher": "Police and Border Guard Board (PPA)",
+            "page_title": "Applying for a passport at a service office - Estonian passport for an adult",
+            "checked_at": "2026-12-06",
+            "claims": [
+              "documents",
+              "eligibility",
+              "photo_rules",
+              "processing_times"
+            ]
+          },
+          {
+            "url": "https://www.politsei.ee/en/instructions/state-fee-amounts/estonian-citizen-s-passport",
+            "publisher": "Police and Border Guard Board (PPA)",
+            "page_title": "Estonian citizen's passport - State fee amounts",
+            "checked_at": "2026-12-06",
+            "claims": [
+              "fees"
+            ]
+          }
+        ]
+      }
+    },
+    "sources": [
+      {
+        "url": "https://www.politsei.ee/en/instructions/estonian-passport-for-an-adult/applying-for-a-passport-at-a-service-office",
+        "publisher": "Police and Border Guard Board (PPA)",
+        "page_title": "Applying for a passport at a service office - Estonian passport for an adult",
+        "checked_at": "2026-12-06"
+      },
+      {
+        "url": "https://www.politsei.ee/en/instructions/state-fee-amounts/estonian-citizen-s-passport",
+        "publisher": "Police and Border Guard Board (PPA)",
+        "page_title": "Estonian citizen's passport - State fee amounts",
+        "checked_at": "2026-12-06"
+      }
+    ],
+    "trusted_domains": [
+      "politsei.ee",
+      "ppa.ee",
+      "eesti.ee",
+      "riigiteataja.ee"
+    ],
+    "fee_review_notes": [
+      "Fees read only via summarised fetch (fee page says state fees from 1 Jan 2025), so all fee amounts left null and unverified.",
+      "Renewal, lost/stolen/damaged rules not confirmed; lost_stolen_damaged omitted.",
+      "Self-service portal and foreign representation steps/documents not read in detail."
+    ]
   }
 }

@@ -186,3 +186,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## 2026-12-05 (languages)
 - Added localized guide pages /hi, /es, /ar for language-matched countries (IN; ES MX AR CO CL EC; EG SA AE KW BH OM DZ LB): 56 pages. Labels, headings, fee warnings and FAQ translated (machine draft, native review recommended); official document/step text stays English and each page says so. hreflang alternates added on English and localized pages; sitemap includes them. Skip-link CSS fixed for RTL.
 - English guide pages for localized countries now show a visible language switch (Hindi / Español / العربية).
+- Added Slovakia, Slovenia, Uruguay, Estonia (73 packs; all fees unverified, EE renewal is an honest stub). Lithuania and Costa Rica skipped: official sources unreadable. Beta notice now 73.

@@ -1005,11 +1005,13 @@ window.PASSPORT_COUNTRIES = [
     "official_name": "Republic of Estonia",
     "authority_url": "https://www.politsei.ee/en/services/services/tartu",
     "authority_label": "Police and Border Guard Board (PPA)",
-    "portal_status": "official_portal_linked_rules_not_fully_audited",
+    "portal_status": "partially_verified",
     "last_source_reviewed": "2026-11-28",
     "notes": "ISO 3166-1 entry; this code list can include territories and special areas that may not issue their own sovereign passports.",
     "search_terms": [],
-    "link_checked": false
+    "link_checked": false,
+    "fees_total": 5,
+    "fees_confirmed": 0
   },
   {
     "name": "Eswatini",
@@ -2908,11 +2910,13 @@ window.PASSPORT_COUNTRIES = [
     "official_name": "Slovak Republic",
     "authority_url": "https://www.slovensko.sk/sk/zivotne-situacie/zivotna-situacia/_ziadost-o-vydanie-cestovneho-p",
     "authority_label": "Slovensko.sk (Ministry of Interior of the Slovak Republic)",
-    "portal_status": "official_portal_linked_rules_not_fully_audited",
+    "portal_status": "partially_verified",
     "last_source_reviewed": "2026-11-28",
     "notes": "ISO 3166-1 entry; this code list can include territories and special areas that may not issue their own sovereign passports.",
     "search_terms": [],
-    "link_checked": false
+    "link_checked": false,
+    "fees_total": 2,
+    "fees_confirmed": 0
   },
   {
     "name": "Slovenia",
@@ -2922,11 +2926,13 @@ window.PASSPORT_COUNTRIES = [
     "official_name": "Republic of Slovenia",
     "authority_url": "https://www.gov.si/teme/osebni-dokumenti/",
     "authority_label": "Ministrstvo za notranje zadeve in javno upravo / upravne enote",
-    "portal_status": "official_portal_linked_rules_not_fully_audited",
+    "portal_status": "partially_verified",
     "last_source_reviewed": "2026-11-28",
     "notes": "ISO 3166-1 entry; this code list can include territories and special areas that may not issue their own sovereign passports.",
     "search_terms": [],
-    "link_checked": true
+    "link_checked": true,
+    "fees_total": 2,
+    "fees_confirmed": 0
   },
   {
     "name": "Solomon Islands",
@@ -3465,11 +3471,13 @@ window.PASSPORT_COUNTRIES = [
     "official_name": "Eastern Republic of Uruguay",
     "authority_url": "https://www.gub.uy/ministerio-interior/pasaporte",
     "authority_label": "Ministerio del Interior - Direccion Nacional de Identificacion Civil",
-    "portal_status": "official_portal_linked_rules_not_fully_audited",
+    "portal_status": "partially_verified",
     "last_source_reviewed": "2026-11-28",
     "notes": "ISO 3166-1 entry; this code list can include territories and special areas that may not issue their own sovereign passports.",
     "search_terms": [],
-    "link_checked": false
+    "link_checked": false,
+    "fees_total": 4,
+    "fees_confirmed": 0
   },
   {
     "name": "Uzbekistan",
