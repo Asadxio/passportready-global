@@ -31,6 +31,9 @@ function langSwitch(countryData, enPath) {
   return '<p class="lang-note">🌐 ' + ls.map(l => '<a href="' + '../'.repeat(enPath.split('/').filter(Boolean).length) + l + enPath + '" hreflang="' + l + '" lang="' + l + '">' + LANG_NAMES[l] + '</a>').join(' · ') + '</p>';
 }
 
+let COMMON_ISSUES = {};
+try { COMMON_ISSUES = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data', 'common-issues.json'), 'utf8')); } catch (e) { /* optional data */ }
+
 const countryRules = JSON.parse(fs.readFileSync(COUNTRY_RULES_PATH, 'utf8'));
 const allCountries = JSON.parse(fs.readFileSync(COUNTRIES_PATH, 'utf8'));
 
@@ -531,6 +534,15 @@ function generatePageHtml(options) {
       .dir-table td { border:0; padding: 2px 0; }
     }
     @media (max-width: 720px) { .guide-cards { grid-template-columns: 1fr 1fr !important; gap: 8px; } .guide-cards .service-nav-card { padding: 12px !important; } .guide-cards .service-nav-card p { display: none; } .guide-cards .badge-pill { display: none; } }
+    .issues { list-style: none; padding: 0; margin: 14px 0 22px; display: grid; gap: 12px; }
+    .issue { border: 1px solid #e2e8f0; border-radius: 10px; padding: 14px 16px; background: #fff; }
+    .issue p { margin: 6px 0 0; font-size: .92rem; line-height: 1.55; color: #334155; }
+    .issue-fix { color: #065f46 !important; }
+    .issue-src { display: inline-block; margin-top: 8px; font-size: .8rem; color: var(--forest-base); }
+    .issues-note { font-size: .88rem; color: #64748b; }
+    .final-check { list-style: none; padding: 0; margin: 10px 0 22px; display: grid; gap: 8px; }
+    .final-check label { display: flex; gap: 10px; align-items: flex-start; line-height: 1.5; font-size: .95rem; }
+    .final-check input { margin-top: 5px; width: 18px; height: 18px; }
     [dir=rtl] .spec-table th, [dir=rtl] .spec-table td, [dir=rtl] .dir-table th, [dir=rtl] .dir-table td { text-align: right; }
     [dir=rtl] .content-card ol, [dir=rtl] .content-card ul { padding-left: 0 !important; padding-right: 20px; }
     .lang-note { font-size: .85rem; color: #475569; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; padding: 10px 14px; margin: 0 0 16px; }
@@ -779,6 +791,20 @@ function buildServicePageContent(countryData, serviceKey, serviceData, countrySl
       ${otherServices}
     </div>` : '';
 
+  // Common problems (only where official-source data exists)
+  let issuesHtml = '';
+  const ci = COMMON_ISSUES[countryData.country_code];
+  if (ci && ci.issues && ci.issues.length) {
+    const hasMinorPage = !!(countryData.services && countryData.services.minor_child);
+    const rel = ci.issues.filter(i => !i.applies_to || i.applies_to.includes(serviceKey) || (serviceKey === 'first_passport' && !hasMinorPage && i.applies_to.includes('minor_child')));
+    const li = rel.map(i => `<li class="issue"><strong>${escapeHtml(i.title)}</strong><p>${escapeHtml(i.explanation)}</p><p class="issue-fix"><b>What to do:</b> ${escapeHtml(i.fix)}</p><a href="${escapeHtml(i.source_url)}" target="_blank" rel="noopener" class="issue-src">Official source: ${escapeHtml(i.source_title || 'page')} ↗</a></li>`).join('');
+    const ar = ci.after_rejection;
+    const after = ar && ar.verified ? `<h3 id="if-returned">If your application is returned or refused</h3><p>${escapeHtml(ar.what_happens)}</p><p><a href="${escapeHtml(ar.source_url)}" target="_blank" rel="noopener" class="issue-src">Official source ↗</a></p>` : '';
+    const checks = docs.slice(0, 12).map(d => `<li><label><input type="checkbox"> ${escapeHtml(d.document_name)}${d.requiredness === 'conditional' ? ' <small>(if it applies to you)</small>' : ''}</label></li>`).join('');
+    const before = docs.length ? `<h3 id="before-you-go">Final check before you go</h3><ul class="final-check">${checks}<li><label><input type="checkbox"> Name, date of birth and address are written the same way on every document and on the form</label></li><li><label><input type="checkbox"> Photo follows the official rules</label></li><li><label><input type="checkbox"> Fee and payment method confirmed on the official portal</label></li><li><label><input type="checkbox"> Originals and the copies the official page asks for</label></li></ul>` : '';
+    if (li) issuesHtml = `<h2 id="avoid-problems">Common problems to avoid</h2><p class="issues-note">Based on requirements and advisories published by ${escapeHtml(countryData.authority_name)} (checked ${escapeHtml(ci.last_checked)}). Governments rarely publish a complete list of reasons for returning an application, so this is not a guarantee. It lists the points officials say matter.</p><ul class="issues">${li}</ul>${before}${after}`;
+  }
+
   // FAQs
   const faqs = [
     {
@@ -824,7 +850,7 @@ function buildServicePageContent(countryData, serviceKey, serviceData, countrySl
   if (docs.length) qf.push(['Documents listed', String(docs.length)]);
   qf.push(['Last reviewed', countryData.last_reviewed || '2026']);
   const quickFactsHtml = '<div class="quick-facts">' + qf.slice(0, 5).map(([k, v]) => '<div class="qf"><b>' + escapeHtml(k) + '</b><span>' + escapeHtml(String(v).length > 60 ? String(v).slice(0, 57) + '…' : v) + '</span></div>').join('') + '</div>';
-  const tocHtml = '<nav class="toc" aria-label="On this page">' + [feesHtml && ['fees', 'Fees'], stepsHtml && ['steps', 'Steps'], docsHtml && ['documents', 'Documents'], ['faq', 'FAQ']].filter(Boolean).map(([id, l]) => '<a href="#' + id + '">' + l + '</a>').join('') + '</nav>';
+  const tocHtml = '<nav class="toc" aria-label="On this page">' + [feesHtml && ['fees', 'Fees'], stepsHtml && ['steps', 'Steps'], docsHtml && ['documents', 'Documents'], issuesHtml && ['avoid-problems', 'Avoid problems'], ['faq', 'FAQ']].filter(Boolean).map(([id, l]) => '<a href="#' + id + '">' + l + '</a>').join('') + '</nav>';
   const relatedHtml = buildRelatedCountries(countryData);
 
   return `
@@ -853,6 +879,7 @@ function buildServicePageContent(countryData, serviceKey, serviceData, countrySl
     ${docsHtml}
     ${photoHtml}
     ${procHtml}
+    ${issuesHtml}
     ${faqsHtml}
     ${otherServicesHtml}
     ${relatedHtml}

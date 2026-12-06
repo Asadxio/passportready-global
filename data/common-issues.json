@@ -1,0 +1,489 @@
+{
+  "IN": {
+    "last_checked": "2026-12-06",
+    "issues": [
+      {
+        "title": "Name written with initials or not matching other documents",
+        "explanation": "The booklet says initials in the name must be expanded, and even a small spelling change from the old passport or documents must be reported.",
+        "fix": "Write the full name in capital letters with no initials, and declare any change, however small, in the name column of the form.",
+        "applies_to": [
+          "first_passport",
+          "renewal_reissue"
+        ],
+        "source_url": "https://passportindia.gov.in/pdf/ApplicationformInstructionBooklet-V3.0.pdf",
+        "source_title": "Application Form Instruction Booklet V3.0"
+      },
+      {
+        "title": "Complete name change (other than by marriage)",
+        "explanation": "A complete change of name other than due to marriage is listed as a complex case, which needs closer review.",
+        "fix": "Report the change on the form and attach the documents required for a name change; expect a longer processing time.",
+        "applies_to": [
+          "renewal_reissue"
+        ],
+        "source_url": "https://passportindia.gov.in/AppOnlineProject/online/faqComplexCases",
+        "source_title": "Passport Seva FAQ: Complex Cases"
+      },
+      {
+        "title": "Date of birth changed by more than 2 years",
+        "explanation": "The booklet requires a court order when the date of birth differs from the old record by more than 2 years.",
+        "fix": "Obtain the court order (Document No. 37) and submit it with the application.",
+        "applies_to": [
+          "renewal_reissue"
+        ],
+        "source_url": "https://passportindia.gov.in/pdf/ApplicationformInstructionBooklet-V3.0.pdf",
+        "source_title": "Application Form Instruction Booklet V3.0"
+      },
+      {
+        "title": "Address proof missing or incomplete",
+        "explanation": "Proof of the present address is required, and all places of stay in the previous year must be listed on the form. For re-issue, proof is needed only if the address differs from the old passport.",
+        "fix": "Submit proof of present address and list every residence of the past year.",
+        "applies_to": [
+          "first_passport",
+          "renewal_reissue"
+        ],
+        "source_url": "https://passportindia.gov.in/pdf/ApplicationformInstructionBooklet-V3.0.pdf",
+        "source_title": "Application Form Instruction Booklet V3.0"
+      },
+      {
+        "title": "Photograph not meeting the rules",
+        "explanation": "The booklet says computer-printed photos, pasted black-and-white photos and signed photos are not accepted, and the photo must be 4.5 cm x 3.5 cm and fill the box. Photos are needed only for DPC, SPC or CSC submissions.",
+        "fix": "Use a proper colour print of the stated size, unsigned, if submitting at those centres.",
+        "applies_to": [
+          "first_passport",
+          "renewal_reissue"
+        ],
+        "source_url": "https://passportindia.gov.in/pdf/ApplicationformInstructionBooklet-V3.0.pdf",
+        "source_title": "Application Form Instruction Booklet V3.0"
+      },
+      {
+        "title": "Photo damaged or appearance changed substantially",
+        "explanation": "Lost passports, photo damage, or a substantial change in appearance are listed as complex cases.",
+        "fix": "Expect extra scrutiny; the FAQ page does not state a specific remedy, so contact the Passport Office or call centre.",
+        "applies_to": [
+          "lost_stolen",
+          "renewal_reissue"
+        ],
+        "source_url": "https://passportindia.gov.in/AppOnlineProject/online/faqComplexCases",
+        "source_title": "Passport Seva FAQ: Complex Cases"
+      },
+      {
+        "title": "ECR/Non-ECR claim without proof",
+        "explanation": "The ECR question should be answered No (Non-ECR) only if you fall in a listed category, and documentary proof is required for any Non-ECR claim.",
+        "fix": "Attach proof for your Non-ECR category, such as age above 50 or matriculation certificate.",
+        "applies_to": [
+          "first_passport",
+          "renewal_reissue"
+        ],
+        "source_url": "https://passportindia.gov.in/pdf/ApplicationformInstructionBooklet-V3.0.pdf",
+        "source_title": "Application Form Instruction Booklet V3.0"
+      },
+      {
+        "title": "Previous passport details or old passport not provided",
+        "explanation": "For re-issue, the original old passport plus self-attested copies of its first two and last two pages (including ECR and observation pages) must be submitted, and details of the latest passport, even if lost or damaged, must be in Column 6.",
+        "fix": "Carry the old passport and copies, and fill the previous passport details completely.",
+        "applies_to": [
+          "renewal_reissue",
+          "lost_stolen"
+        ],
+        "source_url": "https://passportindia.gov.in/pdf/ApplicationformInstructionBooklet-V3.0.pdf",
+        "source_title": "Application Form Instruction Booklet V3.0"
+      },
+      {
+        "title": "Originals not produced with self-attested copies",
+        "explanation": "All documents must be produced in original along with self-attested copies; at CSCs the originals are returned after verification.",
+        "fix": "Bring every document in original plus self-attested photocopies.",
+        "applies_to": [
+          "first_passport",
+          "renewal_reissue",
+          "minor_child"
+        ],
+        "source_url": "https://passportindia.gov.in/pdf/ApplicationformInstructionBooklet-V3.0.pdf",
+        "source_title": "Application Form Instruction Booklet V3.0"
+      },
+      {
+        "title": "Incomplete or wrongly filled application form",
+        "explanation": "The booklet says incomplete or inappropriately filled forms will not be accepted, and gives rules such as capital letters, no overwriting, no 'N/A', and black or blue ballpoint only.",
+        "fix": "Follow the form-filling rules and fill every applicable box before submitting.",
+        "applies_to": [
+          "first_passport",
+          "renewal_reissue"
+        ],
+        "source_url": "https://passportindia.gov.in/pdf/ApplicationformInstructionBooklet-V3.0.pdf",
+        "source_title": "Application Form Instruction Booklet V3.0"
+      },
+      {
+        "title": "Wrong fee or payment mode for the centre",
+        "explanation": "Payment mode depends on the centre (for example DD only at DPC), and a demand draft must show applicant name, date of birth and submission date on the back. Tatkaal fee is paid in addition to the normal fee.",
+        "fix": "Check the accepted payment mode for your centre and write the required details behind any demand draft.",
+        "applies_to": [
+          "first_passport"
+        ],
+        "source_url": "https://passportindia.gov.in/pdf/ApplicationformInstructionBooklet-V3.0.pdf",
+        "source_title": "Application Form Instruction Booklet V3.0"
+      },
+      {
+        "title": "Adverse or pending police verification report",
+        "explanation": "A passport is issued only after a clear police report. Applicants can contact the Passport Office to learn the reason for an adverse report and can request re-verification.",
+        "fix": "Contact the Passport Office for the reason and request re-verification if needed.",
+        "applies_to": [
+          "first_passport",
+          "renewal_reissue"
+        ],
+        "source_url": "https://portal1.passportindia.gov.in/AppOnlineProject/online/faqPoliceVerification",
+        "source_title": "Passport Seva FAQ: Police Verification"
+      },
+      {
+        "title": "Case falls under 'complex cases' (court cases, prior refusal, impounded passport etc.)",
+        "explanation": "Pending criminal cases, past convictions, earlier refusal or impounding of a passport, foreign-national parent, or an address abroad are listed as complex cases; the booklet says these take about 30 days.",
+        "fix": "Declare the facts honestly and keep supporting court or other documents ready; for a pending criminal case the police verification FAQ says a written court permission to travel may allow issue.",
+        "applies_to": [
+          "first_passport",
+          "renewal_reissue",
+          "minor_child"
+        ],
+        "source_url": "https://passportindia.gov.in/AppOnlineProject/online/faqComplexCases",
+        "source_title": "Passport Seva FAQ: Complex Cases"
+      },
+      {
+        "title": "Minor's application without proper parental consent",
+        "explanation": "For a minor, Annexure D signed by both parents (or one parent attending with both parents' passports) is the normal route; Annexure C is used when the other parent's consent cannot be obtained, with a court order in some custody cases.",
+        "fix": "Choose the right annexure for your situation and attach court orders where the FAQ requires them.",
+        "applies_to": [
+          "minor_child"
+        ],
+        "source_url": "https://portal1.passportindia.gov.in/AppOnlineProject/online/splCaseOfMinorsReqPassport",
+        "source_title": "Passport Seva FAQ: Special Cases of Minors Requiring Passport"
+      },
+      {
+        "title": "Stepparent's name on a minor's application",
+        "explanation": "Including a stepparent's name requires a plain-paper self-declaration, two documents showing the name, the remarriage certificate, and the biological parent's death certificate if applicable.",
+        "fix": "Assemble all listed documents before applying.",
+        "applies_to": [
+          "minor_child"
+        ],
+        "source_url": "https://portal1.passportindia.gov.in/AppOnlineProject/online/splCaseOfMinorsReqPassport",
+        "source_title": "Passport Seva FAQ: Special Cases of Minors Requiring Passport"
+      },
+      {
+        "title": "Minor's birth proof not available (orphan, or born abroad)",
+        "explanation": "Children from a child care home without DOB proof need a head-of-home declaration on letterhead; children born abroad need birth registration at the Indian consulate.",
+        "fix": "Obtain the declaration or consular birth registration first.",
+        "applies_to": [
+          "minor_child"
+        ],
+        "source_url": "https://portal1.passportindia.gov.in/AppOnlineProject/online/splCaseOfMinorsReqPassport",
+        "source_title": "Passport Seva FAQ: Special Cases of Minors Requiring Passport"
+      },
+      {
+        "title": "Government employee missing Annexure A, G or H",
+        "explanation": "Government employees must submit an Identity Certificate (Annexure A) or NOC (Annexure G) and a Prior Intimation Letter (Annexure H); the NOC is valid for six months and H needs the employer's signature and seal.",
+        "fix": "Obtain the correctly signed and stamped annexure from the employer.",
+        "applies_to": [
+          "first_passport",
+          "renewal_reissue"
+        ],
+        "source_url": "https://portal1.passportindia.gov.in/AppOnlineProject/online/faqPoliceVerification",
+        "source_title": "Passport Seva FAQ: Police Verification"
+      }
+    ],
+    "after_rejection": {
+      "what_happens": "The Passport Seva appeal FAQ says an applicant can appeal an adverse action such as rejection or refusal by logging in to the portal, choosing 'Log appeal', paying the Rs. 25 online fee and uploading a copy of the rejection order and supporting documents; the Chief Passport Officer (MEA CPV Division) handles it. The page gives no decision timeline, and says further recourse is to higher courts.",
+      "source_url": "https://www.passportindia.gov.in/AppOnlineProject/online/faqAppeal",
+      "verified": true
+    }
+  },
+  "US": {
+    "last_checked": "2026-12-06",
+    "issues": [
+      {
+        "title": "Photo does not meet requirements",
+        "explanation": "Photos with exaggerated expressions or squinting, black and white photos, photos older than 6 months, wrong head size (1 to 1-3/8 inches), digitally altered or red-eye-edited photos, and uniforms or camouflage are not accepted.",
+        "fix": "Retake a new, unaltered color photo within 6 months of applying, with a neutral expression, both eyes open and facing the camera.",
+        "applies_to": [
+          "first_passport",
+          "renewal_reissue",
+          "minor_child"
+        ],
+        "source_url": "https://travel.state.gov/content/travel/en/passports/passport-help/faqs.html",
+        "source_title": "Frequently Asked Questions about Passport Services"
+      },
+      {
+        "title": "Eyeglasses or head covering without a signed statement",
+        "explanation": "Eyeglasses are not allowed in the photo unless you have a signed doctor's note; medical or religious head coverings also need a signed statement.",
+        "fix": "Remove glasses for the photo, or attach the required signed statement.",
+        "applies_to": [
+          "first_passport",
+          "renewal_reissue",
+          "minor_child"
+        ],
+        "source_url": "https://travel.state.gov/content/travel/en/passports/have-passport/renew.html",
+        "source_title": "Renew Your Passport by Mail"
+      },
+      {
+        "title": "Missing Social Security Number",
+        "explanation": "Leaving out your SSN will cause a processing delay and/or denial.",
+        "fix": "Provide your SSN, or if you have never been issued one, submit a signed, dated statement under penalty of perjury saying so.",
+        "applies_to": [
+          "first_passport",
+          "renewal_reissue",
+          "minor_child"
+        ],
+        "source_url": "https://travel.state.gov/content/travel/en/passports/passport-help/faqs.html",
+        "source_title": "Frequently Asked Questions about Passport Services"
+      },
+      {
+        "title": "No response to a request for more information",
+        "explanation": "The State Department cannot continue processing your application until you respond to its letter.",
+        "fix": "Follow the instructions in the letter and respond promptly.",
+        "applies_to": [
+          "first_passport",
+          "renewal_reissue",
+          "minor_child",
+          "lost_stolen"
+        ],
+        "source_url": "https://travel.state.gov/content/travel/en/passports/passport-help/faqs.html",
+        "source_title": "Frequently Asked Questions about Passport Services"
+      },
+      {
+        "title": "Wrong or missing fee, or wrong payment method",
+        "explanation": "Intake facilities may send a letter if fees are wrong or absent. The passport fee must be a check or money order payable to 'U.S. Department of State' with the applicant's name and date of birth; cash must not be sent.",
+        "fix": "Pay the exact fee by check or money order as described (plus the separate acceptance facility fee for in-person applications).",
+        "applies_to": [
+          "first_passport",
+          "renewal_reissue",
+          "minor_child"
+        ],
+        "source_url": "https://travel.state.gov/content/travel/en/passports/have-passport/renew.html",
+        "source_title": "Renew Your Passport by Mail"
+      },
+      {
+        "title": "Form unsigned, undated, or signed at the wrong time",
+        "explanation": "Mail renewal forms that are unsigned or undated can be returned with a letter. For DS-11, you must not sign until the acceptance agent tells you to.",
+        "fix": "Sign and date a renewal form yourself before mailing; for DS-11, sign only in front of the passport agent.",
+        "applies_to": [
+          "first_passport",
+          "renewal_reissue"
+        ],
+        "source_url": "https://travel.state.gov/en/passports/apply/adults.html?r=seo",
+        "source_title": "Apply for Your Adult Passport"
+      },
+      {
+        "title": "Not eligible to renew by mail",
+        "explanation": "Your most recent passport must have been issued within the last 15 years, be undamaged, and issued when you were 16 or older. You cannot renew a child's passport by mail.",
+        "fix": "If you do not qualify, apply in person with Form DS-11 as a new applicant.",
+        "applies_to": [
+          "renewal_reissue",
+          "minor_child"
+        ],
+        "source_url": "https://travel.state.gov/content/travel/en/passports/have-passport/renew.html",
+        "source_title": "Renew Your Passport by Mail"
+      },
+      {
+        "title": "Name change not documented",
+        "explanation": "If your name differs from the name on your most recent passport, you must provide a certified copy of the legal name change document.",
+        "fix": "Include a certified marriage certificate, divorce decree, or court-ordered name change.",
+        "applies_to": [
+          "renewal_reissue",
+          "first_passport"
+        ],
+        "source_url": "https://travel.state.gov/content/travel/en/passports/have-passport/renew.html",
+        "source_title": "Renew Your Passport by Mail"
+      },
+      {
+        "title": "Significantly damaged passport",
+        "explanation": "Significant damage such as water damage, a tear, a hole punch, or missing visa pages means you cannot renew and must apply for a new passport. Normal wear is not damage.",
+        "fix": "Apply in person for a new passport using Form DS-11.",
+        "applies_to": [
+          "renewal_reissue"
+        ],
+        "source_url": "https://travel.state.gov/content/travel/en/passports/have-passport/renew.html",
+        "source_title": "Renew Your Passport by Mail"
+      },
+      {
+        "title": "Missing or incorrect citizenship evidence, ID or photocopies",
+        "explanation": "You need physical (not digital) citizenship evidence, a physical photo ID, and single-sided photocopies of both. An incomplete DS-11 may cause your application to be paused.",
+        "fix": "Bring original citizenship evidence and photo ID plus single-sided 8.5x11 photocopies, and complete every relevant DS-11 field.",
+        "applies_to": [
+          "first_passport",
+          "minor_child"
+        ],
+        "source_url": "https://travel.state.gov/en/passports/apply/adults.html?r=seo",
+        "source_title": "Apply for Your Adult Passport"
+      },
+      {
+        "title": "Missing parental consent for a child under 16",
+        "explanation": "Both parents or guardians must appear with photo ID, or the absent parent must provide notarized Form DS-3053; special circumstances use DS-5525 or custody documents.",
+        "fix": "Submit the required consent form or custody documentation along with a document listing the child's parents.",
+        "applies_to": [
+          "minor_child"
+        ],
+        "source_url": "http://travel.state.gov/content/passports/en/passports/under-16.html",
+        "source_title": "Apply for a Child's U.S. Passport"
+      },
+      {
+        "title": "Previous passport lost or stolen not explained",
+        "explanation": "Applicants must include details of where and when the previous passport was lost or stolen, and a police report copy if filed. Child support debt over $2,500 or serious federal tax debt can also delay or deny applications.",
+        "fix": "Provide the loss details and police report if any, and resolve any qualifying debts before applying.",
+        "applies_to": [
+          "lost_stolen",
+          "first_passport",
+          "renewal_reissue"
+        ],
+        "source_url": "https://travel.state.gov/en/passports/apply/adults.html?r=seo",
+        "source_title": "Apply for Your Adult Passport"
+      }
+    ],
+    "after_rejection": {
+      "what_happens": "The official pages describe a letter or email from the State Department asking for missing or corrected items; processing cannot continue until you respond. The pages read do not describe a formal appeal process.",
+      "source_url": "https://travel.state.gov/content/travel/en/passports/passport-help/faqs.html",
+      "verified": true
+    }
+  },
+  "GB": {
+    "last_checked": "2026-12-06",
+    "issues": [
+      {
+        "title": "Digital photo does not meet the rules",
+        "explanation": "Your application will be delayed if photos do not meet the rules: blurry, edited, too small, busy background, red eye, shadows, mouth open, glasses glare, or a child not alone.",
+        "fix": "Retake the photo (taken within the last month) following the rules; booth or shop photos are more likely to be approved.",
+        "applies_to": [
+          "first_passport",
+          "renewal_reissue",
+          "minor_child"
+        ],
+        "source_url": "https://www.gov.uk/photos-for-passports",
+        "source_title": "Get a passport photo: Digital photos - GOV.UK"
+      },
+      {
+        "title": "Printed photos wrong size, quality or attached",
+        "explanation": "Two identical 45mm x 35mm photos on plain white paper are needed, with no creases or marks, not attached to the form, taken within the last month.",
+        "fix": "Provide two compliant loose printed photos.",
+        "applies_to": [
+          "first_passport",
+          "renewal_reissue",
+          "minor_child"
+        ],
+        "source_url": "https://www.gov.uk/photos-for-passports/photo-requirements",
+        "source_title": "Get a passport photo: Printed photos - GOV.UK"
+      },
+      {
+        "title": "Unclear signature",
+        "explanation": "If you do not provide a clear signature in sections 6 or 9 of a paper form you will need to fill out a new form.",
+        "fix": "Complete a new form and sign clearly within the borders.",
+        "applies_to": [
+          "first_passport",
+          "renewal_reissue",
+          "minor_child"
+        ],
+        "source_url": "https://assets.publishing.service.gov.uk/media/636e1326e90e07618e6ae553/09.22_Guidance_Booklet_IND.pdf",
+        "source_title": "Guidance for paper passport applications"
+      },
+      {
+        "title": "Countersignatory does not meet requirements",
+        "explanation": "You will be asked to find someone else if your countersignatory does not meet the requirements; they cannot be related to you or in a personal relationship with you.",
+        "fix": "Choose an eligible countersignatory.",
+        "applies_to": [
+          "first_passport",
+          "minor_child"
+        ],
+        "source_url": "https://assets.publishing.service.gov.uk/media/636e1326e90e07618e6ae553/09.22_Guidance_Booklet_IND.pdf",
+        "source_title": "Guidance for paper passport applications"
+      },
+      {
+        "title": "Additional fee not paid",
+        "explanation": "Ticking the secure delivery box without paying the additional fee delays your application. Underpayment: 42 days to pay, or the application may be withdrawn and the fee generally not refunded.",
+        "fix": "Pay the full fee including optional extras; do not send credit or debit cards with the application.",
+        "applies_to": [
+          "first_passport",
+          "renewal_reissue",
+          "minor_child"
+        ],
+        "source_url": "https://www.gov.uk/government/publications/withdrawing-passport-applications-caseworker-guidance/withdrawing-passport-applications",
+        "source_title": "Withdrawing passport applications - GOV.UK"
+      },
+      {
+        "title": "Damaged or photocopied supporting documents",
+        "explanation": "Damaged documents cannot be accepted and photocopies are generally not accepted unless stated.",
+        "fix": "Send a replacement original document.",
+        "applies_to": [
+          "first_passport",
+          "renewal_reissue",
+          "minor_child"
+        ],
+        "source_url": "https://assets.publishing.service.gov.uk/media/636e1326e90e07618e6ae553/09.22_Guidance_Booklet_IND.pdf",
+        "source_title": "Guidance for paper passport applications"
+      },
+      {
+        "title": "Change of name not evidenced",
+        "explanation": "Provide proof of your change of name if different from your supporting documents; evidence is needed for every name change.",
+        "fix": "Send evidence for each name change.",
+        "applies_to": [
+          "renewal_reissue",
+          "first_passport"
+        ],
+        "source_url": "https://assets.publishing.service.gov.uk/media/636e1326e90e07618e6ae553/09.22_Guidance_Booklet_IND.pdf",
+        "source_title": "Guidance for paper passport applications"
+      },
+      {
+        "title": "No permission from person with parental responsibility",
+        "explanation": "A child under 16 must have permission from a person with parental responsibility, who must sign the declaration.",
+        "fix": "Have a person with parental responsibility sign.",
+        "applies_to": [
+          "minor_child"
+        ],
+        "source_url": "https://assets.publishing.service.gov.uk/media/636e1326e90e07618e6ae553/09.22_Guidance_Booklet_IND.pdf",
+        "source_title": "Guidance for paper passport applications"
+      },
+      {
+        "title": "Lost or stolen passport not reported",
+        "explanation": "If stolen, report the theft to local police and include the crime reference number at section 8; also report online as soon as possible.",
+        "fix": "Report the loss/theft and include the reference.",
+        "applies_to": [
+          "lost_stolen"
+        ],
+        "source_url": "https://assets.publishing.service.gov.uk/media/636e1326e90e07618e6ae553/09.22_Guidance_Booklet_IND.pdf",
+        "source_title": "Guidance for paper passport applications"
+      },
+      {
+        "title": "Missing documents or requested information not supplied",
+        "explanation": "Reminders are sent; if documents are not sent the application is automatically withdrawn after 120 days (72 days for requests such as a new photo, 42 days to respond). Fee is generally kept.",
+        "fix": "Respond to requests promptly within the deadline.",
+        "applies_to": [
+          "first_passport",
+          "renewal_reissue",
+          "minor_child",
+          "lost_stolen"
+        ],
+        "source_url": "https://www.gov.uk/government/publications/withdrawing-passport-applications-caseworker-guidance/withdrawing-passport-applications",
+        "source_title": "Withdrawing passport applications - GOV.UK"
+      },
+      {
+        "title": "Passport too damaged to be used as ID",
+        "explanation": "A damaged passport is one the customer cannot use as proof of identity because of its condition, e.g. unreadable details, missing pages, water damage; normal wear is not damage.",
+        "fix": "Send the damaged passport and explain how the damage happened if not obvious.",
+        "applies_to": [
+          "renewal_reissue"
+        ],
+        "source_url": "https://www.gov.uk/government/publications/damaged-british-passports-caseworker-guidance/damaged-british-passports-accessible",
+        "source_title": "Damaged British passports - GOV.UK"
+      },
+      {
+        "title": "Identity or British nationality cannot be confirmed",
+        "explanation": "If identity cannot be confirmed the application is withdrawn, documents returned and fee kept; a letter explains what to do. If no nationality claim, applicant may be asked to register.",
+        "fix": "Reapply with the evidence the letter specifies.",
+        "applies_to": [
+          "first_passport",
+          "renewal_reissue",
+          "minor_child"
+        ],
+        "source_url": "https://www.gov.uk/government/publications/refusing-passport-applications-and-passport-facilities-caseworker-guidance/refusing-passport-applications-and-passport-facilities",
+        "source_title": "Refusing passport applications and passport facilities - GOV.UK"
+      }
+    ],
+    "after_rejection": {
+      "what_happens": "Where identity cannot be confirmed, the application is withdrawn, supporting documents returned and the fee kept; a letter explains what to do to apply successfully. For any refusal: request a refund or compensation, complain via Customer Services Management, an MP or an ombudsman, or take legal action such as Judicial Review. No separate appeal process is described.",
+      "source_url": "https://www.gov.uk/government/publications/refusing-passport-applications-and-passport-facilities-caseworker-guidance/refusing-passport-applications-and-passport-facilities",
+      "verified": true
+    }
+  }
+}
