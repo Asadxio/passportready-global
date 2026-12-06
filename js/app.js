@@ -60,6 +60,19 @@
     }
     renderStep(state.currentStep);
     updateCountryHint();
+    applyCountryParam();
+  }
+
+  // /checker/?country=Name pre-fills the country (used by the directory page)
+  function applyCountryParam() {
+    try {
+      if (typeof window === 'undefined' || !window.location || typeof URLSearchParams === 'undefined') return;
+      const q = new URLSearchParams(window.location.search).get('country');
+      const input = document.getElementById('countryInput');
+      if (!q || !input) return;
+      const c = COUNTRY_DATA.find(x => x.name.toLowerCase() === q.toLowerCase() || x.alpha2.toLowerCase() === q.toLowerCase());
+      if (c) { input.value = c.name; updateCountryHint(); }
+    } catch (e) { /* optional */ }
   }
 
   // Initialize Rules Engine with bundled or fetched data
@@ -446,7 +459,7 @@
     if (isVerified) {
       const verifiedPill = (typeof getI18nText === 'function') ? getI18nText('status_verified_country_pack') : 'VERIFIED SOURCE PACK';
       const verifiedDesc = (typeof getI18nText === 'function') ? getI18nText('country_verified_desc') : 'Official requirements and document standards fully researched and updated for 2026.';
-      const openBtnText = (typeof getI18nText === 'function') ? getI18nText('btn_open_portal') : 'Open Official Portal ↗';
+      const openBtnText = (typeof getI18nText === 'function' && getI18nText('btn_open_portal') !== 'btn_open_portal') ? getI18nText('btn_open_portal') : 'Open Official Portal ↗';
       hint.innerHTML = `
         <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap">
           <span class="status-pill status-verified">${escapeHTML(verifiedPill)}</span>
@@ -458,7 +471,7 @@
     } else if (isLinked) {
       const linkedPill = (typeof getI18nText === 'function') ? getI18nText('badge_official') : 'OFFICIAL PORTAL LINKED';
       const linkedDesc = (typeof getI18nText === 'function') ? getI18nText('country_linked_desc') : 'Official portal link recorded; scenario-specific rules undergoing detailed research.';
-      const openBtnText = (typeof getI18nText === 'function') ? getI18nText('btn_open_portal') : 'Open Official Portal ↗';
+      const openBtnText = (typeof getI18nText === 'function' && getI18nText('btn_open_portal') !== 'btn_open_portal') ? getI18nText('btn_open_portal') : 'Open Official Portal ↗';
       hint.innerHTML = `
         <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap">
           <span class="status-pill status-linked">${escapeHTML(linkedPill)}</span>
@@ -2040,8 +2053,14 @@
     const input = document.getElementById('countryInput');
     if (input) input.value = countryName;
     updateCountryHint();
-    document.getElementById('checker').scrollIntoView({ behavior: 'smooth', block: 'start' });
-    showToast(`${countryName} selected for readiness check`);
+    const checkerEl = document.getElementById('checker');
+    if (checkerEl) {
+      checkerEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      showToast(`${countryName} selected for readiness check`);
+    } else if (typeof window !== 'undefined' && window.location) {
+      // The checker lives on its own page: carry the chosen country over
+      window.location.href = new URL('../checker/', window.location.href).pathname + '?country=' + encodeURIComponent(countryName);
+    }
   }
 
   function setupDirectoryListeners() {

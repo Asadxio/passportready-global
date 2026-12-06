@@ -1,0 +1,427 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#065f46">
+  <link rel="manifest" href="../manifest.webmanifest">
+  <link rel="icon" type="image/svg+xml" href="../assets/icon.svg">
+  <link rel="apple-touch-icon" href="../assets/icon.svg">
+  <title>Passport Tools: Photo Check and Entry Validity Calculator | PassportReady</title>
+  <meta name="description" content="Free passport tools: check your photo against the rules and see whether your passport is valid for a trip. Runs in your browser, nothing is uploaded.">
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://gc.zgo.at; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://passport.goatcounter.com; font-src 'self'; connect-src 'self' https://passport.goatcounter.com; object-src 'none'; base-uri 'self'; form-action 'self';">
+  <link rel="canonical" href="https://passport.myoss.in/tools/">
+  <meta name="google-site-verification" content="W_aNCDRUe-KcgV3kiHCOW5NyEAFPv3dmZuhztfRfOSk">
+  <meta name="google-site-verification" content="S1Q5hzAWarNtHmLALsjhb5M9QzfRZwi3IqRm4r4VXPk">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://passport.myoss.in/tools/">
+  <meta property="og:title" content="Passport Tools: Photo Check and Entry Validity Calculator | PassportReady">
+  <meta property="og:description" content="Free passport tools: check your photo against the rules and see whether your passport is valid for a trip. Runs in your browser, nothing is uploaded.">
+  <meta property="og:site_name" content="PassportReady">
+  <meta property="og:image" content="https://passport.myoss.in/assets/preview.png">
+  
+  <!-- Twitter Cards -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://passport.myoss.in/">
+  <meta name="twitter:title" content="Passport Tools: Photo Check and Entry Validity Calculator | PassportReady">
+  <meta name="twitter:description" content="Free passport tools: check your photo against the rules and see whether your passport is valid for a trip. Runs in your browser, nothing is uploaded.">
+  <meta name="twitter:image" content="https://passport.myoss.in/assets/preview.png">
+  
+  <!-- Structured Data JSON-LD -->
+  <script type="application/ld+json">
+  [
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://passport.myoss.in/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Passport Tools",
+        "item": "https://passport.myoss.in/tools/"
+      }
+    ]
+  }
+]
+  </script>
+  
+  <link rel="stylesheet" href="../css/styles.css?v=20261206_05">
+</head>
+<body>
+  <a class="skip-link" href="../tools/">Skip to content</a>
+
+  <!-- Top Notification Bar -->
+  <header class="topbar">
+    <div class="wrap">
+      <span data-i18n="topbar_tagline">Independent global passport readiness & document guidance</span>
+      <span data-i18n="topbar_sources">Official government portals verified · No approval guarantees</span>
+    </div>
+  </header>
+
+  <!-- Public Beta Transparency Banner -->
+  <aside class="beta-banner" role="complementary" aria-label="Public Beta Notice">
+    <div class="wrap beta-banner-inner">
+      <span class="beta-badge" data-i18n="beta_badge">LIMITED PUBLIC BETA</span>
+      <p class="beta-text" data-i18n="beta_notice_text">PassportReady is an independent guide, <strong>not</strong> an official government service. Always confirm fees and rules on the official portal.</p>
+      <a href="https://github.com/Asadxio/passportready-global/issues" target="_blank" rel="noopener" class="feedback-link" id="feedbackLink" data-i18n="feedback_link">Report an Error / Feedback ↗</a>
+    </div>
+  </aside>
+
+  <!-- Navigation -->
+  <nav class="nav" aria-label="Main Navigation">
+    <div class="wrap navinner">
+      <a class="brand" href="../">
+        <span class="brandmark"><svg class="svg-icon svg-icon-sparkle" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 0L14.59 9.41L24 12L14.59 14.59L12 24L9.41 14.59L0 12L9.41 9.41L12 0Z" fill="currentColor"/></svg></span>
+        <span>PassportReady<small data-i18n="brand_sub">Check before you apply</small></span>
+      </a>
+      <button type="button" class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Menu">☰</button>
+      <div class="navlinks" id="navLinks">
+        <a href="../#how" data-i18n="nav_how">How It Works</a>
+        <a href="../checker/" data-i18n="nav_checker">Readiness Checker</a>
+        <a href="../passport/" data-i18n="nav_directory">Country Directory</a>
+        <a href="../guides/" data-i18n="nav_guides">Passport Guides</a>
+        <a href="../tools/" data-i18n="nav_tools">Tools</a>
+        <a href="../#faq" data-i18n="nav_faq">FAQs</a>
+      </div>
+      <div class="nav-actions">
+        <span id="offlineBadge" class="status-pill status-verified" style="display:none;font-size:11px;padding:3px 8px;background:#059669;color:#fff" title="100% features available offline"><svg class="svg-icon svg-icon-bolt" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path fill-rule="evenodd" d="M11.3 1.046A1 1 0 0112 2v5h4a1 1 0 01.82 1.573l-7 10A1 1 0 018 18v-5H4a1 1 0 01-.82-1.573l7-10a1 1 0 011.12-.38z" clip-rule="evenodd" fill="currentColor"/></svg> <span data-i18n="badge_offline">Offline Ready</span></span>
+        <span id="mtNotice" role="note" hidden style="font-size:11px;color:#92400e;background:#fef3c7;border:1px solid #fcd34d;border-radius:6px;padding:2px 8px">Machine translated. May contain errors; check the English version and official portal.</span>
+        <label for="langSelect" class="sr-only">Select Language</label>
+        <select id="langSelect" class="lang-select" aria-label="Language selector">
+          <option value="en">English (EN)</option>
+          <option value="es">Español (ES)</option>
+          <option value="pt">Português (PT)</option>
+          <option value="fr">Français (FR)</option>
+          <option value="de">Deutsch (DE)</option>
+          <option value="ru">Русский (RU)</option>
+          <option value="zh">中文 (ZH)</option>
+          <option value="hi">हिन्दी (HI)</option>
+          <option value="bn">বাংলা (BN)</option>
+          <option value="ur">اردو (UR)</option>
+          <option value="ar">العربية (AR)</option>
+          <option value="id">Bahasa Indonesia (ID)</option>
+          <option value="tr">Türkçe (TR)</option>
+        </select>
+        <a href="https://github.com/Asadxio/passportready-global/issues" target="_blank" rel="noopener" class="nav-feedback" data-i18n="nav_feedback">Feedback ↗</a>
+        <a href="../checker/" class="btn btn-dark" data-i18n="nav_cta">Start Free ↗</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Interactive Utility Tools Section -->
+  <section class="section tools-section" id="tools" style="background:#f1f5f9;border-top:1px solid var(--border-light);border-bottom:1px solid var(--border-light)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker" data-i18n="nav_tools">Interactive Tools</span>
+        <h1>Pre-Flight & Consistency Calculators</h1>
+        <p>Avoid border rejections and application delays before booking flights or paying non-refundable fees.</p>
+      </div>
+
+      <div class="tools-grid">
+        <!-- Destination Entry Validity & Expiry Calculator (60 Destinations) -->
+        <div class="tool-box">
+          <div style="font-size:1.8rem;margin-bottom:8px"><svg class="svg-icon svg-icon-xl" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M10.894 2.553a1 1 0 00-1.788 0l-7 14a1 1 0 001.169 1.409l5-1.429A1 1 0 009 15.571V11a1 1 0 112 0v4.571a1 1 0 00.725.962l5 1.428a1 1 0 001.17-1.408l-7-14z" fill="currentColor"/></svg></div>
+          <h3 data-i18n="tools_expiry_title">Destination Entry Validity & Expiry Calculator</h3>
+          <p data-i18n="tools_expiry_desc">Verify whether your passport meets the specific statutory entry rules of your destination (e.g. Schengen 3-month beyond departure & 10-year issuance rule, Asian/Middle Eastern 6-month rule, or US/UK duration of stay).</p>
+          <div class="form-grid">
+            <div class="field" style="grid-column: 1 / -1">
+              <label for="calcDestination" style="font-size:12px;font-weight:600;display:block;margin-bottom:4px">Destination Country:</label>
+              <select id="calcDestination" style="width:100%;padding:8px 10px;font-size:13px;border:1px solid #cbd5e1;border-radius:6px;background:#fff">
+                <!-- Dynamically populated from DESTINATION_VALIDITY_RULES in app.js -->
+              </select>
+            </div>
+            <div class="field">
+              <label for="calcTravelDate" data-i18n="label_travel_date">Entry / Arrival Date:</label>
+              <input type="date" id="calcTravelDate">
+            </div>
+            <div class="field">
+              <label for="calcReturnDate">Planned Return Date:</label>
+              <input type="date" id="calcReturnDate">
+              <small style="color:#64748b;font-size:11px">Required for Schengen 3-month rule</small>
+            </div>
+            <div class="field">
+              <label for="calcPassportExpiry" data-i18n="label_passport_expiry">Passport Expiry Date:</label>
+              <input type="date" id="calcPassportExpiry">
+            </div>
+            <div class="field">
+              <label for="calcPassportIssue">Passport Issue Date (Optional):</label>
+              <input type="date" id="calcPassportIssue">
+              <small style="color:#64748b;font-size:11px">Required for Schengen 10-year rule</small>
+            </div>
+          </div>
+          <button id="btnCheckExpiry" type="button" class="btn btn-dark" style="margin-top:16px;width:100%" data-i18n="btn_check_validity">Check Validity →</button>
+          <div id="calcExpiryResult"></div>
+        </div>
+
+        <!-- Name & DOB Mismatch Analyzer -->
+        <div class="tool-box">
+          <div style="font-size:1.8rem;margin-bottom:8px"><svg class="svg-icon svg-icon-xl" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path fill-rule="evenodd" d="M10 2a1 1 0 011 1v1.323l3.954 1.582 1.599-.8a1 1 0 01.894 1.79l-1.233.616 1.738 5.42a1 1 0 01-.285 1.05A3.989 3.989 0 0115 15a3.989 3.989 0 01-2.667-.982 1 1 0 01-.285-1.05l1.715-5.349L11 6.516V16h2a1 1 0 110 2H7a1 1 0 110-2h2V6.516L6.237 7.619l1.715 5.349a1 1 0 01-.285 1.05A3.989 3.989 0 015 15a3.989 3.989 0 01-2.667-.982 1 1 0 01-.285-1.05l1.738-5.42-1.233-.617a1 1 0 01.894-1.788l1.599.799L9 4.323V3a1 1 0 011-1z" clip-rule="evenodd" fill="currentColor"/></svg></div>
+          <h3 data-i18n="tools_mismatch_title">Name & Date-of-Birth Discrepancy Analyzer</h3>
+          <p data-i18n="tools_mismatch_desc">Analyze transliterations, mononyms, name order, diacritics, and date ambiguity against statutory passport authority rules.</p>
+          <div class="form-grid">
+            <div class="field" style="grid-column: 1 / -1">
+              <label for="mismatchCountry" style="font-size:12px;font-weight:600;display:block;margin-bottom:4px">Passport Issuing Country (for statutory legal remedy):</label>
+              <select id="mismatchCountry" style="width:100%;padding:8px 10px;font-size:13px;border:1px solid #cbd5e1;border-radius:6px;background:#fff">
+                <option value="IN">India (Ministry of External Affairs)</option>
+                <option value="US">United States (State Department - 22 CFR § 51.25)</option>
+                <option value="GB">United Kingdom (HMPO Deed Poll Rules)</option>
+                <option value="CA">Canada (Passport Program)</option>
+                <option value="AU">Australia (Australian Passport Office)</option>
+                <option value="MY">Malaysia (Jabatan Imigresen Malaysia)</option>
+                <option value="ID">Indonesia (Direktorat Jenderal Imigrasi)</option>
+                <option value="OTHER">Other / International Baseline (ICAO Doc 9303)</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="mismatchNameA">Name on Primary Document (Doc A):</label>
+              <input type="text" id="mismatchNameA" placeholder="e.g. Mohd Hussain">
+              <small style="color:#64748b;font-size:11px">e.g. Birth Certificate, National ID, Old Passport</small>
+            </div>
+            <div class="field">
+              <label for="mismatchNameB">Name on Secondary Document (Doc B):</label>
+              <input type="text" id="mismatchNameB" placeholder="e.g. Mohammed Husain">
+              <small style="color:#64748b;font-size:11px">e.g. Educational Cert, Marriage Cert, Tax Record</small>
+            </div>
+            <div class="field">
+              <label for="mismatchDateFormat">Date Format Used in Documents:</label>
+              <select id="mismatchDateFormat" style="width:100%;padding:8px;font-size:13px;border:1px solid #cbd5e1;border-radius:6px;background:#fff">
+                <option value="ISO">YYYY-MM-DD (Standard ISO)</option>
+                <option value="DMY">DD/MM/YYYY (International / UK / India / EU)</option>
+                <option value="MDY">MM/DD/YYYY (United States)</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="mismatchDobA">DOB on Primary Document:</label>
+              <input type="text" id="mismatchDobA" placeholder="e.g. 05/11/1992 or 1992">
+            </div>
+            <div class="field">
+              <label for="mismatchDobB">DOB on Secondary Document:</label>
+              <input type="text" id="mismatchDobB" placeholder="e.g. 05/11/1992 or 1992">
+            </div>
+          </div>
+
+          <div style="margin-top:12px;display:flex;gap:8px;flex-wrap:wrap">
+            <button id="btnAnalyzeMismatch" type="button" class="btn btn-dark" style="flex:1">Analyze Discrepancy →</button>
+            <button id="btnToggleCalendarTool" type="button" class="btn btn-outline" style="font-size:11px;padding:6px 10px"><svg class="svg-icon svg-icon-calendar" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path fill-rule="evenodd" d="M6 2a1 1 0 00-1 1v1H4a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V6a2 2 0 00-2-2h-1V3a1 1 0 10-2 0v1H7V3a1 1 0 00-1-1zm0 5a1 1 0 000 2h8a1 1 0 100-2H6z" clip-rule="evenodd" fill="currentColor"/></svg> Alternate Calendar</button>
+            <button id="btnToggleApproxDob" type="button" class="btn btn-outline" style="font-size:11px;padding:6px 10px"><svg class="svg-icon svg-icon-help" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-8-3a1 1 0 00-.867.5 1 1 0 11-1.731-1A3 3 0 0113 8a3.001 3.001 0 01-2 2.83V11a1 1 0 11-2 0v-1a1 1 0 011-1 1 1 0 10-1-1zm0 8a1 1 0 100-2 1 1 0 000 2z" clip-rule="evenodd" fill="currentColor"/></svg> Year-Only DOB</button>
+          </div>
+
+          <!-- Non-Gregorian Calendar Converter Sub-Panel (Hidden by default) -->
+          <div id="calendarConverterPanel" style="display:none;background:#f8fafc;border:1px solid #cbd5e1;border-radius:8px;padding:14px;margin-top:14px">
+            <h5 style="margin:0 0 6px;font-size:13px;color:#0f172a">Non-Gregorian to Gregorian Civil Calendar Converter</h5>
+            <p style="font-size:11px;color:#64748b;margin:0 0 10px">Convert civil registration dates from Islamic Hijri, Thai Buddhist, Nepali Bikram Sambat, or Persian Solar Hijri.</p>
+            <div style="display:grid;grid-template-columns:repeat(auto-fit, minmax(110px, 1fr));gap:8px">
+              <div>
+                <label style="font-size:11px;font-weight:600;display:block;margin-bottom:2px">Calendar:</label>
+                <select id="convCalendarType" aria-label="Calendar type" style="width:100%;padding:6px;font-size:12px;border:1px solid #cbd5e1;border-radius:6px;background:#fff">
+                  <option value="thai_buddhist">Thai Buddhist (พ.ศ.)</option>
+                  <option value="bikram_sambat">Nepali Bikram Sambat (वि.सं.)</option>
+                  <option value="solar_hijri">Persian Solar Hijri (هـ.ش)</option>
+                  <option value="hijri">Islamic Lunar Hijri (هـ)</option>
+                </select>
+              </div>
+              <div>
+                <label style="font-size:11px;font-weight:600;display:block;margin-bottom:2px">Year:</label>
+                <input type="number" id="convYear" aria-label="Year" placeholder="e.g. 2567" style="width:100%;padding:6px;font-size:12px;border:1px solid #cbd5e1;border-radius:6px">
+              </div>
+              <div>
+                <label style="font-size:11px;font-weight:600;display:block;margin-bottom:2px">Month:</label>
+                <input type="number" id="convMonth" aria-label="Month" min="1" max="12" value="1" style="width:100%;padding:6px;font-size:12px;border:1px solid #cbd5e1;border-radius:6px">
+              </div>
+              <div>
+                <label style="font-size:11px;font-weight:600;display:block;margin-bottom:2px">Day:</label>
+                <input type="number" id="convDay" aria-label="Day" min="1" max="31" value="1" style="width:100%;padding:6px;font-size:12px;border:1px solid #cbd5e1;border-radius:6px">
+              </div>
+            </div>
+            <button id="btnConvertCalendar" type="button" class="btn btn-dark" style="margin-top:10px;font-size:12px;padding:6px 12px">Convert to Gregorian →</button>
+            <div id="calendarConvResult" style="margin-top:10px"></div>
+          </div>
+
+          <!-- Approx DOB Sub-Panel (Hidden by default) -->
+          <div id="approxDobPanel" style="display:none;background:#f8fafc;border:1px solid #cbd5e1;border-radius:8px;padding:14px;margin-top:14px">
+            <h5 style="margin:0 0 6px;font-size:13px;color:#0f172a">Year-Only or Approximate DOB Standardization</h5>
+            <p style="font-size:11px;color:#64748b;margin:0 0 10px">Find how passport authorities standardize passport records when exact day/month is unknown.</p>
+            <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap">
+              <input type="number" id="approxYearInput" aria-label="Approximate birth year" placeholder="Birth Year (e.g. 1970)" style="padding:6px 10px;font-size:12px;border:1px solid #cbd5e1;border-radius:6px;width:150px">
+              <button id="btnCheckApproxDob" type="button" class="btn btn-dark" style="font-size:12px;padding:6px 12px">Check Statutory Standardization →</button>
+            </div>
+            <div id="approxDobResult" style="margin-top:10px"></div>
+          </div>
+
+          <div id="mismatchResult"></div>
+        </div>
+        <!-- Biometric Passport Photo & Aspect Ratio Validator -->
+        <div class="tool-box" id="toolBoxPhoto" style="grid-column: 1 / -1">
+          <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-bottom:8px">
+            <div style="display:flex;align-items:center;gap:10px">
+              <div style="font-size:1.8rem"><svg class="svg-icon svg-icon-xl" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path fill-rule="evenodd" d="M4 5a2 2 0 00-2 2v8a2 2 0 002 2h12a2 2 0 002-2V7a2 2 0 00-2-2h-1.586a1 1 0 01-.707-.293l-1.121-1.121A2 2 0 0011.172 3H8.828a2 2 0 00-1.414.586L6.293 4.707A1 1 0 015.586 5H4zm6 9a3 3 0 100-6 3 3 0 000 6z" clip-rule="evenodd" fill="currentColor"/></svg></div>
+              <div>
+                <h3 data-i18n="tools_photo_title" style="margin:0">Biometric Passport Photo & Aspect Ratio Validator</h3>
+                <small style="color:var(--slate-muted);font-size:0.75rem">ICAO 9303 (35×45mm), US (2×2"), Canada (50×70mm), China (33×48mm) and Malaysia (35×50mm) alignment grids</small>
+              </div>
+            </div>
+            <span class="status-pill status-verified" style="font-size:0.7rem"><svg class="svg-icon svg-icon-lock" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path fill-rule="evenodd" d="M5 9V7a5 5 0 0110 0v2a2 2 0 012 2v5a2 2 0 01-2 2H5a2 2 0 01-2-2v-5a2 2 0 012-2zm8-2v2H7V7a3 3 0 016 0z" clip-rule="evenodd" fill="currentColor"/></svg> 100% Client-Side Privacy</span>
+          </div>
+
+          <p data-i18n="tools_photo_desc" style="margin-bottom:16px">Avoid application rejection. Check your photo dimensions, aspect ratio, and face alignment against ICAO 9303, US 2x2 inch, and Canadian biometric standards.</p>
+
+          <div style="display:grid;grid-template-columns:repeat(auto-fit, minmax(280px, 1fr));gap:24px;align-items:start">
+            <!-- Left Column: Alignment Preview & Interactive Canvas -->
+            <div style="background:#f8fafc;border:1px solid #cbd5e1;border-radius:12px;padding:16px;text-align:center">
+              <div style="margin-bottom:12px;display:flex;justify-content:space-between;align-items:center">
+                <span style="font-size:12px;font-weight:700;color:var(--slate-dark)" id="photoGuideStandardLabel">ICAO (35 × 45 mm)</span>
+                <span id="photoComplianceBadge" class="status-pill status-optional" style="font-size:11px">READY TO TEST</span>
+              </div>
+
+              <!-- Canvas & SVG Silhouette Overlay Container -->
+              <div id="photoPreviewContainer" class="photo-preview-box" style="position:relative;width:260px;height:334px;margin:0 auto;border:2px dashed #94a3b8;border-radius:10px;background:#ffffff;overflow:hidden;box-shadow:inset 0 0 10px rgba(0,0,0,0.03)">
+                <canvas id="photoCanvas" width="260" height="334" style="width:100%;height:100%;display:block"></canvas>
+                <div id="photoOverlayContainer" style="position:absolute;top:0;left:0;width:100%;height:100%;pointer-events:none"></div>
+              </div>
+
+              <!-- Zoom / Scale Control (active when photo loaded) -->
+              <div id="photoControlsRow" style="margin-top:12px;display:none;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap">
+                <label for="photoScaleSlider" style="font-size:11px;color:var(--slate-dark);font-weight:600" data-i18n="photo_zoom_label">Fit & Align Scale:</label>
+                <input type="range" id="photoScaleSlider" min="50" max="200" value="100" style="width:120px">
+                <button type="button" id="photoResetBtn" class="btn btn-outline" style="font-size:11px;padding:4px 8px" data-i18n="photo_reset_btn">Clear Photo</button>
+              </div>
+
+              <!-- Upload Button & File Input -->
+              <div style="margin-top:14px">
+                <input type="file" id="photoFileInput" aria-label="Choose photo file" accept="image/*" style="display:none">
+                <button type="button" id="btnUploadPhoto" class="btn btn-dark" style="font-size:12px;padding:8px 16px;width:100%;display:inline-flex;align-items:center;justify-content:center;gap:6px">
+                  <svg class="svg-icon svg-icon-folder" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path fill-rule="evenodd" d="M2 6a2 2 0 012-2h4l2 2h6a2 2 0 012 2v8a2 2 0 01-2 2H4a2 2 0 01-2-2V6z" clip-rule="evenodd" fill="currentColor"/></svg> <span data-i18n="btn_upload_photo">Choose Photo to Test</span>
+                </button>
+              </div>
+
+              <div style="font-size:0.6875rem;color:var(--slate-muted);margin-top:8px;line-height:1.4" data-i18n="photo_privacy_guarantee">
+                <svg class="svg-icon svg-icon-lock" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path fill-rule="evenodd" d="M5 9V7a5 5 0 0110 0v2a2 2 0 012 2v5a2 2 0 01-2 2H5a2 2 0 01-2-2v-5a2 2 0 012-2zm8-2v2H7V7a3 3 0 016 0z" clip-rule="evenodd" fill="currentColor"/></svg> 100% Client-Side Privacy: Your photo is evaluated locally in your browser. No image data is ever uploaded or transmitted.
+              </div>
+            </div>
+
+            <!-- Right Column: Standards Selector, Live Evaluation & Biometric Checklist -->
+            <div>
+              <!-- Standard Selector Buttons -->
+              <label style="display:block;font-size:12px;font-weight:700;color:var(--slate-dark);margin-bottom:6px" data-i18n="photo_select_standard">Target Biometric Standard:</label>
+              <div class="filter-pills" id="photoStandardPills" style="margin-bottom:14px;flex-wrap:wrap">
+                <button type="button" class="filter-pill active" data-photo-standard="icao_35x45">ICAO 35×45mm (UK, EU, AU, Global)</button>
+                <button type="button" class="filter-pill" data-photo-standard="us_2x2">US 2×2" (51×51mm)</button>
+                <button type="button" class="filter-pill" data-photo-standard="ca_50x70">Canada 50×70mm</button>
+                <button type="button" class="filter-pill" data-photo-standard="cn_33x48">China 33×48mm</button>
+                <button type="button" class="filter-pill" data-photo-standard="my_35x50">Malaysia 35×50mm</button>
+              </div>
+
+              <!-- Evaluation Feedback Result Box -->
+              <div id="photoEvaluationResult" style="padding:12px 14px;background:#f8fafc;border:1px solid #e2e8f0;border-radius:10px;margin-bottom:16px;font-size:12px;line-height:1.5">
+                <div style="font-weight:700;color:var(--slate-dark);margin-bottom:4px" id="photoStandardTitle">ICAO Doc 9303 Standard (35 × 45 mm)</div>
+                <div id="photoStandardDetails" style="color:#475569">Head height must occupy 70%–80% of total frame (32–36mm). Eyes positioned in the upper-middle third. Plain cream, light grey, or off-white background.</div>
+                <div id="photoSpecExtra" style="margin-top:8px;padding-top:8px;border-top:1px dashed #cbd5e1;font-size:11px;color:#64748b;display:grid;grid-template-columns:1fr 1fr;gap:6px">
+                  <div><strong>Resolution:</strong> 300 DPI (413×531 px min)</div>
+                  <div><strong>File Size (Uploads):</strong> Varies by country; check the official upload portal</div>
+                  <div style="grid-column:1 / -1"><strong>Head Coverings:</strong> Religious headwear permitted; full face from chin to forehead and both cheek contours must be completely visible without shadows.</div>
+                </div>
+              </div>
+
+              <!-- Biometric Compliance Pitfall Checklist -->
+              <div style="background:#fff;border:1px solid #e2e8f0;border-radius:10px;padding:14px">
+                <h5 style="margin:0 0 10px;font-size:12px;color:var(--slate-dark);text-transform:uppercase;letter-spacing:0.04em">Biometric Verification Checklist</h5>
+                <ul style="list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:8px;font-size:12px;color:#334155">
+                  <li style="display:flex;align-items:flex-start;gap:8px">
+                    <input type="checkbox" id="chkPhotoBg" class="photo-verify-chk">
+                    <label for="chkPhotoBg"><strong>Background:</strong> Plain, uniform, no shadows or textures (white for US/IN; light grey/cream for UK/EU).</label>
+                  </li>
+                  <li style="display:flex;align-items:flex-start;gap:8px">
+                    <input type="checkbox" id="chkPhotoExp" class="photo-verify-chk">
+                    <label for="chkPhotoExp"><strong>Expression:</strong> Neutral, mouth firmly closed, no teeth showing, direct camera gaze.</label>
+                  </li>
+                  <li style="display:flex;align-items:flex-start;gap:8px">
+                    <input type="checkbox" id="chkPhotoEyes" class="photo-verify-chk">
+                    <label for="chkPhotoEyes"><strong>Eyes & Face:</strong> Both eyes open and visible; no hair covering eyes, eyebrows, or face.</label>
+                  </li>
+                  <li style="display:flex;align-items:flex-start;gap:8px">
+                    <input type="checkbox" id="chkPhotoGlasses" class="photo-verify-chk">
+                    <label for="chkPhotoGlasses"><strong>Eyeglasses:</strong> No eyeglasses (prohibited in US/UK/most) or clear lenses without reflection.</label>
+                  </li>
+                  <li style="display:flex;align-items:flex-start;gap:8px">
+                    <input type="checkbox" id="chkPhotoRecency" class="photo-verify-chk">
+                    <label for="chkPhotoRecency"><strong>Recency:</strong> Photo taken within the last 6 months; exact current physical likeness.</label>
+                  </li>
+                  <li style="display:flex;align-items:flex-start;gap:8px">
+                    <input type="checkbox" id="chkPhotoFilter" class="photo-verify-chk">
+                    <label for="chkPhotoFilter"><strong>No Digital Filters:</strong> No beauty retouching, AI smoothing, or scanned re-prints.</label>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="wrap footergrid">
+      <div>
+        <a class="brand" href="../" style="color:#fff">
+          <span class="brandmark"><svg class="svg-icon svg-icon-sparkle" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 0L14.59 9.41L24 12L14.59 14.59L12 24L9.41 14.59L0 12L9.41 9.41L12 0Z" fill="currentColor"/></svg></span>
+          <span>PassportReady<small style="color:#92a89e">Check before you apply</small></span>
+        </a>
+        <p data-i18n="footer_disclaimer">
+          PassportReady is an independent preparation guide and is not affiliated with any government or passport-issuing authority. We do not issue passports, schedule official appointments, or collect passport numbers. Always verify final requirements and fees on official government portals.
+        </p>
+      </div>
+      <div class="footerlinks">
+        <a href="../checker/" data-i18n="nav_checker">Readiness Checker</a>
+        <a href="../passport/" data-i18n="nav_directory">Country Directory</a>
+        <a href="../guides/" data-i18n="nav_guides">Passport Guides</a>
+        <a href="../tools/" data-i18n="nav_tools">Tools</a>
+        <a href="/passport/avoid-scams/">Avoid Passport Scams</a>
+        <a href="/about/" data-open-modal="about">About Us</a>
+        <a href="/methodology/" data-open-modal="methodology">Methodology</a>
+        <a href="/privacy/" data-open-modal="privacy">Privacy Policy</a>
+        <a href="/terms/" data-open-modal="terms">Terms of Service</a>
+        <a href="/report/" id="footerReportFeeLink" data-open-modal="report-change" data-i18n="btn_report_change"><svg class="svg-icon svg-icon-megaphone" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path fill-rule="evenodd" d="M18 3a1 1 0 00-1.447-.894L8.763 6H5a3 3 0 000 6h.28l1.771 5.316A1 1 0 008 18h1a1 1 0 001-1v-4.39l6.553 3.276A1 1 0 0018 15V3z" clip-rule="evenodd" fill="currentColor"/></svg> Report Fee / Rule Update</a>
+        <a href="https://github.com/Asadxio/passportready-global/issues" target="_blank" rel="noopener" class="feedback-link" data-i18n="feedback_link">Report an Error / Feedback ↗</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Reusable Informational & Guide Modal -->
+  <div class="modal-overlay" id="genericModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-window">
+      <button class="modal-close" id="modalCloseBtn" aria-label="Close dialog">×</button>
+      <h3 id="modalTitle" style="font-size:1.4rem;color:var(--slate-dark);margin-bottom:12px">Information</h3>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification Container -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Scripts: Loaded in dependency order with cache-busting version query string -->
+  <script src="../js/site-config.js?v=20261206_05"></script>
+  <script src="../data/country-data.js?v=20261206_05"></script>
+  <script src="../data/rule-packs.js?v=20261206_05"></script>
+  <script src="../js/country-names.js?v=20261206_05"></script>
+  <script src="../data/guide-slugs.js?v=20261206_05"></script>
+  <script src="../js/i18n.js?v=20261206_05"></script>
+  <script src="../js/icons.js?v=20261206_05"></script>
+  <script src="../js/rules-engine.js?v=20261206_05"></script>
+  <script src="../js/tools.js?v=20261206_05"></script>
+  <script src="../js/guides-data.js?v=20261206_05"></script>
+  <script src="../js/app.js?v=20261206_05"></script>
+  <script src="../js/site-ui.js?v=20261206_05"></script>
+  <script src="../js/analytics.js?v=20261206_05" defer></script>
+</body>
+</html>

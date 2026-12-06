@@ -6,6 +6,12 @@
 
 const fs = require('fs');
 const path = require('path');
+// The site is a small home page plus /checker/, /tools/, /directory/ and /guides/. Tests that used to read the one long index.html read them together (home first).
+function readHome() {
+  return ['index.html', 'checker/index.html', 'tools/index.html', 'directory/index.html', 'guides/index.html']
+    .map(f => fs.readFileSync(path.join(__dirname, '..', f), 'utf8')).join('\n');
+}
+
 const assert = require('assert');
 
 // Counts derive from the data files so adding a country pack does not require editing every test.
@@ -711,12 +717,12 @@ runTest('PassportRulesEngine outputs accurate channel, location, and age fee gui
 
 // 14. Asset Cache-Busting Verification in index.html
 runTest('index.html applies cache-busting query strings (?v=...) to all local scripts and stylesheets', () => {
-  const html = fs.readFileSync(path.join(__dirname, '..', 'index.html'), 'utf8');
+  const html = readHome();
   
   // Stylesheet check
   const styleMatch = html.match(/<link\s+rel="stylesheet"\s+href="([^"]+)"/);
   assert(styleMatch, 'Stylesheet link must exist');
-  assert(/(20261020_01|20261124_01|20261126_01|20261128_01|20261202_01|20261206_01|20261206_02|20261206_03)/.test(styleMatch[1]), `Stylesheet href must contain valid cache-buster (got ${styleMatch[1]})`);
+  assert(/(20261020_01|20261124_01|20261126_01|20261128_01|20261202_01|20261206_01|20261206_02|20261206_03|20261206_04|20261206_05)/.test(styleMatch[1]), `Stylesheet href must contain valid cache-buster (got ${styleMatch[1]})`);
   
   // Scripts check
   const scriptTags = html.match(/<script\s+src="([^"]+)"/g) || [];
@@ -724,7 +730,7 @@ runTest('index.html applies cache-busting query strings (?v=...) to all local sc
   scriptTags.forEach(tag => {
     const srcMatch = tag.match(/src="([^"]+)"/);
     if (srcMatch && !srcMatch[1].startsWith('http')) {
-      assert(/(20261020_01|20261124_01|20261126_01|20261128_01|20261202_01|20261206_01|20261206_02|20261206_03)/.test(srcMatch[1]), `Local script ${srcMatch[1]} must contain valid cache-busting query string`);
+      assert(/(20261020_01|20261124_01|20261126_01|20261128_01|20261202_01|20261206_01|20261206_02|20261206_03|20261206_04|20261206_05)/.test(srcMatch[1]), `Local script ${srcMatch[1]} must contain valid cache-busting query string`);
     }
   });
 });
@@ -1284,7 +1290,7 @@ runTest('Phase 4.3.2 Directory filter counts derive dynamically from country dat
   assert.strictEqual(expectedVerified + expectedLinked + expectedResearch, expectedTotal, 'Status counts must partition all entries');
 
   // Assert index.html does not contain stale hardcoded counts
-  const html = fs.readFileSync(path.join(__dirname, '..', 'index.html'), 'utf8');
+  const html = readHome();
   assert(!html.includes('Verified Rules (18)'), 'index.html must NOT contain stale "Verified Rules (18)"');
   assert(!html.includes('Portal Linked (9)'), 'index.html must NOT contain stale "Portal Linked (9)"');
   assert(!html.includes('All (249)'), 'index.html filter button must NOT hardcode count inside button text');
@@ -3664,7 +3670,7 @@ runTest('Phase B: Security Hardening, Input Validation, CSP & Prototype Pollutio
   });
 
   // 3. CSP and Referrer Policy in index.html
-  const htmlContent = fs.readFileSync(path.join(__dirname, '..', 'index.html'), 'utf8');
+  const htmlContent = readHome();
   assert(htmlContent.includes('http-equiv="Content-Security-Policy"'), 'index.html must enforce Content-Security-Policy');
   assert(htmlContent.includes("default-src 'self'"), 'CSP must specify default-src \'self\'');
   assert(htmlContent.includes("script-src 'self' https://gc.zgo.at;"), 'CSP script-src must be \'self\' plus only the GoatCounter script host, without unsafe-inline');
@@ -3722,13 +3728,13 @@ runTest('Phase H: Comprehensive Automated Testing, Translation Parity, A11y & Ed
   assert(stylesContent.includes('outline: 2px solid var(--forest-base)'), 'styles.css must set high-contrast focus outline');
   assert(stylesContent.includes('@media print'), 'styles.css must include @media print stylesheet');
 
-  const indexContent = fs.readFileSync(path.join(__dirname, '..', 'index.html'), 'utf8');
+  const indexContent = readHome();
   assert(indexContent.includes('role="tab"'), 'index.html must include role="tab" for filter pills');
   assert(indexContent.includes('aria-selected="true"'), 'index.html must include aria-selected="true" for default active filter');
   assert(indexContent.includes('role="dialog"'), 'index.html must define modal role="dialog"');
   assert(indexContent.includes('aria-modal="true"'), 'index.html modal must have aria-modal="true"');
   assert(indexContent.includes('aria-labelledby="modalTitle"'), 'index.html modal must have aria-labelledby');
-  assert(indexContent.includes('class="skip-link" href="#checker"'), 'index.html must have skip link to #checker');
+  assert(/class="skip-link" href="#(how|checker)"/.test(indexContent), 'pages must have a skip link to an in-page section');
 
   const sitemapContent = fs.readFileSync(path.join(__dirname, '..', 'sitemap.xml'), 'utf8');
   ['https://passport.myoss.in/', 'https://passport.myoss.in/about/', 'https://passport.myoss.in/methodology/', 'https://passport.myoss.in/privacy/', 'https://passport.myoss.in/passport/'].forEach(loc => {
@@ -4559,7 +4565,7 @@ runTest('Phase 4.7 Calibration: Print Stylesheet & Paged Media CSS Rules (DEF-07
   assert(printBlock.includes('PASSPORTREADY'), 'Branding header must state PASSPORTREADY');
 
   // 10. DOM check
-  const html = fs.readFileSync(path.join(__dirname, '..', 'index.html'), 'utf8');
+  const html = readHome();
   assert(html.includes('id="printBtn"'), '#printBtn must exist in index.html');
   assert(html.includes('data-i18n="btn_print"'), '#printBtn must have data-i18n="btn_print"');
 
@@ -4618,7 +4624,7 @@ if (!detectedChrome) {
     const countries = countryDataModule.PASSPORT_COUNTRIES;
     const engine = new PassportRulesEngine(rulePacks, countries);
     const css = fs.readFileSync(path.join(__dirname, '..', 'css', 'styles.css'), 'utf8');
-    const html = fs.readFileSync(path.join(__dirname, '..', 'index.html'), 'utf8');
+    const html = readHome();
 
     const evalResult = engine.evaluate({
       countryCode: 'IN',
@@ -4751,7 +4757,7 @@ if (!detectedChrome) {
 }
 
 runTest('Phase 4.8 Public Beta: Transparency Banner, Feedback Link, Limitation Notices, and 5-Country Journey Verifications (IN, US, GB, CA, AU)', () => {
-  const indexHtml = fs.readFileSync(path.join(__dirname, '..', 'index.html'), 'utf8');
+  const indexHtml = readHome();
   const stylesCss = fs.readFileSync(path.join(__dirname, '..', 'css', 'styles.css'), 'utf8');
   const { I18N_TRANSLATIONS, getI18nText } = require('../js/i18n.js');
   const { PassportRulesEngine } = require('../js/rules-engine.js');
@@ -4979,7 +4985,7 @@ runTest('Phase 4.8 Public Beta: Transparency Banner, Feedback Link, Limitation N
 
 // 36. Phase 4.9 Feature: Copy and Download Checklist Export (Text & JSON), DOM Buttons, i18n Parity, and Print Suppression
 runTest('Phase 4.9 Feature: Copy and Download Checklist Export (Text & JSON), DOM Buttons, i18n Parity, and Print Suppression', () => {
-  const indexHtml = fs.readFileSync(path.join(__dirname, '..', 'index.html'), 'utf8');
+  const indexHtml = readHome();
   const stylesCss = fs.readFileSync(path.join(__dirname, '..', 'css', 'styles.css'), 'utf8');
   const { I18N_TRANSLATIONS } = require('../js/i18n.js');
   const { PassportRulesEngine } = require('../js/rules-engine.js');
@@ -5142,7 +5148,7 @@ runTest('Phase 4.10 Feature: Detailed Document Modal Helper with Country-Specifi
 
 // 38. Phase 4.11 Feature: Shareable Pre-Filled Checklist Deep-Linking (URL State, Parsing & Auto-Evaluation)
 runTest('Phase 4.11 Feature: Shareable Pre-Filled Checklist Deep-Linking (URL State, Parsing & Auto-Evaluation)', () => {
-  const indexHtml = fs.readFileSync(path.join(__dirname, '..', 'index.html'), 'utf8');
+  const indexHtml = readHome();
   const stylesCss = fs.readFileSync(path.join(__dirname, '..', 'css', 'styles.css'), 'utf8');
   const { I18N_TRANSLATIONS } = require('../js/i18n.js');
   const app = require('../js/app.js');
@@ -5215,7 +5221,7 @@ runTest('Phase 4.11 Feature: Shareable Pre-Filled Checklist Deep-Linking (URL St
 
 // 39. Phase 4.12 Feature: Biometric Passport Photo & Aspect Ratio Validator (ICAO 35x45mm, US 2x2", Canada 50x70mm)
 runTest('Phase 4.12 Feature: Biometric Passport Photo & Aspect Ratio Validator (ICAO 35x45mm, US 2x2", Canada 50x70mm)', () => {
-  const indexHtml = fs.readFileSync(path.join(__dirname, '..', 'index.html'), 'utf8');
+  const indexHtml = readHome();
   const stylesCss = fs.readFileSync(path.join(__dirname, '..', 'css', 'styles.css'), 'utf8');
   const { I18N_TRANSLATIONS } = require('../js/i18n.js');
   const { PassportTools } = require('../js/tools.js');
@@ -5337,7 +5343,7 @@ runTest('Phase 4.12 Feature: Biometric Passport Photo & Aspect Ratio Validator (
 
 // 40. Phase 4.13 Feature: PWA Offline Support, Visual Modernization & Decentralized Fee/Rule Maintenance
 runTest('Phase 4.13 Feature: PWA Offline Support, Visual Modernization & Decentralized Fee/Rule Maintenance', () => {
-  const indexHtml = fs.readFileSync(path.join(__dirname, '..', 'index.html'), 'utf8');
+  const indexHtml = readHome();
   const stylesCss = fs.readFileSync(path.join(__dirname, '..', 'css', 'styles.css'), 'utf8');
   const { I18N_TRANSLATIONS } = require('../js/i18n.js');
   const app = require('../js/app.js');
@@ -5421,7 +5427,7 @@ runTest('Phase 4.13 Feature: PWA Offline Support, Visual Modernization & Decentr
 // Phase 1 Audit: Legal Pages, Field Leakage Isolation, Score Integrity & Directory Honesty
 // ============================================================================
 runTest('Phase 1 Audit: Legal Pages, Field Leakage Isolation, Score Integrity, Directory Honesty & Sourced Claims', () => {
-  const indexHtml = fs.readFileSync(path.join(__dirname, '..', 'index.html'), 'utf8');
+  const indexHtml = readHome();
 
   // 1.1 Dead footer links resolution: all 5 legal pages exist & 0 href="#" remain
   const legalPages = ['about/index.html', 'methodology/index.html', 'privacy/index.html', 'terms/index.html', 'report/index.html'];
@@ -5739,7 +5745,7 @@ runTest('Phase 2 Global Readiness: Photo Validator Zero-Network-Request Client-S
 });
 
 runTest('Phase 3 SEO & Discoverability: Home Title Length (55-60 chars), Meta Description & Structured Data', () => {
-  const html = fs.readFileSync(path.join(__dirname, '../index.html'), 'utf8');
+  const html = readHome();
   
   // Extract title text
   const titleMatch = html.match(/<title>([^<]+)<\/title>/i);
@@ -5899,7 +5905,7 @@ runTest('Phase 4 UX & Accessibility: Vector SVG Icons System & Zero Functional E
   });
 
   // Verify index.html contains zero raw functional emojis
-  const indexHtml = fs.readFileSync(path.join(__dirname, '../index.html'), 'utf8');
+  const indexHtml = readHome();
   assert(indexHtml.includes('js/icons.js'), 'index.html must include js/icons.js script');
 
   const functionalEmojis = ['✈', '⚖', '📷', '📁', '🔒', '💾', '🔍', '📋', '🔗', '📢'];
@@ -5909,7 +5915,7 @@ runTest('Phase 4 UX & Accessibility: Vector SVG Icons System & Zero Functional E
 });
 
 runTest('Phase 4 UX & Accessibility: Screen Reader Announcers & ARIA Live Regions', () => {
-  const indexHtml = fs.readFileSync(path.join(__dirname, '../index.html'), 'utf8');
+  const indexHtml = readHome();
   assert(indexHtml.includes('id="stepAnnouncer"'), 'index.html must have #stepAnnouncer');
   assert(indexHtml.includes('aria-live="polite"'), 'stepAnnouncer must be aria-live="polite"');
   assert(indexHtml.includes('id="errorAnnouncer"'), 'index.html must have #errorAnnouncer');
@@ -5931,7 +5937,7 @@ runTest('Phase 4 UX & Accessibility: Modal Keyboard Focus Trap & Restoration (WC
   assert(appJs.includes('e.shiftKey'), 'js/app.js must handle Shift+Tab backward cycling in modal');
   assert(appJs.includes("e.key === 'Escape'"), 'js/app.js must close modal on Escape key');
 
-  const indexHtml = fs.readFileSync(path.join(__dirname, '../index.html'), 'utf8');
+  const indexHtml = readHome();
   assert(indexHtml.includes('id="genericModal"'), 'index.html must contain #genericModal');
   assert(indexHtml.includes('role="dialog"'), '#genericModal must have role="dialog"');
   assert(indexHtml.includes('aria-modal="true"'), '#genericModal must have aria-modal="true"');
@@ -5939,7 +5945,7 @@ runTest('Phase 4 UX & Accessibility: Modal Keyboard Focus Trap & Restoration (WC
 });
 
 runTest('Phase 4 UX & Accessibility: Client-Side Auto-Save & Data Erasure ("Clear My Data")', () => {
-  const indexHtml = fs.readFileSync(path.join(__dirname, '../index.html'), 'utf8');
+  const indexHtml = readHome();
   assert(indexHtml.includes('id="btnClearMyData"'), 'index.html must contain #btnClearMyData button');
   assert(indexHtml.includes('btn-clear-data'), 'index.html must contain .btn-clear-data class');
 

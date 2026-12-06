@@ -57,7 +57,7 @@ function run(api, stubSlugs, generatedUrls) {
         <li>Check the official photo rules before you have photos taken.</li>
         <li>Check the current fee and the payment methods on the official page, and pay only there.</li>
       </ul>
-      <p><a href="../avoid-scams/">How to spot fake passport websites →</a> · <a href="../../#checker">Open the readiness checker</a></p>
+      <p><a href="../avoid-scams/">How to spot fake passport websites →</a> · <a href="../../checker/">Open the readiness checker</a></p>
       <h2 id="faq">Frequently asked questions</h2>
       <div class="faq-accordion">${faqs.map(f => `<details><summary>${esc(f[0])}</summary><p>${esc(f[1])}</p></details>`).join('')}</div>
       <p style="color:#64748b;font-size:.9rem;margin-top:24px">Official link last checked ${esc(reviewed)}. Wrong or broken link? <a href="../../report/">Tell us</a>.</p>

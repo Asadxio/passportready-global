@@ -1424,3 +1424,18 @@ button { cursor: pointer; }
 @media (max-width: 1100px) and (min-width: 901px) { .navlinks { gap: 10px; font-size: .8rem; } .lang-select { max-width: 110px; } }
 @media (max-width: 1100px) and (min-width: 721px) { .nav-actions .btn-dark { display: none; } .brand small { display: none; } }
 @media (max-width: 720px) { .hero-search input { flex: 0 0 auto; width: 100%; } .nav-actions .btn-dark { display: none; } }
+
+/* ---- explore cards (home) & multi-page tweaks ---- */
+.explore-section { padding: 44px 0 20px; }
+.explore-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 14px; margin-top: 20px; }
+.explore-card { display: block; padding: 18px; background: #fff; border: 1px solid var(--border-light, #e2e8f0); border-radius: 14px; text-decoration: none; color: inherit; box-shadow: var(--shadow-sm, 0 1px 2px rgba(0,0,0,.05)); transition: transform .15s, border-color .15s; }
+.explore-card:hover { transform: translateY(-2px); border-color: var(--forest-base, #0f5b49); }
+.explore-card .explore-icon { font-size: 1.6rem; display: block; margin-bottom: 8px; }
+.explore-card strong { display: block; color: var(--forest-dark, #082d25); font-size: 1.02rem; margin-bottom: 4px; }
+.explore-card small { display: block; color: #475569; font-size: .85rem; line-height: 1.45; }
+@media (max-width: 720px) { .explore-grid { grid-template-columns: 1fr 1fr; gap: 10px; } .explore-card { padding: 14px; } .explore-card small { display: none; } }
+
+.section-head h1 { font-size: clamp(1.8rem, 3.2vw, 2.6rem); line-height: 1.18; letter-spacing: -1.2px; color: var(--slate-dark); margin-bottom: 12px; }
+.section-head h1.page-h1 + h2 { font-size: 1.05rem; letter-spacing: 0; font-weight: 600; color: var(--slate-muted); }
+.checker-copy h1 { font-size: 2.3rem; line-height: 1.15; letter-spacing: -1.2px; color: var(--forest-dark); margin: 10px 0 14px; }
+@media (max-width: 720px) { .checker-copy h1 { font-size: 1.7rem; } }

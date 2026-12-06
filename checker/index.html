@@ -1,0 +1,549 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#065f46">
+  <link rel="manifest" href="../manifest.webmanifest">
+  <link rel="icon" type="image/svg+xml" href="../assets/icon.svg">
+  <link rel="apple-touch-icon" href="../assets/icon.svg">
+  <title>Passport Readiness Checker: Check Your Documents Before You Apply | PassportReady</title>
+  <meta name="description" content="Answer a few questions and get a passport document checklist for your country and case. Free, private, nothing is uploaded.">
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://gc.zgo.at; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://passport.goatcounter.com; font-src 'self'; connect-src 'self' https://passport.goatcounter.com; object-src 'none'; base-uri 'self'; form-action 'self';">
+  <link rel="canonical" href="https://passport.myoss.in/checker/">
+  <meta name="google-site-verification" content="W_aNCDRUe-KcgV3kiHCOW5NyEAFPv3dmZuhztfRfOSk">
+  <meta name="google-site-verification" content="S1Q5hzAWarNtHmLALsjhb5M9QzfRZwi3IqRm4r4VXPk">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://passport.myoss.in/checker/">
+  <meta property="og:title" content="Passport Readiness Checker: Check Your Documents Before You Apply | PassportReady">
+  <meta property="og:description" content="Answer a few questions and get a passport document checklist for your country and case. Free, private, nothing is uploaded.">
+  <meta property="og:site_name" content="PassportReady">
+  <meta property="og:image" content="https://passport.myoss.in/assets/preview.png">
+  
+  <!-- Twitter Cards -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://passport.myoss.in/">
+  <meta name="twitter:title" content="Passport Readiness Checker: Check Your Documents Before You Apply | PassportReady">
+  <meta name="twitter:description" content="Answer a few questions and get a passport document checklist for your country and case. Free, private, nothing is uploaded.">
+  <meta name="twitter:image" content="https://passport.myoss.in/assets/preview.png">
+  
+  <!-- Structured Data JSON-LD -->
+  <script type="application/ld+json">
+  [
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://passport.myoss.in/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Readiness Checker",
+        "item": "https://passport.myoss.in/checker/"
+      }
+    ]
+  }
+]
+  </script>
+  
+  <link rel="stylesheet" href="../css/styles.css?v=20261206_05">
+</head>
+<body>
+  <a class="skip-link" href="../checker/">Skip to content</a>
+
+  <!-- Top Notification Bar -->
+  <header class="topbar">
+    <div class="wrap">
+      <span data-i18n="topbar_tagline">Independent global passport readiness & document guidance</span>
+      <span data-i18n="topbar_sources">Official government portals verified · No approval guarantees</span>
+    </div>
+  </header>
+
+  <!-- Public Beta Transparency Banner -->
+  <aside class="beta-banner" role="complementary" aria-label="Public Beta Notice">
+    <div class="wrap beta-banner-inner">
+      <span class="beta-badge" data-i18n="beta_badge">LIMITED PUBLIC BETA</span>
+      <p class="beta-text" data-i18n="beta_notice_text">PassportReady is an independent guide, <strong>not</strong> an official government service. Always confirm fees and rules on the official portal.</p>
+      <a href="https://github.com/Asadxio/passportready-global/issues" target="_blank" rel="noopener" class="feedback-link" id="feedbackLink" data-i18n="feedback_link">Report an Error / Feedback ↗</a>
+    </div>
+  </aside>
+
+  <!-- Navigation -->
+  <nav class="nav" aria-label="Main Navigation">
+    <div class="wrap navinner">
+      <a class="brand" href="../">
+        <span class="brandmark"><svg class="svg-icon svg-icon-sparkle" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 0L14.59 9.41L24 12L14.59 14.59L12 24L9.41 14.59L0 12L9.41 9.41L12 0Z" fill="currentColor"/></svg></span>
+        <span>PassportReady<small data-i18n="brand_sub">Check before you apply</small></span>
+      </a>
+      <button type="button" class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Menu">☰</button>
+      <div class="navlinks" id="navLinks">
+        <a href="../#how" data-i18n="nav_how">How It Works</a>
+        <a href="../checker/" data-i18n="nav_checker">Readiness Checker</a>
+        <a href="../passport/" data-i18n="nav_directory">Country Directory</a>
+        <a href="../guides/" data-i18n="nav_guides">Passport Guides</a>
+        <a href="../tools/" data-i18n="nav_tools">Tools</a>
+        <a href="../#faq" data-i18n="nav_faq">FAQs</a>
+      </div>
+      <div class="nav-actions">
+        <span id="offlineBadge" class="status-pill status-verified" style="display:none;font-size:11px;padding:3px 8px;background:#059669;color:#fff" title="100% features available offline"><svg class="svg-icon svg-icon-bolt" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path fill-rule="evenodd" d="M11.3 1.046A1 1 0 0112 2v5h4a1 1 0 01.82 1.573l-7 10A1 1 0 018 18v-5H4a1 1 0 01-.82-1.573l7-10a1 1 0 011.12-.38z" clip-rule="evenodd" fill="currentColor"/></svg> <span data-i18n="badge_offline">Offline Ready</span></span>
+        <span id="mtNotice" role="note" hidden style="font-size:11px;color:#92400e;background:#fef3c7;border:1px solid #fcd34d;border-radius:6px;padding:2px 8px">Machine translated. May contain errors; check the English version and official portal.</span>
+        <label for="langSelect" class="sr-only">Select Language</label>
+        <select id="langSelect" class="lang-select" aria-label="Language selector">
+          <option value="en">English (EN)</option>
+          <option value="es">Español (ES)</option>
+          <option value="pt">Português (PT)</option>
+          <option value="fr">Français (FR)</option>
+          <option value="de">Deutsch (DE)</option>
+          <option value="ru">Русский (RU)</option>
+          <option value="zh">中文 (ZH)</option>
+          <option value="hi">हिन्दी (HI)</option>
+          <option value="bn">বাংলা (BN)</option>
+          <option value="ur">اردو (UR)</option>
+          <option value="ar">العربية (AR)</option>
+          <option value="id">Bahasa Indonesia (ID)</option>
+          <option value="tr">Türkçe (TR)</option>
+        </select>
+        <a href="https://github.com/Asadxio/passportready-global/issues" target="_blank" rel="noopener" class="nav-feedback" data-i18n="nav_feedback">Feedback ↗</a>
+        <a href="../checker/" class="btn btn-dark" data-i18n="nav_cta">Start Free ↗</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Interactive Readiness Checker Wizard -->
+  <section class="section checker-section" id="checker">
+    <div class="wrap checker-layout">
+      <!-- Left Column: Copy & Persistent Actions -->
+      <div class="checker-copy">
+        <span class="kicker">Free Interactive Tool</span>
+        <h1 data-i18n="wizard_title">Build your passport preparation checklist.</h1>
+        <p data-i18n="wizard_sub">Answer a few simple questions to generate your personalized document checklist and identify potential issues.</p>
+        
+        <ul class="mini-points">
+          <li><svg class="svg-icon svg-icon-check" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" fill="currentColor"/></svg> <span>No passport numbers or ID numbers needed.</span></li>
+          <li><svg class="svg-icon svg-icon-check" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" fill="currentColor"/></svg> <span>100% Client-side privacy: Zero cloud storage.</span></li>
+          <li><svg class="svg-icon svg-icon-check" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" fill="currentColor"/></svg> <span>Verified official links & transparent research status.</span></li>
+        </ul>
+
+        <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:24px">
+          <button id="saveProgressBtn" type="button" class="btn btn-outline" style="font-size:0.75rem;padding:8px 12px">
+            <svg class="svg-icon svg-icon-save" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M7.707 10.293a1 1 0 10-1.414 1.414l3 3a1 1 0 001.414 0l3-3a1 1 0 00-1.414-1.414L11 11.586V6h5a2 2 0 012 2v7a2 2 0 01-2 2H4a2 2 0 01-2-2V8a2 2 0 012-2h5v5.586l-1.293-1.293z" fill="currentColor"/><path d="M5 3a2 2 0 00-2 2v1h14V5a2 2 0 00-2-2H5z" fill="currentColor"/></svg> <span data-i18n="btn_save">Save Progress</span>
+          </button>
+          <button id="btnClearMyData" type="button" class="btn btn-outline btn-clear-data" style="font-size:0.75rem;padding:8px 12px" aria-label="Clear all saved progress and reset form">
+            <svg class="svg-icon svg-icon-trash" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path fill-rule="evenodd" d="M9 2a1 1 0 00-.894.553L7.382 4H4a1 1 0 000 2v10a2 2 0 002 2h8a2 2 0 002-2V6a1 1 0 100-2h-3.382l-.724-1.447A1 1 0 0011 2H9zM7 8a1 1 0 012 0v6a1 1 0 11-2 0V8zm5-1a1 1 0 00-1 1v6a1 1 0 102 0V8a1 1 0 00-1-1z" clip-rule="evenodd" fill="currentColor"/></svg> <span data-i18n="btn_clear_data">Clear My Data</span>
+          </button>
+          <button type="button" class="btn btn-outline" style="font-size:0.75rem;padding:8px 12px" data-open-modal="methodology">
+            <svg class="svg-icon svg-icon-search" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8zM2 8a6 6 0 1110.89 3.476l4.817 4.817a1 1 0 01-1.414 1.414l-4.816-4.816A6 6 0 012 8z" clip-rule="evenodd" fill="currentColor"/></svg> Official Methodology
+          </button>
+        </div>
+        <p style="font-size:0.6875rem;color:#64748b;margin-top:20px;line-height:1.5">
+          Disclaimer: This is an independent preparation guide. Final passport decisions, approvals and requirements remain solely under official government authority.
+        </p>
+      </div>
+
+      <!-- Right Column: Multi-Step Wizard Box -->
+      <div class="wizard-box">
+        <!-- Screen reader live announcement regions per WCAG 2.2 AA -->
+        <div id="stepAnnouncer" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></div>
+        <div id="errorAnnouncer" class="sr-only" role="alert" aria-live="assertive" aria-atomic="true"></div>
+
+        <div class="wizard-head">
+          <div>
+            <strong style="font-size:0.9375rem">Passport Readiness Checker</strong>
+            <div class="steps" aria-hidden="true">
+              <span class="active"></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+            </div>
+          </div>
+          <span class="stepcount" id="stepcount" style="font-size:0.75rem;font-weight:700;color:var(--slate-muted)">STEP 1 OF 10</span>
+        </div>
+
+        <div class="wizard-body">
+          <!-- STEP 1: Country & Location -->
+          <div class="step-pane active" data-step="0">
+            <h3 data-i18n="step1_title">Where are you applying?</h3>
+            <p class="step-helper" data-i18n="step1_helper">Select the passport-issuing authority and whether you are applying domestically or at an overseas embassy.</p>
+            <div class="form-grid">
+              <div class="field full">
+                <label for="countryInput" data-i18n="label_issuing_country">Passport Issuing Country / Authority</label>
+                <input id="countryInput" type="search" list="country-options" value="India" placeholder="Search country (e.g., India, United States, United Kingdom)..." autocomplete="off" aria-describedby="countryHint">
+                <datalist id="country-options"></datalist>
+                <div id="countryHint" class="country-source-status" aria-live="polite"></div>
+              </div>
+              <div class="field full">
+                <label for="locationSelect" data-i18n="label_applying_from">Where are you applying from?</label>
+                <select id="locationSelect">
+                  <option value="inside" data-i18n="opt_domestic">Inside issuing country (Domestic application)</option>
+                  <option value="abroad" data-i18n="opt_consular">Abroad / Overseas (Embassy, High Commission or Consulate)</option>
+                </select>
+              </div>
+            </div>
+          </div>
+
+          <!-- STEP 2: Service Type -->
+          <div class="step-pane" data-step="1">
+            <h3 data-i18n="step2_title">What service do you need?</h3>
+            <p class="step-helper" data-i18n="step2_helper">The application route and required forms vary significantly by service type.</p>
+            <div class="field">
+              <label data-i18n="label_service">Application Service Category</label>
+              <div class="radio-grid">
+                <label class="radio-card">
+                  <input type="radio" name="service" value="first_passport" checked>
+                  <span data-i18n="srv_first">First-Time / Fresh Passport</span>
+                </label>
+                <label class="radio-card">
+                  <input type="radio" name="service" value="renewal_reissue">
+                  <span data-i18n="srv_renewal">Renewal / Reissue (Expiring or Full)</span>
+                </label>
+                <label class="radio-card">
+                  <input type="radio" name="service" value="lost_stolen">
+                  <span data-i18n="srv_lost">Lost or Stolen Passport</span>
+                </label>
+                <label class="radio-card">
+                  <input type="radio" name="service" value="damaged">
+                  <span data-i18n="srv_damaged">Damaged / Mutilated Passport</span>
+                </label>
+                <label class="radio-card">
+                  <input type="radio" name="service" value="name_correction">
+                  <span data-i18n="srv_name_change">Correction / Name or Detail Change</span>
+                </label>
+                <label class="radio-card">
+                  <input type="radio" name="service" value="minor_child">
+                  <span data-i18n="srv_minor">Child / Minor Passport</span>
+                </label>
+                <label class="radio-card">
+                  <input type="radio" name="service" value="urgent_expedited">
+                  <span data-i18n="srv_urgent">Urgent / Expedited Processing</span>
+                </label>
+                <label class="radio-card">
+                  <input type="radio" name="service" value="emergency_travel">
+                  <span data-i18n="srv_emergency">Emergency Travel Certificate (ETC)</span>
+                </label>
+              </div>
+            </div>
+          </div>
+
+          <!-- STEP 3: Applicant Age Group -->
+          <div class="step-pane" data-step="2">
+            <h3 data-i18n="step3_title">Who is the applicant?</h3>
+            <p class="step-helper" data-i18n="step3_helper">Applicant age determines legal consent, biometric exemptions, validity period, and fees.</p>
+            <div class="field">
+              <label data-i18n="label_age_group">Applicant Age Category</label>
+              <div id="countryConcessionNotice" style="display:none;margin-bottom:14px"></div>
+              <div class="radio-grid" id="ageRadioGrid">
+                <label class="radio-card">
+                  <input type="radio" name="age" value="infant">
+                  <span id="labelAgeInfant" data-i18n="age_infant">Infant / Young Child (under 5)</span>
+                </label>
+                <label class="radio-card">
+                  <input type="radio" name="age" value="minor">
+                  <span id="labelAgeMinor" data-i18n="age_minor">Child / Minor (under 18)</span>
+                </label>
+                <label class="radio-card">
+                  <input type="radio" name="age" value="adult" checked>
+                  <span id="labelAgeAdult" data-i18n="age_adult">Adult (18 to 59)</span>
+                </label>
+                <label class="radio-card">
+                  <input type="radio" name="age" value="senior">
+                  <span id="labelAgeSenior" data-i18n="age_senior">Senior Citizen (60+)</span>
+                </label>
+              </div>
+            </div>
+            <div class="form-grid" style="margin-top:14px">
+              <div class="field">
+                <label for="exactAge">Exact Age (optional — for specific rate thresholds like under 12 vs 12, under 17)</label>
+                <input id="exactAge" type="number" min="0" max="120" placeholder="e.g. 11, 12, 16, 17, 18, 60" style="padding:10px">
+              </div>
+              <div class="field">
+                <label for="applicantCategory">Special Concession Category (if applicable)</label>
+                <select id="applicantCategory">
+                  <option value="standard" selected>Standard Citizen Applicant</option>
+                </select>
+              </div>
+            </div>
+            <div class="field" style="margin-top:14px">
+              <label for="validityOption">Passport Validity Option</label>
+              <select id="validityOption">
+                <option value="auto" selected>Auto (determine best eligible validity for age & category)</option>
+                <option value="5_year">5-Year Passport</option>
+                <option value="10_year">10-Year Passport (where officially eligible)</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- STEP 4: Processing Urgency -->
+          <div class="step-pane" data-step="3">
+            <h3 data-i18n="step4_title">Processing Urgency & Timeline</h3>
+            <p class="step-helper" data-i18n="step4_helper">Expedited routes have specific statutory eligibility rules and higher fees.</p>
+            <div class="field">
+              <label for="urgency" data-i18n="label_urgency">Desired Processing Speed</label>
+              <select id="urgency">
+                <option value="standard" data-i18n="urg_standard">Standard / Normal processing</option>
+                <option value="urgent" id="optUrgentExpedited" data-i18n="urg_expedited">Urgent / Expedited (if officially available)</option>
+                <option value="emergency" data-i18n="urg_emergency">Immediate emergency travel (medical / compassionate)</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- STEP 5: Current Passport Status -->
+          <div class="step-pane" data-step="4">
+            <h3 data-i18n="step5_title">Current Passport Status</h3>
+            <p class="step-helper" data-i18n="step5_helper">Previous passports must be accounted for or physically surrendered for cancellation.</p>
+            <div class="field">
+              <label data-i18n="label_status">What is the status of your existing passport?</label>
+              <div class="radio-grid">
+                <label class="radio-card">
+                  <input type="radio" name="status" value="never" checked>
+                  <span data-i18n="stat_never">Never had a passport before</span>
+                </label>
+                <label class="radio-card">
+                  <input type="radio" name="status" value="valid">
+                  <span data-i18n="stat_valid">Currently valid (has unexpired pages)</span>
+                </label>
+                <label class="radio-card">
+                  <input type="radio" name="status" value="expired">
+                  <span data-i18n="stat_expired">Expired (or expiring within 12 months)</span>
+                </label>
+                <label class="radio-card">
+                  <input type="radio" name="status" value="damaged">
+                  <span data-i18n="stat_damaged">Physically damaged / water damage / torn</span>
+                </label>
+                <label class="radio-card">
+                  <input type="radio" name="status" value="lost">
+                  <span data-i18n="stat_lost">Lost or stolen</span>
+                </label>
+              </div>
+            </div>
+            <div class="field" id="lossTierContainer" style="margin-top:14px;display:none">
+              <label for="lossTier">Replacement Frequency (if lost or damaged)</label>
+              <select id="lossTier">
+                <option value="first_loss" selected>First-time replacement (1st loss/damage)</option>
+                <option value="second_loss">Second replacement (2nd loss/damage)</option>
+                <option value="third_loss">Third or subsequent replacement (3rd+ loss/damage)</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- STEP 6: Document Availability Check -->
+          <div class="step-pane" data-step="5">
+            <h3 data-i18n="step6_title">Primary Documents Check</h3>
+            <p class="step-helper" data-i18n="step6_helper">Indicate whether you possess the foundational identity and citizenship records.</p>
+            <div class="field" style="margin-bottom:14px">
+              <label data-i18n="label_birth_proof">Proof of Date of Birth (Birth Certificate / School record / National ID)</label>
+              <div class="radio-grid">
+                <label class="radio-card"><input type="radio" name="birthProof" value="have" checked> Have original document</label>
+                <label class="radio-card"><input type="radio" name="birthProof" value="missing"> Do not have (need alternatives)</label>
+              </div>
+            </div>
+            <div class="field" style="margin-bottom:14px">
+              <label data-i18n="label_address_proof">Proof of Current Address (Utility bill / Bank record / Resident ID)</label>
+              <div class="radio-grid">
+                <label class="radio-card"><input type="radio" name="addressProof" value="have" checked> Have original proof</label>
+                <label class="radio-card"><input type="radio" name="addressProof" value="missing"> Do not have (need alternatives)</label>
+              </div>
+            </div>
+            <div class="field">
+              <label data-i18n="label_citizenship_proof">Proof of Citizenship (Birth record / Parents documents / Naturalization certificate)</label>
+              <div class="radio-grid">
+                <label class="radio-card"><input type="radio" name="citizenshipProof" value="have" checked> Have original document</label>
+                <label class="radio-card"><input type="radio" name="citizenshipProof" value="missing"> Do not have (need alternatives)</label>
+              </div>
+            </div>
+          </div>
+
+          <!-- STEP 7: Identity & Mismatch Review -->
+          <div class="step-pane" data-step="6">
+            <h3 data-i18n="step7_title">Identity Consistency & Mismatch Check</h3>
+            <p class="step-helper" data-i18n="step7_helper">Spelling inconsistencies, inverted given and family names, or date-of-birth format errors commonly trigger processing delays.</p>
+            <div class="field" style="margin-bottom:16px">
+              <label for="nameMatch" data-i18n="label_name_match">Do the applicant's name spellings match exactly across all documents?</label>
+              <select id="nameMatch">
+                <option value="yes" data-i18n="match_yes">Yes — First, middle, and last names match character-for-character</option>
+                <option value="minor" data-i18n="match_minor">Minor difference (e.g., initials used, abbreviation, single letter)</option>
+                <option value="major" data-i18n="match_major">Significant difference (different surname, married name, name changed)</option>
+                <option value="not_sure" data-i18n="match_not_sure">Not checked yet</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="dobMatch" data-i18n="label_dob_match">Does the date of birth match across records?</label>
+              <select id="dobMatch">
+                <option value="yes" data-i18n="dob_yes">Yes — Exactly identical across all documents</option>
+                <option value="mismatch" data-i18n="dob_mismatch">No — Day, month, or year differs on one document</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- STEP 8: Special Circumstances -->
+          <div class="step-pane" data-step="7">
+            <h3 data-i18n="step8_title">Special Circumstances & Safeguards</h3>
+            <p class="step-helper" data-i18n="step8_helper">Select any additional circumstance that applies to this application.</p>
+            <div class="field">
+              <label for="special" data-i18n="label_special">Special situation (if any)</label>
+              <select id="special">
+                <option value="none" data-i18n="spec_none">Standard application — No special circumstance</option>
+                <option value="address_change" data-i18n="spec_address_change">Moved address within the last 12 months</option>
+                <option value="custody" data-i18n="spec_custody">Single parent / Legal guardianship / Custody order</option>
+                <option value="dual_nat" data-i18n="spec_dual_nat">Dual nationality or hold foreign citizenship / residence</option>
+                <option value="pages_full" data-i18n="spec_pages_full">Passport validity remains, but visa pages are full</option>
+                <option value="accessibility" data-i18n="spec_accessibility">Accessibility / mobility accommodations needed</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- STEP 9: Official Source Verification -->
+          <div class="step-pane" data-step="8">
+            <h3 data-i18n="step9_title">Official Checklist & Appointment Review</h3>
+            <p class="step-helper" data-i18n="step9_helper">Final check before building your personalized readiness action plan.</p>
+            <div class="field">
+              <label for="checkedGov" data-i18n="label_checked_gov">Have you reviewed the issuing authority's official portal?</label>
+              <select id="checkedGov">
+                <option value="yes" data-i18n="gov_yes">Yes, I have reviewed the official portal</option>
+                <option value="no" data-i18n="gov_no">Not yet — I need the direct official link</option>
+              </select>
+            </div>
+            <div class="notice" style="margin-top:20px;background:#f8fafc;border:1px solid #cbd5e1">
+              <strong>Checklist Integrity:</strong> PassportReady will compile your answers against verified country rule packs and flag any legal or procedural hurdles before you submit.
+            </div>
+          </div>
+
+          <!-- STEP 10: Personalized Results Dashboard -->
+          <div class="resultbox" id="resultbox">
+            <div class="result-header">
+              <div class="score-badge-row">
+                <div>
+                  <h3 id="resCountryName" style="font-size:1.5rem;color:var(--forest-dark);margin:0 0 2px">India</h3>
+                  <div id="resServiceName" style="font-weight:700;color:var(--slate-dark);font-size:1rem">First-Time / Fresh Passport</div>
+                  <small id="resApplicantMeta" style="color:var(--slate-muted);display:block;margin-top:2px">Adult Applicant · Domestic Application</small>
+                </div>
+                <div style="text-align:right">
+                  <span id="resStatusBadge" class="status-pill">—</span>
+                  <div style="font-size:1.15rem;font-weight:800;color:var(--forest-dark);margin-top:4px" id="resDocCheckedMetric">Documents checked: <span id="resDocCount">0</span> of <span id="resDocTotal">0</span></div>
+                  <div style="font-size:0.875rem;font-weight:700;color:var(--slate-muted)" id="resScoreNum">0% Verified</div>
+                </div>
+              </div>
+
+              <!-- Readiness Score Progress Bar -->
+              <div class="progress-bar-bg" style="height:10px">
+                <div id="resScoreBar" class="progress-bar-fill" style="width:100%"></div>
+              </div>
+              <div style="font-size:0.75rem;color:var(--slate-muted);margin-top:6px;line-height:1.3" data-i18n="score_disclaimer">
+                <em>Readiness score reflects document preparation completeness only; it does not calculate, indicate, or guarantee passport issuance or approval.</em>
+              </div>
+            </div>
+
+            <!-- Limited Coverage / Unsupported Scenario Notice -->
+            <div id="resUnsupportedNotice"></div>
+
+            <!-- Service Coverage Transparency Card -->
+            <div id="resServiceCoverageCard" style="margin-top:16px"></div>
+
+            <!-- Official Authority Verified Card -->
+            <div id="resOfficialSourceCard"></div>
+
+            <!-- Priority Warnings / Flags -->
+            <div id="resFlagsContainer" style="margin:20px 0"></div>
+
+            <!-- Personalized Action Checklist -->
+            <h4 style="font-size:1.1rem;color:var(--slate-dark);margin:24px 0 10px" data-i18n="checklist_heading">Your Actionable Document Checklist</h4>
+            <ul id="resChecklistItems" class="checklist-ul"></ul>
+
+            <div class="notice" style="margin-top:24px" data-i18n="presubmission_notice">
+              <strong>Pre-Submission Rule:</strong> This checklist reflects standard requirements. Government authorities reserve the legal right to request additional supporting documents, police reports, or biometric re-examinations.
+            </div>
+
+            <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:24px">
+              <button class="btn btn-dark" id="printBtn" data-i18n="btn_print">Print / Save PDF ↗</button>
+              <button class="btn btn-outline" id="copyChecklistBtn" data-i18n="btn_copy_checklist"><svg class="svg-icon svg-icon-copy" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M8 2a1 1 0 000 2h2a1 1 0 100-2H8z"/><path d="M3 5a2 2 0 012-2 3 3 0 003 3h2a3 3 0 003-3 2 2 0 012 2v6h-2V5H5v11h4v2H5a2 2 0 01-2-2V5z"/><path d="M15 11h-4a1 1 0 00-1 1v6a1 1 0 001 1h4a1 1 0 001-1v-6a1 1 0 00-1-1z" fill="currentColor"/></svg> Copy Checklist</button>
+              <button class="btn btn-outline" id="downloadChecklistBtn" data-i18n="btn_download_checklist"><svg class="svg-icon svg-icon-download" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path fill-rule="evenodd" d="M3 17a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zm3.293-7.707a1 1 0 011.414 0L9 10.586V3a1 1 0 112 0v7.586l1.293-1.293a1 1 0 111.414 1.414l-3 3a1 1 0 01-1.414 0l-3-3a1 1 0 010-1.414z" clip-rule="evenodd" fill="currentColor"/></svg> Download (.txt)</button>
+              <button class="btn btn-outline" id="downloadJsonBtn" data-i18n="btn_download_json">{ } Export (.json)</button>
+              <button class="btn btn-outline" id="shareBtn" data-i18n="btn_share_link"><svg class="svg-icon svg-icon-share" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M15 8a3 3 0 10-2.977-2.63l-4.94 2.47a3 3 0 100 4.319l4.94 2.47a3 3 0 10.895-1.789l-4.94-2.47a3.027 3.027 0 000-.74l4.94-2.47C13.456 7.68 14.19 8 15 8z" fill="currentColor"/></svg> Share Checklist</button>
+              <button class="btn btn-outline" id="btnReportFeeChange" data-i18n="btn_report_change"><svg class="svg-icon svg-icon-megaphone" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path fill-rule="evenodd" d="M18 3a1 1 0 00-1.447-.894L8.763 6H5a3 3 0 000 6h.28l1.771 5.316A1 1 0 008 18h1a1 1 0 001-1v-4.39l6.553 3.276A1 1 0 0018 15V3z" clip-rule="evenodd" fill="currentColor"/></svg> Report Fee / Rule Update</button>
+              <button class="btn btn-outline btn-clear-data" id="btnClearMyDataResults"><svg class="svg-icon svg-icon-trash" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path fill-rule="evenodd" d="M9 2a1 1 0 00-.894.553L7.382 4H4a1 1 0 000 2v10a2 2 0 002 2h8a2 2 0 002-2V6a1 1 0 100-2h-3.382l-.724-1.447A1 1 0 0011 2H9zM7 8a1 1 0 012 0v6a1 1 0 11-2 0V8zm5-1a1 1 0 00-1 1v6a1 1 0 102 0V8a1 1 0 00-1-1z" clip-rule="evenodd" fill="currentColor"/></svg> <span data-i18n="btn_clear_data">Clear My Data</span></button>
+              <button class="btn btn-outline" id="restartBtn" data-i18n="btn_restart">Start New Check</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Wizard Navigation -->
+        <div class="wizard-nav" id="wizardnav">
+          <button class="btn btn-outline" id="backBtn" disabled data-i18n="btn_back">← Back</button>
+          <button class="btn btn-dark" id="nextBtn" data-i18n="btn_next">Continue →</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Official Authority Notice Band -->
+  <aside class="sourceband" aria-label="Official Authority Notice">
+    <div class="wrap sourceinner">
+      <div>
+        <h2>Government rules are the final word.</h2>
+        <p>PassportReady is an independent preparation platform, not an official government service. Always confirm current fees, statutory forms, and official appointments through genuine foreign ministries and authorized consular services.</p>
+      </div>
+      <a class="btn btn-primary" id="officialLink" href="https://www.passportindia.gov.in/" target="_blank" rel="noopener">Open Selected Official Portal ↗</a>
+    </div>
+  </aside>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="wrap footergrid">
+      <div>
+        <a class="brand" href="../" style="color:#fff">
+          <span class="brandmark"><svg class="svg-icon svg-icon-sparkle" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 0L14.59 9.41L24 12L14.59 14.59L12 24L9.41 14.59L0 12L9.41 9.41L12 0Z" fill="currentColor"/></svg></span>
+          <span>PassportReady<small style="color:#92a89e">Check before you apply</small></span>
+        </a>
+        <p data-i18n="footer_disclaimer">
+          PassportReady is an independent preparation guide and is not affiliated with any government or passport-issuing authority. We do not issue passports, schedule official appointments, or collect passport numbers. Always verify final requirements and fees on official government portals.
+        </p>
+      </div>
+      <div class="footerlinks">
+        <a href="../checker/" data-i18n="nav_checker">Readiness Checker</a>
+        <a href="../passport/" data-i18n="nav_directory">Country Directory</a>
+        <a href="../guides/" data-i18n="nav_guides">Passport Guides</a>
+        <a href="../tools/" data-i18n="nav_tools">Tools</a>
+        <a href="/passport/avoid-scams/">Avoid Passport Scams</a>
+        <a href="/about/" data-open-modal="about">About Us</a>
+        <a href="/methodology/" data-open-modal="methodology">Methodology</a>
+        <a href="/privacy/" data-open-modal="privacy">Privacy Policy</a>
+        <a href="/terms/" data-open-modal="terms">Terms of Service</a>
+        <a href="/report/" id="footerReportFeeLink" data-open-modal="report-change" data-i18n="btn_report_change"><svg class="svg-icon svg-icon-megaphone" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path fill-rule="evenodd" d="M18 3a1 1 0 00-1.447-.894L8.763 6H5a3 3 0 000 6h.28l1.771 5.316A1 1 0 008 18h1a1 1 0 001-1v-4.39l6.553 3.276A1 1 0 0018 15V3z" clip-rule="evenodd" fill="currentColor"/></svg> Report Fee / Rule Update</a>
+        <a href="https://github.com/Asadxio/passportready-global/issues" target="_blank" rel="noopener" class="feedback-link" data-i18n="feedback_link">Report an Error / Feedback ↗</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Reusable Informational & Guide Modal -->
+  <div class="modal-overlay" id="genericModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-window">
+      <button class="modal-close" id="modalCloseBtn" aria-label="Close dialog">×</button>
+      <h3 id="modalTitle" style="font-size:1.4rem;color:var(--slate-dark);margin-bottom:12px">Information</h3>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification Container -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Scripts: Loaded in dependency order with cache-busting version query string -->
+  <script src="../js/site-config.js?v=20261206_05"></script>
+  <script src="../data/country-data.js?v=20261206_05"></script>
+  <script src="../data/rule-packs.js?v=20261206_05"></script>
+  <script src="../js/country-names.js?v=20261206_05"></script>
+  <script src="../data/guide-slugs.js?v=20261206_05"></script>
+  <script src="../js/i18n.js?v=20261206_05"></script>
+  <script src="../js/icons.js?v=20261206_05"></script>
+  <script src="../js/rules-engine.js?v=20261206_05"></script>
+  <script src="../js/tools.js?v=20261206_05"></script>
+  <script src="../js/guides-data.js?v=20261206_05"></script>
+  <script src="../js/app.js?v=20261206_05"></script>
+  <script src="../js/site-ui.js?v=20261206_05"></script>
+  <script src="../js/analytics.js?v=20261206_05" defer></script>
+</body>
+</html>

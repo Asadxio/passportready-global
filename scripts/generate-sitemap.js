@@ -34,6 +34,10 @@ function generateSitemapXml() {
 
   const staticRoutes = [
     { loc: '/', priority: '1.0', changefreq: 'weekly', isMain: true },
+    { loc: '/checker/', priority: '0.9', changefreq: 'weekly' },
+    { loc: '/tools/', priority: '0.7', changefreq: 'monthly' },
+    { loc: '/directory/', priority: '0.6', changefreq: 'weekly' },
+    { loc: '/guides/', priority: '0.7', changefreq: 'monthly' },
     { loc: '/about/', priority: '0.8', changefreq: 'monthly' },
     { loc: '/methodology/', priority: '0.8', changefreq: 'monthly' },
     { loc: '/privacy/', priority: '0.7', changefreq: 'monthly' },

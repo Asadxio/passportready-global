@@ -568,10 +568,10 @@ function generatePageHtml(options) {
         <span>PassportReady<small>${U.tagline || 'Check before you apply'}</small></span>
       </a>
       <div class="header-actions">
-        <a class="btn btn-outline" href="${relRoot}#checker">${navL[0]}</a>
+        <a class="btn btn-outline" href="${relRoot}checker/">${navL[0]}</a>
         <a class="btn btn-outline" href="${relRoot}passport/">${navL[1]}</a>
-        <a class="btn btn-outline" href="${relRoot}#guides">${navL[2]}</a>
-        <a class="btn btn-outline" href="${relRoot}#tools">${navL[3]}</a>
+        <a class="btn btn-outline" href="${relRoot}guides/">${navL[2]}</a>
+        <a class="btn btn-outline" href="${relRoot}tools/">${navL[3]}</a>
       </div>
     </div>
   </header>
@@ -594,10 +594,10 @@ function generatePageHtml(options) {
         </p>
       </div>
       <div class="footerlinks">
-        <a href="${relRoot}#checker">${ftL[0]}</a>
+        <a href="${relRoot}checker/">${ftL[0]}</a>
         <a href="${relRoot}passport/">${ftL[1]}</a>
-        <a href="${relRoot}#guides">${ftL[2]}</a>
-        <a href="${relRoot}#tools">${ftL[3]}</a>
+        <a href="${relRoot}guides/">${ftL[2]}</a>
+        <a href="${relRoot}tools/">${ftL[3]}</a>
         <a href="${relRoot}passport/avoid-scams/">${ftL[4]}</a>
         <a href="${relRoot}about/">${ftL[5]}</a>
         <a href="${relRoot}methodology/">${ftL[6]}</a>
@@ -759,7 +759,7 @@ function buildServicePageContent(countryData, serviceKey, serviceData, countrySl
         <div><strong>Recency:</strong> Taken within last 6 months</div>
       </div>
       <div style="margin-top:16px;padding-top:12px;border-top:1px dashed #cbd5e1">
-        <a href="../../../#tools" class="btn btn-outline" style="font-size:0.85rem">📷 Test Your Photo in Client-Side Validator ↗</a>
+        <a href="../../../tools/" class="btn btn-outline" style="font-size:0.85rem">📷 Test Your Photo in Client-Side Validator ↗</a>
       </div>
     </div>`;
   }
@@ -888,7 +888,7 @@ function buildServicePageContent(countryData, serviceKey, serviceData, countrySl
 
     <div style="margin-top:36px;padding-top:20px;border-top:1px solid #e2e8f0;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;font-size:0.9rem;color:#64748b">
       <div>Jurisdiction: <strong>${escapeHtml(countryData.country_name)} (${countryData.country_code})</strong></div>
-      <a href="../../../#checker" class="btn btn-outline" style="font-size:0.85rem">Launch Interactive Checker ↗</a>
+      <a href="../../../checker/" class="btn btn-outline" style="font-size:0.85rem">Launch Interactive Checker ↗</a>
     </div>
   </article>`;
 }
