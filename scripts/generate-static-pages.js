@@ -606,6 +606,7 @@ function generatePageHtml(options) {
       </div>
     </div>
   </footer>
+  <script src="${relRoot}js/analytics.js" defer></script>
 </body>
 </html>`;
 }

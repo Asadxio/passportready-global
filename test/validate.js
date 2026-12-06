@@ -3667,7 +3667,7 @@ runTest('Phase B: Security Hardening, Input Validation, CSP & Prototype Pollutio
   const htmlContent = fs.readFileSync(path.join(__dirname, '..', 'index.html'), 'utf8');
   assert(htmlContent.includes('http-equiv="Content-Security-Policy"'), 'index.html must enforce Content-Security-Policy');
   assert(htmlContent.includes("default-src 'self'"), 'CSP must specify default-src \'self\'');
-  assert(htmlContent.includes("script-src 'self';"), 'CSP must specify strict script-src \'self\' without unsafe-inline');
+  assert(htmlContent.includes("script-src 'self' https://gc.zgo.at;"), 'CSP script-src must be \'self\' plus only the GoatCounter script host, without unsafe-inline');
   assert(!htmlContent.includes("script-src 'self' 'unsafe-inline'"), 'CSP script-src must not allow unsafe-inline');
   assert(htmlContent.includes("object-src 'none'"), 'CSP must forbid plugins with object-src \'none\'');
   assert(htmlContent.includes('name="referrer" content="strict-origin-when-cross-origin"'), 'index.html must enforce strict referrer policy');
