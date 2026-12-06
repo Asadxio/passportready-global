@@ -485,5 +485,561 @@
       "source_url": "https://www.gov.uk/government/publications/refusing-passport-applications-and-passport-facilities-caseworker-guidance/refusing-passport-applications-and-passport-facilities",
       "verified": true
     }
+  },
+  "PK": {
+    "last_checked": "2026-12-06",
+    "issues": [
+      {
+        "title": "Missing original CNIC/NICOP or old passport",
+        "explanation": "Passport office requires the original valid CNIC/NICOP with a photocopy, plus any previous passport (original and copy).",
+        "fix": "Bring originals and photocopies, including any previous passport.",
+        "applies_to": [
+          "first_passport",
+          "renewal_reissue"
+        ],
+        "source_url": "https://dgip.gov.pk/passport/ordinary-passport.php",
+        "source_title": "General Requirements for Passport - DGI&P"
+      },
+      {
+        "title": "No NOC for government or semi-government employees",
+        "explanation": "Employees of government, semi-government and autonomous bodies need a No Objection Certificate from their department.",
+        "fix": "Obtain the NOC from your department before applying.",
+        "applies_to": [
+          "first_passport",
+          "renewal_reissue"
+        ],
+        "source_url": "https://dgip.gov.pk/passport/ordinary-passport.php",
+        "source_title": "General Requirements for Passport - DGI&P"
+      },
+      {
+        "title": "Dual national has not declared the foreign passport",
+        "explanation": "Dual nationals must bring the foreign passport (original and copy) and declare it on the passport declaration form.",
+        "fix": "Bring the foreign passport and complete the declaration form.",
+        "applies_to": [
+          "first_passport",
+          "renewal_reissue"
+        ],
+        "source_url": "https://dgip.gov.pk/passport/ordinary-passport.php",
+        "source_title": "General Requirements for Passport - DGI&P"
+      },
+      {
+        "title": "Doubt about national status or age triggers extra documents",
+        "explanation": "Additional documents may be requested if there is doubt about national status or antecedents; age doubts may need a birth or matriculation certificate.",
+        "fix": "Carry a birth certificate or matriculation certificate and respond to requests for documents.",
+        "applies_to": [
+          "first_passport",
+          "renewal_reissue"
+        ],
+        "source_url": "https://dgip.gov.pk/passport/ordinary-passport.php",
+        "source_title": "General Requirements for Passport - DGI&P"
+      },
+      {
+        "title": "Change of name, father's name or date of birth needs DGI&P approval",
+        "explanation": "Such changes are referred to DGI&P Islamabad for approval, and the CNIC/NICOP must be revised first.",
+        "fix": "Update your CNIC/NICOP first, then apply; expect extra time.",
+        "applies_to": [
+          "renewal_reissue"
+        ],
+        "source_url": "https://dgip.gov.pk/passport/ordinary-passport.php",
+        "source_title": "General Requirements for Passport - DGI&P"
+      },
+      {
+        "title": "Minor's application lacks CRC/Form B and parents' documents",
+        "explanation": "Minors need a CRC/Form B/FRC (or Juvenile Card if 10+), both parents' original CNICs or passports, and a parent or court-appointed guardian present.",
+        "fix": "Bring all listed documents and attend with a parent or guardian.",
+        "applies_to": [
+          "minor_child"
+        ],
+        "source_url": "https://dgip.gov.pk/passport/ordinary-passport.php",
+        "source_title": "General Requirements for Passport - DGI&P"
+      },
+      {
+        "title": "Separated/divorced parents or deceased parent without proof",
+        "explanation": "For separated or divorced parents, court custody papers or the other parent's presence or attested consent on stamp paper is required; a death certificate is needed if a parent is deceased.",
+        "fix": "Bring custody papers, attested consent or the death certificate.",
+        "applies_to": [
+          "minor_child"
+        ],
+        "source_url": "https://dgip.gov.pk/passport/ordinary-passport.php",
+        "source_title": "General Requirements for Passport - DGI&P"
+      },
+      {
+        "title": "Lost passport without police report with the old passport number",
+        "explanation": "A lost passport needs a police report mentioning the previous passport number; repeat losses carry double and quadruple fees, and a third loss is referred to DGI&P Islamabad.",
+        "fix": "Lodge a police report quoting the passport number before applying; expect referral on a third loss.",
+        "applies_to": [
+          "lost_stolen"
+        ],
+        "source_url": "https://dgip.gov.pk/passport/ordinary-passport.php",
+        "source_title": "General Requirements for Passport - DGI&P"
+      },
+      {
+        "title": "Fingerprint form rejected or unverified three times (online passport)",
+        "explanation": "After three consecutive rejected/unverified fingerprint forms, the system withholds issuance of the online passport.",
+        "fix": "Visit the nearest RPO or Preferred Foreign Mission and request issuance under the passport renewal category; fee already paid is covered by a DGI&P authorization.",
+        "applies_to": [
+          "renewal_reissue"
+        ],
+        "source_url": "https://onlinemrp.dgip.gov.pk/",
+        "source_title": "Online Passport Renewal - DGI&P"
+      }
+    ],
+    "after_rejection": {
+      "what_happens": "If the online system withholds the passport after three failed fingerprint forms, applicant goes to the nearest RPO or Preferred Foreign Mission to request issuance under the renewal category; DGI&P HQ authorizes use of the fee already paid.",
+      "source_url": "https://onlinemrp.dgip.gov.pk/",
+      "verified": true
+    }
+  },
+  "NG": {
+    "last_checked": "2026-12-06",
+    "issues": [
+      {
+        "title": "Missing proof of age or NPC birth certificate",
+        "explanation": "Fresh adult applications require an NPC birth certificate (births from December 1992) or a court age declaration.",
+        "fix": "Upload the NPC birth certificate or a Commissioner for Oaths-endorsed age declaration.",
+        "applies_to": [
+          "first_passport",
+          "renewal_reissue"
+        ],
+        "source_url": "https://immigration.gov.ng/passports/",
+        "source_title": "Passports - Nigeria Immigration Service"
+      },
+      {
+        "title": "Guarantor form or endorsed photos missing",
+        "explanation": "Adults need photos endorsed by a guarantor and a sworn guarantor form with a copy of the guarantor's e-passport data page.",
+        "fix": "Complete the guarantor form before a Commissioner for Oaths and have photos endorsed.",
+        "applies_to": [
+          "first_passport"
+        ],
+        "source_url": "https://immigration.gov.ng/passports/",
+        "source_title": "Passports - Nigeria Immigration Service"
+      },
+      {
+        "title": "Not appearing in person for biometrics",
+        "explanation": "Applicants must appear at the chosen Immigration Office for photograph and biometric capture; renewals must bring the passport booklet.",
+        "fix": "Attend on your appointment date with payment and appointment slips.",
+        "applies_to": [
+          "first_passport",
+          "renewal_reissue"
+        ],
+        "source_url": "https://immigration.gov.ng/passports/",
+        "source_title": "Passports - Nigeria Immigration Service"
+      },
+      {
+        "title": "Payment not made online",
+        "explanation": "Payment is strictly online via the passport portal.",
+        "fix": "Pay online and print the payment slip and acknowledgement slip.",
+        "applies_to": [
+          "first_passport",
+          "renewal_reissue",
+          "lost_stolen"
+        ],
+        "source_url": "https://immigration.gov.ng/passports/",
+        "source_title": "Passports - Nigeria Immigration Service"
+      },
+      {
+        "title": "Minor's application lacks parental consent or proof",
+        "explanation": "Minors need parental consent letter, parents' proof of Nigerian citizenship, NPC birth certificate (if born in Nigeria) and parents' passports; adopted children need a court order.",
+        "fix": "Provide consent letter and parent documents; endorsed photo.",
+        "applies_to": [
+          "minor_child"
+        ],
+        "source_url": "https://immigration.gov.ng/passports/",
+        "source_title": "Passports - Nigeria Immigration Service"
+      },
+      {
+        "title": "Lost passport without police extract and High Court affidavit",
+        "explanation": "Replacement requires a police extract, a sworn High Court affidavit of loss, proof of age and Certificate of Indigeneship.",
+        "fix": "Obtain the police extract and affidavit before applying under Renewal/Re-issue.",
+        "applies_to": [
+          "lost_stolen"
+        ],
+        "source_url": "https://immigration.gov.ng/info-center/how-to-apply-for-the-replacement-of-lost-passport/",
+        "source_title": "How to Apply for the Replacement of Lost Passport - Nigeria Immigration Service"
+      },
+      {
+        "title": "Continued use of a passport declared lost",
+        "explanation": "Using a passport declared lost may be treated as fraudulent use of a government document (up to 10 years, N2,000,000 fine).",
+        "fix": "Do not use the old passport once reported lost.",
+        "applies_to": [
+          "lost_stolen"
+        ],
+        "source_url": "https://immigration.gov.ng/info-center/how-to-apply-for-the-replacement-of-lost-passport/",
+        "source_title": "How to Apply for the Replacement of Lost Passport - Nigeria Immigration Service"
+      }
+    ],
+    "after_rejection": {
+      "what_happens": "No official page read states what happens after rejection. The 2026 Service Level Agreement lists redress channels (NIS Contact Centre, SERVICOM desk officers, written complaints) with a 72-hour resolution target.",
+      "source_url": "https://immigration.gov.ng/wp-content/uploads/2026/04/SERVICE-LEVEL-AGREEMENT-2026_.pdf",
+      "verified": false
+    }
+  },
+  "PH": {
+    "last_checked": "2026-12-06",
+    "issues": [
+      {
+        "title": "Two or more incorrect entries in the application",
+        "explanation": "Applications with two or more incorrect entries may be rejected or subjected to further review.",
+        "fix": "Double-check every field before the appointment.",
+        "applies_to": [
+          "first_passport",
+          "renewal_reissue",
+          "minor_child"
+        ],
+        "source_url": "https://bangkokpe.dfa.gov.ph/consular-office/services/passport/passport-faqs",
+        "source_title": "Passport FAQs"
+      },
+      {
+        "title": "Error in name or date of birth fields",
+        "explanation": "Errors in name or date of birth cannot be corrected at the appointment.",
+        "fix": "Secure a new appointment through the official system with correct details.",
+        "applies_to": [
+          "first_passport",
+          "renewal_reissue",
+          "minor_child"
+        ],
+        "source_url": "https://bangkokpe.dfa.gov.ph/consular-office/services/passport/passport-faqs",
+        "source_title": "Passport FAQs"
+      },
+      {
+        "title": "Lost passport triggers a 15-day clearing period",
+        "explanation": "A lost valid passport has a 15-day clearing period before processing.",
+        "fix": "Submit a police report with English translation and an affidavit of loss.",
+        "applies_to": [
+          "lost_stolen"
+        ],
+        "source_url": "https://bangkokpe.dfa.gov.ph/consular-office/services/passport/passport-faqs",
+        "source_title": "Passport FAQs"
+      },
+      {
+        "title": "Unclaimed or undeclared previous passport",
+        "explanation": "Passports unclaimed after 180 days may be cancelled; unclaimed passports must be declared when renewing to avoid suspension.",
+        "fix": "Claim passports promptly and declare any unclaimed one.",
+        "applies_to": [
+          "renewal_reissue"
+        ],
+        "source_url": "https://bangkokpe.dfa.gov.ph/consular-office/services/passport/passport-faqs",
+        "source_title": "Passport FAQs"
+      },
+      {
+        "title": "Minor's companion or guardian documents not apostilled",
+        "explanation": "A Special Power of Attorney executed in the Philippines must be apostilled; guardians need an apostilled court Letter of Guardianship.",
+        "fix": "Get documents apostilled and attach parent's valid ID or passport.",
+        "applies_to": [
+          "minor_child"
+        ],
+        "source_url": "https://bangkokpe.dfa.gov.ph/consular-office/services/passport/passport-faqs",
+        "source_title": "Passport FAQs"
+      },
+      {
+        "title": "Married-name change or birth certificate errors",
+        "explanation": "Name change to married name needs an apostilled PSA marriage certificate or report of marriage; birth certificate errors must be corrected first.",
+        "fix": "Submit the PSA documents or correct the birth record before applying.",
+        "applies_to": [
+          "renewal_reissue",
+          "first_passport"
+        ],
+        "source_url": "https://bangkokpe.dfa.gov.ph/consular-office/services/passport/passport-faqs",
+        "source_title": "Passport FAQs"
+      }
+    ],
+    "after_rejection": {
+      "what_happens": "Errors in name or date of birth require a new appointment. Passports expected 6-8 weeks after appointment; inquire only after 8 weeks. Source is the Philippine Embassy Bangkok FAQ, so details may vary by post.",
+      "source_url": "https://bangkokpe.dfa.gov.ph/consular-office/services/passport/passport-faqs",
+      "verified": false
+    }
+  },
+  "CA": {
+    "last_checked": "2026-12-06",
+    "issues": [
+      {
+        "title": "Incomplete application",
+        "explanation": "Canada may refuse a passport application when required or requested information or documents are missing.",
+        "fix": "Include every required document and answer any request for information fully.",
+        "applies_to": [
+          "first_passport",
+          "renewal_reissue",
+          "minor_child",
+          "lost_stolen"
+        ],
+        "source_url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/canadian-passports/refusal-revocation.html",
+        "source_title": "Refusal, revocation, cancellation and suspension of Canadian passports"
+      },
+      {
+        "title": "False or misleading information",
+        "explanation": "Giving false or misleading information on the application is a stated ground for refusal.",
+        "fix": "Provide accurate information only; the program shares relevant information and lets you respond before a decision.",
+        "applies_to": [
+          "first_passport",
+          "renewal_reissue",
+          "minor_child",
+          "lost_stolen"
+        ],
+        "source_url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/canadian-passports/refusal-revocation.html",
+        "source_title": "Refusal, revocation, cancellation and suspension of Canadian passports"
+      },
+      {
+        "title": "Applicant already holds a valid passport",
+        "explanation": "Holding a passport that has not expired or been revoked is a stated ground for refusal.",
+        "fix": "Apply only when no other valid passport is held; send an existing valid passport with your application as instructed.",
+        "applies_to": [
+          "first_passport",
+          "renewal_reissue"
+        ],
+        "source_url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/canadian-passports/refusal-revocation.html",
+        "source_title": "Refusal, revocation, cancellation and suspension of Canadian passports"
+      },
+      {
+        "title": "Debt owed to the Crown for consular assistance",
+        "explanation": "Owing money for repatriation or other consular financial assistance is a stated ground for refusal.",
+        "fix": "Settle the debt before applying.",
+        "applies_to": [
+          "first_passport",
+          "renewal_reissue",
+          "minor_child",
+          "lost_stolen"
+        ],
+        "source_url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/canadian-passports/refusal-revocation.html",
+        "source_title": "Refusal, revocation, cancellation and suspension of Canadian passports"
+      },
+      {
+        "title": "Court conditions or pending charges",
+        "explanation": "Pending indictable charges, imprisonment, or court conditions that bar travel or passport possession can lead to refusal.",
+        "fix": "Check your court conditions; the page lists the categories of offences.",
+        "applies_to": [
+          "first_passport",
+          "renewal_reissue",
+          "lost_stolen"
+        ],
+        "source_url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/canadian-passports/refusal-revocation.html",
+        "source_title": "Refusal, revocation, cancellation and suspension of Canadian passports"
+      },
+      {
+        "title": "Guarantor does not meet requirements",
+        "explanation": "The guarantor must be 18+, a Canadian citizen who has known you 2+ years, with a valid passport (or expired under 1 year) issued for 5 or 10 years, and must sign the form and a photo and date ID copies.",
+        "fix": "Choose an eligible guarantor and have them sign the form, one photo, and date copies of both sides of your ID.",
+        "applies_to": [
+          "first_passport",
+          "renewal_reissue"
+        ],
+        "source_url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/canadian-passports/new-adult-passport/required-documents-photos.html",
+        "source_title": "What you need to apply for a new adult passport in Canada"
+      },
+      {
+        "title": "References cannot be reached",
+        "explanation": "Two references (18+, known you 2+ years, not family or your guarantor) must be available; ones who are travelling or in other time zones may delay your application, and more references may be requested.",
+        "fix": "Pick references who will be reachable while your application is processed.",
+        "applies_to": [
+          "first_passport"
+        ],
+        "source_url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/canadian-passports/new-adult-passport/required-documents-photos.html",
+        "source_title": "What you need to apply for a new adult passport in Canada"
+      },
+      {
+        "title": "Photos or documents not as specified",
+        "explanation": "Two identical photos with photographer details on the back, an original paper citizenship/birth certificate (not a photocopy) and a signed, dated ID copy are required.",
+        "fix": "Check the photo and document list before submitting. The page does not say a mistake means return, only that these are requirements.",
+        "applies_to": [
+          "first_passport"
+        ],
+        "source_url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/canadian-passports/new-adult-passport/required-documents-photos.html",
+        "source_title": "What you need to apply for a new adult passport in Canada"
+      },
+      {
+        "title": "Lost, stolen or damaged passport may be investigated",
+        "explanation": "IRCC may review how the passport was lost, stolen or damaged before issuing a replacement, which may cause delays.",
+        "fix": "Report the loss at once, submit the PPTC 203 declaration, and pay the extra $45 fee for lost or stolen passports.",
+        "applies_to": [
+          "lost_stolen"
+        ],
+        "source_url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/canadian-passports/lost-stolen-inaccessible-damaged-found.html",
+        "source_title": "Lost, stolen, inaccessible, damaged or found passports and other travel documents"
+      },
+      {
+        "title": "Missing parent/guardian consent or custody documents",
+        "explanation": "All parents or legal guardians should sign; the other parent may be contacted; proof of parentage and any custody or passport-clause documents are required.",
+        "fix": "Have all parents or guardians sign and include parentage proof and any court orders. Include a death certificate (not a funeral home statement) if a parent is deceased.",
+        "applies_to": [
+          "minor_child"
+        ],
+        "source_url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/canadian-passports/child-passport.html",
+        "source_title": "How to apply for a child passport in Canada"
+      }
+    ],
+    "after_rejection": {
+      "what_happens": "Refusal decisions are final on the date made. You can seek judicial review at the Federal Court within 30 days. The page describes no reapplication process, and the Minister may refuse services on the same grounds for up to 10 years; a limited-validity travel document may be considered in urgent, compelling and compassionate cases.",
+      "source_url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/canadian-passports/refusal-revocation.html",
+      "verified": true
+    }
+  },
+  "AU": {
+    "last_checked": "2026-12-06",
+    "issues": [
+      {
+        "title": "Incomplete application or missing information",
+        "explanation": "A complete application avoids delays; incomplete applications may not be eligible for a refund.",
+        "fix": "Fill in every section and check all details before lodging.",
+        "applies_to": [
+          "first_passport",
+          "renewal_reissue",
+          "minor_child",
+          "lost_stolen"
+        ],
+        "source_url": "https://www.passports.gov.au/news/what-know-you-apply-australian-passport",
+        "source_title": "What to know before you apply for an Australian passport"
+      },
+      {
+        "title": "Photo does not meet guidelines",
+        "explanation": "Photos that don't meet guidelines may need to be replaced.",
+        "fix": "Confirm your photo meets the Australian passport photo guidelines.",
+        "applies_to": [
+          "first_passport",
+          "renewal_reissue",
+          "minor_child",
+          "lost_stolen"
+        ],
+        "source_url": "https://www.passports.gov.au/news/what-know-you-apply-australian-passport",
+        "source_title": "What to know before you apply for an Australian passport"
+      },
+      {
+        "title": "Wrong or missing supporting or identity documents",
+        "explanation": "You need the correct supporting documents including ID; incorrect documents may need to be replaced.",
+        "fix": "Check the document requirements. Adults born overseas need their citizenship certificate plus proof of gender and place of birth.",
+        "applies_to": [
+          "first_passport",
+          "renewal_reissue"
+        ],
+        "source_url": "https://www.passports.gov.au/news/what-know-you-apply-australian-passport",
+        "source_title": "What to know before you apply for an Australian passport"
+      },
+      {
+        "title": "No response to case officer requests",
+        "explanation": "If more information is needed a case officer contacts you; slow replies hold up processing.",
+        "fix": "Reply promptly and check your inbox including junk/spam.",
+        "applies_to": [
+          "first_passport",
+          "renewal_reissue",
+          "minor_child",
+          "lost_stolen"
+        ],
+        "source_url": "https://www.passports.gov.au/news/what-know-you-apply-australian-passport",
+        "source_title": "What to know before you apply for an Australian passport"
+      },
+      {
+        "title": "Child application without full parental consent",
+        "explanation": "Child applications without full consent or a court order are excluded from the 6-week timeframe, referred to a specialised team, and the passport may not be approved.",
+        "fix": "Get consent from each person with parental responsibility; otherwise request an assessment under special circumstances.",
+        "applies_to": [
+          "minor_child"
+        ],
+        "source_url": "https://www.passports.gov.au/help/processing-times",
+        "source_title": "Processing times"
+      },
+      {
+        "title": "Invalid consent signature or witness",
+        "explanation": "Each parent must sign their own consent by hand in ink; digital or scanned signatures are not accepted and the witness must be an eligible adult who watched the signing.",
+        "fix": "Have each parent sign in ink in person before an eligible witness; the guarantor completes Section 11 by hand.",
+        "applies_to": [
+          "minor_child"
+        ],
+        "source_url": "https://www.passports.gov.au/news/applying-child-passport-get-it-right-first-time",
+        "source_title": "Applying for a child passport? Get it right the first time."
+      },
+      {
+        "title": "Errors may lead to rejection and a new application",
+        "explanation": "Incomplete or inaccurate applications can delay processing or be rejected with no guaranteed refund, and serious cases may be referred for investigation.",
+        "fix": "Check every section before submitting.",
+        "applies_to": [
+          "first_passport",
+          "renewal_reissue",
+          "minor_child",
+          "lost_stolen"
+        ],
+        "source_url": "https://www.passports.gov.au/news/applying-child-passport-get-it-right-first-time",
+        "source_title": "Applying for a child passport? Get it right the first time."
+      },
+      {
+        "title": "Lost, stolen or cancelled passports cannot be replaced via replacement service",
+        "explanation": "The replacement passport service cannot be used for a lost, stolen or cancelled passport, which must be reported to the issuing agency.",
+        "fix": "Report it (embassy or consulate if overseas) and apply for a new passport instead.",
+        "applies_to": [
+          "lost_stolen"
+        ],
+        "source_url": "https://www.passports.gov.au/help/replacement-passport",
+        "source_title": "Replacement passport"
+      },
+      {
+        "title": "Postage and overseas applications add time",
+        "explanation": "Routine lodgement and delivery each take up to 5 business days outside processing times, and overseas processing may vary.",
+        "fix": "Allow at least 6 weeks; check eligibility for Priority or Fast Track if urgent.",
+        "applies_to": [
+          "first_passport",
+          "renewal_reissue",
+          "minor_child",
+          "lost_stolen"
+        ],
+        "source_url": "https://www.passports.gov.au/help/processing-times",
+        "source_title": "Processing times"
+      }
+    ],
+    "after_rejection": {
+      "what_happens": "The child-passport page states rejected applications may not get a guaranteed refund and require a new application and payment. No general appeal process was read.",
+      "source_url": "https://www.passports.gov.au/news/applying-child-passport-get-it-right-first-time",
+      "verified": false
+    }
+  },
+  "AE": {
+    "last_checked": "2026-12-06",
+    "issues": [
+      {
+        "title": "Renewal requested outside the validity window",
+        "explanation": "ICP's renewal service says renewal may only be requested when remaining validity is one year or less. (The u.ae page says six months before expiry, so the sources differ.)",
+        "fix": "Check remaining validity; call 600522222 to confirm the current window.",
+        "applies_to": [
+          "renewal_reissue"
+        ],
+        "source_url": "https://icp.gov.ae/en/services-details/?serviceid=64afe3c1035448005bd52e7a",
+        "source_title": "Renewal Passport"
+      },
+      {
+        "title": "Photo does not meet ICAO standards or repeats the old photo",
+        "explanation": "The photo must be recent, white-background, 3.5x4.5 cm, ICAO-compliant, and not identical to the one on the current passport.",
+        "fix": "Take a new compliant photo: no hats or sunglasses, neutral expression, eyes visible.",
+        "applies_to": [
+          "first_passport",
+          "renewal_reissue",
+          "minor_child",
+          "lost_stolen"
+        ],
+        "source_url": "https://icp.gov.ae/en/faq/",
+        "source_title": "FAQ"
+      },
+      {
+        "title": "Fingerprint and signature not registered",
+        "explanation": "For renewal, fingerprint and signature may need capture, and over-15s need them registered on Emirates ID.",
+        "fix": "Register them at a service centre before applying.",
+        "applies_to": [
+          "renewal_reissue"
+        ],
+        "source_url": "https://icp.gov.ae/en/faq/",
+        "source_title": "FAQ"
+      },
+      {
+        "title": "Applying from abroad needs a different process",
+        "explanation": "Citizens abroad cannot use the in-UAE renewal service; they need an embassy letter, photo and the old passport at collection.",
+        "fix": "Use the abroad renewal service via the UAEICP app or digital channels.",
+        "applies_to": [
+          "renewal_reissue",
+          "lost_stolen"
+        ],
+        "source_url": "https://icp.gov.ae/en/faq/",
+        "source_title": "FAQ"
+      }
+    ],
+    "after_rejection": {
+      "what_happens": "No official page read describes rejection handling; ICP points to its call centre 600522222 and the complaints platform cc.icp.gov.ae.",
+      "source_url": "https://icp.gov.ae/en/faq/",
+      "verified": false
+    }
   }
 }
