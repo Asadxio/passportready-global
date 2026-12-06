@@ -4761,8 +4761,8 @@ runTest('Phase 4.8 Public Beta: Transparency Banner, Feedback Link, Limitation N
   const engine = new PassportRulesEngine(rulePacks, countries);
 
   // 1. Transparency & Public Beta Elements in index.html and Assets
-  assert(indexHtml.includes('<title>PassportReady — Global Passport Application &amp; Validity Guide</title>'), 'index.html title must reflect optimized 55-60 char title');
-  assert(indexHtml.includes('name="description" content="Independent global passport preparation platform in public beta.'), 'index.html meta description must specify public beta status');
+  assert(indexHtml.includes('<title>Passport Requirements &amp; Fees by Country 2026 | PassportReady</title>'), 'index.html title must reflect optimized 55-60 char title');
+  assert(/name="description" content="[^"]*public beta/.test(indexHtml), 'index.html meta description must specify public beta status');
   assert(indexHtml.includes('property="og:image" content="https://passport.myoss.in/assets/preview.png"'), 'index.html must specify og:image');
   assert(indexHtml.includes('name="twitter:image" content="https://passport.myoss.in/assets/preview.png"'), 'index.html must specify twitter:image');
   assert(indexHtml.includes('id="feedbackLink"'), 'index.html must contain #feedbackLink');

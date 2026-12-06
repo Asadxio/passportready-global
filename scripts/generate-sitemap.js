@@ -58,7 +58,7 @@ function generateSitemapXml() {
     const locUrl = baseUrl + (route.loc.startsWith('/') ? route.loc : '/' + route.loc);
     xml += `  <url>\n`;
     xml += `    <loc>${locUrl}</loc>\n`;
-    xml += `    <lastmod>${TODAY}</lastmod>\n`;
+    xml += `    <lastmod>${route.lastmod || TODAY}</lastmod>\n`;
     xml += `    <changefreq>${route.changefreq || 'weekly'}</changefreq>\n`;
     xml += `    <priority>${route.priority || '0.7'}</priority>\n`;
 

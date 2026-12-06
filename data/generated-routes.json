@@ -12,1691 +12,2971 @@
   {
     "loc": "/passport/india/",
     "priority": "0.8",
-    "changefreq": "weekly"
+    "changefreq": "weekly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/passport/india/fresh/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/passport/india/renewal/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/passport/india/lost-stolen/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/passport/india/name-correction/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/passport/united-states/",
     "priority": "0.8",
-    "changefreq": "weekly"
+    "changefreq": "weekly",
+    "lastmod": "2026-10-18"
   },
   {
     "loc": "/passport/united-states/fresh/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-10-18"
   },
   {
     "loc": "/passport/united-states/renewal/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-10-18"
   },
   {
     "loc": "/passport/united-states/minor/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-10-18"
   },
   {
     "loc": "/passport/united-kingdom/",
     "priority": "0.8",
-    "changefreq": "weekly"
+    "changefreq": "weekly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/passport/united-kingdom/fresh/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/passport/united-kingdom/renewal/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/passport/canada/",
     "priority": "0.8",
-    "changefreq": "weekly"
+    "changefreq": "weekly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/passport/canada/fresh/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/passport/canada/renewal/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/passport/australia/",
     "priority": "0.8",
-    "changefreq": "weekly"
+    "changefreq": "weekly",
+    "lastmod": "2026-10-18"
   },
   {
     "loc": "/passport/australia/fresh/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-10-18"
   },
   {
     "loc": "/passport/australia/renewal/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-10-18"
   },
   {
     "loc": "/passport/pakistan/",
     "priority": "0.8",
-    "changefreq": "weekly"
+    "changefreq": "weekly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/passport/pakistan/fresh/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/passport/pakistan/renewal/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/passport/bangladesh/",
     "priority": "0.8",
-    "changefreq": "weekly"
+    "changefreq": "weekly",
+    "lastmod": "2026-10-18"
   },
   {
     "loc": "/passport/bangladesh/fresh/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-10-18"
   },
   {
     "loc": "/passport/germany/",
     "priority": "0.8",
-    "changefreq": "weekly"
+    "changefreq": "weekly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/passport/germany/fresh/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/passport/germany/renewal/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/passport/germany/minor/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/passport/united-arab-emirates/",
     "priority": "0.8",
-    "changefreq": "weekly"
+    "changefreq": "weekly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/passport/united-arab-emirates/fresh/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/passport/united-arab-emirates/renewal/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/passport/philippines/",
     "priority": "0.8",
-    "changefreq": "weekly"
+    "changefreq": "weekly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/passport/philippines/fresh/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/passport/philippines/renewal/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/passport/philippines/minor/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/passport/france/",
     "priority": "0.8",
-    "changefreq": "weekly"
+    "changefreq": "weekly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/passport/france/fresh/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/passport/france/renewal/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/passport/saudi-arabia/",
     "priority": "0.8",
-    "changefreq": "weekly"
+    "changefreq": "weekly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/passport/saudi-arabia/fresh/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/passport/saudi-arabia/renewal/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/passport/japan/",
     "priority": "0.8",
-    "changefreq": "weekly"
+    "changefreq": "weekly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/passport/japan/fresh/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/passport/japan/renewal/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/passport/japan/minor/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/passport/mexico/",
     "priority": "0.8",
-    "changefreq": "weekly"
+    "changefreq": "weekly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/passport/mexico/fresh/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/passport/mexico/renewal/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/passport/mexico/minor/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/passport/mexico/lost-stolen/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/passport/mexico/emergency/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/passport/brazil/",
     "priority": "0.8",
-    "changefreq": "weekly"
+    "changefreq": "weekly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/passport/brazil/fresh/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/passport/brazil/renewal/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/passport/brazil/minor/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/passport/south-africa/",
     "priority": "0.8",
-    "changefreq": "weekly"
+    "changefreq": "weekly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/passport/south-africa/fresh/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/passport/south-africa/renewal/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/passport/south-africa/minor/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/passport/nigeria/",
     "priority": "0.8",
-    "changefreq": "weekly"
+    "changefreq": "weekly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/passport/nigeria/fresh/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/passport/nigeria/renewal/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/passport/nigeria/minor/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/passport/italy/",
     "priority": "0.8",
-    "changefreq": "weekly"
+    "changefreq": "weekly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/passport/italy/fresh/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/passport/italy/renewal/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/passport/italy/minor/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/passport/ireland/",
     "priority": "0.8",
-    "changefreq": "weekly"
+    "changefreq": "weekly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/passport/ireland/fresh/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/passport/ireland/renewal/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/passport/ireland/minor/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/passport/ireland/lost-stolen/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/passport/kenya/",
     "priority": "0.8",
-    "changefreq": "weekly"
+    "changefreq": "weekly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/passport/kenya/fresh/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/passport/kenya/renewal/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/passport/kenya/minor/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/passport/kenya/lost-stolen/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/passport/malaysia/",
     "priority": "0.8",
-    "changefreq": "weekly"
+    "changefreq": "weekly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/passport/malaysia/fresh/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/passport/malaysia/renewal/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/passport/malaysia/minor/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/passport/malaysia/lost-stolen/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/passport/nepal/",
     "priority": "0.8",
-    "changefreq": "weekly"
+    "changefreq": "weekly",
+    "lastmod": "2026-11-28"
   },
   {
     "loc": "/passport/nepal/fresh/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
   },
   {
     "loc": "/passport/nepal/renewal/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
   },
   {
     "loc": "/passport/nepal/minor/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
   },
   {
     "loc": "/passport/nepal/lost-stolen/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
   },
   {
     "loc": "/passport/new-zealand/",
     "priority": "0.8",
-    "changefreq": "weekly"
+    "changefreq": "weekly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/passport/new-zealand/fresh/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/passport/new-zealand/renewal/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/passport/new-zealand/minor/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/passport/new-zealand/lost-stolen/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/passport/singapore/",
     "priority": "0.8",
-    "changefreq": "weekly"
+    "changefreq": "weekly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/passport/singapore/fresh/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/passport/singapore/renewal/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/passport/singapore/minor/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/passport/singapore/lost-stolen/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/passport/spain/",
     "priority": "0.8",
-    "changefreq": "weekly"
+    "changefreq": "weekly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/passport/spain/fresh/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/passport/spain/renewal/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/passport/spain/minor/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/passport/spain/lost-stolen/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/passport/sri-lanka/",
     "priority": "0.8",
-    "changefreq": "weekly"
+    "changefreq": "weekly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/passport/sri-lanka/fresh/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/passport/sri-lanka/renewal/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/passport/sri-lanka/minor/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/passport/sri-lanka/lost-stolen/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/passport/indonesia/",
     "priority": "0.8",
-    "changefreq": "weekly"
+    "changefreq": "weekly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/passport/indonesia/fresh/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/passport/indonesia/renewal/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/passport/indonesia/minor/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/passport/indonesia/lost-stolen/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/passport/egypt/",
     "priority": "0.8",
-    "changefreq": "weekly"
+    "changefreq": "weekly",
+    "lastmod": "2026-11-28"
   },
   {
     "loc": "/passport/egypt/fresh/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
   },
   {
     "loc": "/passport/egypt/renewal/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
   },
   {
     "loc": "/passport/argentina/",
     "priority": "0.8",
-    "changefreq": "weekly"
+    "changefreq": "weekly",
+    "lastmod": "2026-11-28"
   },
   {
     "loc": "/passport/argentina/fresh/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
   },
   {
     "loc": "/passport/argentina/renewal/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
   },
   {
     "loc": "/passport/thailand/",
     "priority": "0.8",
-    "changefreq": "weekly"
+    "changefreq": "weekly",
+    "lastmod": "2026-11-28"
   },
   {
     "loc": "/passport/thailand/fresh/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
   },
   {
     "loc": "/passport/thailand/renewal/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
   },
   {
     "loc": "/passport/south-korea/",
     "priority": "0.8",
-    "changefreq": "weekly"
+    "changefreq": "weekly",
+    "lastmod": "2026-11-28"
   },
   {
     "loc": "/passport/south-korea/fresh/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
   },
   {
     "loc": "/passport/south-korea/renewal/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
   },
   {
     "loc": "/passport/ghana/",
     "priority": "0.8",
-    "changefreq": "weekly"
+    "changefreq": "weekly",
+    "lastmod": "2026-11-28"
   },
   {
     "loc": "/passport/ghana/fresh/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
   },
   {
     "loc": "/passport/ghana/renewal/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
   },
   {
     "loc": "/passport/china/",
     "priority": "0.8",
-    "changefreq": "weekly"
+    "changefreq": "weekly",
+    "lastmod": "2026-11-28"
   },
   {
     "loc": "/passport/china/fresh/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
   },
   {
     "loc": "/passport/china/renewal/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
   },
   {
     "loc": "/passport/turkey/",
     "priority": "0.8",
-    "changefreq": "weekly"
+    "changefreq": "weekly",
+    "lastmod": "2026-11-29"
   },
   {
     "loc": "/passport/turkey/fresh/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-29"
   },
   {
     "loc": "/passport/turkey/renewal/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-29"
   },
   {
     "loc": "/passport/vietnam/",
     "priority": "0.8",
-    "changefreq": "weekly"
+    "changefreq": "weekly",
+    "lastmod": "2026-11-29"
   },
   {
     "loc": "/passport/vietnam/fresh/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-29"
   },
   {
     "loc": "/passport/vietnam/renewal/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-29"
   },
   {
     "loc": "/passport/ethiopia/",
     "priority": "0.8",
-    "changefreq": "weekly"
+    "changefreq": "weekly",
+    "lastmod": "2026-11-29"
   },
   {
     "loc": "/passport/ethiopia/fresh/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-29"
   },
   {
     "loc": "/passport/ethiopia/renewal/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-29"
   },
   {
     "loc": "/passport/colombia/",
     "priority": "0.8",
-    "changefreq": "weekly"
+    "changefreq": "weekly",
+    "lastmod": "2026-11-29"
   },
   {
     "loc": "/passport/colombia/fresh/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-29"
   },
   {
     "loc": "/passport/colombia/renewal/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-29"
   },
   {
     "loc": "/passport/poland/",
     "priority": "0.8",
-    "changefreq": "weekly"
+    "changefreq": "weekly",
+    "lastmod": "2026-11-29"
   },
   {
     "loc": "/passport/poland/fresh/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-29"
   },
   {
     "loc": "/passport/poland/renewal/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-29"
   },
   {
     "loc": "/passport/netherlands/",
     "priority": "0.8",
-    "changefreq": "weekly"
+    "changefreq": "weekly",
+    "lastmod": "2026-11-29"
   },
   {
     "loc": "/passport/netherlands/fresh/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-29"
   },
   {
     "loc": "/passport/netherlands/renewal/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-29"
   },
   {
     "loc": "/passport/uganda/",
     "priority": "0.8",
-    "changefreq": "weekly"
+    "changefreq": "weekly",
+    "lastmod": "2026-11-29"
   },
   {
     "loc": "/passport/uganda/fresh/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-29"
   },
   {
     "loc": "/passport/uganda/renewal/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-29"
   },
   {
     "loc": "/passport/tanzania/",
     "priority": "0.8",
-    "changefreq": "weekly"
+    "changefreq": "weekly",
+    "lastmod": "2026-11-29"
   },
   {
     "loc": "/passport/tanzania/fresh/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-29"
   },
   {
     "loc": "/passport/tanzania/renewal/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-29"
   },
   {
     "loc": "/passport/jamaica/",
     "priority": "0.8",
-    "changefreq": "weekly"
+    "changefreq": "weekly",
+    "lastmod": "2026-11-29"
   },
   {
     "loc": "/passport/jamaica/fresh/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-29"
   },
   {
     "loc": "/passport/jamaica/renewal/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-29"
   },
   {
     "loc": "/passport/ukraine/",
     "priority": "0.8",
-    "changefreq": "weekly"
+    "changefreq": "weekly",
+    "lastmod": "2026-11-30"
   },
   {
     "loc": "/passport/ukraine/fresh/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-30"
   },
   {
     "loc": "/passport/ukraine/renewal/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-30"
   },
   {
     "loc": "/passport/zimbabwe/",
     "priority": "0.8",
-    "changefreq": "weekly"
+    "changefreq": "weekly",
+    "lastmod": "2026-11-30"
   },
   {
     "loc": "/passport/zimbabwe/fresh/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-30"
   },
   {
     "loc": "/passport/zimbabwe/renewal/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-30"
   },
   {
     "loc": "/passport/zambia/",
     "priority": "0.8",
-    "changefreq": "weekly"
+    "changefreq": "weekly",
+    "lastmod": "2026-11-30"
   },
   {
     "loc": "/passport/zambia/fresh/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-30"
   },
   {
     "loc": "/passport/zambia/renewal/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-30"
   },
   {
     "loc": "/passport/cameroon/",
     "priority": "0.8",
-    "changefreq": "weekly"
+    "changefreq": "weekly",
+    "lastmod": "2026-11-30"
   },
   {
     "loc": "/passport/cameroon/fresh/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-30"
   },
   {
     "loc": "/passport/cameroon/renewal/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-30"
   },
   {
     "loc": "/passport/senegal/",
     "priority": "0.8",
-    "changefreq": "weekly"
+    "changefreq": "weekly",
+    "lastmod": "2026-11-30"
   },
   {
     "loc": "/passport/senegal/fresh/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-30"
   },
   {
     "loc": "/passport/senegal/renewal/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-30"
   },
   {
     "loc": "/passport/lebanon/",
     "priority": "0.8",
-    "changefreq": "weekly"
+    "changefreq": "weekly",
+    "lastmod": "2026-12-01"
   },
   {
     "loc": "/passport/lebanon/fresh/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-12-01"
   },
   {
     "loc": "/passport/lebanon/renewal/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-12-01"
   },
   {
     "loc": "/passport/oman/",
     "priority": "0.8",
-    "changefreq": "weekly"
+    "changefreq": "weekly",
+    "lastmod": "2026-12-01"
   },
   {
     "loc": "/passport/oman/fresh/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-12-01"
   },
   {
     "loc": "/passport/oman/renewal/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-12-01"
   },
   {
     "loc": "/passport/portugal/",
     "priority": "0.8",
-    "changefreq": "weekly"
+    "changefreq": "weekly",
+    "lastmod": "2026-12-01"
   },
   {
     "loc": "/passport/portugal/fresh/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-12-01"
   },
   {
     "loc": "/passport/portugal/renewal/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-12-01"
   },
   {
     "loc": "/passport/greece/",
     "priority": "0.8",
-    "changefreq": "weekly"
+    "changefreq": "weekly",
+    "lastmod": "2026-12-01"
   },
   {
     "loc": "/passport/greece/fresh/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-12-01"
   },
   {
     "loc": "/passport/greece/renewal/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-12-01"
   },
   {
     "loc": "/passport/sweden/",
     "priority": "0.8",
-    "changefreq": "weekly"
+    "changefreq": "weekly",
+    "lastmod": "2026-12-01"
   },
   {
     "loc": "/passport/sweden/fresh/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-12-01"
   },
   {
     "loc": "/passport/sweden/renewal/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-12-01"
   },
   {
     "loc": "/passport/norway/",
     "priority": "0.8",
-    "changefreq": "weekly"
+    "changefreq": "weekly",
+    "lastmod": "2026-12-01"
   },
   {
     "loc": "/passport/norway/fresh/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-12-01"
   },
   {
     "loc": "/passport/norway/renewal/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-12-01"
   },
   {
     "loc": "/passport/denmark/",
     "priority": "0.8",
-    "changefreq": "weekly"
+    "changefreq": "weekly",
+    "lastmod": "2026-12-01"
   },
   {
     "loc": "/passport/denmark/fresh/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-12-01"
   },
   {
     "loc": "/passport/denmark/renewal/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-12-01"
   },
   {
     "loc": "/passport/finland/",
     "priority": "0.8",
-    "changefreq": "weekly"
+    "changefreq": "weekly",
+    "lastmod": "2026-12-01"
   },
   {
     "loc": "/passport/finland/fresh/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-12-01"
   },
   {
     "loc": "/passport/finland/renewal/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-12-01"
   },
   {
     "loc": "/passport/belgium/",
     "priority": "0.8",
-    "changefreq": "weekly"
+    "changefreq": "weekly",
+    "lastmod": "2026-12-01"
   },
   {
     "loc": "/passport/belgium/fresh/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-12-01"
   },
   {
     "loc": "/passport/belgium/renewal/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-12-01"
   },
   {
     "loc": "/passport/austria/",
     "priority": "0.8",
-    "changefreq": "weekly"
+    "changefreq": "weekly",
+    "lastmod": "2026-12-01"
   },
   {
     "loc": "/passport/austria/fresh/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-12-01"
   },
   {
     "loc": "/passport/austria/renewal/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-12-01"
   },
   {
     "loc": "/passport/switzerland/",
     "priority": "0.8",
-    "changefreq": "weekly"
+    "changefreq": "weekly",
+    "lastmod": "2026-12-03"
   },
   {
     "loc": "/passport/switzerland/fresh/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-12-03"
   },
   {
     "loc": "/passport/switzerland/renewal/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-12-03"
   },
   {
     "loc": "/passport/czechia/",
     "priority": "0.8",
-    "changefreq": "weekly"
+    "changefreq": "weekly",
+    "lastmod": "2026-12-03"
   },
   {
     "loc": "/passport/czechia/fresh/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-12-03"
   },
   {
     "loc": "/passport/czechia/renewal/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-12-03"
   },
   {
     "loc": "/passport/bulgaria/",
     "priority": "0.8",
-    "changefreq": "weekly"
+    "changefreq": "weekly",
+    "lastmod": "2026-12-03"
   },
   {
     "loc": "/passport/bulgaria/fresh/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-12-03"
   },
   {
     "loc": "/passport/bulgaria/renewal/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-12-03"
   },
   {
     "loc": "/passport/croatia/",
     "priority": "0.8",
-    "changefreq": "weekly"
+    "changefreq": "weekly",
+    "lastmod": "2026-12-03"
   },
   {
     "loc": "/passport/croatia/fresh/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-12-03"
   },
   {
     "loc": "/passport/croatia/renewal/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-12-03"
   },
   {
     "loc": "/passport/hungary/",
     "priority": "0.8",
-    "changefreq": "weekly"
+    "changefreq": "weekly",
+    "lastmod": "2026-12-03"
   },
   {
     "loc": "/passport/hungary/fresh/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-12-03"
   },
   {
     "loc": "/passport/hungary/renewal/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-12-03"
   },
   {
     "loc": "/passport/romania/",
     "priority": "0.8",
-    "changefreq": "weekly"
+    "changefreq": "weekly",
+    "lastmod": "2026-12-03"
   },
   {
     "loc": "/passport/romania/fresh/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-12-03"
   },
   {
     "loc": "/passport/romania/renewal/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-12-03"
   },
   {
     "loc": "/passport/chile/",
     "priority": "0.8",
-    "changefreq": "weekly"
+    "changefreq": "weekly",
+    "lastmod": "2026-12-04"
   },
   {
     "loc": "/passport/chile/fresh/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-12-04"
   },
   {
     "loc": "/passport/chile/renewal/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-12-04"
   },
   {
     "loc": "/passport/chile/lost_stolen_damaged/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-12-04"
   },
   {
     "loc": "/passport/ecuador/",
     "priority": "0.8",
-    "changefreq": "weekly"
+    "changefreq": "weekly",
+    "lastmod": "2026-12-04"
   },
   {
     "loc": "/passport/ecuador/fresh/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-12-04"
   },
   {
     "loc": "/passport/ecuador/renewal/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-12-04"
   },
   {
     "loc": "/passport/ecuador/lost_stolen_damaged/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-12-04"
   },
   {
     "loc": "/passport/kuwait/",
     "priority": "0.8",
-    "changefreq": "weekly"
+    "changefreq": "weekly",
+    "lastmod": "2026-12-04"
   },
   {
     "loc": "/passport/kuwait/fresh/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-12-04"
   },
   {
     "loc": "/passport/kuwait/renewal/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-12-04"
   },
   {
     "loc": "/passport/kuwait/lost_stolen_damaged/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-12-04"
   },
   {
     "loc": "/passport/bahrain/",
     "priority": "0.8",
-    "changefreq": "weekly"
+    "changefreq": "weekly",
+    "lastmod": "2026-12-04"
   },
   {
     "loc": "/passport/bahrain/fresh/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-12-04"
   },
   {
     "loc": "/passport/bahrain/renewal/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-12-04"
   },
   {
     "loc": "/passport/bahrain/lost_stolen_damaged/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-12-04"
   },
   {
     "loc": "/passport/algeria/",
     "priority": "0.8",
-    "changefreq": "weekly"
+    "changefreq": "weekly",
+    "lastmod": "2026-12-05"
   },
   {
     "loc": "/passport/algeria/fresh/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-12-05"
   },
   {
     "loc": "/passport/algeria/renewal/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-12-05"
   },
   {
     "loc": "/passport/bhutan/",
     "priority": "0.8",
-    "changefreq": "weekly"
+    "changefreq": "weekly",
+    "lastmod": "2026-12-05"
   },
   {
     "loc": "/passport/bhutan/fresh/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-12-05"
   },
   {
     "loc": "/passport/bhutan/renewal/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-12-05"
   },
   {
     "loc": "/passport/slovakia/",
     "priority": "0.8",
-    "changefreq": "weekly"
+    "changefreq": "weekly",
+    "lastmod": "2026-12-06"
   },
   {
     "loc": "/passport/slovakia/fresh/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-12-06"
   },
   {
     "loc": "/passport/slovakia/renewal/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-12-06"
   },
   {
     "loc": "/passport/slovakia/lost_stolen_damaged/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-12-06"
   },
   {
     "loc": "/passport/slovenia/",
     "priority": "0.8",
-    "changefreq": "weekly"
+    "changefreq": "weekly",
+    "lastmod": "2026-12-06"
   },
   {
     "loc": "/passport/slovenia/fresh/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-12-06"
   },
   {
     "loc": "/passport/slovenia/renewal/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-12-06"
   },
   {
     "loc": "/passport/slovenia/lost_stolen_damaged/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-12-06"
   },
   {
     "loc": "/passport/uruguay/",
     "priority": "0.8",
-    "changefreq": "weekly"
+    "changefreq": "weekly",
+    "lastmod": "2026-12-06"
   },
   {
     "loc": "/passport/uruguay/fresh/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-12-06"
   },
   {
     "loc": "/passport/uruguay/renewal/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-12-06"
   },
   {
     "loc": "/passport/uruguay/lost_stolen_damaged/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-12-06"
   },
   {
     "loc": "/passport/estonia/",
     "priority": "0.8",
-    "changefreq": "weekly"
+    "changefreq": "weekly",
+    "lastmod": "2026-12-06"
   },
   {
     "loc": "/passport/estonia/fresh/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-12-06"
   },
   {
     "loc": "/passport/estonia/renewal/",
     "priority": "0.7",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-12-06"
+  },
+  {
+    "loc": "/passport/afghanistan/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/albania/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/american-samoa/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/andorra/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/angola/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/anguilla/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/antigua-and-barbuda/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/armenia/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/aruba/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/azerbaijan/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/bahamas/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/barbados/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/belarus/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/belize/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/benin/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/bermuda/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/bolivia/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/bonaire-sint-eustatius-and-saba/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/bosnia-and-herzegovina/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/botswana/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/bouvet-island/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/british-indian-ocean-territory/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/british-virgin-islands/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/brunei/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/burkina-faso/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/burundi/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/cabo-verde/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/cambodia/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/cayman-islands/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/central-african-republic/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/chad/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/christmas-island/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/cocos-keeling-islands/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/comoros/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/cook-islands/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/costa-rica/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/curacao/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/cyprus/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/cote-divoire/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/democratic-republic-of-the-congo/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/djibouti/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/dominica/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/dominican-republic/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/el-salvador/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/equatorial-guinea/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/eswatini/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/falkland-islands-malvinas/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/faroe-islands/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/fiji/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/french-guiana/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/french-polynesia/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/french-southern-territories/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/gabon/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/gambia/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/georgia/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/gibraltar/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/greenland/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/grenada/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/guadeloupe/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/guam/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/guatemala/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/guernsey/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/guinea/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/guyana/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/haiti/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/heard-island-and-mcdonald-islands/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/honduras/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/hong-kong/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/iceland/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/iran/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/iraq/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/isle-of-man/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/israel/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/jersey/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/jordan/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/kazakhstan/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/kiribati/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/kyrgyzstan/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/latvia/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/lesotho/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/liberia/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/libya/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/liechtenstein/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/lithuania/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/luxembourg/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/macao/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/madagascar/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/malawi/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/maldives/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/mali/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/malta/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/marshall-islands/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/martinique/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/mauritania/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/mauritius/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/mayotte/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/micronesia/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/moldova/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/monaco/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/mongolia/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/montenegro/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/montserrat/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/morocco/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/mozambique/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/myanmar/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/namibia/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/nauru/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/new-caledonia/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/nicaragua/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/niger/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/niue/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/norfolk-island/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/north-macedonia/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/northern-mariana-islands/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/palau/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/palestine/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/panama/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/papua-new-guinea/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/peru/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/pitcairn/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/puerto-rico/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/qatar/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/russia/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/rwanda/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/reunion/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/saint-barthelemy/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/saint-helena-ascension-and-tristan-da-cunha/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/saint-kitts-and-nevis/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/saint-lucia/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/saint-martin-french-part/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/saint-pierre-and-miquelon/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/saint-vincent-and-the-grenadines/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/san-marino/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/serbia/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/seychelles/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/sierra-leone/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/sint-maarten-dutch-part/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/solomon-islands/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/somalia/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/south-georgia-and-the-south-sandwich-islands/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/south-sudan/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/svalbard-and-jan-mayen/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/taiwan/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/tajikistan/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/timor-leste/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/tokelau/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/trinidad-and-tobago/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/tunisia/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/turks-and-caicos-islands/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/us-virgin-islands/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/united-states-minor-outlying-islands/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/uzbekistan/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/vanuatu/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/vatican-city/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/venezuela/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/wallis-and-futuna/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
+  },
+  {
+    "loc": "/passport/aland-islands/",
+    "priority": "0.4",
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
   },
   {
     "loc": "/hi/passport/india/",
     "priority": "0.6",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/hi/passport/india/fresh/",
     "priority": "0.5",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/hi/passport/india/renewal/",
     "priority": "0.5",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/hi/passport/india/lost-stolen/",
     "priority": "0.5",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/hi/passport/india/name-correction/",
     "priority": "0.5",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/es/passport/spain/",
     "priority": "0.6",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/es/passport/spain/fresh/",
     "priority": "0.5",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/es/passport/spain/renewal/",
     "priority": "0.5",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/es/passport/spain/minor/",
     "priority": "0.5",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/es/passport/spain/lost-stolen/",
     "priority": "0.5",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/es/passport/mexico/",
     "priority": "0.6",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/es/passport/mexico/fresh/",
     "priority": "0.5",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/es/passport/mexico/renewal/",
     "priority": "0.5",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/es/passport/mexico/minor/",
     "priority": "0.5",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/es/passport/mexico/lost-stolen/",
     "priority": "0.5",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/es/passport/mexico/emergency/",
     "priority": "0.5",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/es/passport/argentina/",
     "priority": "0.6",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
   },
   {
     "loc": "/es/passport/argentina/fresh/",
     "priority": "0.5",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
   },
   {
     "loc": "/es/passport/argentina/renewal/",
     "priority": "0.5",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
   },
   {
     "loc": "/es/passport/colombia/",
     "priority": "0.6",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-29"
   },
   {
     "loc": "/es/passport/colombia/fresh/",
     "priority": "0.5",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-29"
   },
   {
     "loc": "/es/passport/colombia/renewal/",
     "priority": "0.5",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-29"
   },
   {
     "loc": "/es/passport/chile/",
     "priority": "0.6",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-12-04"
   },
   {
     "loc": "/es/passport/chile/fresh/",
     "priority": "0.5",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-12-04"
   },
   {
     "loc": "/es/passport/chile/renewal/",
     "priority": "0.5",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-12-04"
   },
   {
     "loc": "/es/passport/chile/lost_stolen_damaged/",
     "priority": "0.5",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-12-04"
   },
   {
     "loc": "/es/passport/ecuador/",
     "priority": "0.6",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-12-04"
   },
   {
     "loc": "/es/passport/ecuador/fresh/",
     "priority": "0.5",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-12-04"
   },
   {
     "loc": "/es/passport/ecuador/renewal/",
     "priority": "0.5",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-12-04"
   },
   {
     "loc": "/es/passport/ecuador/lost_stolen_damaged/",
     "priority": "0.5",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-12-04"
   },
   {
     "loc": "/ar/passport/egypt/",
     "priority": "0.6",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
   },
   {
     "loc": "/ar/passport/egypt/fresh/",
     "priority": "0.5",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
   },
   {
     "loc": "/ar/passport/egypt/renewal/",
     "priority": "0.5",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-28"
   },
   {
     "loc": "/ar/passport/saudi-arabia/",
     "priority": "0.6",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/ar/passport/saudi-arabia/fresh/",
     "priority": "0.5",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/ar/passport/saudi-arabia/renewal/",
     "priority": "0.5",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/ar/passport/united-arab-emirates/",
     "priority": "0.6",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/ar/passport/united-arab-emirates/fresh/",
     "priority": "0.5",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/ar/passport/united-arab-emirates/renewal/",
     "priority": "0.5",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/ar/passport/kuwait/",
     "priority": "0.6",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-12-04"
   },
   {
     "loc": "/ar/passport/kuwait/fresh/",
     "priority": "0.5",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-12-04"
   },
   {
     "loc": "/ar/passport/kuwait/renewal/",
     "priority": "0.5",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-12-04"
   },
   {
     "loc": "/ar/passport/kuwait/lost_stolen_damaged/",
     "priority": "0.5",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-12-04"
   },
   {
     "loc": "/ar/passport/bahrain/",
     "priority": "0.6",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-12-04"
   },
   {
     "loc": "/ar/passport/bahrain/fresh/",
     "priority": "0.5",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-12-04"
   },
   {
     "loc": "/ar/passport/bahrain/renewal/",
     "priority": "0.5",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-12-04"
   },
   {
     "loc": "/ar/passport/bahrain/lost_stolen_damaged/",
     "priority": "0.5",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-12-04"
   },
   {
     "loc": "/ar/passport/oman/",
     "priority": "0.6",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-12-01"
   },
   {
     "loc": "/ar/passport/oman/fresh/",
     "priority": "0.5",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-12-01"
   },
   {
     "loc": "/ar/passport/oman/renewal/",
     "priority": "0.5",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-12-01"
   },
   {
     "loc": "/ar/passport/algeria/",
     "priority": "0.6",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-12-05"
   },
   {
     "loc": "/ar/passport/algeria/fresh/",
     "priority": "0.5",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-12-05"
   },
   {
     "loc": "/ar/passport/algeria/renewal/",
     "priority": "0.5",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-12-05"
   },
   {
     "loc": "/ar/passport/lebanon/",
     "priority": "0.6",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-12-01"
   },
   {
     "loc": "/ar/passport/lebanon/fresh/",
     "priority": "0.5",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-12-01"
   },
   {
     "loc": "/ar/passport/lebanon/renewal/",
     "priority": "0.5",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-12-01"
   },
   {
     "loc": "/fr/passport/france/",
     "priority": "0.6",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/fr/passport/france/fresh/",
     "priority": "0.5",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/fr/passport/france/renewal/",
     "priority": "0.5",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/fr/passport/belgium/",
     "priority": "0.6",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-12-01"
   },
   {
     "loc": "/fr/passport/belgium/fresh/",
     "priority": "0.5",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-12-01"
   },
   {
     "loc": "/fr/passport/belgium/renewal/",
     "priority": "0.5",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-12-01"
   },
   {
     "loc": "/fr/passport/senegal/",
     "priority": "0.6",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-30"
   },
   {
     "loc": "/fr/passport/senegal/fresh/",
     "priority": "0.5",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-30"
   },
   {
     "loc": "/fr/passport/senegal/renewal/",
     "priority": "0.5",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-30"
   },
   {
     "loc": "/fr/passport/cameroon/",
     "priority": "0.6",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-30"
   },
   {
     "loc": "/fr/passport/cameroon/fresh/",
     "priority": "0.5",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-30"
   },
   {
     "loc": "/fr/passport/cameroon/renewal/",
     "priority": "0.5",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-30"
   },
   {
     "loc": "/pt/passport/brazil/",
     "priority": "0.6",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/pt/passport/brazil/fresh/",
     "priority": "0.5",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/pt/passport/brazil/renewal/",
     "priority": "0.5",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/pt/passport/brazil/minor/",
     "priority": "0.5",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/pt/passport/portugal/",
     "priority": "0.6",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-12-01"
   },
   {
     "loc": "/pt/passport/portugal/fresh/",
     "priority": "0.5",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-12-01"
   },
   {
     "loc": "/pt/passport/portugal/renewal/",
     "priority": "0.5",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-12-01"
   },
   {
     "loc": "/de/passport/germany/",
     "priority": "0.6",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/de/passport/germany/fresh/",
     "priority": "0.5",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/de/passport/germany/renewal/",
     "priority": "0.5",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/de/passport/germany/minor/",
     "priority": "0.5",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-11-26"
   },
   {
     "loc": "/de/passport/austria/",
     "priority": "0.6",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-12-01"
   },
   {
     "loc": "/de/passport/austria/fresh/",
     "priority": "0.5",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-12-01"
   },
   {
     "loc": "/de/passport/austria/renewal/",
     "priority": "0.5",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "lastmod": "2026-12-01"
   }
 ]

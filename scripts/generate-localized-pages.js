@@ -68,7 +68,7 @@ function run(api, generatedUrls) {
         breadcrumbs: hubCrumbs, contentHtml: hubContent, depth: 3, lang: L.lang, dir: L.dir, og: L.og, ui, alternates: alts(enHub, base),
         jsonLdData: [{ '@context': 'https://schema.org', '@type': 'GovernmentService', name: fill(L.titleHub, { c: cName }), inLanguage: L.lang, provider: { '@type': 'GovernmentOrganization', name: cData.authority_name, url: cData.official_portal_url } }]
       }), 'utf8');
-      generatedUrls.push({ loc: base, priority: '0.6', changefreq: 'monthly' });
+      generatedUrls.push({ loc: base, priority: '0.6', changefreq: 'monthly', lastmod: cData.last_reviewed });
       count++;
 
       // ---------- service pages ----------
@@ -158,7 +158,7 @@ function run(api, generatedUrls) {
           alternates: alts(enSvc),
           jsonLdData: [{ '@context': 'https://schema.org', '@type': 'FAQPage', inLanguage: L.lang, mainEntity: faqs.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }]
         }), 'utf8');
-        generatedUrls.push({ loc: `${base}${m.slug}/`, priority: '0.5', changefreq: 'monthly' });
+        generatedUrls.push({ loc: `${base}${m.slug}/`, priority: '0.5', changefreq: 'monthly', lastmod: cData.last_reviewed });
         count++;
       }
     }

@@ -18,6 +18,7 @@ const COUNTRY_RULES_PATH = path.join(ROOT_DIR, 'data', 'country-rules.json');
 const COUNTRIES_PATH = path.join(ROOT_DIR, 'countries.json');
 
 const { localesFor } = require('./locale-config');
+const stubs = require('./generate-country-stubs');
 function altsFor(iso2, enPath) {
   const ls = localesFor(iso2);
   if (!ls.length) return [];
@@ -946,6 +947,8 @@ function buildDirectoryIndexContent() {
   const nNone = dirAll.filter(c => c.portal_status === 'official_source_needs_research').length;
   const slugByIso = {};
   Object.keys(countryRules).forEach(k => { slugByIso[k] = COUNTRY_SLUGS[k] || k.toLowerCase(); });
+  const STUB_SLUGS = stubs.buildStubSlugs(allCountries, slugByIso);
+  Object.assign(slugByIso, STUB_SLUGS);
   let lastLetter = '';
   const letters = [];
   const rows = dirAll.map(c => {
@@ -1159,7 +1162,7 @@ function main() {
       }
     ];
 
-    const countryTitle = `${cData.country_name} Passport Guide: Requirements, Fees & Portals`;
+    const countryTitle = `${cData.country_name} Passport: Requirements, Fees & How to Apply (2026)`;
     const countryDesc = `${cData.country_name} passport guide: documents, fees and steps for new passports and renewals, with links to the official government portal.`;
 
     const countryHtml = generatePageHtml({
@@ -1174,7 +1177,7 @@ function main() {
     });
 
     fs.writeFileSync(path.join(countryDir, 'index.html'), countryHtml, 'utf8');
-    generatedUrls.push({ loc: `/passport/${countrySlug}/`, priority: '0.8', changefreq: 'weekly' });
+    generatedUrls.push({ loc: `/passport/${countrySlug}/`, priority: '0.8', changefreq: 'weekly', lastmod: cData.last_reviewed });
 
     // Loop through each service in this country
     const services = cData.services || {};
@@ -1252,7 +1255,7 @@ function main() {
         }
       ];
 
-      const pageTitle = `${cData.country_name} ${sMeta.title}: Checklist & Fees (2026)`;
+      const pageTitle = `${cData.country_name} ${sMeta.title} 2026: Documents, Fees & Steps`;
       const pageDesc = `${cData.country_name} ${sMeta.title.toLowerCase()}: documents you need, official fees, steps and photo rules, with links to the government portal. Reviewed ${cData.last_reviewed || '2026'}.`;
 
       const serviceHtml = generatePageHtml({
@@ -1267,11 +1270,12 @@ function main() {
       });
 
       fs.writeFileSync(path.join(serviceDir, 'index.html'), serviceHtml, 'utf8');
-      generatedUrls.push({ loc: `/passport/${countrySlug}/${serviceSlug}/`, priority: '0.7', changefreq: 'monthly' });
+      generatedUrls.push({ loc: `/passport/${countrySlug}/${serviceSlug}/`, priority: '0.7', changefreq: 'monthly', lastmod: cData.last_reviewed });
       totalServicePages++;
     }
   }
 
+  { const full = {}; Object.keys(countryRules).forEach(k => { full[k] = COUNTRY_SLUGS[k] || k.toLowerCase(); }); stubs.run({ generatePageHtml, escapeHtml, siteConfig, ROOT_DIR, allCountries }, stubs.buildStubSlugs(allCountries, full), generatedUrls); }
   require('./generate-localized-pages').run({ generatePageHtml, escapeHtml, fmtMoney, humanize, feeStats, countryRules, siteConfig, COUNTRY_SLUGS, SERVICE_METADATA, ROOT_DIR }, generatedUrls);
   console.log(`✓ Generated ${Object.keys(countryRules).length} country pages and ${totalServicePages} service pages!`);
   
