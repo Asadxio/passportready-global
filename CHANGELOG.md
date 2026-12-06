@@ -7,6 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## Page feedback widget
+- Added a "Was this page helpful? Yes / No" box to English guide pages (js/feedback.js). It sends only an anonymous count via the visit counter (off when Do Not Track is on); "No" links to the report page.
+
 ## [Unreleased] - Phase 4: UX & Accessibility (2026-11-25)
 
 ### Added
