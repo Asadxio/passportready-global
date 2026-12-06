@@ -192,3 +192,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## 2026-12-06 (first view)
 - Homepage first view reworked: outcome-focused headline, country search as the main action, popular-country chips, "what you get" card replaces the fake 85% demo score, shorter beta notice (no stale count), compact mobile header/banner, nav no longer overflows at 1000-1280px. Cache-buster 20261206_01.
 - Directory on the homepage now shows 24 countries at a time (guided countries first) with "Show 48 more" / "Show all"; mobile page height cut from ~70,000px to ~23,000px. Cache-buster 20261206_02.
+- Country search now understands names in 12 languages and ignores accents (hero search, homepage directory, /passport/ directory). New js/country-names.js (browser Intl data). Cache-buster 20261206_03.

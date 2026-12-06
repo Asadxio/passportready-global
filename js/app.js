@@ -1926,7 +1926,8 @@
         c.alpha2.toLowerCase().includes(query) ||
         c.alpha3.toLowerCase().includes(query) ||
         (c.official_name && c.official_name.toLowerCase().includes(query)) ||
-        (c.search_terms && c.search_terms.some(t => t.toLowerCase().includes(query)));
+        (c.search_terms && c.search_terms.some(t => t.toLowerCase().includes(query))) ||
+        (typeof window !== 'undefined' && window.PassportNames && query.length > 1 && window.PassportNames.aliases(c.alpha2).indexOf(window.PassportNames.norm(query)) > -1);
 
       let matchesFilter = true;
       if (state.directoryFilter === 'verified') matchesFilter = c.portal_status === 'verified';

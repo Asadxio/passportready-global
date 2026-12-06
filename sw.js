@@ -3,23 +3,23 @@
  * Enables 100% offline checklist evaluation, photo guide, and calculators.
  */
 
-const CACHE_NAME = 'passportready-v2026.12.06b';
+const CACHE_NAME = 'passportready-v2026.12.06c';
 
 const PRECACHE_ASSETS = [
   './',
   'index.html',
   'manifest.webmanifest',
-  'css/styles.css?v=20261206_02',
-  'js/site-config.js?v=20261206_02',
-  'js/app.js?v=20261206_02',
-  'js/i18n.js?v=20261206_02',
-  'js/rules-engine.js?v=20261206_02',
-  'js/tools.js?v=20261206_02',
-  'js/guides-data.js?v=20261206_02',
-  'data/country-data.js?v=20261206_02',
-  'data/rule-packs.js?v=20261206_02',
-  'data/guide-slugs.js?v=20261206_02',
-  'js/site-ui.js?v=20261206_02',
+  'css/styles.css?v=20261206_03',
+  'js/site-config.js?v=20261206_03',
+  'js/app.js?v=20261206_03',
+  'js/i18n.js?v=20261206_03',
+  'js/rules-engine.js?v=20261206_03',
+  'js/tools.js?v=20261206_03',
+  'js/guides-data.js?v=20261206_03',
+  'data/country-data.js?v=20261206_03',
+  'data/rule-packs.js?v=20261206_03',
+  'data/guide-slugs.js?v=20261206_03',
+  'js/site-ui.js?v=20261206_03',
   'assets/icon.svg',
   'assets/preview.png',
   'locales/en.json',

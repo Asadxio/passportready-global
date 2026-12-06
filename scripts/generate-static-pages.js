@@ -174,6 +174,15 @@ function feeStats(countryData) {
   return { total, verified, unverified: total - verified };
 }
 
+const NAME_LOCALES = ['hi', 'es', 'ar', 'fr', 'pt', 'de', 'ru', 'zh', 'bn', 'ur', 'id', 'tr'];
+const NAME_DN = NAME_LOCALES.map(l => { try { return new Intl.DisplayNames([l], { type: 'region' }); } catch (e) { return null; } }).filter(Boolean);
+function normName(s) { return String(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').trim(); }
+function searchBlob(c) {
+  const names = new Set([normName(c.name), c.alpha2.toLowerCase()]);
+  NAME_DN.forEach(d => { try { const n = d.of(c.alpha2); if (n && n !== c.alpha2) names.add(normName(n)); } catch (e) {} });
+  return Array.from(names).join('|');
+}
+
 function escapeHtml(str) {
   if (!str) return '';
   return String(str)
@@ -920,7 +929,7 @@ function buildDirectoryIndexContent() {
     const stTxt = c.portal_status === 'verified' ? 'Full guide · fees confirmed' : c.portal_status === 'partially_verified' ? 'Full guide · some fees unconfirmed' : c.portal_status === 'official_portal_linked_rules_not_fully_audited' ? 'Official portal link' : 'Portal not found yet';
     const portal = c.authority_url ? '<a href="' + escapeHtml(c.authority_url) + '" target="_blank" rel="noopener nofollow">' + escapeHtml(c.authority_label || 'Official portal') + ' ↗</a>' : '<span style="color:#64748b">—</span>';
     const nameCell = guide ? '<a href="' + guide + '/"><strong>' + escapeHtml(c.name) + '</strong></a>' : '<strong>' + escapeHtml(c.name) + '</strong>';
-    return '<tr' + anchor + ' data-s="' + escapeHtml((c.name + ' ' + c.alpha2).toLowerCase()) + '"><td data-label="Country">' + nameCell + '</td><td data-label="Status"><span class="st ' + stCls + '">' + stTxt + '</span></td><td data-label="Official passport authority">' + portal + '</td></tr>';
+    return '<tr' + anchor + ' data-s="' + escapeHtml(searchBlob(c)) + '"><td data-label="Country">' + nameCell + '</td><td data-label="Status"><span class="st ' + stCls + '">' + stTxt + '</span></td><td data-label="Official passport authority">' + portal + '</td></tr>';
   }).join('');
   const az = '<div class="az">' + letters.map(L => '<a href="#letter-' + L + '">' + L + '</a>').join('') + '</div>';
   const allSection = `
@@ -932,7 +941,7 @@ function buildDirectoryIndexContent() {
     <p id="dirEmpty" style="display:none;color:#64748b">No country matches your search.</p>
     <script>
       (function(){var i=document.getElementById('dirSearch'),t=document.getElementById('dirTable'),e=document.getElementById('dirEmpty');
-      if(!i||!t)return;var f=function(){var q=i.value.trim().toLowerCase(),n=0;
+      if(!i||!t)return;var f=function(){var q=i.value.trim().toLowerCase().normalize('NFD').replace(/[\\u0300-\\u036f]/g,''),n=0;
       t.querySelectorAll('tbody tr').forEach(function(r){var m=!q||r.getAttribute('data-s').indexOf(q)>-1;r.style.display=m?'':'none';if(m)n++;});
       e.style.display=n?'none':'block';};i.addEventListener('input',f);var m=/[?&]q=([^&]*)/.exec(location.search);if(m){i.value=decodeURIComponent(m[1].replace(/\\+/g,' '));f();}})();
     </script>`;
