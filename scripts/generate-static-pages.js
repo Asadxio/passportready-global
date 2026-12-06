@@ -535,6 +535,13 @@ function generatePageHtml(options) {
       .dir-table td { border:0; padding: 2px 0; }
     }
     @media (max-width: 720px) { .guide-cards { grid-template-columns: 1fr 1fr !important; gap: 8px; } .guide-cards .service-nav-card { padding: 12px !important; } .guide-cards .service-nav-card p { display: none; } .guide-cards .badge-pill { display: none; } }
+    .in-short { background: #f0fdf4; border: 1px solid #bbf7d0; border-radius: 12px; padding: 16px 18px; margin: 0 0 18px; }
+    .in-short h2 { margin: 0 0 10px !important; font-size: 1.15rem !important; color: #065f46; }
+    .in-short dl { margin: 0; display: grid; gap: 8px; }
+    .in-short dl > div { display: grid; grid-template-columns: 130px 1fr; gap: 10px; }
+    .in-short dt { font-weight: 700; color: #065f46; font-size: .9rem; }
+    .in-short dd { margin: 0; color: #1e293b; font-size: .95rem; line-height: 1.5; }
+    @media (max-width: 720px) { .in-short dl > div { grid-template-columns: 1fr; gap: 2px; } }
     .issues { list-style: none; padding: 0; margin: 14px 0 22px; display: grid; gap: 12px; }
     .issue { border: 1px solid #e2e8f0; border-radius: 10px; padding: 14px 16px; background: #fff; }
     .issue p { margin: 6px 0 0; font-size: .92rem; line-height: 1.55; color: #334155; }
@@ -851,6 +858,21 @@ function buildServicePageContent(countryData, serviceKey, serviceData, countrySl
   if (processingTimes.expedited) qf.push(['Urgent processing', processingTimes.expedited]);
   if (docs.length) qf.push(['Documents listed', String(docs.length)]);
   qf.push(['Last reviewed', countryData.last_reviewed || '2026']);
+  // Plain-language summary ("In short") built only from fields that exist in the data
+  const sumLines = [];
+  if (docs.length) {
+    const req = docs.filter(d => d.requiredness === 'required').slice(0, 3).map(d => String(d.document_name).replace(/\s*[(\[].*$/, '').trim());
+    sumLines.push(['What you need', req.length ? req.join('; ') + (docs.length > req.length ? ' and ' + (docs.length - req.length) + ' more (see below)' : '') : docs.length + ' documents listed below']);
+  }
+  if (confirmedAmts.length) {
+    const lo = Math.min(...confirmedAmts), hi = Math.max(...confirmedAmts);
+    sumLines.push(['What it costs', (lo === hi ? fmtMoney(cur0, lo) : fmtMoney(cur0, lo) + ' to ' + fmtMoney(cur0, hi)) + ' depending on your case (confirmed on an official page)']);
+  } else if (feeRecords.length) {
+    sumLines.push(['What it costs', 'Not confirmed yet. Check the fee on the official portal before you pay']);
+  }
+  if (processingTimes.routine) sumLines.push(['How long it takes', String(processingTimes.routine)]);
+  sumLines.push(['Where to apply', countryData.authority_name + ' (official portal link above)']);
+  const summaryHtml = '<div class="in-short"><h2 id="in-short">In short</h2><dl>' + sumLines.map(([k, v]) => '<div><dt>' + escapeHtml(k) + '</dt><dd>' + escapeHtml(String(v).length > 220 ? String(v).slice(0, 217) + '…' : v) + '</dd></div>').join('') + '</dl></div>';
   const quickFactsHtml = '<div class="quick-facts">' + qf.slice(0, 5).map(([k, v]) => '<div class="qf"><b>' + escapeHtml(k) + '</b><span>' + escapeHtml(String(v).length > 60 ? String(v).slice(0, 57) + '…' : v) + '</span></div>').join('') + '</div>';
   const tocHtml = '<nav class="toc" aria-label="On this page">' + [feesHtml && ['fees', 'Fees'], stepsHtml && ['steps', 'Steps'], docsHtml && ['documents', 'Documents'], issuesHtml && ['avoid-problems', 'Avoid problems'], ['faq', 'FAQ']].filter(Boolean).map(([id, l]) => '<a href="#' + id + '">' + l + '</a>').join('') + '</nav>';
   const relatedHtml = buildRelatedCountries(countryData);
@@ -874,6 +896,7 @@ function buildServicePageContent(countryData, serviceKey, serviceData, countrySl
       </a>
     </div>
 
+    ${summaryHtml}
     ${quickFactsHtml}
     ${tocHtml}
     ${feesHtml}

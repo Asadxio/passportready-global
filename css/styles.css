@@ -1439,3 +1439,4 @@ button { cursor: pointer; }
 .section-head h1.page-h1 + h2 { font-size: 1.05rem; letter-spacing: 0; font-weight: 600; color: var(--slate-muted); }
 .checker-copy h1 { font-size: 2.3rem; line-height: 1.15; letter-spacing: -1.2px; color: var(--forest-dark); margin: 10px 0 14px; }
 @media (max-width: 720px) { .checker-copy h1 { font-size: 1.7rem; } }
+.step-pane.active + .step-pane.active { margin-top: 26px; padding-top: 22px; border-top: 1px solid #e2e8f0; }

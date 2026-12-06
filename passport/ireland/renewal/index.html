@@ -361,6 +361,13 @@
       .dir-table td { border:0; padding: 2px 0; }
     }
     @media (max-width: 720px) { .guide-cards { grid-template-columns: 1fr 1fr !important; gap: 8px; } .guide-cards .service-nav-card { padding: 12px !important; } .guide-cards .service-nav-card p { display: none; } .guide-cards .badge-pill { display: none; } }
+    .in-short { background: #f0fdf4; border: 1px solid #bbf7d0; border-radius: 12px; padding: 16px 18px; margin: 0 0 18px; }
+    .in-short h2 { margin: 0 0 10px !important; font-size: 1.15rem !important; color: #065f46; }
+    .in-short dl { margin: 0; display: grid; gap: 8px; }
+    .in-short dl > div { display: grid; grid-template-columns: 130px 1fr; gap: 10px; }
+    .in-short dt { font-weight: 700; color: #065f46; font-size: .9rem; }
+    .in-short dd { margin: 0; color: #1e293b; font-size: .95rem; line-height: 1.5; }
+    @media (max-width: 720px) { .in-short dl > div { grid-template-columns: 1fr; gap: 2px; } }
     .issues { list-style: none; padding: 0; margin: 14px 0 22px; display: grid; gap: 12px; }
     .issue { border: 1px solid #e2e8f0; border-radius: 10px; padding: 14px 16px; background: #fff; }
     .issue p { margin: 6px 0 0; font-size: .92rem; line-height: 1.55; color: #334155; }
@@ -421,6 +428,7 @@
       </a>
     </div>
 
+    <div class="in-short"><h2 id="in-short">In short</h2><dl><div><dt>What you need</dt><dd>Existing Irish Passport Details</dd></div><div><dt>What it costs</dt><dd>EUR 20 depending on your case (confirmed on an official page)</dd></div><div><dt>Where to apply</dt><dd>Passport Service, Department of Foreign Affairs (An tSeirbhís Pasport) (official portal link above)</dd></div></dl></div>
     <div class="quick-facts"><div class="qf"><b>Confirmed fee range</b><span>EUR 20</span></div><div class="qf"><b>Documents listed</b><span>1</span></div><div class="qf"><b>Last reviewed</b><span>2026-11-26</span></div></div>
     <nav class="toc" aria-label="On this page"><a href="#fees">Fees</a><a href="#steps">Steps</a><a href="#documents">Documents</a><a href="#faq">FAQ</a></nav>
     

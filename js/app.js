@@ -638,36 +638,44 @@
     }
   }
 
-  // Step Navigation
+  // Step Navigation. The form has 9 panes; they are shown in 5 screens (a screen = a group of panes).
+  const STEP_GROUPS = [[0], [1, 2], [3, 4], [5, 6], [7, 8]];
+  function groupOf(i) {
+    const g = STEP_GROUPS.findIndex(grp => grp.includes(i));
+    return g < 0 ? STEP_GROUPS.length - 1 : g;
+  }
+
   function renderStep(stepIndex) {
+    const gi = groupOf(stepIndex);
+    stepIndex = STEP_GROUPS[gi][0];
     state.currentStep = stepIndex;
     const panes = document.querySelectorAll('.step-pane');
     panes.forEach((pane, idx) => {
-      pane.classList.toggle('active', idx === stepIndex);
+      pane.classList.toggle('active', STEP_GROUPS[gi].includes(idx));
     });
 
     const stepCount = document.getElementById('stepcount');
     if (stepCount) {
-      stepCount.textContent = `STEP ${stepIndex + 1} OF ${state.totalSteps}`;
+      stepCount.textContent = `STEP ${gi + 1} OF ${STEP_GROUPS.length}`;
     }
 
     const stepBars = document.querySelectorAll('.steps span');
     stepBars.forEach((bar, idx) => {
-      bar.classList.toggle('active', idx <= stepIndex);
+      bar.classList.toggle('active', idx <= gi);
     });
 
     const backBtn = document.getElementById('backBtn');
     const nextBtn = document.getElementById('nextBtn');
-    if (backBtn) backBtn.disabled = stepIndex === 0;
+    if (backBtn) backBtn.disabled = gi === 0;
     if (nextBtn) {
-      nextBtn.textContent = stepIndex === (state.totalSteps - 1) ? 'Generate My Checklist →' : 'Continue →';
+      nextBtn.textContent = gi === STEP_GROUPS.length - 1 ? 'Generate My Checklist →' : 'Continue →';
     }
 
     // Screen reader live announcement per WCAG 2.2 AA
-    const activePane = panes ? panes[stepIndex] : null;
+    const activePane = panes ? panes[stepIndex] : null; // first pane of the screen
     const stepTitleEl = (activePane && typeof activePane.querySelector === 'function') ? activePane.querySelector('h3') : null;
     const stepTitle = stepTitleEl ? stepTitleEl.textContent.trim() : '';
-    announceStep(`Step ${stepIndex + 1} of ${state.totalSteps}: ${stepTitle}`);
+    announceStep(`Step ${gi + 1} of ${STEP_GROUPS.length}: ${stepTitle}`);
 
     // Read current form values into state
     syncInputsToState();
@@ -814,9 +822,11 @@
           }
         }
         syncInputsToState();
-        if (state.currentStep < state.totalSteps - 1) {
-          renderStep(state.currentStep + 1);
+        const gi = groupOf(state.currentStep);
+        if (gi < STEP_GROUPS.length - 1) {
+          renderStep(STEP_GROUPS[gi + 1][0]);
         } else {
+          state.currentStep = state.totalSteps - 1;
           generateFinalResults();
         }
       });
@@ -824,8 +834,9 @@
 
     if (backBtn) {
       backBtn.addEventListener('click', () => {
-        if (state.currentStep > 0) {
-          renderStep(state.currentStep - 1);
+        const gi = groupOf(state.currentStep);
+        if (gi > 0) {
+          renderStep(STEP_GROUPS[gi - 1][0]);
         }
       });
     }
