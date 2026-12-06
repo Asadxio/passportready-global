@@ -195,3 +195,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Country search now understands names in 12 languages and ignores accents (hero search, homepage directory, /passport/ directory). New js/country-names.js (browser Intl data). Cache-buster 20261206_03.
 - New "Common problems to avoid" section (with final-check checklist and "if returned or refused" info) on India, US and UK guide pages. Sourced only from official pages (Passport Seva booklet/FAQs, travel.state.gov, gov.uk); data in data/common-issues.json. Wording says this is not a complete list of rejection reasons.
 - "Common problems to avoid" extended to Pakistan (9), Nigeria (7), Philippines (6, embassy FAQ only), Canada (10), Australia (9), UAE (4). Unverified after-refusal info is not shown.
+- Common problems section added for Sri Lanka (8), Kenya (6), Ghana (5), Malaysia (6), Indonesia (7); Bangladesh skipped (official pages unreadable). Total 14 countries.

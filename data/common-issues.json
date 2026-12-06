@@ -1041,5 +1041,409 @@
       "source_url": "https://icp.gov.ae/en/faq/",
       "verified": false
     }
+  },
+  "LK": {
+    "last_checked": "2026-12-06",
+    "issues": [
+      {
+        "title": "Printed photograph submitted instead of a digital photo",
+        "explanation": "The Department states printed photographs are no longer accepted; the photo must be digital, taken at an authorized studio or the Head/Regional Office.",
+        "fix": "Have a digital photo taken at an authorized photo studio and bring the studio acknowledgement note with your application and supporting documents.",
+        "applies_to": [
+          "first_passport",
+          "renewal_reissue",
+          "minor_child",
+          "lost_stolen"
+        ],
+        "source_url": "https://www.immigration.gov.lk/pages_e.php?id=7",
+        "source_title": "General Information on Passports"
+      },
+      {
+        "title": "Photo older than 6 months",
+        "explanation": "The page says only photos taken within 6 months are valid.",
+        "fix": "Retake the digital photo if yours is older than 6 months before applying.",
+        "applies_to": [
+          "first_passport",
+          "renewal_reissue",
+          "minor_child",
+          "lost_stolen"
+        ],
+        "source_url": "https://www.immigration.gov.lk/pages_e.php?id=7",
+        "source_title": "General Information on Passports"
+      },
+      {
+        "title": "Fingerprints not provided in person",
+        "explanation": "Every applicant aged 16 to 60 must give fingerprints, taken at the Head Office or a Regional Office, so the applicant must be present in person (not required for applications through overseas missions).",
+        "fix": "Attend the Head Office or a Regional Office yourself to give fingerprints.",
+        "applies_to": [
+          "first_passport",
+          "renewal_reissue",
+          "lost_stolen"
+        ],
+        "source_url": "https://www.immigration.gov.lk/pages_e.php?id=7",
+        "source_title": "General Information on Passports"
+      },
+      {
+        "title": "Child included in a parent's passport",
+        "explanation": "Inclusion of children in a parent's passport is no longer allowed; each child needs their own passport and digital photo.",
+        "fix": "Submit a separate application for the child with a digital photo from an authorized studio.",
+        "applies_to": [
+          "minor_child"
+        ],
+        "source_url": "https://www.immigration.gov.lk/pages_e.php?id=7",
+        "source_title": "General Information on Passports"
+      },
+      {
+        "title": "Wrong application form",
+        "explanation": "The page says all applicants, regardless of age, should use Form K 35 A.",
+        "fix": "Use Form K 35 A.",
+        "applies_to": [
+          "first_passport",
+          "renewal_reissue",
+          "minor_child",
+          "lost_stolen"
+        ],
+        "source_url": "https://www.immigration.gov.lk/pages_e.php?id=7",
+        "source_title": "General Information on Passports"
+      },
+      {
+        "title": "Missing original documents or photocopies",
+        "explanation": "First-time applicants must supply the original birth certificate and original NIC with photocopies, plus the studio acknowledgement; a valid existing passport must be submitted with the application, and a marriage certificate where needed to confirm a married name.",
+        "fix": "Bring all originals with a photocopy of each, and your current valid passport if you have one.",
+        "applies_to": [
+          "first_passport",
+          "renewal_reissue"
+        ],
+        "source_url": "https://www.immigration.gov.lk/pages_e.php?id=8",
+        "source_title": "Issue of Passports"
+      },
+      {
+        "title": "Child's application without both parents/guardian or consent letter",
+        "explanation": "For under-16s, both parents or the legal guardian must accompany the child, with a parental consent letter, birth certificate, photo acknowledgement and parent passport copies (or NICs). Special cases (parents abroad, deceased, divorced, abandoned, adopted, born abroad) need extra certificates or court orders.",
+        "fix": "Attend with both parents or the guardian and bring the consent letter and the extra documents listed for your situation.",
+        "applies_to": [
+          "minor_child"
+        ],
+        "source_url": "https://www.immigration.gov.lk/pages_e.php?id=8",
+        "source_title": "Issue of Passports"
+      },
+      {
+        "title": "Lost passport without police report or passport number",
+        "explanation": "A lost-passport application needs the original police complaint including the lost passport number; if lost abroad, a copy of the NMRP/temporary travel document used to enter Sri Lanka. A fine of Rs. 20,000 (within one year of issue) or Rs. 15,000 (after) applies if the passport's validity has not lapsed.",
+        "fix": "File a police complaint first; if you lack the number, get it from the Colombo head office or a regional office. Be ready to pay the fine.",
+        "applies_to": [
+          "lost_stolen"
+        ],
+        "source_url": "https://www.immigration.gov.lk/pages_e.php?id=8",
+        "source_title": "Issue of Passports"
+      }
+    ],
+    "after_rejection": {
+      "what_happens": "Not stated on the pages read; the pages list requirements but no appeal or re-application procedure.",
+      "source_url": "https://www.immigration.gov.lk/pages_e.php?id=7",
+      "verified": false
+    }
+  },
+  "KE": {
+    "last_checked": "2026-12-06",
+    "issues": [
+      {
+        "title": "Missing or incomplete Form 19 and payment invoices",
+        "explanation": "Every Kenyan passport category lists a duly filled Form 19 and two payment invoices as required.",
+        "fix": "Complete Form 19 fully and pay the prescribed fee, then include both invoices.",
+        "applies_to": [
+          "first_passport",
+          "renewal_reissue",
+          "minor_child",
+          "lost_stolen"
+        ],
+        "source_url": "https://immigration.go.ke/application-requirements/",
+        "source_title": "Application Requirements"
+      },
+      {
+        "title": "Missing original birth certificate or ID (first passport)",
+        "explanation": "First applications require the original birth certificate and a copy (or Certificate of Registration), plus original national ID and copy for adults, and parents' IDs and birth certificates.",
+        "fix": "Gather the originals and copies listed before applying.",
+        "applies_to": [
+          "first_passport"
+        ],
+        "source_url": "https://immigration.go.ke/application-requirements/",
+        "source_title": "Application Requirements"
+      },
+      {
+        "title": "Old passport not provided for replacement",
+        "explanation": "Replacement applications require the previous passport and a copy, plus original ID and copy for adults.",
+        "fix": "Bring the previous passport and a copy, along with your original ID.",
+        "applies_to": [
+          "renewal_reissue"
+        ],
+        "source_url": "https://immigration.go.ke/application-requirements/",
+        "source_title": "Application Requirements"
+      },
+      {
+        "title": "Minor's consent form missing or not duly filled",
+        "explanation": "Applications for minors require a duly filled Consent Form for minors.",
+        "fix": "Fill in the consent form completely and attach parents' IDs or death certificates where applicable.",
+        "applies_to": [
+          "minor_child"
+        ],
+        "source_url": "https://immigration.go.ke/application-requirements/",
+        "source_title": "Application Requirements"
+      },
+      {
+        "title": "Lost passport without police abstract, statement and affidavit",
+        "explanation": "Lost passport applications list a police abstract, personal statement of circumstances and a sworn affidavit.",
+        "fix": "Obtain the police abstract, write the statement, swear the affidavit, and include a copy of the lost passport's bio data page if available.",
+        "applies_to": [
+          "lost_stolen"
+        ],
+        "source_url": "https://immigration.go.ke/application-requirements/",
+        "source_title": "Application Requirements"
+      },
+      {
+        "title": "Mutilated passport without explanation and affidavit",
+        "explanation": "Mutilated passport applications require a personal statement on how the damage occurred and a sworn affidavit.",
+        "fix": "Submit the damaged passport with a copy, the statement and affidavit.",
+        "applies_to": [
+          "renewal_reissue"
+        ],
+        "source_url": "https://immigration.go.ke/application-requirements/",
+        "source_title": "Application Requirements"
+      }
+    ],
+    "after_rejection": {
+      "what_happens": "Not stated on the official pages read.",
+      "source_url": "",
+      "verified": false
+    }
+  },
+  "GH": {
+    "last_checked": "2026-12-06",
+    "issues": [
+      {
+        "title": "Passport form not purchased online first",
+        "explanation": "The guidelines state the application can only be completed after purchasing passport forms online via Mobile Money or Visa/MasterCard.",
+        "fix": "Buy the form online, then submit at a Passport Application Center for biometrics and photo.",
+        "applies_to": [
+          "first_passport",
+          "renewal_reissue",
+          "minor_child",
+          "lost_stolen"
+        ],
+        "source_url": "https://itcpassport.mfa.gov.gh/guidelines",
+        "source_title": "Guidelines for Acquiring A Republic of Ghana Passport"
+      },
+      {
+        "title": "Missing birth certificate, ID or proof of profession (first passport)",
+        "explanation": "First-time applicants must attach a birth certificate, identity document, and proof of profession (employer letter/work ID, student ID, or business registration certificate), except homemakers, unemployed and non-formal sector.",
+        "fix": "Scan and attach all applicable documents.",
+        "applies_to": [
+          "first_passport"
+        ],
+        "source_url": "https://itcpassport.mfa.gov.gh/guidelines",
+        "source_title": "Guidelines for Acquiring A Republic of Ghana Passport"
+      },
+      {
+        "title": "Old passport pages not attached for renewal",
+        "explanation": "Renewals require scans of specific pages of the old passport (first, bio-data, last page for biometric; plus any valid visa), and proof of profession if changed.",
+        "fix": "Scan and attach the listed pages of your old passport.",
+        "applies_to": [
+          "renewal_reissue"
+        ],
+        "source_url": "https://itcpassport.mfa.gov.gh/guidelines",
+        "source_title": "Guidelines for Acquiring A Republic of Ghana Passport"
+      },
+      {
+        "title": "Minor's birth certificate or parent/guardian ID missing",
+        "explanation": "Applicants under 18 must attach the birth certificate and parent's or guardian's ID.",
+        "fix": "Scan and attach both.",
+        "applies_to": [
+          "minor_child"
+        ],
+        "source_url": "https://itcpassport.mfa.gov.gh/guidelines",
+        "source_title": "Guidelines for Acquiring A Republic of Ghana Passport"
+      },
+      {
+        "title": "Lost passport without police report and affidavit",
+        "explanation": "Missing passport applications require a police report, affidavit, proof of identity and birth certificate.",
+        "fix": "Obtain the police report and affidavit and attach with ID and birth certificate.",
+        "applies_to": [
+          "lost_stolen"
+        ],
+        "source_url": "https://itcpassport.mfa.gov.gh/guidelines",
+        "source_title": "Guidelines for Acquiring A Republic of Ghana Passport"
+      }
+    ],
+    "after_rejection": {
+      "what_happens": "Not stated on the official pages read.",
+      "source_url": "",
+      "verified": false
+    }
+  },
+  "MY": {
+    "last_checked": "2026-12-06",
+    "issues": [
+      {
+        "title": "Missing identity or supporting documents",
+        "explanation": "The page lists required documents per category (MyKad or KPPK 09, previous passport for renewal, birth certificate and parent's MyKad for minors).",
+        "fix": "Bring the full document list for your category, originals included; for renewal bring the previous passport.",
+        "applies_to": [
+          "first_passport",
+          "renewal_reissue",
+          "minor_child"
+        ],
+        "source_url": "https://www.imi.gov.my/index.php/en/main-services/passport/malaysian-international-passport/",
+        "source_title": "Malaysian International Passport"
+      },
+      {
+        "title": "Parent or guardian not present for a child's application",
+        "explanation": "For applicants under 18 the page states the mother or father must be present with their MyKad (or original foreign passport if non-citizen).",
+        "fix": "Have the parent/guardian attend with ID; for special cases (divorce watchlist, deceased or untraceable parents, adoption) bring the documents listed for that situation.",
+        "applies_to": [
+          "minor_child"
+        ],
+        "source_url": "https://www.imi.gov.my/index.php/en/main-services/passport/malaysian-international-passport/",
+        "source_title": "Malaysian International Passport"
+      },
+      {
+        "title": "Photo does not meet requirements",
+        "explanation": "Photos are taken on-site; eyes open, mouth closed, no headwear, hair/hijab not covering face, no spectacles or contact lenses. Children under 4 need a 35x50mm white-background photo.",
+        "fix": "Follow the photo rules at capture; for under-4s bring a compliant photo.",
+        "applies_to": [
+          "first_passport",
+          "renewal_reissue",
+          "minor_child"
+        ],
+        "source_url": "https://www.imi.gov.my/index.php/en/main-services/passport/malaysian-international-passport/",
+        "source_title": "Malaysian International Passport"
+      },
+      {
+        "title": "Lost or damaged passport needs police report and investigation",
+        "explanation": "Replacement is strictly subject to the Director General's decision; investigation outcomes are communicated within five working days of receipt, and remaining validity does not carry over if under investigation.",
+        "fix": "Lodge a police report, bring MyKad and required documents; report loss overseas immediately to the nearest Malaysian mission.",
+        "applies_to": [
+          "lost_stolen"
+        ],
+        "source_url": "https://www.imi.gov.my/index.php/en/main-services/passport/malaysian-international-passport/",
+        "source_title": "Malaysian International Passport"
+      },
+      {
+        "title": "Applying without an appointment",
+        "explanation": "The FAQ states all Immigration Department transactions are by appointment only via sto.imi.gov.my.",
+        "fix": "Book an appointment online before visiting.",
+        "applies_to": [
+          "first_passport",
+          "renewal_reissue",
+          "minor_child",
+          "lost_stolen"
+        ],
+        "source_url": "https://www.imi.gov.my/wp-content/uploads/2021/08/FAQ_H_19072021.pdf",
+        "source_title": "soalan-soalan lazim (FAQ, dated 19 July 2021)"
+      },
+      {
+        "title": "Using agents or middlemen for lost-document reports",
+        "explanation": "The official page advises not to use middlemen or agents and to surrender the document and cooperate with the investigation.",
+        "fix": "Deal directly with the Enforcement Division; bring police report and ticket dated under 7 days.",
+        "applies_to": [
+          "lost_stolen"
+        ],
+        "source_url": "https://www.imi.gov.my/index.php/en/enforcement/loss-of-passport-travel-document-in-malaysia/",
+        "source_title": "Loss Of Passport/Travel Document In Malaysia"
+      }
+    ],
+    "after_rejection": {
+      "what_happens": "Not confirmed: the official pages read list no rejection grounds or reapplication process; they direct applicants to contact JIM (MyGCC 03-8000 8000). Lost/damaged passport appeals go to the nearest State Immigration Office or branch (FAQ 2021).",
+      "source_url": "https://www.imi.gov.my/wp-content/uploads/2021/08/FAQ_H_19072021.pdf",
+      "verified": false
+    }
+  },
+  "ID": {
+    "last_checked": "2026-12-06",
+    "issues": [
+      {
+        "title": "Incomplete or invalid documents",
+        "explanation": "KTP, kartu keluarga and akta kelahiran must be complete, valid and meet the rules.",
+        "fix": "Check every document before applying and replace missing or invalid ones.",
+        "applies_to": [
+          "first_passport",
+          "renewal_reissue"
+        ],
+        "source_url": "https://jogja.imigrasi.go.id/paspor-ditolak-apakah-bisa-daftar-lagi-ini-solusinya/",
+        "source_title": "Paspor Ditolak, Apakah Bisa Daftar Lagi? Ini Solusinya!"
+      },
+      {
+        "title": "Name or birth date differs from original documents",
+        "explanation": "Data errors against original documents can lead to rejection.",
+        "fix": "Make sure form data matches your documents exactly; correct the source document first if needed.",
+        "applies_to": [
+          "first_passport",
+          "renewal_reissue"
+        ],
+        "source_url": "https://jogja.imigrasi.go.id/paspor-ditolak-apakah-bisa-daftar-lagi-ini-solusinya/",
+        "source_title": "Paspor Ditolak, Apakah Bisa Daftar Lagi? Ini Solusinya!"
+      },
+      {
+        "title": "Applicant is on the immigration deterrence list (cegah)",
+        "explanation": "The application can be refused if the applicant is on the deterrence list, usually from a criminal case or an authorised official's request.",
+        "fix": "Resolve the underlying legal matter and ask the immigration office about eligibility.",
+        "applies_to": [
+          "first_passport",
+          "renewal_reissue"
+        ],
+        "source_url": "https://www.imigrasi.go.id/berita/2021/09/29/sisi-pengawasan-keimigrasian-dalam-pengurusan-paspor-yang-wajib-diketahui",
+        "source_title": "Sisi Pengawasan Keimigrasian dalam Pengurusan Paspor yang Wajib Diketahui"
+      },
+      {
+        "title": "False data or forged documents",
+        "explanation": "Giving untrue data to obtain a travel document is grounds for refusal and an offence under Article 126(c) of Law 6/2011 (up to 5 years and Rp500 million).",
+        "fix": "Submit only accurate, genuine documents and answer interview questions truthfully.",
+        "applies_to": [
+          "first_passport",
+          "renewal_reissue",
+          "minor_child"
+        ],
+        "source_url": "https://www.imigrasi.go.id/berita/2021/09/29/sisi-pengawasan-keimigrasian-dalam-pengurusan-paspor-yang-wajib-diketahui",
+        "source_title": "Sisi Pengawasan Keimigrasian dalam Pengurusan Paspor yang Wajib Diketahui"
+      },
+      {
+        "title": "Legal problems or past immigration violations",
+        "explanation": "The regional article says applicants with legal issues or immigration violations may be rejected.",
+        "fix": "Settle legal issues first and check eligibility with immigration.",
+        "applies_to": [
+          "first_passport",
+          "renewal_reissue"
+        ],
+        "source_url": "https://jogja.imigrasi.go.id/paspor-ditolak-apakah-bisa-daftar-lagi-ini-solusinya/",
+        "source_title": "Paspor Ditolak, Apakah Bisa Daftar Lagi? Ini Solusinya!"
+      },
+      {
+        "title": "Migrant-worker applicants lacking BP3TKI recommendation",
+        "explanation": "Prospective migrant workers (PMI) must submit a BP3TKI recommendation letter from their domicile area.",
+        "fix": "Obtain the BP3TKI recommendation before applying.",
+        "applies_to": [
+          "first_passport",
+          "renewal_reissue"
+        ],
+        "source_url": "https://www.imigrasi.go.id/berita/2021/09/29/sisi-pengawasan-keimigrasian-dalam-pengurusan-paspor-yang-wajib-diketahui",
+        "source_title": "Sisi Pengawasan Keimigrasian dalam Pengurusan Paspor yang Wajib Diketahui"
+      },
+      {
+        "title": "Printed passport not collected within one month",
+        "explanation": "The Yogyakarta office states a printed passport not picked up within one month is cancelled.",
+        "fix": "Collect the passport promptly after it is printed.",
+        "applies_to": [
+          "first_passport",
+          "renewal_reissue",
+          "minor_child"
+        ],
+        "source_url": "https://jogja.imigrasi.go.id/jangan-lakukan-hal-hal-ini-jika-tidak-ingin-paspormu-dibatalkan-dan-digunting/",
+        "source_title": "Jangan Lakukan Hal-Hal Ini Jika Tidak Ingin Paspormu Dibatalkan dan Digunting"
+      }
+    ],
+    "after_rejection": {
+      "what_happens": "The Yogyakarta immigration office states you can reapply after rejection: fix the problem, recheck form data against documents, and consult immigration officers for the reason.",
+      "source_url": "https://jogja.imigrasi.go.id/paspor-ditolak-apakah-bisa-daftar-lagi-ini-solusinya/",
+      "verified": true
+    }
   }
 }
