@@ -1938,7 +1938,7 @@
     });
 
     if (countEl) {
-      countEl.textContent = `Showing ${filtered.length} of ${COUNTRY_DATA.length} entries`;
+      countEl.textContent = `${filtered.length} of ${COUNTRY_DATA.length} entries match`;
     }
 
     if (filtered.length === 0) {
@@ -1956,6 +1956,28 @@
       return;
     }
 
+    // Countries with a full guide come first; show a page at a time so the page stays short
+    const hasGuide = c => !!(window.PASSPORT_GUIDE_SLUGS && window.PASSPORT_GUIDE_SLUGS[c.alpha2]);
+    if (!query) filtered = filtered.slice().sort((a, b) => (hasGuide(b) - hasGuide(a)) || a.name.localeCompare(b.name));
+    const dirKey = query + '|' + state.directoryFilter;
+    if (state.dirKey !== dirKey) { state.dirKey = dirKey; state.dirLimit = 24; }
+    if (!state.dirLimit) state.dirLimit = 24;
+    const totalFiltered = filtered.length;
+    filtered = filtered.slice(0, state.dirLimit);
+    let moreWrap = document.getElementById('dirMoreWrap');
+    if (!moreWrap && typeof document.createElement === 'function' && typeof container.insertAdjacentElement === 'function') {
+      moreWrap = document.createElement('div');
+      moreWrap.id = 'dirMoreWrap';
+      moreWrap.style.cssText = 'text-align:center;margin:20px 0';
+      container.insertAdjacentElement('afterend', moreWrap);
+      moreWrap.addEventListener('click', (e) => {
+        if (e.target.closest('#dirMoreBtn')) { state.dirLimit += 48; renderCountryDirectory(); }
+        if (e.target.closest('#dirAllBtn')) { state.dirLimit = 1000; renderCountryDirectory(); }
+      });
+    }
+    if (moreWrap) moreWrap.innerHTML = totalFiltered > filtered.length
+      ? '<button type="button" class="btn btn-outline" id="dirMoreBtn">Show 48 more (' + (totalFiltered - filtered.length) + ' left)</button> <button type="button" class="btn btn-outline" id="dirAllBtn">Show all</button>'
+      : '';
     container.innerHTML = filtered.map(c => {
       const isVerified = c.portal_status === 'verified' || c.portal_status === 'partially_verified';
       const isLinked = !!c.authority_url;
