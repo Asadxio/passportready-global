@@ -1445,5 +1445,615 @@
       "source_url": "https://jogja.imigrasi.go.id/paspor-ditolak-apakah-bisa-daftar-lagi-ini-solusinya/",
       "verified": true
     }
+  },
+  "NZ": {
+    "last_checked": "2026-12-07",
+    "issues": [
+      {
+        "title": "Selfie or scan of a printed photo",
+        "explanation": "The page says selfies will be rejected, scans of printed photos will not be accepted, and your application may be delayed if the photo does not meet the requirements.",
+        "fix": "Use a new photo taken by someone else, not a selfie or a scan, and check it against the technical requirements.",
+        "applies_to": [
+          "first_passport",
+          "renewal_reissue",
+          "minor_child",
+          "lost_stolen"
+        ],
+        "source_url": "https://passports.govt.nz/passport-photos/check-your-photo-meets-the-technical-requirements/",
+        "source_title": "Check your photo meets the technical requirements | NZ Passports"
+      },
+      {
+        "title": "Digital photo wrong format, size or age",
+        "explanation": "The page requires a colour portrait photo with a 3:4 aspect ratio, in .jpg or .jpeg, between 250KB and 5MB, 900-4500 pixels wide and 1200-6000 high, and less than 6 months old.",
+        "fix": "Check the file type, size, dimensions and date before uploading.",
+        "applies_to": [
+          "first_passport",
+          "renewal_reissue",
+          "minor_child",
+          "lost_stolen"
+        ],
+        "source_url": "https://passports.govt.nz/passport-photos/check-your-photo-meets-the-technical-requirements/",
+        "source_title": "Check your photo meets the technical requirements | NZ Passports"
+      },
+      {
+        "title": "Tinted or thick-framed glasses, or a head covering without a religious or medical reason",
+        "explanation": "The page allows prescription glasses only if not tinted or thick-framed, bans sunglasses, and allows head coverings only for religious or medical reasons with the face fully visible.",
+        "fix": "Remove sunglasses and tinted glasses, and keep the whole face visible; only wear a head covering for a religious or medical reason.",
+        "applies_to": [
+          "first_passport",
+          "renewal_reissue",
+          "minor_child",
+          "lost_stolen"
+        ],
+        "source_url": "https://www.passports.govt.nz/passport-photos",
+        "source_title": "Passport photos | NZ Passports"
+      },
+      {
+        "title": "Wrong form because the name has changed or the passport was lost",
+        "explanation": "The adult renewal form is only for renewals where the name is unchanged; the form says to use PAS310 if your name has changed since your last passport, or if the passport is lost, stolen or damaged.",
+        "fix": "Use PAS310 instead of PAS300 in those situations.",
+        "applies_to": [
+          "renewal_reissue",
+          "lost_stolen"
+        ],
+        "source_url": "https://www.passports.govt.nz/__data/assets/pdf_file/0024/54753/PAS300-Application-for-a-New-Zealand-passport-Adult-Renewal-260722.pdf",
+        "source_title": "PAS300 Application for a New Zealand passport: Adult Renewal"
+      },
+      {
+        "title": "Form not completed accurately or declaration not signed",
+        "explanation": "The form says NZ can only process the application if the form is completed accurately, and missing details may cause delays; the declaration must be signed unless you use the unable-to-sign option.",
+        "fix": "Check every section and sign the declaration before submitting.",
+        "applies_to": [
+          "first_passport",
+          "renewal_reissue"
+        ],
+        "source_url": "https://www.passports.govt.nz/__data/assets/pdf_file/0024/54753/PAS300-Application-for-a-New-Zealand-passport-Adult-Renewal-260722.pdf",
+        "source_title": "PAS300 Application for a New Zealand passport: Adult Renewal"
+      },
+      {
+        "title": "Identity referee does not meet the conditions",
+        "explanation": "The form requires an identity referee aged 16 or over who has known you for more than one year, holds a current or expired NZ passport, and is available for verification calls.",
+        "fix": "Choose a referee who meets every condition and tell them to expect a verification call.",
+        "applies_to": [
+          "first_passport",
+          "renewal_reissue"
+        ],
+        "source_url": "https://www.passports.govt.nz/__data/assets/pdf_file/0024/54753/PAS300-Application-for-a-New-Zealand-passport-Adult-Renewal-260722.pdf",
+        "source_title": "PAS300 Application for a New Zealand passport: Adult Renewal"
+      },
+      {
+        "title": "Child application without valid parental consent",
+        "explanation": "The page says children aged 15 and under need consent of a parent or legal guardian; a guardian not on the birth record must provide a court order or testamentary the first time, and a parenting (custody) order cannot be used as evidence of guardianship.",
+        "fix": "Obtain consent from a parent on the birth record or a legal guardian, with a court order or testamentary if the guardian is not named on the birth record.",
+        "applies_to": [
+          "minor_child"
+        ],
+        "source_url": "https://www.passports.govt.nz/what-you-need-for-your-application/parental-consent-for-children",
+        "source_title": "Parental consent for children | NZ Passports"
+      }
+    ],
+    "after_rejection": {
+      "what_happens": "The photo page says an application may be delayed if the photo does not meet the requirements, and the renewal form says missing details may cause delays and that the Minister may refuse a passport in certain cases. The pages fetched do not describe a reapplication or appeal process.",
+      "source_url": "https://passports.govt.nz/passport-photos/check-your-photo-meets-the-technical-requirements/",
+      "verified": true
+    }
+  },
+  "IE": {
+    "last_checked": "2026-12-07",
+    "issues": [
+      {
+        "title": "Poor quality photograph",
+        "explanation": "The photo guidelines say poor quality photographs are the main reason applications are rejected and that your application will be delayed if photos do not meet the rules.",
+        "fix": "Check the photo against the guidelines before submitting.",
+        "applies_to": [
+          "first_passport",
+          "renewal_reissue",
+          "minor_child",
+          "lost_stolen"
+        ],
+        "source_url": "https://dfa.ie/passports/photo-guidelines/",
+        "source_title": "Photo guidelines | Passport Service"
+      },
+      {
+        "title": "Selfie, scanned or edited photo",
+        "explanation": "The online photo FAQs say selfies will lead to a request for another photo, scanned photos are not permitted, and photos must not be digitally altered or edited.",
+        "fix": "Submit an unedited digital photo taken by someone else, not a scan.",
+        "applies_to": [
+          "first_passport",
+          "renewal_reissue",
+          "minor_child",
+          "lost_stolen"
+        ],
+        "source_url": "https://dfa.ie/passportonline/passportonlinephotofaqs/",
+        "source_title": "Passport Online photo FAQs"
+      },
+      {
+        "title": "Photo too old or in the wrong format",
+        "explanation": "Photos must be taken within the last 6 months; digital photos must be colour JPEG, at least 715 by 951 pixels and under 9MB.",
+        "fix": "Use a recent colour JPEG that meets the size limits.",
+        "applies_to": [
+          "first_passport",
+          "renewal_reissue",
+          "minor_child",
+          "lost_stolen"
+        ],
+        "source_url": "https://dfa.ie/passports/photo-guidelines/",
+        "source_title": "Photo guidelines | Passport Service"
+      },
+      {
+        "title": "Sunglasses, glare on glasses, or other head accessories",
+        "explanation": "Transparent glasses are allowed only if they cause no glare or shadows, sunglasses must not be worn, and head coverings are allowed only for religious or medical reasons with facial features visible.",
+        "fix": "Remove sunglasses and ensure the whole face is clearly visible without glare.",
+        "applies_to": [
+          "first_passport",
+          "renewal_reissue",
+          "minor_child",
+          "lost_stolen"
+        ],
+        "source_url": "https://dfa.ie/passportonline/passportonlinephotofaqs/",
+        "source_title": "Passport Online photo FAQs"
+      },
+      {
+        "title": "Child photo with smile, open mouth or soother",
+        "explanation": "The FAQs say children must not be smiling or have an open mouth, and soothers or pacifiers cannot be present as they can obscure facial features.",
+        "fix": "Take the photo with a neutral expression, mouth closed and no soother.",
+        "applies_to": [
+          "minor_child"
+        ],
+        "source_url": "https://dfa.ie/passportonline/passportonlinephotofaqs/",
+        "source_title": "Passport Online photo FAQs"
+      },
+      {
+        "title": "Copies sent instead of original certificates",
+        "explanation": "The page says original documents are needed (and returned) and lists photocopies, short-form birth certificates, laminated certificates and deed polls as not accepted.",
+        "fix": "Send the original full civil certificates, not photocopies or short-form versions.",
+        "applies_to": [
+          "first_passport",
+          "renewal_reissue"
+        ],
+        "source_url": "https://dfa.ie/passports/documentary-requirements/anadult/renewal/changeinformation/",
+        "source_title": "Adult renewal: change of information"
+      },
+      {
+        "title": "Name change without the right evidence",
+        "explanation": "If marriage or divorce documents are not available, proof of usage is required: 2 documents from 2 different sources dating back two years; deed polls are not accepted.",
+        "fix": "Provide the original marriage or divorce documents, or two documents from different sources showing use of the name for two years.",
+        "applies_to": [
+          "renewal_reissue"
+        ],
+        "source_url": "https://dfa.ie/passports/documentary-requirements/anadult/renewal/changeinformation/",
+        "source_title": "Adult renewal: change of information"
+      },
+      {
+        "title": "Missing guardian consent for a child under 18",
+        "explanation": "The page says the consent of the child's guardians must be received, witnessed in the country of residence; if a guardian is unwilling or unavailable a court order dispensing with consent must be submitted.",
+        "fix": "Get consent from all guardians, properly witnessed, or include a court order dispensing with a guardian's consent.",
+        "applies_to": [
+          "minor_child"
+        ],
+        "source_url": "https://dfa.ie/passports/consent-for-children/",
+        "source_title": "Consent for children | Passport Service"
+      }
+    ],
+    "after_rejection": {
+      "what_happens": "The photo guidelines say photos that do not meet the rules delay the application, the Passport Service will contact you to submit a new photo, and printed photos missing the witness endorsement require a new form and photos. No appeal process was found on the pages fetched.",
+      "source_url": "https://dfa.ie/passports/photo-guidelines/",
+      "verified": true
+    }
+  },
+  "SG": {
+    "last_checked": "2026-12-07",
+    "issues": [
+      {
+        "title": "Photo not the required size or format",
+        "explanation": "The e-Services upload requires a photo of 400 x 514 pixels in JPG, JPEG, HEIC, HEIF or PNG format, up to 8 MB.",
+        "fix": "Prepare the digital photo at 400 x 514 pixels, in an accepted format and under 8 MB, before uploading.",
+        "applies_to": [
+          "first_passport",
+          "renewal_reissue",
+          "minor_child",
+          "lost_stolen"
+        ],
+        "source_url": "https://ica.gov.sg/photo-guidelines",
+        "source_title": "Photo Guidelines (ICA)"
+      },
+      {
+        "title": "Using a phone selfie as the photo",
+        "explanation": "ICA says selfies taken with a mobile phone usually do not meet its photo requirements and could delay the application.",
+        "fix": "Have the photo taken properly rather than as a selfie, following ICA's photo guidelines.",
+        "applies_to": [
+          "first_passport",
+          "renewal_reissue",
+          "minor_child",
+          "lost_stolen"
+        ],
+        "source_url": "https://ica.gov.sg/photo-guidelines",
+        "source_title": "Photo Guidelines (ICA)"
+      },
+      {
+        "title": "Photo older than 3 months or not meeting ISO/ICAO specifications",
+        "explanation": "A passport-sized digital colour photo taken within the last 3 months is required. A photo that does not meet the specifications can delay the application, and ICA will notify you by post or email if a new one is needed.",
+        "fix": "Use a recent colour photo (taken within 3 months) that follows the ISO and ICAO specifications and ICA's photo guidelines.",
+        "applies_to": [
+          "first_passport",
+          "renewal_reissue",
+          "minor_child",
+          "lost_stolen"
+        ],
+        "source_url": "https://www.ica.gov.sg/documents/singapore-passport",
+        "source_title": "Apply for Passport (ICA)"
+      },
+      {
+        "title": "Non-compliant photo or name change slowing processing",
+        "explanation": "Local applications normally take about 1 to 2 weeks, but up to 4 weeks if the photo does not meet requirements or the application involves a change to the principal name or surname. Overseas applications take 4 to 6 weeks, longer if the photo is non-compliant.",
+        "fix": "Submit a compliant photo and allow extra time if you are changing your name or applying overseas.",
+        "applies_to": [
+          "first_passport",
+          "renewal_reissue",
+          "lost_stolen"
+        ],
+        "source_url": "https://www.ica.gov.sg/documents/singapore-passport",
+        "source_title": "Apply for Passport (ICA)"
+      }
+    ],
+    "after_rejection": {
+      "what_happens": "The page describes no general rejection or appeal process. It says ICA will notify you by post or email if you need to submit a new photo, in which case processing may take up to 4 weeks. Check with ICA about any other unsuccessful outcome.",
+      "source_url": "https://www.ica.gov.sg/documents/singapore-passport",
+      "verified": false
+    }
+  },
+  "NP": {
+    "last_checked": "2026-12-07",
+    "issues": [
+      {
+        "title": "Errors discovered after the form is approved",
+        "explanation": "The page says that once your photo is taken and the form is approved, corrections cannot be made. If an error is found after approval, the passport must be cancelled and the whole process restarted, and an error in the printed passport needs a new application fee.",
+        "fix": "Check every detail against your documents before submitting, and ask for corrections at the photo stage, before signing.",
+        "applies_to": [
+          "first_passport",
+          "renewal_reissue",
+          "minor_child",
+          "lost_stolen"
+        ],
+        "source_url": "https://nepalpassport.gov.np/en/process/process-23",
+        "source_title": "Application process (Department of Passports, Nepal)"
+      },
+      {
+        "title": "Wrong application type selected",
+        "explanation": "You must choose the correct option: New, Renewal, Replacement (lost/stolen) or Damaged, and the page gives separate rules for each case.",
+        "fix": "Pick the option that matches your situation and read the rules for that case before booking.",
+        "applies_to": [
+          "first_passport",
+          "renewal_reissue",
+          "lost_stolen"
+        ],
+        "source_url": "https://nepalpassport.gov.np/en/process/process-23",
+        "source_title": "Application process (Department of Passports, Nepal)"
+      },
+      {
+        "title": "Uploaded scans too large",
+        "explanation": "Scanned originals must be uploaded with a file size of 300 KB or less.",
+        "fix": "Compress each scan to 300 KB or less before uploading.",
+        "applies_to": [
+          "first_passport",
+          "renewal_reissue",
+          "minor_child",
+          "lost_stolen"
+        ],
+        "source_url": "https://nepalpassport.gov.np/en/process/process-23",
+        "source_title": "Application process (Department of Passports, Nepal)"
+      },
+      {
+        "title": "Missing original documents at the enrolment centre",
+        "explanation": "Applicants in Nepal need the printed form with barcode and QR code, the original citizenship certificate or Minor Identity Card, the current or expired passport, the National Identity Card or number, and the payment voucher or receipt. A phone copy of the form is acceptable only if it is the original PDF, not a screenshot.",
+        "fix": "Bring all originals and the printed form (or original PDF) to your appointment.",
+        "applies_to": [
+          "first_passport",
+          "renewal_reissue",
+          "lost_stolen"
+        ],
+        "source_url": "https://nepalpassport.gov.np/en/process/process-23",
+        "source_title": "Application process (Department of Passports, Nepal)"
+      },
+      {
+        "title": "Minor without district verification of the minor identity card",
+        "explanation": "For minors under 16, the application also needs district verification of the minor identity card and the parents' or guardian's citizenship. Children born abroad without a Minor Identity Card apply through the mission with set documents, and getting a Minor Identity Card in Nepal is mandatory for future renewals.",
+        "fix": "Obtain the verification or the documents listed for children born abroad before applying.",
+        "applies_to": [
+          "minor_child"
+        ],
+        "source_url": "https://nepalpassport.gov.np/en/process/process-20",
+        "source_title": "Application process: in Nepal and from abroad (Department of Passports, Nepal)"
+      },
+      {
+        "title": "Date of birth or surname differing from supporting records",
+        "explanation": "Extra documents are required when the date of birth differs from the educational certificate (SLC/SEE or higher) or a pension slip, when a married woman adds her husband's surname (marriage registration and husband's citizenship certificate), or when a divorced woman removes it (divorce certificate).",
+        "fix": "Bring the supporting document for your situation along with the standard ones.",
+        "applies_to": [
+          "first_passport",
+          "renewal_reissue"
+        ],
+        "source_url": "https://nepalpassport.gov.np/en/process/process-20",
+        "source_title": "Application process: in Nepal and from abroad (Department of Passports, Nepal)"
+      },
+      {
+        "title": "Using a lost or stolen passport after reporting it",
+        "explanation": "A passport reported as lost or stolen must not be used for travel, even if it is later recovered.",
+        "fix": "Do not travel on a passport once reported lost or stolen; apply for a replacement.",
+        "applies_to": [
+          "lost_stolen"
+        ],
+        "source_url": "https://nepalpassport.gov.np/en/process/process-23",
+        "source_title": "Application process (Department of Passports, Nepal)"
+      }
+    ],
+    "after_rejection": {
+      "what_happens": "The official pages reviewed do not describe a rejection or reapplication process. They state that after approval errors cannot be corrected, the passport must be cancelled, the process restarted and a new fee paid. Confirm other outcomes with the Department of Passports.",
+      "source_url": "https://nepalpassport.gov.np/en/process/process-23",
+      "verified": false
+    }
+  },
+  "EG": {
+    "last_checked": "2026-12-07",
+    "issues": [
+      {
+        "title": "Parent not attending for a child's passport",
+        "explanation": "For a child's first passport or renewal, a father, mother or legal guardian must attend, and originals must be shown during processing.",
+        "fix": "Have the parent or legal guardian attend with the original documents.",
+        "applies_to": [
+          "first_passport",
+          "renewal_reissue",
+          "minor_child"
+        ],
+        "source_url": "https://www.mfa.gov.eg/ar/ConsularServicesAndTransactions/Details/73",
+        "source_title": "استخراج او تجديد جواز السفر - وزارة الخارجية (Ministry of Foreign Affairs: issue or renew a passport)"
+      },
+      {
+        "title": "Missing photos in the required format",
+        "explanation": "The page requires four recent personal photos on a white background, 4x6 cm.",
+        "fix": "Bring four recent 4x6 cm photos with a white background.",
+        "applies_to": [
+          "first_passport",
+          "renewal_reissue"
+        ],
+        "source_url": "https://www.mfa.gov.eg/ar/ConsularServicesAndTransactions/Details/73",
+        "source_title": "استخراج او تجديد جواز السفر - وزارة الخارجية (Ministry of Foreign Affairs: issue or renew a passport)"
+      },
+      {
+        "title": "Missing national ID card for adult renewal",
+        "explanation": "Adult renewal requires the applicant in person with a valid national ID card and the current passport. A passport for the full 7-year term needs a valid ID; with an expired ID or none, validity is limited to 3 years, then 1 year on later renewals.",
+        "fix": "Renew your national ID card first and bring the original and copy with your current passport.",
+        "applies_to": [
+          "renewal_reissue"
+        ],
+        "source_url": "https://www.mfa.gov.eg/ar/ConsularServicesAndTransactions/Details/73",
+        "source_title": "استخراج او تجديد جواز السفر - وزارة الخارجية (Ministry of Foreign Affairs: issue or renew a passport)"
+      },
+      {
+        "title": "Missing military service documents (men aged 29 or older)",
+        "explanation": "Men aged 29 or older must provide military service documentation, such as a certificate that they are not required for conscription or an exemption, with proof of payment if applicable.",
+        "fix": "Obtain the military service certificate or exemption before applying.",
+        "applies_to": [
+          "renewal_reissue"
+        ],
+        "source_url": "https://www.mfa.gov.eg/ar/ConsularServicesAndTransactions/Details/73",
+        "source_title": "استخراج او تجديد جواز السفر - وزارة الخارجية (Ministry of Foreign Affairs: issue or renew a passport)"
+      },
+      {
+        "title": "Missing marital status proof for women",
+        "explanation": "Women over 15 must provide proof of marital status: a written declaration if unmarried, a certified marriage record and husband's passport if married, a certified divorce record if divorced, or a certified death certificate if widowed.",
+        "fix": "Bring the document matching your marital status.",
+        "applies_to": [
+          "renewal_reissue"
+        ],
+        "source_url": "https://www.mfa.gov.eg/ar/ConsularServicesAndTransactions/Details/73",
+        "source_title": "استخراج او تجديد جواز السفر - وزارة الخارجية (Ministry of Foreign Affairs: issue or renew a passport)"
+      },
+      {
+        "title": "Lost or damaged passport without police report and prior approval",
+        "explanation": "For a lost or damaged passport the mission first requests advance approval from the Passports and Nationality Directorate in Cairo, and the applicant attends in person with ID, a copy of the lost passport and a police report from the host country.",
+        "fix": "Obtain the police report and apply in person so the approval request can be started.",
+        "applies_to": [
+          "renewal_reissue"
+        ],
+        "source_url": "https://www.mfa.gov.eg/ar/ConsularServicesAndTransactions/Details/73",
+        "source_title": "استخراج او تجديد جواز السفر - وزارة الخارجية (Ministry of Foreign Affairs: issue or renew a passport)"
+      }
+    ],
+    "after_rejection": {
+      "what_happens": "The Ministry of Foreign Affairs FAQ says the transaction takes about one month, which may be extended, and the response will be either approval or rejection. It does not describe the steps after a rejection, so contact the embassy or consulate.",
+      "source_url": "https://cs.mfa.gov.eg/ar/QAT/faq",
+      "verified": false
+    }
+  },
+  "BR": {
+    "last_checked": "2026-12-07",
+    "issues": [
+      {
+        "title": "Photocopies instead of original documents",
+        "explanation": "The Polícia Federal documentation page says originals are required: \"cópias não serão aceitas, nem mesmo autenticadas\" (copies are not accepted, even if notarized).",
+        "fix": "Bring original documents only. Digital documents are accepted only if the law gives them nationwide validity and the clerk can verify them (QR code, password, token).",
+        "applies_to": [
+          "first_passport",
+          "renewal_reissue",
+          "minor_child"
+        ],
+        "source_url": "https://www.gov.br/pf/pt-br/assuntos/passaporte/documentacao/lista-brasileiro",
+        "source_title": "Polícia Federal: Documentação necessária"
+      },
+      {
+        "title": "CPF suspended, cancelled or null",
+        "explanation": "The page states a passport is not issued to applicants whose CPF is suspended, cancelled or null. A CPF is required for every applicant, including minors.",
+        "fix": "Check your CPF status with Receita Federal and regularise it before booking. If no document shows the CPF, bring a Receita Federal Comprovante de Situação Cadastral.",
+        "applies_to": [
+          "first_passport",
+          "renewal_reissue",
+          "minor_child"
+        ],
+        "source_url": "https://www.gov.br/pf/pt-br/assuntos/passaporte/documentacao/lista-brasileiro",
+        "source_title": "Polícia Federal: Documentação necessária"
+      },
+      {
+        "title": "Identity document that is not accepted",
+        "explanation": "The page says an ID is rejected if its photo is old or does not clearly identify you, or if it is damaged or altered. Appointment protocols, police reports of loss or theft, and foreign passports are not accepted as ID. A birth certificate is accepted as ID only for children under 12.",
+        "fix": "Bring an accepted ID in good condition that shows full name, birth date, birthplace and parents' names (for example a state ID, CNH or expired Brazilian passport). Any accompanying parent or guardian also needs ID.",
+        "applies_to": [
+          "first_passport",
+          "renewal_reissue",
+          "minor_child"
+        ],
+        "source_url": "https://www.gov.br/pf/pt-br/assuntos/passaporte/documentacao/lista-brasileiro",
+        "source_title": "Polícia Federal: Documentação necessária"
+      },
+      {
+        "title": "Name change not proven by a certidão",
+        "explanation": "For a first PF passport, all previously used names must be documented; for later passports, names adopted since the last one. Proof is by a certidão (marriage, divorce annotation, or a certificate with annotation). Death certificates are not accepted, and foreign-adopted names count only if legalised and transcribed in a Brazilian cartório.",
+        "fix": "Bring the certidão that shows each name change. Have any foreign name change legalised and transcribed in a Brazilian cartório first.",
+        "applies_to": [
+          "first_passport",
+          "renewal_reissue",
+          "minor_child"
+        ],
+        "source_url": "https://www.gov.br/pf/pt-br/assuntos/passaporte/documentacao/lista-brasileiro",
+        "source_title": "Polícia Federal: Documentação necessária"
+      },
+      {
+        "title": "Electoral obligations pending",
+        "explanation": "Literate Brazilians who were 18 to 70 at the last election must have voted, paid the fine or justified their absence. The page says a passport cannot be issued if there is an electoral pendency; it is flagged at scheduling or checked at the appointment.",
+        "fix": "Check your status with the electoral court (TSE) and regularise it before the appointment. Bring proof such as a TSE certidão, voting or payment receipt, or justification.",
+        "applies_to": [
+          "first_passport",
+          "renewal_reissue"
+        ],
+        "source_url": "https://www.gov.br/pf/pt-br/assuntos/passaporte/documentacao/lista-brasileiro",
+        "source_title": "Polícia Federal: Documentação necessária"
+      },
+      {
+        "title": "Military service not in order (men 19 to 45)",
+        "explanation": "Brazilian men who will be 19 to 45 on 31 December of the current year must be in regular standing. If you were recently regularised, you must show one of the certificates listed in art. 209 of the Military Service Regulation. The STM Certidão Negativa does not prove military regularity.",
+        "fix": "Regularise your military status before applying and bring a valid certificate if it was recently regularised.",
+        "applies_to": [
+          "first_passport",
+          "renewal_reissue"
+        ],
+        "source_url": "https://www.gov.br/pf/pt-br/assuntos/passaporte/documentacao/lista-brasileiro",
+        "source_title": "Polícia Federal: Documentação necessária"
+      },
+      {
+        "title": "Minor's travel authorization incorrect or expired",
+        "explanation": "For applicants under 18, an absent parent's authorization needs a signature recognised by a cartório (or apostille/legalisation if foreign), must include the phrase \"expedição do passaporte do menor\", and is valid only if notarised less than one year earlier. The authorization type cannot be changed after the appointment without a new passport.",
+        "fix": "Print the correct Formulário Simples, complete it at home, have the absent parent's signature recognised within the last year, and include every required detail of the child and the accompanying adult.",
+        "applies_to": [
+          "minor_child"
+        ],
+        "source_url": "https://www.gov.br/pf/pt-br/assuntos/passaporte/documentacao/lista-brasileiro",
+        "source_title": "Polícia Federal: Documentação necessária"
+      },
+      {
+        "title": "Court-ordered restriction on issuing a passport",
+        "explanation": "The page says civil and criminal cases can block issuance when the judge expressly orders it. Serasa listings and Receita Federal pendencies do not affect passport issuance. For convictions, it recommends asking the competent judge for authorization before starting the passport process.",
+        "fix": "If a court case may restrict you, check with the court (Vara) handling it, and obtain authorization from the judge before applying.",
+        "applies_to": [
+          "first_passport",
+          "renewal_reissue"
+        ],
+        "source_url": "https://www.gov.br/pf/pt-br/assuntos/passaporte/suporte/duvidas_/inicio/processo",
+        "source_title": "Polícia Federal: Processo cível ou criminal, condenação, negativação Serasa ou pendência com a Receita: impedem a emissão de passaporte?"
+      }
+    ],
+    "after_rejection": {
+      "what_happens": "The Polícia Federal pages checked say the passport is not issued while an impediment exists (for example a suspended CPF, an electoral pendency, or a court-ordered restriction), and for a court restriction they recommend asking the competent judge for authorization. The pages checked do not describe a formal appeal or reapplication procedure, so confirm with the Polícia Federal or the issuing post what to do next.",
+      "source_url": "https://www.gov.br/pf/pt-br/assuntos/passaporte/documentacao/lista-brasileiro",
+      "verified": false
+    }
+  },
+  "DE": {
+    "last_checked": "2026-12-07",
+    "issues": [
+      {
+        "title": "Photo not made at an authorised place (since 1 May 2025)",
+        "explanation": "Service Berlin says one current digital biometric photo is needed and, since 1 May 2025, it must be made directly at the Bürgeramt or a certified photo studio and sent by a secure electronic route. The BMI FAQ says a biometric passport photo is required.",
+        "fix": "Do not bring a photo from home or a printed photo. Have it taken at the Bürgeramt or at a certified studio that transmits it electronically.",
+        "applies_to": [
+          "first_passport",
+          "renewal_reissue",
+          "minor_child"
+        ],
+        "source_url": "https://service.berlin.de/dienstleistung/121151/",
+        "source_title": "Service Berlin: Reisepass beantragen"
+      },
+      {
+        "title": "Refusing to give fingerprints",
+        "explanation": "The BMI FAQ says two fingerprints are required for the passport and that without fingerprints no passport can be issued. The only exception it states is medical (a restriction lasting more than three months). Children under 6 never have fingerprints taken.",
+        "fix": "Plan to give two fingerprints at the appointment. If a medical restriction applies, raise it with the Bürgeramt.",
+        "applies_to": [
+          "first_passport",
+          "renewal_reissue",
+          "minor_child"
+        ],
+        "source_url": "https://www.bmi.bund.de/SharedDocs/faqs/DE/themen/moderne-verwaltung/reisepass/reisepass-liste.html",
+        "source_title": "BMI: FAQ Reisepass"
+      },
+      {
+        "title": "Trying to apply without appearing in person",
+        "explanation": "Service Berlin states that personal appearance is required, including for minors. The Auswärtiges Amt notes that fingerprints must be taken in person, so postal applications are no longer possible.",
+        "fix": "Book an appointment and attend in person. For a minor, the child must attend with the legal guardian.",
+        "applies_to": [
+          "first_passport",
+          "renewal_reissue",
+          "minor_child"
+        ],
+        "source_url": "https://www.auswaertiges-amt.de/de/service/fragenkatalog-node/08a-biometrischerpass/606300",
+        "source_title": "Auswärtiges Amt: Was ist ein biometrischer Pass? Was ist ein ePass?"
+      },
+      {
+        "title": "Details differ from the register without proof",
+        "explanation": "Service Berlin says to bring a birth, marriage or civil partnership certificate if you have never had an ID or your details differ from the register. The BMI FAQ says that after a name change by marriage or partnership you need the certificate plus a valid ID card with the new name or your birth certificate.",
+        "fix": "Bring the original certificate that shows the change, plus any old passport or ID, even if expired.",
+        "applies_to": [
+          "first_passport",
+          "renewal_reissue"
+        ],
+        "source_url": "https://service.berlin.de/dienstleistung/121151/",
+        "source_title": "Service Berlin: Reisepass beantragen"
+      },
+      {
+        "title": "Missing parental consent for a minor",
+        "explanation": "Service Berlin says minors under 18 are applied for by their legal guardians with the child present, and that an absent parent's signed consent form and a copy of their ID may be needed.",
+        "fix": "Bring the child, the legal guardian(s), and the absent parent's signed consent form with an ID copy where required.",
+        "applies_to": [
+          "minor_child"
+        ],
+        "source_url": "https://service.berlin.de/dienstleistung/121151/",
+        "source_title": "Service Berlin: Reisepass beantragen"
+      },
+      {
+        "title": "Applying at the wrong authority",
+        "explanation": "The BMI FAQ says you apply at the Bürgeramt for your place of residence (main residence if you have several), and applying elsewhere needs an important reason. Service Berlin says Berlin residence is required with exceptions, and the fee is doubled if Berlin is not your main residence.",
+        "fix": "Apply at the authority for your main residence. If you live abroad or are not registered locally, use the separate service for that case.",
+        "applies_to": [
+          "first_passport",
+          "renewal_reissue",
+          "minor_child"
+        ],
+        "source_url": "https://www.bmi.bund.de/SharedDocs/faqs/DE/themen/moderne-verwaltung/reisepass/reisepass-liste.html",
+        "source_title": "BMI: FAQ Reisepass"
+      },
+      {
+        "title": "Child passport (under 12) not accepted for the trip",
+        "explanation": "The BMI FAQ says children up to age 12 receive a Kinderreisepass without a chip, so no fingerprints are taken. Some countries, such as the USA, require a chip passport for visa-free entry, so the child may need a visa.",
+        "fix": "Check your destination's entry rules before choosing. From age 6 a chip passport with fingerprints is available on request.",
+        "applies_to": [
+          "minor_child"
+        ],
+        "source_url": "https://www.bmi.bund.de/SharedDocs/faqs/DE/themen/moderne-verwaltung/reisepass/reisepass-liste.html",
+        "source_title": "BMI: FAQ Reisepass"
+      }
+    ],
+    "after_rejection": {
+      "what_happens": "Under § 7 of the Passport Act (Passgesetz), as published by the Federal Ministry of Justice, a passport must be denied on listed grounds, such as a risk to Germany's security or an intent to evade prosecution, maintenance obligations or taxes. A denial can be waived if disproportionate, for example by limiting the passport's territorial scope or validity, and a new passport is issued on request once the grounds lapse. The pages checked do not describe an appeal procedure, so ask the passport authority or the decision notice about objections.",
+      "source_url": "https://www.gesetze-im-internet.de/pa_g_1986/__7.html",
+      "verified": true
+    }
   }
 }

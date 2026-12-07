@@ -7,6 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## More "Common problems to avoid"
+- Added sourced sections for NZ, IE, SG, NP, EG, BR, DE (official pages only; rejection-process claims marked unverified unless an official page states them). Now 21 countries. ZA and SA were researched but left out: sources were mission-specific or service-conditions only.
+
 ## Page feedback widget
 - Added a "Was this page helpful? Yes / No" box to English guide pages (js/feedback.js). It sends only an anonymous count via the visit counter (off when Do Not Track is on); "No" links to the report page.
 
